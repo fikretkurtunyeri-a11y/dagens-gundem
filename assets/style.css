@@ -15,8 +15,8 @@ h1,h2,h3{font-family:var(--serif);line-height:1.2;margin:0}
 /* header */
 .top{background:radial-gradient(120% 140% at 0% 0%,#18467a 0%,var(--navy) 55%,#061a30 100%);color:#fff;padding:18px 16px 0;padding-top:max(18px,env(safe-area-inset-top))}
 .brand{display:flex;gap:12px;align-items:center;color:#fff;text-decoration:none;max-width:980px;margin:0 auto;padding-bottom:16px}
-.logo{display:grid;place-items:center;width:64px;height:48px;border-radius:13px;background:#fff;flex:none;box-shadow:0 4px 14px rgba(0,0,0,.25)}
-.logo img{width:52px;height:auto;display:block}
+.logo{display:block;width:56px;height:56px;border-radius:12px;overflow:hidden;flex:none;box-shadow:0 4px 14px rgba(0,0,0,.25)}
+.logo img{width:56px;height:56px;display:block}
 .brand-text{display:flex;flex-direction:column}
 .brand-text strong{font:700 25px/1.1 "Avenir Next","Segoe UI",system-ui,sans-serif;letter-spacing:.2px}
 .brand-text small{opacity:.78;font-size:13px;margin-top:3px}

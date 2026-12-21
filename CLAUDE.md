@@ -8,7 +8,7 @@ Kullanıcı teknik iş yapmaz: git, commit, push, yayın tamamen Claude'da.
 - `data/issues/YYYY-MM-DD.json` – günün sayısı (tek kaynak). Şema için en son sayıya bak.
 - `scripts/build.py` – sayıları doğrular, `data/index.json` ve `data/words.json` (kelime arşivi) üretir. Her değişiklikten sonra çalıştır.
 - `index.html`, `assets/` – statik uygulama. Tek menü (mobilde altta sabit, masaüstünde üstte): Bugün `#/` (kısa manşet sayfası), Norveç `#/norge`, Øst-Agder `#/agder`, Dünya `#/verden`, Sohbet `#/sohbet`, Öğren `#/ogren` (altında `#/quiz`, `#/kelimeler`, `#/listem`, `#/arsiv`, `#/hakkinda`). Haber linki: `#/<bölüm>/<id>`. Eski sayı: `#/sayi/<tarih>`.
-- Logo: `assets/logo-sm.png` (Fikret'in verdiği orijinal DG + tek kırmızı nokta görseli, arka planı şeffaf yapıldı; kendi çizimimiz beğenilmedi, değiştirme); `assets/icon-180.png` telefon simgesi. Bütün haber görselleri aynı boyutta (büyük «hero» görsel yok).
+- Logo: Fikret'in verdiği görsel birebir, hiç değiştirilmeden (gri arka plan ve yazı dahil): `assets/logo-original.png`; `assets/logo-sm.png` aynı görselin küçültülmüş kopyası. Logoyu yeniden çizme, kırpma, şeffaflaştırma; `assets/icon-180.png` telefon simgesi. Bütün haber görselleri aynı boyutta (büyük «hero» görsel yok).
 - CSS/JS değişince `index.html`'deki `?v=N` sürümünü artır (önbellek).
 - Haftalık quiz otomatik: o ISO haftasındaki sayıların `quiz` soruları + kelime soruları. Ayrı dosya yok.
 
