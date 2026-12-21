@@ -4,8 +4,10 @@
 Run after adding or editing an issue:  python3 scripts/build.py
 Validates every issue so a broken JSON never reaches the site.
 """
+import hashlib
 import json
 import pathlib
+import re
 import sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -88,6 +90,27 @@ def main():
     (ROOT / "data" / "index.json").write_text(json.dumps(index, ensure_ascii=False, indent=1), encoding="utf-8")
     (ROOT / "data" / "words.json").write_text(json.dumps(words, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"OK: {len(issues)} utgave(r), {len(words)} ord, siste {index['latest']}")
+    stamp_assets()
+
+
+def stamp_assets():
+    """Give CSS/JS/logo a content-hash version and write version.json.
+
+    index.html carries the same version in a small inline script; when a
+    browser serves a stale index.html (iPhone Chrome does), the script sees
+    that version.json differs and reloads with a fresh URL.
+    """
+    h = hashlib.sha1()
+    for f in ["assets/style.css", "assets/app.js", "assets/logo-sm.png"]:
+        h.update((ROOT / f).read_bytes())
+    v = h.hexdigest()[:8]
+    page = ROOT / "index.html"
+    html = page.read_text(encoding="utf-8")
+    html = re.sub(r'(assets/(?:style\.css|app\.js|logo-sm\.png))\?v=[\w]+', rf"\1?v={v}", html)
+    html = re.sub(r'var DG_V="[\w]*"', f'var DG_V="{v}"', html)
+    page.write_text(html, encoding="utf-8")
+    (ROOT / "version.json").write_text(json.dumps({"v": v}) + "\n", encoding="utf-8")
+    print(f"Sürüm: {v}")
 
 
 if __name__ == "__main__":
