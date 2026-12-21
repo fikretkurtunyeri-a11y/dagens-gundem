@@ -8,19 +8,21 @@
 <meta name="theme-color" content="#0b2a4a">
 <link rel="icon" type="image/png" href="assets/logo-sm.png">
 <link rel="apple-touch-icon" href="assets/icon-180.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="apple-mobile-web-app-title" content="Dagens Gündem">
 <script>
 /* Eski (önbellekteki) sayfa açılırsa yeni sürümü yükle. DG_V'yi scripts/build.py yazar. */
-var DG_V="5eb624f3";
+var DG_V="ee4a065a";
 (function(){try{fetch("version.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.json()}).then(function(j){
 if(j&&j.v&&j.v!==DG_V&&sessionStorage.getItem("dg-reload")!==j.v){sessionStorage.setItem("dg-reload",j.v);
 location.replace(location.pathname+"?v="+j.v+location.hash);}}).catch(function(){});}catch(e){}})();
 </script>
-<link rel="stylesheet" href="assets/style.css?v=5eb624f3">
+<link rel="stylesheet" href="assets/style.css?v=ee4a065a">
 </head>
 <body>
 <header class="top">
   <a class="brand" href="#/">
-    <span class="logo"><img src="assets/logo-sm.png?v=5eb624f3" alt="Dagens Gündem logosu" width="56" height="56"></span>
+    <span class="logo"><img src="assets/logo-sm.png?v=ee4a065a" alt="Dagens Gündem logosu" width="56" height="56"></span>
     <span class="brand-text"><strong>Dagens Gündem</strong><small>Norveç · Øst-Agder · Dünya — Türkçe + lett norsk</small></span>
   </a>
 </header>
@@ -40,6 +42,6 @@ location.replace(location.pathname+"?v="+j.v+location.hash);}}).catch(function()
   <p>Haber metinleri kopyalanmaz: özetler kendi sözlerimizle yazılır, orijinal habere link verilir. Kelime örneklerindeki kısa cümleler kaynağından alıntıdır.</p>
   <p>Kaynaklar: NRK, NRK Sørlandet, Agderposten, Grimstad Adressetidende, Lillesands-Posten ve diğer açık haber siteleri.</p>
 </footer>
-<script src="assets/app.js?v=5eb624f3"></script>
+<script src="assets/app.js?v=ee4a065a"></script>
 </body>
 </html>

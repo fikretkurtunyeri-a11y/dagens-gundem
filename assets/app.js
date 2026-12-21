@@ -464,5 +464,11 @@
   }
   window.addEventListener("hashchange", route);
   updateBadge();
+  // Site yeni açıldığında (tarayıcı son sekmeyi hatırlasa bile) Bugün ile başla.
+  // Sadece tek bir haberin ya da eski bir sayının linki olduğu gibi açılır (paylaşılan linkler).
+  const first = location.hash.replace(/^#\/?/, "");
+  if (first && !/^(norge|agder|verden)\/.+/.test(first) && !/^sayi\//.test(first)) {
+    history.replaceState(null, "", location.pathname + location.search);
+  }
   route();
 })();
