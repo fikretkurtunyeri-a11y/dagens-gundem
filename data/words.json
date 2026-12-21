@@ -135,6 +135,42 @@
   "url": "https://www.agderposten.no/nyheter/n/1v7wkX/bekreftet-rune-stoestad-ny-landbruksminister"
  },
  {
+  "no": "et kraftmagasin",
+  "tr": "hidroelektrik baraj gölü",
+  "setning": "Kraftmagasina i Sør-Noreg skulle ha vore fylt opp før vinteren.",
+  "dato": "2026-12-21",
+  "artikkel": "2026-12-21-magasin",
+  "tittel_tr": "Barajlarda su tarihi düşük seviyede",
+  "url": "https://www.nrk.no/artikkel/skjerpar-kontrollen-uvanleg-tiltak-1536536"
+ },
+ {
+  "no": "fyllingsgrad",
+  "tr": "doluluk oranı",
+  "setning": "Men på same tid er fyllingsgraden låg, og det gjer at vi følgjer situasjonen ekstra tett, seier Magnus Buvik, seksjonssjef i NVE.",
+  "dato": "2026-12-21",
+  "artikkel": "2026-12-21-magasin",
+  "tittel_tr": "Barajlarda su tarihi düşük seviyede",
+  "url": "https://www.nrk.no/artikkel/skjerpar-kontrollen-uvanleg-tiltak-1536536"
+ },
+ {
+  "no": "snørik",
+  "tr": "bol karlı",
+  "setning": "Det skal ein uvanleg snørik vinter til for å kome tilbake til normalen.",
+  "dato": "2026-12-21",
+  "artikkel": "2026-12-21-magasin",
+  "tittel_tr": "Barajlarda su tarihi düşük seviyede",
+  "url": "https://www.nrk.no/artikkel/skjerpar-kontrollen-uvanleg-tiltak-1536536"
+ },
+ {
+  "no": "strøm (nyn. straum)",
+  "tr": "elektrik",
+  "setning": "-Vi er ikkje bekymra for at vi skal gå tomme for vatn og at det ikkje skal vere straum i kontakten.",
+  "dato": "2026-12-21",
+  "artikkel": "2026-12-21-magasin",
+  "tittel_tr": "Barajlarda su tarihi düşük seviyede",
+  "url": "https://www.nrk.no/artikkel/skjerpar-kontrollen-uvanleg-tiltak-1536536"
+ },
+ {
   "no": "smitte",
   "tr": "bulaşma, enfeksiyon",
   "setning": "Sørlandet sykehus innfører smitteverntiltak på grunn av mye smitte og høyt sykefravær.",
@@ -252,40 +288,31 @@
   "url": "https://www.nrk.no/artikkel/rekordmange-ber-om-mathjelp-barnefamiliene-auker-1536628"
  },
  {
-  "no": "et kraftmagasin",
-  "tr": "hidroelektrik baraj gölü",
-  "setning": "Kraftmagasina i Sør-Noreg skulle ha vore fylt opp før vinteren.",
+  "no": "en ferje",
+  "tr": "feribot",
+  "setning": "Arendal havn bekrefter at det ikke blir noen ferje til Nederland før i 2029.",
   "dato": "2026-12-21",
-  "artikkel": "2026-12-21-magasin",
-  "tittel_tr": "Barajlarda su tarihi düşük seviyede",
-  "url": "https://www.nrk.no/artikkel/skjerpar-kontrollen-uvanleg-tiltak-1536536"
+  "artikkel": "2026-12-21-ferje-arendal",
+  "tittel_tr": "Arendal'dan Hollanda'ya feribot 2029'a ertelendi",
+  "url": "https://www.gat.no/naeringsliv/n/lMzX4G/utsetter-nederlands-ferja-til-2029"
  },
  {
-  "no": "fyllingsgrad",
-  "tr": "doluluk oranı",
-  "setning": "Men på same tid er fyllingsgraden låg, og det gjer at vi følgjer situasjonen ekstra tett, seier Magnus Buvik, seksjonssjef i NVE.",
+  "no": "å bekrefte",
+  "tr": "doğrulamak, teyit etmek",
+  "setning": "Arendal havn bekrefter at det ikke blir noen ferje til Nederland før i 2029.",
   "dato": "2026-12-21",
-  "artikkel": "2026-12-21-magasin",
-  "tittel_tr": "Barajlarda su tarihi düşük seviyede",
-  "url": "https://www.nrk.no/artikkel/skjerpar-kontrollen-uvanleg-tiltak-1536536"
+  "artikkel": "2026-12-21-ferje-arendal",
+  "tittel_tr": "Arendal'dan Hollanda'ya feribot 2029'a ertelendi",
+  "url": "https://www.gat.no/naeringsliv/n/lMzX4G/utsetter-nederlands-ferja-til-2029"
  },
  {
-  "no": "snørik",
-  "tr": "bol karlı",
-  "setning": "Det skal ein uvanleg snørik vinter til for å kome tilbake til normalen.",
+  "no": "å utsette",
+  "tr": "ertelemek",
+  "setning": "Utsetter den nye ferja fra Arendal",
   "dato": "2026-12-21",
-  "artikkel": "2026-12-21-magasin",
-  "tittel_tr": "Barajlarda su tarihi düşük seviyede",
-  "url": "https://www.nrk.no/artikkel/skjerpar-kontrollen-uvanleg-tiltak-1536536"
- },
- {
-  "no": "strøm (nyn. straum)",
-  "tr": "elektrik",
-  "setning": "-Vi er ikkje bekymra for at vi skal gå tomme for vatn og at det ikkje skal vere straum i kontakten.",
-  "dato": "2026-12-21",
-  "artikkel": "2026-12-21-magasin",
-  "tittel_tr": "Barajlarda su tarihi düşük seviyede",
-  "url": "https://www.nrk.no/artikkel/skjerpar-kontrollen-uvanleg-tiltak-1536536"
+  "artikkel": "2026-12-21-ferje-arendal",
+  "tittel_tr": "Arendal'dan Hollanda'ya feribot 2029'a ertelendi",
+  "url": "https://www.gat.no/naeringsliv/n/lMzX4G/utsetter-nederlands-ferja-til-2029"
  },
  {
   "no": "en trussel",

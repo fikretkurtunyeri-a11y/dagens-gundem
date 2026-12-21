@@ -4,7 +4,7 @@
 
   const SECTIONS = [
     { key: "norge", tr: "Norveç", no: "Norge", flag: "🏔️" },
-    { key: "agder", tr: "Arendal / Agder", no: "Agder", flag: "⚓" },
+    { key: "agder", tr: "Øst-Agder", no: "Arendal · Grimstad · Lillesand", flag: "⚓" },
     { key: "verden", tr: "Dünya", no: "Verden", flag: "🌍" }
   ];
   // Konu illüstrasyonları (telifsiz: emoji + degrade). Yeni tema eklemek için buraya satır ekle.
@@ -305,7 +305,7 @@
 
   function renderAbout() {
     app.innerHTML = `<div class="prose"><div class="masthead"><h1>Hakkında</h1></div>
-      <p><b>Dagens Gündem</b>, Norveç'te yaşayan Türkçe konuşanlar için yarı Türkçe yarı Norveççe günlük bir haber özetidir. Amaç: Norveç, Arendal/Agder ve dünya gündemini takip etmek, Norveçlilerle bu konularda sohbet edebilmek ve bu arada Norveççeyi geliştirmek.</p>
+      <p><b>Dagens Gündem</b>, Norveç'te yaşayan Türkçe konuşanlar için yarı Türkçe yarı Norveççe günlük bir haber özetidir. Amaç: Norveç, Øst-Agder (Arendal, Grimstad, Lillesand ve çevresi) ve dünya gündemini takip etmek, Norveçlilerle bu konularda sohbet edebilmek ve bu arada Norveççeyi geliştirmek.</p>
       <h2>Her haberde</h2>
       <ul><li>Türkçe kısa özet</li><li>Bakgrunn: olayın arka planı ve neden önemli olduğu</li><li>Basit Norveççe özet (A2–B1)</li><li>3–5 önemli kelime ve Türkçe karşılığı (+ ile kendi listene ekleyebilirsin)</li><li>Orijinal Norveççe haberin linki</li></ul>
       <h2>Ne zaman yenilenir?</h2>

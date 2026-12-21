@@ -2,7 +2,7 @@
   "dato": "2026-12-21",
   "nummer": 1,
   "oppdatert": "2026-12-21T18:30:00+01:00",
-  "leder_tr": "İlk sayıya hoş geldin! Bugün yılın en karanlık günü: kış gündönümü. Norveç'te bir milyarderin vergi zaferi, Agder'de hastane ziyaret kısıtlamaları ve Arendal'da yeni bir seçim anketi var.",
+  "leder_tr": "İlk sayıya hoş geldin! Bugün yılın en karanlık günü: kış gündönümü. Norveç'te bir milyarderin vergi zaferi, Øst-Agder'de hastane ziyaret kısıtlamaları ve Arendal'da yeni bir seçim anketi var.",
   "leder_no": "Velkommen til første utgave! I dag er årets mørkeste dag.",
   "artikler": [
     {
@@ -185,6 +185,53 @@
       "tema": "landbruk"
     },
     {
+      "id": "2026-12-21-magasin",
+      "seksjon": "norge",
+      "tittel_tr": "Barajlarda su tarihi düşük seviyede",
+      "tittel_no": "Historisk lite vann i kraftmagasinene",
+      "tr": "Güney Norveç'teki hidroelektrik barajlarında su seviyesi tarihsel olarak çok düşük. Enerji kurumu NVE bu yüzden büyük elektrik üreticilerinden artık her hafta üretim ve beklenen doluluk raporu istiyor. Setesdal'daki Hovatn barajında (Å Energi'ye ait) birçok yerde kuru toprak görünüyor.",
+      "bakgrunn": "Norveç elektriğinin büyük kısmı barajlardaki sudan üretilir. Su az olunca elektrik fiyatları genelde yükselir; bu da kışın ısınma faturalarını etkiler. NVE elektriğin kesilmesinden endişe etmediğini söylüyor, ama durumun normale dönmesi için alışılmadık derecede karlı bir kış gerekiyor. Å Energi Agder'in en büyük enerji şirketi. Haber nynorsk yazılmış (ör. «straum» = strøm, «vatn» = vann).",
+      "no": "Det er veldig lite vann i kraftmagasinene i Sør-Norge. Nå må de store kraftselskapene rapportere til NVE hver uke. Vi trenger en vinter med mye snø for at det skal bli normalt igjen.",
+      "nynorsk": true,
+      "ord": [
+        {
+          "no": "et kraftmagasin",
+          "tr": "hidroelektrik baraj gölü",
+          "setning": "Kraftmagasina i Sør-Noreg skulle ha vore fylt opp før vinteren."
+        },
+        {
+          "no": "fyllingsgrad",
+          "tr": "doluluk oranı",
+          "setning": "Men på same tid er fyllingsgraden låg, og det gjer at vi følgjer situasjonen ekstra tett, seier Magnus Buvik, seksjonssjef i NVE."
+        },
+        {
+          "no": "snørik",
+          "tr": "bol karlı",
+          "setning": "Det skal ein uvanleg snørik vinter til for å kome tilbake til normalen."
+        },
+        {
+          "no": "strøm (nyn. straum)",
+          "tr": "elektrik",
+          "setning": "-Vi er ikkje bekymra for at vi skal gå tomme for vatn og at det ikkje skal vere straum i kontakten."
+        }
+      ],
+      "kilde": {
+        "navn": "NRK Sørlandet",
+        "url": "https://www.nrk.no/artikkel/skjerpar-kontrollen-uvanleg-tiltak-1536536",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Barajlarda su az olunca genelde ne olur?",
+        "svar": [
+          "Elektrik fiyatları düşer",
+          "Elektrik fiyatları yükselir",
+          "Hiçbir şey değişmez"
+        ],
+        "riktig": 1
+      },
+      "tema": "energi"
+    },
+    {
       "id": "2026-12-21-sykehus",
       "seksjon": "agder",
       "tittel_tr": "Arendal'daki hastanede de ziyaret kısıtlaması",
@@ -329,51 +376,45 @@
       "tema": "mat"
     },
     {
-      "id": "2026-12-21-magasin",
+      "id": "2026-12-21-ferje-arendal",
       "seksjon": "agder",
-      "tittel_tr": "Barajlarda su tarihi düşük seviyede",
-      "tittel_no": "Historisk lite vann i kraftmagasinene",
-      "tr": "Güney Norveç'teki hidroelektrik barajlarında su seviyesi tarihsel olarak çok düşük. Enerji kurumu NVE bu yüzden büyük elektrik üreticilerinden artık her hafta üretim ve beklenen doluluk raporu istiyor. Setesdal'daki Hovatn barajında (Å Energi'ye ait) birçok yerde kuru toprak görünüyor.",
-      "bakgrunn": "Norveç elektriğinin büyük kısmı barajlardaki sudan üretilir. Su az olunca elektrik fiyatları genelde yükselir; bu da kışın ısınma faturalarını etkiler. NVE elektriğin kesilmesinden endişe etmediğini söylüyor, ama durumun normale dönmesi için alışılmadık derecede karlı bir kış gerekiyor. Å Energi Agder'in en büyük enerji şirketi. Haber nynorsk yazılmış (ör. «straum» = strøm, «vatn» = vann).",
-      "no": "Det er veldig lite vann i kraftmagasinene i Sør-Norge. Nå må de store kraftselskapene rapportere til NVE hver uke. Vi trenger en vinter med mye snø for at det skal bli normalt igjen.",
-      "nynorsk": true,
+      "tema": "trafikk",
+      "tittel_tr": "Arendal'dan Hollanda'ya feribot 2029'a ertelendi",
+      "tittel_no": "Ferja fra Arendal til Nederland kommer senere",
+      "tr": "Arendal limanı (Arendal havn), Hollanda'ya planlanan yeni feribot hattının 2029'dan önce başlamayacağını doğruladı. Haberin ayrıntıları abonelere açık; burada sadece haberin açık kısmındaki bilgi var.",
+      "bakgrunn": "Arendal'dan kıta Avrupası'na doğrudan bir feribot hattı, bölgedeki işletmeler, yük taşımacılığı ve turizm için uzun zamandır konuşulan bir proje. Erteleme, Arendal ve çevresinde (Grimstad, Tvedestrand) yaşayanlar için yolculuk ve iş fırsatları açısından önemli. Ayrıntılar için abone haberine bakılabilir.",
+      "no": "Det blir ingen ferje fra Arendal til Nederland før i 2029. Det bekrefter Arendal havn.",
       "ord": [
         {
-          "no": "et kraftmagasin",
-          "tr": "hidroelektrik baraj gölü",
-          "setning": "Kraftmagasina i Sør-Noreg skulle ha vore fylt opp før vinteren."
+          "no": "en ferje",
+          "tr": "feribot",
+          "setning": "Arendal havn bekrefter at det ikke blir noen ferje til Nederland før i 2029."
         },
         {
-          "no": "fyllingsgrad",
-          "tr": "doluluk oranı",
-          "setning": "Men på same tid er fyllingsgraden låg, og det gjer at vi følgjer situasjonen ekstra tett, seier Magnus Buvik, seksjonssjef i NVE."
+          "no": "å bekrefte",
+          "tr": "doğrulamak, teyit etmek",
+          "setning": "Arendal havn bekrefter at det ikke blir noen ferje til Nederland før i 2029."
         },
         {
-          "no": "snørik",
-          "tr": "bol karlı",
-          "setning": "Det skal ein uvanleg snørik vinter til for å kome tilbake til normalen."
-        },
-        {
-          "no": "strøm (nyn. straum)",
-          "tr": "elektrik",
-          "setning": "-Vi er ikkje bekymra for at vi skal gå tomme for vatn og at det ikkje skal vere straum i kontakten."
+          "no": "å utsette",
+          "tr": "ertelemek",
+          "setning": "Utsetter den nye ferja fra Arendal"
         }
       ],
       "kilde": {
-        "navn": "NRK Sørlandet",
-        "url": "https://www.nrk.no/artikkel/skjerpar-kontrollen-uvanleg-tiltak-1536536",
-        "abonnement": false
+        "navn": "Grimstad Adressetidende",
+        "url": "https://www.gat.no/naeringsliv/n/lMzX4G/utsetter-nederlands-ferja-til-2029",
+        "abonnement": true
       },
       "quiz": {
-        "q": "Barajlarda su az olunca genelde ne olur?",
+        "q": "Arendal–Hollanda feribotu en erken ne zaman başlayacak?",
         "svar": [
-          "Elektrik fiyatları düşer",
-          "Elektrik fiyatları yükselir",
-          "Hiçbir şey değişmez"
+          "2027",
+          "2029",
+          "2030"
         ],
         "riktig": 1
-      },
-      "tema": "energi"
+      }
     },
     {
       "id": "2026-12-21-ukraina",
