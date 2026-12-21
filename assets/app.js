@@ -205,8 +205,8 @@
     for (const s of SECTIONS) {
       const list = arts.filter(a => a.seksjon === s.key);
       if (!list.length) continue;
-      html += `<section class="tblock sec-${s.key}"><a class="thead" href="#/${s.route}"><span>${s.ikon} ${s.tr}</span><span class="more">${list.length} haber →</span></a>
-        ${list.slice(0, 2).map(a => `<a class="trow" href="#/${s.route}/${esc(a.id)}">${thumb(a)}<span><b>${esc(a.tittel_tr)}</b><i>${esc(a.tittel_no)}</i></span></a>`).join("")}</section>`;
+      html += `<section class="tblock sec-${s.key}"><a class="thead" href="#/${s.route}"><span>${s.ikon} ${s.tr}</span></a>
+        ${list.map(a => `<a class="trow" href="#/${s.route}/${esc(a.id)}">${thumb(a)}<span><b>${esc(a.tittel_tr)}</b><i>${esc(a.tittel_no)}</i></span></a>`).join("")}</section>`;
     }
     html += `</div><div class="tiles">
       ${is.prat && is.prat.length ? `<a class="tile t-prat" href="#/sohbet"><span class="ti">${esc(is.prat[0].ikon || "💬")}</span><b>Bugün bunu konuşabilirsin</b><span>${esc(is.prat[0].tema_tr)}${is.prat.length > 1 ? ` ve ${is.prat.length - 1} konu daha` : ""}</span></a>` : ""}
