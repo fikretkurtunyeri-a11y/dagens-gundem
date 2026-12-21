@@ -287,9 +287,9 @@
       "seksjon": "agder",
       "tittel_tr": "Anket: Arendal'da en büyük parti Frp",
       "tittel_no": "Måling: Frp er størst i Arendal",
-      "tr": "Agderposten için yapılan yeni ankete göre Arendal'da en büyük parti Frp (İlerleme Partisi). Frp ve Høyre birlikte belediye meclisinde (bystyret) çoğunluğu elde edebiliyor. 12 yıldır şehri yöneten Ap ankette yüzde 18,7'de kalıyor; son seçimde yüzde 30,7 almıştı. Nisan anketine göre değişiklikler küçük ve çoğu hata payı içinde.",
-      "bakgrunn": "Norveç'te bir sonraki yerel seçim Eylül 2027'de yapılacak. Arendal 12 yıldır Ap liderliğinde yönetiliyor ve muhalefet lideri Anders Kylland (Frp) «insanlar değişime hazır» diyor. Ap'nin düşüşü ülke genelindeki eğilime benziyor. «Blåblått» (mavi-mavi) Norveççede Høyre ve Frp'nin birlikte oluşturduğu sağ çoğunluk için kullanılır.",
-      "no": "En ny måling viser at Frp er det største partiet i Arendal. Frp og Høyre kan få flertall sammen i bystyret. Arbeiderpartiet har styrt byen i tolv år, men står nå på 18,7 prosent.",
+      "tr": "Agderposten için yapılan yeni ankete göre Arendal'da en büyük parti Frp (İlerleme Partisi). Frp ve Høyre'nin birlikte belediye meclisinde tek başına yönetecek kadar sandalyesi var. Haberin ayrıntıları abonelere açık; burada sadece açık kısımdaki bilgi var.",
+      "bakgrunn": "Norveç'te bir sonraki yerel seçim Eylül 2027'de yapılacak. Arendal 12 yıldır Ap liderliğinde yönetiliyor; muhalefet «insanlar değişime hazır» diyor. Ankette ülke genelindeki eğilime benzer şekilde sağ partiler güçlü görünüyor. Partilerin oy oranları ve ayrıntılar için Agderposten'in abone haberine bakılabilir.",
+      "no": "En ny måling viser at Frp er det største partiet i Arendal. Sammen med Høyre kan Frp styre byen. Opposisjonen mener folk vil ha et skifte.",
       "ord": [
         {
           "no": "en måling",
@@ -297,25 +297,20 @@
           "setning": "Frp er størst i Arendal på Agderpostens ferske måling."
         },
         {
-          "no": "et flertall",
-          "tr": "çoğunluk",
-          "setning": "Frp er største parti i Arendal, flertallet i bystyret er blåblått, men Gelius-effekten uteblir."
+          "no": "et mandat",
+          "tr": "(mecliste) sandalye",
+          "setning": "Sammen med Høyre har de nok mandater til å styre alene."
         },
         {
-          "no": "en feilmargin",
-          "tr": "hata payı",
-          "setning": "Frp går mest opp av alle, 2,7 prosentpoeng, noe som er innenfor feilmarginen."
-        },
-        {
-          "no": "et skifte",
-          "tr": "değişim, değişiklik",
-          "setning": "Opposisjonsleder Anders Kylland mener mange ønsker et skifte etter tolv år med Arbeiderpartiet ved roret."
+          "no": "å styre",
+          "tr": "yönetmek",
+          "setning": "Sammen med Høyre har de nok mandater til å styre alene."
         }
       ],
       "kilde": {
         "navn": "Agderposten",
         "url": "https://www.agderposten.no/nyheter/n/yz752K/ingen-gelius-effekt-i-ny-maaling-jeg-er-jo-en-fersking",
-        "abonnement": false
+        "abonnement": true
       },
       "quiz": {
         "q": "Ankete göre Arendal'da en büyük parti hangisi?",
