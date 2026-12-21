@@ -236,9 +236,9 @@
     const cards = (is.prat || []).map(p => {
       const ph = (p.setninger || []).map(s => `<li><span class="pno">${esc(s.no)}</span><span class="ptr">${esc(s.tr)}</span></li>`).join("");
       const src = p.kilde ? `<div class="src"><a href="${esc(safeUrl(p.kilde.url))}" target="_blank" rel="noopener">Haber: ${esc(p.kilde.navn)} ↗</a></div>` : "";
-      return `<article class="prat-card"><div class="prat-ikon" aria-hidden="true">${esc(p.ikon || "💬")}</div><div>
-        <h3>${esc(p.tema_tr)}</h3><p class="no-title">${esc(p.tema_no)}</p><p>${esc(p.forklaring)}</p>
-        <ul class="phrases">${ph}</ul>${src}</div></article>`;
+      return `<article class="prat-card"><div class="prat-head"><span class="prat-ikon" aria-hidden="true">${esc(p.ikon || "💬")}</span><div>
+        <h3>${esc(p.tema_tr)}</h3><p class="no-title">${esc(p.tema_no)}</p></div></div><p>${esc(p.forklaring)}</p>
+        <ul class="phrases">${ph}</ul>${src}</article>`;
     }).join("");
     app.innerHTML = archiveBanner(is, isLatest) + `<div class="sechead sec-prat"><div class="issue-date">${esc(trDate(is.dato))}</div>
       <h1>💬 Bugün Norveçlilerle bunu konuşabilirsin</h1><p class="muted">Kahve molasında, markette ya da aile sofrasında açabileceğin konular ve hazır cümleler.</p></div>

@@ -100,8 +100,10 @@ details.bg p{margin:0 0 12px}
 .pill.nyn{background:#e5f2ea;color:var(--ok)}
 
 /* prat */
-.prat-card{display:grid;grid-template-columns:52px 1fr;gap:14px;background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:16px;margin-bottom:14px}
-.prat-ikon{width:52px;height:52px;border-radius:14px;display:grid;place-items:center;font-size:28px;background:linear-gradient(135deg,#fde7cf,#f7c99a)}
+.prat-card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:16px;margin-bottom:14px}
+.prat-head{display:flex;align-items:center;gap:12px;margin-bottom:4px}
+.prat-head .no-title{margin:2px 0 0}
+.prat-ikon{flex:none;width:44px;height:44px;border-radius:12px;display:grid;place-items:center;font-size:24px;background:linear-gradient(135deg,#fde7cf,#f7c99a)}
 .prat-card h3{font-size:19px}
 .prat-card p{margin:6px 0 0}
 .phrases{list-style:none;padding:0;margin:10px 0 0;display:grid;gap:6px}
