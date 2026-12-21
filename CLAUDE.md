@@ -16,11 +16,15 @@ Kullanıcı teknik iş yapmaz: git, commit, push, yayın tamamen Claude'da.
    - Agderposten ön sayfa: `https://www.agderposten.no/` – `/n/` linkleri çoğunlukla açık (NTB vb.), `/s/` linkleri genelde abone haberi.
    - Abone haberi önemliyse: makale **kopyalanmaz/okunmaya çalışılmaz**; sadece başlık + link, `"abonnement": true`, özet yalnızca açık kaynaklardaki bilgiden.
 2. Yeni `data/issues/<bugün>.json` yaz. `nummer` = önceki + 1. Hedef: Norge 3–4, Agder 3–4 (mümkünse en az 1 Arendal), Verden 2–3, `prat` 3–5 konu.
-3. Her haber: `tittel_tr`, `tittel_no` (basit, kendi cümlen), `tr` (2–4 cümle Türkçe özet), `bakgrunn` (neden önemli, bağlam), `no` (A2–B1, 2–3 kısa cümle, bokmål), `ord` 3–5 kelime (`no` + `tr` + `setning` = haberde geçtiği **tek orijinal cümle**), `kilde` {navn, url, abonnement}, `quiz` {q, svar[3], riktig}. Nynorsk haberde `"nynorsk": true` ve kelimeyi bokmål + (nyn. ...) yaz.
+3. Her haber: `tittel_tr`, `tittel_no` (basit, kendi cümlen), `tr` (2–4 cümle Türkçe özet), `bakgrunn` (neden önemli, bağlam), `no` (A2–B1, 2–3 kısa cümle, bokmål), `ord` 3–5 kelime (`no` + `tr` + `setning` = haberde geçtiği **tek orijinal cümle**), `kilde` {navn, url, abonnement}, `quiz` {q, svar[3], riktig}, `tema` (görsel için zorunlu: rett, politikk, valg, okonomi, landbruk, helse, mat, samfunn, energi, krig, teknologi, kultur, sport, vaer, trafikk, utdanning, natur, jul, krim, nyheter – liste `assets/app.js` içindeki TEMA). Nynorsk haberde `"nynorsk": true` ve kelimeyi bokmål + (nyn. ...) yaz.
+   - `prat` maddelerinde `ikon` (tek emoji) olsun. Sohbet bölümünün başlığı sitede «Bugün Norveçlilerle bunu konuşabilirsin».
+   - Görsel: haber sitelerinin fotoğrafları (og:image dahil) **asla** kullanılmaz (telif). İsteğe bağlı olarak `python3 scripts/commons.py "<konu/yer>"` ile Wikimedia Commons'ta serbest lisanslı (CC0/PD/CC BY/CC BY-SA) bir fotoğraf ara; uygunsa `bilde` {url, kreditt, lisens, lisens_url, side, alt} ekle. Fotoğraf olayın kendisini ya da özel kişileri gösteriyormuş gibi olmamalı; yer/kurum/nesne fotoğrafı seç. Commons buluttan sık sık 429 verir; o zaman `bilde` ekleme, site `tema` illüstrasyonunu gösterir. Bunun için uğraşıp zaman kaybetme.
+   - Sitede sesli okuma yok (kullanıcı istemedi); ekleme.
 4. Telif: haber metnini kopyalama. Özetler tamamen kendi sözlerinle. Alıntı sadece kelime cümlesi (tek cümle).
 5. Önemli gelişme olan eski bir haberi güncellersen o sayıdaki maddeye `"oppdatert": "HH:MM"` ekle ve metni düzelt.
 6. `python3 scripts/build.py` → hata yoksa `git add -A && git commit -m "Utgave <tarih>" && git push`.
-7. Sitenin güncellendiğini kontrol et (birkaç dakika sonra `data/index.json` latest = bugün).
+7. github.io adresi bulut ortamından açılmayabilir; push başarılıysa Pages birkaç dakikada günceller.
+- Kişisel kelime listesi («Listem», + düğmesi) tarayıcının localStorage'ında tutulur; sunucu tarafı yok.
 
 ## Üslup
 - Türkçe: sade, gazete dili, kısa cümleler. Norveççe özet: günlük kelimeler, basit cümle yapısı.

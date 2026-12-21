@@ -14,13 +14,42 @@
       "bakgrunn": "Høyesterett Norveç'in en üst mahkemesidir; kararı kesindir ve benzer davalar için emsal olur. Stordalen ülkenin en tanınmış iş insanlarından biri. Zenginlerin ne kadar vergi ödediği ve bazı zenginlerin vergi yüzünden İsviçre'ye taşınması son yıllarda Norveç'te çok tartışılıyor. Bu yüzden dava sadece hukuki değil, siyasi olarak da ilgi çekiyor.",
       "no": "Petter Stordalen eier hotellkjeden Strawberry. Han har kranglet med Skatteetaten om skatt siden 2015. Nå har han vunnet saken i Høyesterett, og staten må betale 460 000 kroner i sakskostnader.",
       "ord": [
-        {"no": "Høyesterett", "tr": "Yüksek Mahkeme (en üst mahkeme)", "setning": "Petter Stordalen og Strawberry fikk i Høyesterett medhold i en skattesak som har pågått siden 2015, skriver E24."},
-        {"no": "å få medhold", "tr": "haklı bulunmak, davayı kazanmak", "setning": "Petter Stordalen og Strawberry fikk i Høyesterett medhold i en skattesak som har pågått siden 2015, skriver E24."},
-        {"no": "sakskostnader", "tr": "dava masrafları", "setning": "Retten har også dømt Skatteetaten til å betale Strawberrys sakskostnader på 460.000 kroner."},
-        {"no": "Skatteetaten", "tr": "vergi idaresi", "setning": "Retten har også dømt Skatteetaten til å betale Strawberrys sakskostnader på 460.000 kroner."}
+        {
+          "no": "Høyesterett",
+          "tr": "Yüksek Mahkeme (en üst mahkeme)",
+          "setning": "Petter Stordalen og Strawberry fikk i Høyesterett medhold i en skattesak som har pågått siden 2015, skriver E24."
+        },
+        {
+          "no": "å få medhold",
+          "tr": "haklı bulunmak, davayı kazanmak",
+          "setning": "Petter Stordalen og Strawberry fikk i Høyesterett medhold i en skattesak som har pågått siden 2015, skriver E24."
+        },
+        {
+          "no": "sakskostnader",
+          "tr": "dava masrafları",
+          "setning": "Retten har også dømt Skatteetaten til å betale Strawberrys sakskostnader på 460.000 kroner."
+        },
+        {
+          "no": "Skatteetaten",
+          "tr": "vergi idaresi",
+          "setning": "Retten har også dømt Skatteetaten til å betale Strawberrys sakskostnader på 460.000 kroner."
+        }
       ],
-      "kilde": {"navn": "NRK (E24)", "url": "https://www.nrk.no/nyheter/e24_-petter-stordalen-vant-over-skatteetaten-i-hoyesterett-1.18097959", "abonnement": false},
-      "quiz": {"q": "Stordalen vergi davasını hangi mahkemede kazandı?", "svar": ["Tingretten (ilk derece mahkemesi)", "Høyesterett (Yüksek Mahkeme)", "Lagmannsretten (istinaf)"], "riktig": 1}
+      "kilde": {
+        "navn": "NRK (E24)",
+        "url": "https://www.nrk.no/nyheter/e24_-petter-stordalen-vant-over-skatteetaten-i-hoyesterett-1.18097959",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Stordalen vergi davasını hangi mahkemede kazandı?",
+        "svar": [
+          "Tingretten (ilk derece mahkemesi)",
+          "Høyesterett (Yüksek Mahkeme)",
+          "Lagmannsretten (istinaf)"
+        ],
+        "riktig": 1
+      },
+      "tema": "rett"
     },
     {
       "id": "2026-12-21-etterlonn",
@@ -31,13 +60,42 @@
       "bakgrunn": "Norveç'te belediyeler okul, sağlık ve yaşlı bakımından sorumludur ve birçoğu şu anda tasarruf yapmak zorunda. Milletvekillerinin etterlønn'u yeni bir işten kazandıkları paradan düşülüyor, ama belediye yöneticileri için böyle bir kural yok. Belediyeler birliği KS de bazı paketlerin «fazla cömert» olduğunu kabul ediyor. Vergi parasının nasıl harcandığı Norveçlilerin çok hassas olduğu bir konudur.",
       "no": "Mange kommuner betaler mye penger til toppsjefer som må slutte. Noen sjefer får full etterlønn, selv om de begynner i en ny jobb med en gang. Mange synes dette er urettferdig når kommunene må spare penger.",
       "ord": [
-        {"no": "etterlønn", "tr": "işten ayrıldıktan sonra ödenen maaş", "setning": "Etterlønnsavtalen på 14 måneder gir Mathisen nær 2,3 millioner kroner på vei ut rådhus-døra."},
-        {"no": "en sluttpakke", "tr": "ayrılık (çıkış) paketi", "setning": "Det betyr at sluttpakken utgjorde 2 prosent av dette."},
-        {"no": "mistillit", "tr": "güvensizlik", "setning": "– Det oppstod mistillit, forklarer ordfører Bjørg Ireen Fønnebø (Ap)."},
-        {"no": "å spare", "tr": "tasarruf etmek", "setning": "Nå skal det spares inn 2,5 million i lønnsutgifter, ifølge ordfører Bjørg Ireen Fønnebø."}
+        {
+          "no": "etterlønn",
+          "tr": "işten ayrıldıktan sonra ödenen maaş",
+          "setning": "Etterlønnsavtalen på 14 måneder gir Mathisen nær 2,3 millioner kroner på vei ut rådhus-døra."
+        },
+        {
+          "no": "en sluttpakke",
+          "tr": "ayrılık (çıkış) paketi",
+          "setning": "Det betyr at sluttpakken utgjorde 2 prosent av dette."
+        },
+        {
+          "no": "mistillit",
+          "tr": "güvensizlik",
+          "setning": "– Det oppstod mistillit, forklarer ordfører Bjørg Ireen Fønnebø (Ap)."
+        },
+        {
+          "no": "å spare",
+          "tr": "tasarruf etmek",
+          "setning": "Nå skal det spares inn 2,5 million i lønnsutgifter, ifølge ordfører Bjørg Ireen Fønnebø."
+        }
       ],
-      "kilde": {"navn": "NRK", "url": "https://www.nrk.no/artikkel/kommuner-bruker-millioner-pa-a-sparke-toppsjefer-ellevill-utvikling-1535458", "abonnement": false},
-      "quiz": {"q": "«Etterlønn» ne demek?", "svar": ["Fazla mesai ücreti", "İşten ayrıldıktan sonra ödenen maaş", "Noel ikramiyesi"], "riktig": 1}
+      "kilde": {
+        "navn": "NRK",
+        "url": "https://www.nrk.no/artikkel/kommuner-bruker-millioner-pa-a-sparke-toppsjefer-ellevill-utvikling-1535458",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "«Etterlønn» ne demek?",
+        "svar": [
+          "Fazla mesai ücreti",
+          "İşten ayrıldıktan sonra ödenen maaş",
+          "Noel ikramiyesi"
+        ],
+        "riktig": 1
+      },
+      "tema": "okonomi"
     },
     {
       "id": "2026-12-21-barneekteskap",
@@ -48,13 +106,42 @@
       "bakgrunn": "Bir uzman komisyonu iki yıldan uzun süre önce çocuk evliliklerine karşı daha yüksek yaş sınırı ve daha sert cezalar önermişti, ama hükümet bunların hiçbirini henüz yasalaştırmadı. Muhalefet (Høyre ve Frp) hükümeti «oyalanmakla» suçluyor. Çocuk hakları açısından önemli ve hassas bir tartışma; Norveçliler de çocukları korumak için yasanın hızla değişmesini bekliyor.",
       "no": "NRK har funnet et hull i loven. Barn kan leve i ekteskap med voksne uten at noen blir straffet. Høyre vil at justisministeren skal forklare seg i Stortinget.",
       "ord": [
-        {"no": "et smutthull", "tr": "(yasal) boşluk, açık kapı", "setning": "NRK har avdekket et smutthull i lovverket som gjør at barn kan gifte seg og leve i ekteskap med voksne, uten at noen kan straffes."},
-        {"no": "et ekteskap", "tr": "evlilik", "setning": "NRK har avdekket et smutthull i lovverket som gjør at barn kan gifte seg og leve i ekteskap med voksne, uten at noen kan straffes."},
-        {"no": "å somle", "tr": "oyalanmak, işi ağırdan almak", "setning": "Regjeringen har somlet med anbefalingene til dette utvalget."},
-        {"no": "en aldersgrense", "tr": "yaş sınırı", "setning": "Han synes det er «flaut og uakseptabelt» at Norge har en egen aldersgrense for barneekteskap."}
+        {
+          "no": "et smutthull",
+          "tr": "(yasal) boşluk, açık kapı",
+          "setning": "NRK har avdekket et smutthull i lovverket som gjør at barn kan gifte seg og leve i ekteskap med voksne, uten at noen kan straffes."
+        },
+        {
+          "no": "et ekteskap",
+          "tr": "evlilik",
+          "setning": "NRK har avdekket et smutthull i lovverket som gjør at barn kan gifte seg og leve i ekteskap med voksne, uten at noen kan straffes."
+        },
+        {
+          "no": "å somle",
+          "tr": "oyalanmak, işi ağırdan almak",
+          "setning": "Regjeringen har somlet med anbefalingene til dette utvalget."
+        },
+        {
+          "no": "en aldersgrense",
+          "tr": "yaş sınırı",
+          "setning": "Han synes det er «flaut og uakseptabelt» at Norge har en egen aldersgrense for barneekteskap."
+        }
       ],
-      "kilde": {"navn": "NRK", "url": "https://www.nrk.no/artikkel/kaller-justisministeren-inn-pa-teppet-etter-at-jente-16-ble-lovet-bort-til-voksen-mann-1536659", "abonnement": false},
-      "quiz": {"q": "Muhalefet hükümeti neyle suçluyor?", "svar": ["Çocuk evliliği yasasını değiştirmekte oyalanmakla", "Vergileri artırmakla", "Hastaneleri kapatmakla"], "riktig": 0}
+      "kilde": {
+        "navn": "NRK",
+        "url": "https://www.nrk.no/artikkel/kaller-justisministeren-inn-pa-teppet-etter-at-jente-16-ble-lovet-bort-til-voksen-mann-1536659",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Muhalefet hükümeti neyle suçluyor?",
+        "svar": [
+          "Çocuk evliliği yasasını değiştirmekte oyalanmakla",
+          "Vergileri artırmakla",
+          "Hastaneleri kapatmakla"
+        ],
+        "riktig": 0
+      },
+      "tema": "politikk"
     },
     {
       "id": "2026-12-21-landbruksminister",
@@ -65,12 +152,37 @@
       "bakgrunn": "Norveç'te bakanlar resmi olarak Kral'ın başkanlık ettiği «statsråd» toplantısında atanır; bu yüzden «statsråd» kelimesi hem bu toplantı hem de «bakan» anlamına gelir. Tarım Norveç'te siyasi olarak önemlidir: çiftçilere verilen destekler, gıda fiyatları ve kırsal bölgeler sık tartışılır. Senterpartiet Şubat 2025'te hükümetten ayrıldığından beri Ap hükümeti tek başına yönetiyor.",
       "no": "Rune Støstad fra Arbeiderpartiet blir ny landbruks- og matminister. Han tar over etter Nils Kristen Sandtrøen. Regjeringen fortalte om endringen etter statsråd på Slottet mandag.",
       "ord": [
-        {"no": "å overta", "tr": "devralmak, yerine geçmek", "setning": "Rune Støstad (Ap) overtar som landbruks- og matminister etter Nils Kristen Sandtrøen (Ap), bekrefter regjeringen."},
-        {"no": "et statsråd", "tr": "Kral'ın başkanlığındaki kabine toplantısı (ayrıca: bakan)", "setning": "Støstad overtar for Sandtrøen, opplyser regjeringen i en pressemelding etter statsråd på Slottet mandag klokken 11."},
-        {"no": "en regjering", "tr": "hükümet", "setning": "Rune Støstad (Ap) overtar som landbruks- og matminister etter Nils Kristen Sandtrøen (Ap), bekrefter regjeringen."}
+        {
+          "no": "å overta",
+          "tr": "devralmak, yerine geçmek",
+          "setning": "Rune Støstad (Ap) overtar som landbruks- og matminister etter Nils Kristen Sandtrøen (Ap), bekrefter regjeringen."
+        },
+        {
+          "no": "et statsråd",
+          "tr": "Kral'ın başkanlığındaki kabine toplantısı (ayrıca: bakan)",
+          "setning": "Støstad overtar for Sandtrøen, opplyser regjeringen i en pressemelding etter statsråd på Slottet mandag klokken 11."
+        },
+        {
+          "no": "en regjering",
+          "tr": "hükümet",
+          "setning": "Rune Støstad (Ap) overtar som landbruks- og matminister etter Nils Kristen Sandtrøen (Ap), bekrefter regjeringen."
+        }
       ],
-      "kilde": {"navn": "Agderposten (NTB)", "url": "https://www.agderposten.no/nyheter/n/1v7wkX/bekreftet-rune-stoestad-ny-landbruksminister", "abonnement": false},
-      "quiz": {"q": "Norveççede «statsråd» kelimesinin iki anlamı nedir?", "svar": ["Belediye ve vali", "Kabine toplantısı ve bakan", "Mahkeme ve hakim"], "riktig": 1}
+      "kilde": {
+        "navn": "Agderposten (NTB)",
+        "url": "https://www.agderposten.no/nyheter/n/1v7wkX/bekreftet-rune-stoestad-ny-landbruksminister",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Norveççede «statsråd» kelimesinin iki anlamı nedir?",
+        "svar": [
+          "Belediye ve vali",
+          "Kabine toplantısı ve bakan",
+          "Mahkeme ve hakim"
+        ],
+        "riktig": 1
+      },
+      "tema": "landbruk"
     },
     {
       "id": "2026-12-21-sykehus",
@@ -81,14 +193,47 @@
       "bakgrunn": "Kış ve Noel dönemi, grip ve covid'in en hızlı yayıldığı zamandır. Tatil öncesi birçok kişi hastanedeki yaşlı akrabalarını ziyaret etmek ister. Hastaneler hem hastaları hem de zaten eksik olan personeli korumaya çalışıyor. Arendal'daki hastaneye ziyarete gidecek biri için doğrudan önemli bir haber.",
       "no": "Det er mye influensa og covid-19 på Sørlandet nå. Sørlandet sykehus i Kristiansand, Arendal og Flekkefjord ber besøkende følge besøkstidene. Hvis du er syk, bør du ikke komme på besøk.",
       "ord": [
-        {"no": "smitte", "tr": "bulaşma, enfeksiyon", "setning": "Sørlandet sykehus innfører smitteverntiltak på grunn av mye smitte og høyt sykefravær."},
-        {"no": "sykefravær", "tr": "hastalık nedeniyle işe gelmeme", "setning": "Sørlandet sykehus innfører smitteverntiltak på grunn av mye smitte og høyt sykefravær."},
-        {"no": "besøkstid", "tr": "ziyaret saati", "setning": "Ett av tiltakene er at besøkende bes om å forholde seg til besøkstidene."},
-        {"no": "luftveissymptomer", "tr": "solunum yolu belirtileri (öksürük, nezle)", "setning": "Han ber om at besøkende ikke kommer om de har luftveissymptomer, og at munnbind benyttes der besøket er nødvendig."},
-        {"no": "et munnbind", "tr": "maske", "setning": "Han ber om at besøkende ikke kommer om de har luftveissymptomer, og at munnbind benyttes der besøket er nødvendig."}
+        {
+          "no": "smitte",
+          "tr": "bulaşma, enfeksiyon",
+          "setning": "Sørlandet sykehus innfører smitteverntiltak på grunn av mye smitte og høyt sykefravær."
+        },
+        {
+          "no": "sykefravær",
+          "tr": "hastalık nedeniyle işe gelmeme",
+          "setning": "Sørlandet sykehus innfører smitteverntiltak på grunn av mye smitte og høyt sykefravær."
+        },
+        {
+          "no": "besøkstid",
+          "tr": "ziyaret saati",
+          "setning": "Ett av tiltakene er at besøkende bes om å forholde seg til besøkstidene."
+        },
+        {
+          "no": "luftveissymptomer",
+          "tr": "solunum yolu belirtileri (öksürük, nezle)",
+          "setning": "Han ber om at besøkende ikke kommer om de har luftveissymptomer, og at munnbind benyttes der besøket er nødvendig."
+        },
+        {
+          "no": "et munnbind",
+          "tr": "maske",
+          "setning": "Han ber om at besøkende ikke kommer om de har luftveissymptomer, og at munnbind benyttes der besøket er nødvendig."
+        }
       ],
-      "kilde": {"navn": "NRK Sørlandet", "url": "https://www.nrk.no/artikkel/innforer-besoksrestriksjoner-pa-sykehusene-1536691", "abonnement": false},
-      "quiz": {"q": "Sørlandet sykehus ziyaretçilerden ne istiyor?", "svar": ["Sadece hafta sonu gelmelerini", "Ziyaret saatlerine uymalarını ve hastaysa gelmemelerini", "Hastaneye çiçek getirmemelerini"], "riktig": 1}
+      "kilde": {
+        "navn": "NRK Sørlandet",
+        "url": "https://www.nrk.no/artikkel/innforer-besoksrestriksjoner-pa-sykehusene-1536691",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Sørlandet sykehus ziyaretçilerden ne istiyor?",
+        "svar": [
+          "Sadece hafta sonu gelmelerini",
+          "Ziyaret saatlerine uymalarını ve hastaysa gelmemelerini",
+          "Hastaneye çiçek getirmemelerini"
+        ],
+        "riktig": 1
+      },
+      "tema": "helse"
     },
     {
       "id": "2026-12-21-maling-arendal",
@@ -99,13 +244,42 @@
       "bakgrunn": "Norveç'te bir sonraki yerel seçim Eylül 2027'de yapılacak. Arendal 12 yıldır Ap liderliğinde yönetiliyor ve muhalefet lideri Anders Kylland (Frp) «insanlar değişime hazır» diyor. Ap'nin düşüşü ülke genelindeki eğilime benziyor. «Blåblått» (mavi-mavi) Norveççede Høyre ve Frp'nin birlikte oluşturduğu sağ çoğunluk için kullanılır.",
       "no": "En ny måling viser at Frp er det største partiet i Arendal. Frp og Høyre kan få flertall sammen i bystyret. Arbeiderpartiet har styrt byen i tolv år, men står nå på 18,7 prosent.",
       "ord": [
-        {"no": "en måling", "tr": "anket (kamuoyu yoklaması)", "setning": "Frp er størst i Arendal på Agderpostens ferske måling."},
-        {"no": "et flertall", "tr": "çoğunluk", "setning": "Frp er største parti i Arendal, flertallet i bystyret er blåblått, men Gelius-effekten uteblir."},
-        {"no": "en feilmargin", "tr": "hata payı", "setning": "Frp går mest opp av alle, 2,7 prosentpoeng, noe som er innenfor feilmarginen."},
-        {"no": "et skifte", "tr": "değişim, değişiklik", "setning": "Opposisjonsleder Anders Kylland mener mange ønsker et skifte etter tolv år med Arbeiderpartiet ved roret."}
+        {
+          "no": "en måling",
+          "tr": "anket (kamuoyu yoklaması)",
+          "setning": "Frp er størst i Arendal på Agderpostens ferske måling."
+        },
+        {
+          "no": "et flertall",
+          "tr": "çoğunluk",
+          "setning": "Frp er største parti i Arendal, flertallet i bystyret er blåblått, men Gelius-effekten uteblir."
+        },
+        {
+          "no": "en feilmargin",
+          "tr": "hata payı",
+          "setning": "Frp går mest opp av alle, 2,7 prosentpoeng, noe som er innenfor feilmarginen."
+        },
+        {
+          "no": "et skifte",
+          "tr": "değişim, değişiklik",
+          "setning": "Opposisjonsleder Anders Kylland mener mange ønsker et skifte etter tolv år med Arbeiderpartiet ved roret."
+        }
       ],
-      "kilde": {"navn": "Agderposten", "url": "https://www.agderposten.no/nyheter/n/yz752K/ingen-gelius-effekt-i-ny-maaling-jeg-er-jo-en-fersking", "abonnement": false},
-      "quiz": {"q": "Ankete göre Arendal'da en büyük parti hangisi?", "svar": ["Ap", "Høyre", "Frp"], "riktig": 2}
+      "kilde": {
+        "navn": "Agderposten",
+        "url": "https://www.agderposten.no/nyheter/n/yz752K/ingen-gelius-effekt-i-ny-maaling-jeg-er-jo-en-fersking",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Ankete göre Arendal'da en büyük parti hangisi?",
+        "svar": [
+          "Ap",
+          "Høyre",
+          "Frp"
+        ],
+        "riktig": 2
+      },
+      "tema": "valg"
     },
     {
       "id": "2026-12-21-matsentralen",
@@ -117,13 +291,42 @@
       "no": "Matsentralen Sør har delt ut mer mat enn noen gang før. De gir mat som ellers ville blitt kastet, videre til organisasjoner som hjelper folk. Flere barnefamilier og folk i full jobb trenger hjelp.",
       "nynorsk": true,
       "ord": [
-        {"no": "overskuddsmat (nyn. overskotsmat)", "tr": "artan, fazla yiyecek", "setning": "Organisasjonen tek imot overskotsmat og gir han vidare til ideelle organisasjonar."},
-        {"no": "å få endene til å møtes", "tr": "geçinebilmek, iki yakayı bir araya getirmek", "setning": "Fleire av dei som kjem innom er i full jobb, men får ikkje endane til å møtast."},
-        {"no": "et behov", "tr": "ihtiyaç", "setning": "Rekorden bekymrar Førland fordi det viser at behovet er stort."},
-        {"no": "arbeidende fattige", "tr": "çalışan yoksullar", "setning": "– Den aukande gruppa vi ser, er dessverre det vi kallar arbeidande fattige menneske, seier han og held fram:"}
+        {
+          "no": "overskuddsmat (nyn. overskotsmat)",
+          "tr": "artan, fazla yiyecek",
+          "setning": "Organisasjonen tek imot overskotsmat og gir han vidare til ideelle organisasjonar."
+        },
+        {
+          "no": "å få endene til å møtes",
+          "tr": "geçinebilmek, iki yakayı bir araya getirmek",
+          "setning": "Fleire av dei som kjem innom er i full jobb, men får ikkje endane til å møtast."
+        },
+        {
+          "no": "et behov",
+          "tr": "ihtiyaç",
+          "setning": "Rekorden bekymrar Førland fordi det viser at behovet er stort."
+        },
+        {
+          "no": "arbeidende fattige",
+          "tr": "çalışan yoksullar",
+          "setning": "– Den aukande gruppa vi ser, er dessverre det vi kallar arbeidande fattige menneske, seier han og held fram:"
+        }
       ],
-      "kilde": {"navn": "NRK Sørlandet", "url": "https://www.nrk.no/artikkel/rekordmange-ber-om-mathjelp-barnefamiliene-auker-1536628", "abonnement": false},
-      "quiz": {"q": "«Å få endene til å møtes» ne demek?", "svar": ["Geçinebilmek", "Bir toplantıya katılmak", "Yolun sonuna gelmek"], "riktig": 0}
+      "kilde": {
+        "navn": "NRK Sørlandet",
+        "url": "https://www.nrk.no/artikkel/rekordmange-ber-om-mathjelp-barnefamiliene-auker-1536628",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "«Å få endene til å møtes» ne demek?",
+        "svar": [
+          "Geçinebilmek",
+          "Bir toplantıya katılmak",
+          "Yolun sonuna gelmek"
+        ],
+        "riktig": 0
+      },
+      "tema": "mat"
     },
     {
       "id": "2026-12-21-magasin",
@@ -135,13 +338,42 @@
       "no": "Det er veldig lite vann i kraftmagasinene i Sør-Norge. Nå må de store kraftselskapene rapportere til NVE hver uke. Vi trenger en vinter med mye snø for at det skal bli normalt igjen.",
       "nynorsk": true,
       "ord": [
-        {"no": "et kraftmagasin", "tr": "hidroelektrik baraj gölü", "setning": "Kraftmagasina i Sør-Noreg skulle ha vore fylt opp før vinteren."},
-        {"no": "fyllingsgrad", "tr": "doluluk oranı", "setning": "Men på same tid er fyllingsgraden låg, og det gjer at vi følgjer situasjonen ekstra tett, seier Magnus Buvik, seksjonssjef i NVE."},
-        {"no": "snørik", "tr": "bol karlı", "setning": "Det skal ein uvanleg snørik vinter til for å kome tilbake til normalen."},
-        {"no": "strøm (nyn. straum)", "tr": "elektrik", "setning": "-Vi er ikkje bekymra for at vi skal gå tomme for vatn og at det ikkje skal vere straum i kontakten."}
+        {
+          "no": "et kraftmagasin",
+          "tr": "hidroelektrik baraj gölü",
+          "setning": "Kraftmagasina i Sør-Noreg skulle ha vore fylt opp før vinteren."
+        },
+        {
+          "no": "fyllingsgrad",
+          "tr": "doluluk oranı",
+          "setning": "Men på same tid er fyllingsgraden låg, og det gjer at vi følgjer situasjonen ekstra tett, seier Magnus Buvik, seksjonssjef i NVE."
+        },
+        {
+          "no": "snørik",
+          "tr": "bol karlı",
+          "setning": "Det skal ein uvanleg snørik vinter til for å kome tilbake til normalen."
+        },
+        {
+          "no": "strøm (nyn. straum)",
+          "tr": "elektrik",
+          "setning": "-Vi er ikkje bekymra for at vi skal gå tomme for vatn og at det ikkje skal vere straum i kontakten."
+        }
       ],
-      "kilde": {"navn": "NRK Sørlandet", "url": "https://www.nrk.no/artikkel/skjerpar-kontrollen-uvanleg-tiltak-1536536", "abonnement": false},
-      "quiz": {"q": "Barajlarda su az olunca genelde ne olur?", "svar": ["Elektrik fiyatları düşer", "Elektrik fiyatları yükselir", "Hiçbir şey değişmez"], "riktig": 1}
+      "kilde": {
+        "navn": "NRK Sørlandet",
+        "url": "https://www.nrk.no/artikkel/skjerpar-kontrollen-uvanleg-tiltak-1536536",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Barajlarda su az olunca genelde ne olur?",
+        "svar": [
+          "Elektrik fiyatları düşer",
+          "Elektrik fiyatları yükselir",
+          "Hiçbir şey değişmez"
+        ],
+        "riktig": 1
+      },
+      "tema": "energi"
     },
     {
       "id": "2026-12-21-ukraina",
@@ -152,13 +384,42 @@
       "bakgrunn": "Rusya Şubat 2022'de Ukrayna'ya tam ölçekli saldırı başlattı ve savaş hâlâ sürüyor. Bu savaşta dronlar en önemli silahlardan biri hâline geldi. Norveç Ukrayna'ya büyük askeri ve sivil yardım yapıyor; savaş Norveç'te güvenlik ve savunma tartışmalarının merkezinde. Geçen hafta AB liderleri de Trump'ın eleştirilerinden sonra Zelenskiy'e destek verdi.",
       "no": "NRK har vært nær fronten i Ukraina. Russiske droner er en stor fare for soldatene. Soldatene må hele tiden følge med på himmelen.",
       "ord": [
-        {"no": "en trussel", "tr": "tehdit", "setning": "Russiske jagerfly slipper bomber i horisonten og droner utgjør en konstant trussel."},
-        {"no": "en frontlinje", "tr": "cephe hattı", "setning": "Nær den ukrainske frontlinjen er livet alltid i fare."},
-        {"no": "å følge med", "tr": "takip etmek, dikkat etmek", "setning": "– Følg med på himmelen, og følg med på skytterne for å unngå «friendly fire»."},
-        {"no": "en drone", "tr": "insansız hava aracı (dron)", "setning": "Russiske jagerfly slipper bomber i horisonten og droner utgjør en konstant trussel."}
+        {
+          "no": "en trussel",
+          "tr": "tehdit",
+          "setning": "Russiske jagerfly slipper bomber i horisonten og droner utgjør en konstant trussel."
+        },
+        {
+          "no": "en frontlinje",
+          "tr": "cephe hattı",
+          "setning": "Nær den ukrainske frontlinjen er livet alltid i fare."
+        },
+        {
+          "no": "å følge med",
+          "tr": "takip etmek, dikkat etmek",
+          "setning": "– Følg med på himmelen, og følg med på skytterne for å unngå «friendly fire»."
+        },
+        {
+          "no": "en drone",
+          "tr": "insansız hava aracı (dron)",
+          "setning": "Russiske jagerfly slipper bomber i horisonten og droner utgjør en konstant trussel."
+        }
       ],
-      "kilde": {"navn": "NRK", "url": "https://www.nrk.no/artikkel/pa-jobb-i-dodssonen-folg-med-pa-himmelen-1534608", "abonnement": false},
-      "quiz": {"q": "«En trussel» ne demek?", "svar": ["Tehdit", "Tren", "Teselli"], "riktig": 0}
+      "kilde": {
+        "navn": "NRK",
+        "url": "https://www.nrk.no/artikkel/pa-jobb-i-dodssonen-folg-med-pa-himmelen-1534608",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "«En trussel» ne demek?",
+        "svar": [
+          "Tehdit",
+          "Tren",
+          "Teselli"
+        ],
+        "riktig": 0
+      },
+      "tema": "krig"
     },
     {
       "id": "2026-12-21-storbritannia",
@@ -169,13 +430,42 @@
       "bakgrunn": "Fransa'daki Gisèle Pelicot davası (2024), kocasının onu uyuşturup yabancılara tecavüz ettirdiği bir davaydı ve dünya çapında kadına yönelik şiddet tartışması başlattı. Pelicot, adının gizlenmesini istemeyerek «utanç faile ait olmalı» mesajıyla bir sembol oldu. Joanne Young da benzer şekilde mahkemede açıkça konuştu. Norveç'te de son yıllarda rıza (samtykke) temelli tecavüz yasası tartışıldı.",
       "no": "En britisk mann er dømt til livstid i fengsel. Han dopet ned kona si i mange år og lot andre menn voldta henne. Saken blir sammenlignet med Pelicot-saken i Frankrike.",
       "ord": [
-        {"no": "livstid", "tr": "ömür boyu (hapis)", "setning": "Livstidsdommen innebærer minst 24 år i fengsel uten mulighet for prøveløslatelse."},
-        {"no": "prøveløslatelse", "tr": "şartlı tahliye", "setning": "Livstidsdommen innebærer minst 24 år i fengsel uten mulighet for prøveløslatelse."},
-        {"no": "tiltalt", "tr": "sanık, suçlanmış", "setning": "Joanne Youngs eksmann var tiltalt for å ha dopet ned og forgrepet seg på henne i 13 år."},
-        {"no": "et overgrep", "tr": "istismar, saldırı", "setning": "Hun la til at hun aldri vil kunne vite det fulle omfanget av overgrepene hun ble utsatt for."}
+        {
+          "no": "livstid",
+          "tr": "ömür boyu (hapis)",
+          "setning": "Livstidsdommen innebærer minst 24 år i fengsel uten mulighet for prøveløslatelse."
+        },
+        {
+          "no": "prøveløslatelse",
+          "tr": "şartlı tahliye",
+          "setning": "Livstidsdommen innebærer minst 24 år i fengsel uten mulighet for prøveløslatelse."
+        },
+        {
+          "no": "tiltalt",
+          "tr": "sanık, suçlanmış",
+          "setning": "Joanne Youngs eksmann var tiltalt for å ha dopet ned og forgrepet seg på henne i 13 år."
+        },
+        {
+          "no": "et overgrep",
+          "tr": "istismar, saldırı",
+          "setning": "Hun la til at hun aldri vil kunne vite det fulle omfanget av overgrepene hun ble utsatt for."
+        }
       ],
-      "kilde": {"navn": "NRK", "url": "https://www.nrk.no/artikkel/britisk-mann-domt-til-livstid-i-fengsel-for-a-ha-dopet-ned-kona-som-ble-voldtatt-av-fremmede-1536703", "abonnement": false},
-      "quiz": {"q": "«Prøveløslatelse» ne demek?", "svar": ["Ön duruşma", "Şartlı tahliye", "Para cezası"], "riktig": 1}
+      "kilde": {
+        "navn": "NRK",
+        "url": "https://www.nrk.no/artikkel/britisk-mann-domt-til-livstid-i-fengsel-for-a-ha-dopet-ned-kona-som-ble-voldtatt-av-fremmede-1536703",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "«Prøveløslatelse» ne demek?",
+        "svar": [
+          "Ön duruşma",
+          "Şartlı tahliye",
+          "Para cezası"
+        ],
+        "riktig": 1
+      },
+      "tema": "rett"
     },
     {
       "id": "2026-12-21-ikea",
@@ -186,13 +476,42 @@
       "bakgrunn": "Büyük şirketler artık birçok hizmeti dış tedarikçilere yaptırıyor; bir tedarikçi hacklenince birçok şirketin müşterileri aynı anda etkileniyor. Sızan e-posta adresleri genelde sahte «phishing» mesajları için kullanılır. Norveç Ulusal Güvenlik Kurumu (NSM) da Noel döneminde siber saldırılara karşı uyarıda bulundu. IKEA Family üyesiysen IKEA adına gelen şüpheli e-postalara dikkat et.",
       "no": "Hackere har stjålet kundedata fra selskapet Yotpo. Også norske Ikea-kunder er rammet. Navn og e-postadresser kan være på avveie, så vær forsiktig med rare e-poster.",
       "ord": [
-        {"no": "en datalekkasje", "tr": "veri sızıntısı", "setning": "Ikea utsatt for global datalekkasje – norske kunder rammet"},
-        {"no": "rammet", "tr": "etkilenmiş, mağdur olmuş", "setning": "Norske Ikea-kunder er blant dem som er rammet av et datainbrudd hos en av møbelgigantens tjenesteleverandører."},
-        {"no": "på avveie", "tr": "yanlış ellere geçmiş, kaybolmuş", "setning": "De har også kontroll på hva slags data som kan være på avveie."},
-        {"no": "Datatilsynet", "tr": "Veri Koruma Kurumu", "setning": "De opplyser imidlertid at saken er meldt inn til Datatilsynet."}
+        {
+          "no": "en datalekkasje",
+          "tr": "veri sızıntısı",
+          "setning": "Ikea utsatt for global datalekkasje – norske kunder rammet"
+        },
+        {
+          "no": "rammet",
+          "tr": "etkilenmiş, mağdur olmuş",
+          "setning": "Norske Ikea-kunder er blant dem som er rammet av et datainbrudd hos en av møbelgigantens tjenesteleverandører."
+        },
+        {
+          "no": "på avveie",
+          "tr": "yanlış ellere geçmiş, kaybolmuş",
+          "setning": "De har også kontroll på hva slags data som kan være på avveie."
+        },
+        {
+          "no": "Datatilsynet",
+          "tr": "Veri Koruma Kurumu",
+          "setning": "De opplyser imidlertid at saken er meldt inn til Datatilsynet."
+        }
       ],
-      "kilde": {"navn": "Agderposten (NTB)", "url": "https://www.agderposten.no/nyheter/n/8PBvBG/ikea-utsatt-for-global-datalekkasje-norske-kunder-rammet", "abonnement": false},
-      "quiz": {"q": "IKEA müşterilerinin hangi bilgileri sızmış olabilir?", "svar": ["Kredi kartı ve şifre", "Ad ve e-posta adresi", "Ev adresi ve kimlik numarası"], "riktig": 1}
+      "kilde": {
+        "navn": "Agderposten (NTB)",
+        "url": "https://www.agderposten.no/nyheter/n/8PBvBG/ikea-utsatt-for-global-datalekkasje-norske-kunder-rammet",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "IKEA müşterilerinin hangi bilgileri sızmış olabilir?",
+        "svar": [
+          "Kredi kartı ve şifre",
+          "Ad ve e-posta adresi",
+          "Ev adresi ve kimlik numarası"
+        ],
+        "riktig": 1
+      },
+      "tema": "teknologi"
     }
   ],
   "prat": [
@@ -201,54 +520,116 @@
       "tema_no": "Vintersolverv – årets mørkeste dag",
       "forklaring": "Bugün (21 Aralık) saat 21.50'de kış gündönümü. Norveçliler için bu çok sevilen bir dönüm noktası: «Artık günler uzuyor!» Ama astrofizikçiler, yılbaşına kadar Oslo'da günün sadece 8 dakika uzayacağını ve en soğuk günlerin henüz önümüzde olduğunu söylüyor.",
       "setninger": [
-        {"no": "Endelig snur det! Nå blir dagene lysere.", "tr": "Sonunda dönüyor! Artık günler aydınlanıyor."},
-        {"no": "Jeg gleder meg sånn til våren.", "tr": "Baharı çok dört gözle bekliyorum."},
-        {"no": "Visste du at dagen bare blir åtte minutter lenger fram til nyttår?", "tr": "Yılbaşına kadar günün sadece sekiz dakika uzayacağını biliyor muydun?"}
+        {
+          "no": "Endelig snur det! Nå blir dagene lysere.",
+          "tr": "Sonunda dönüyor! Artık günler aydınlanıyor."
+        },
+        {
+          "no": "Jeg gleder meg sånn til våren.",
+          "tr": "Baharı çok dört gözle bekliyorum."
+        },
+        {
+          "no": "Visste du at dagen bare blir åtte minutter lenger fram til nyttår?",
+          "tr": "Yılbaşına kadar günün sadece sekiz dakika uzayacağını biliyor muydun?"
+        }
       ],
-      "kilde": {"navn": "Agderposten (NTB)", "url": "https://www.agderposten.no/nyheter/n/g30B3J/i-dag-er-aarets-moerkeste-dag"}
+      "kilde": {
+        "navn": "Agderposten (NTB)",
+        "url": "https://www.agderposten.no/nyheter/n/g30B3J/i-dag-er-aarets-moerkeste-dag"
+      },
+      "ikon": "🌅"
     },
     {
       "tema_tr": "Noel'e son günler",
       "tema_no": "Siste innspurt før jul",
       "forklaring": "Noel arifesine (julaften, 24 Aralık) üç gün kaldı. Norveç'te asıl kutlama 24 Aralık akşamı yapılır. İş yerinde, markette, komşuyla en çok sorulan sorular hediyeler ve Noel'in nerede geçirileceği. Noel ile yılbaşı arasındaki günlere «romjul» denir.",
       "setninger": [
-        {"no": "Er du klar til jul?", "tr": "Noel'e hazır mısın?"},
-        {"no": "Har du kjøpt alle julegavene ennå?", "tr": "Bütün Noel hediyelerini aldın mı?"},
-        {"no": "Skal dere feire jul hjemme eller hos familien?", "tr": "Noel'i evde mi kutlayacaksınız, ailenin yanında mı?"},
-        {"no": "God jul og godt nytt år!", "tr": "Mutlu Noeller ve iyi yıllar!"}
-      ]
+        {
+          "no": "Er du klar til jul?",
+          "tr": "Noel'e hazır mısın?"
+        },
+        {
+          "no": "Har du kjøpt alle julegavene ennå?",
+          "tr": "Bütün Noel hediyelerini aldın mı?"
+        },
+        {
+          "no": "Skal dere feire jul hjemme eller hos familien?",
+          "tr": "Noel'i evde mi kutlayacaksınız, ailenin yanında mı?"
+        },
+        {
+          "no": "God jul og godt nytt år!",
+          "tr": "Mutlu Noeller ve iyi yıllar!"
+        }
+      ],
+      "ikon": "🎄"
     },
     {
       "tema_tr": "Herkes hasta: grip ve covid",
       "tema_no": "Influensa og forkjølelse",
       "forklaring": "Agder'de çok fazla grip var ve hastaneler ziyaret kuralları getirdi. Birisi hastaysa ya da öksürüyorsa bu cümleleri kullanabilirsin.",
       "setninger": [
-        {"no": "Det går mye influensa nå, så pass på deg selv!", "tr": "Şu an çok grip var, kendine dikkat et!"},
-        {"no": "God bedring!", "tr": "Geçmiş olsun!"},
-        {"no": "Jeg holder meg hjemme i dag, jeg er litt forkjølet.", "tr": "Bugün evde kalıyorum, biraz nezleyim."}
+        {
+          "no": "Det går mye influensa nå, så pass på deg selv!",
+          "tr": "Şu an çok grip var, kendine dikkat et!"
+        },
+        {
+          "no": "God bedring!",
+          "tr": "Geçmiş olsun!"
+        },
+        {
+          "no": "Jeg holder meg hjemme i dag, jeg er litt forkjølet.",
+          "tr": "Bugün evde kalıyorum, biraz nezleyim."
+        }
       ],
-      "kilde": {"navn": "NRK Sørlandet", "url": "https://www.nrk.no/artikkel/innforer-besoksrestriksjoner-pa-sykehusene-1536691"}
+      "kilde": {
+        "navn": "NRK Sørlandet",
+        "url": "https://www.nrk.no/artikkel/innforer-besoksrestriksjoner-pa-sykehusene-1536691"
+      },
+      "ikon": "🤧"
     },
     {
       "tema_tr": "Sinema ve dizi: Dune, Avengers ve Harry Hole",
       "tema_no": "Kino og TV-serier",
       "forklaring": "Geçen hafta sonu 277.000'den fazla kişi «Avengers: Doomsday» ve «Dune: Part Three»i izledi; sinemalar rekor yıla gidiyor. Ayrıca Jo Nesbø'nun ünlü dedektifi Harry Hole'un Netflix dizisinin yeni sezonu doğrulandı. Noel tatilinde film ve dizi sohbeti çok yaygın.",
       "setninger": [
-        {"no": "Har du sett den nye Dune-filmen?", "tr": "Yeni Dune filmini izledin mi?"},
-        {"no": "Kinoen var nesten utsolgt.", "tr": "Sinema neredeyse tamamen doluydu (biletler tükenmişti)."},
-        {"no": "Harry Hole kommer tilbake på Netflix – har du lest bøkene til Jo Nesbø?", "tr": "Harry Hole Netflix'e geri dönüyor – Jo Nesbø'nun kitaplarını okudun mu?"}
+        {
+          "no": "Har du sett den nye Dune-filmen?",
+          "tr": "Yeni Dune filmini izledin mi?"
+        },
+        {
+          "no": "Kinoen var nesten utsolgt.",
+          "tr": "Sinema neredeyse tamamen doluydu (biletler tükenmişti)."
+        },
+        {
+          "no": "Harry Hole kommer tilbake på Netflix – har du lest bøkene til Jo Nesbø?",
+          "tr": "Harry Hole Netflix'e geri dönüyor – Jo Nesbø'nun kitaplarını okudun mu?"
+        }
       ],
-      "kilde": {"navn": "NRK", "url": "https://www.nrk.no/artikkel/over-277000-sa-dunesday-i-helgen-var-i-praksis-utsolgt-1536516"}
+      "kilde": {
+        "navn": "NRK",
+        "url": "https://www.nrk.no/artikkel/over-277000-sa-dunesday-i-helgen-var-i-praksis-utsolgt-1536516"
+      },
+      "ikon": "🎬"
     },
     {
       "tema_tr": "Elektrik fiyatı",
       "tema_no": "Strømprisen",
       "forklaring": "Norveçliler elektrik fiyatını hava durumu kadar çok konuşur. Barajlarda su az olduğu için bu kış fiyatların yüksek olabileceği konuşuluyor.",
       "setninger": [
-        {"no": "Strømprisen kan bli høy i vinter, det er jo så lite vann i magasinene.", "tr": "Bu kış elektrik pahalı olabilir, barajlarda su çok az."},
-        {"no": "Vi trenger en skikkelig snøvinter.", "tr": "Bize gerçek, karlı bir kış lazım."}
+        {
+          "no": "Strømprisen kan bli høy i vinter, det er jo så lite vann i magasinene.",
+          "tr": "Bu kış elektrik pahalı olabilir, barajlarda su çok az."
+        },
+        {
+          "no": "Vi trenger en skikkelig snøvinter.",
+          "tr": "Bize gerçek, karlı bir kış lazım."
+        }
       ],
-      "kilde": {"navn": "NRK Sørlandet", "url": "https://www.nrk.no/artikkel/skjerpar-kontrollen-uvanleg-tiltak-1536536"}
+      "kilde": {
+        "navn": "NRK Sørlandet",
+        "url": "https://www.nrk.no/artikkel/skjerpar-kontrollen-uvanleg-tiltak-1536536"
+      },
+      "ikon": "⚡"
     }
   ]
 }
