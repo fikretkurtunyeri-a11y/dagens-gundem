@@ -1,0 +1,28 @@
+# Dagens Gündem – editoryal kurallar ve günlük rutin
+
+Site: https://fikretkurtunyeri-a11y.github.io/dagens-gundem/ (GitHub Pages, `main` dalının kökünden yayınlanır).
+Okur: Fikret (Arendal'da yaşıyor, Norveççe öğreniyor) ve Türk arkadaşları. Kullanıcıyla her zaman **Türkçe** konuş.
+Kullanıcı teknik iş yapmaz: git, commit, push, yayın tamamen Claude'da.
+
+## Yapı
+- `data/issues/YYYY-MM-DD.json` – günün sayısı (tek kaynak). Şema için en son sayıya bak.
+- `scripts/build.py` – sayıları doğrular, `data/index.json` ve `data/words.json` (kelime arşivi) üretir. Her değişiklikten sonra çalıştır.
+- `index.html`, `assets/` – statik uygulama (hash router: `#/`, `#/quiz`, `#/kelimeler`, `#/arsiv`, `#/sayi/<tarih>`).
+- Haftalık quiz otomatik: o ISO haftasındaki sayıların `quiz` soruları + kelime soruları. Ayrı dosya yok.
+
+## Her sabahki rutin (Europe/Oslo, ~06:00)
+1. Kaynakları oku (önce ücretsizler):
+   - NRK RSS: `https://www.nrk.no/toppsaker.rss`, `https://www.nrk.no/sorlandet/toppsaker.rss`, `https://www.nrk.no/urix/toppsaker.rss`
+   - Agderposten ön sayfa: `https://www.agderposten.no/` – `/n/` linkleri çoğunlukla açık (NTB vb.), `/s/` linkleri genelde abone haberi.
+   - Abone haberi önemliyse: makale **kopyalanmaz/okunmaya çalışılmaz**; sadece başlık + link, `"abonnement": true`, özet yalnızca açık kaynaklardaki bilgiden.
+2. Yeni `data/issues/<bugün>.json` yaz. `nummer` = önceki + 1. Hedef: Norge 3–4, Agder 3–4 (mümkünse en az 1 Arendal), Verden 2–3, `prat` 3–5 konu.
+3. Her haber: `tittel_tr`, `tittel_no` (basit, kendi cümlen), `tr` (2–4 cümle Türkçe özet), `bakgrunn` (neden önemli, bağlam), `no` (A2–B1, 2–3 kısa cümle, bokmål), `ord` 3–5 kelime (`no` + `tr` + `setning` = haberde geçtiği **tek orijinal cümle**), `kilde` {navn, url, abonnement}, `quiz` {q, svar[3], riktig}. Nynorsk haberde `"nynorsk": true` ve kelimeyi bokmål + (nyn. ...) yaz.
+4. Telif: haber metnini kopyalama. Özetler tamamen kendi sözlerinle. Alıntı sadece kelime cümlesi (tek cümle).
+5. Önemli gelişme olan eski bir haberi güncellersen o sayıdaki maddeye `"oppdatert": "HH:MM"` ekle ve metni düzelt.
+6. `python3 scripts/build.py` → hata yoksa `git add -A && git commit -m "Utgave <tarih>" && git push`.
+7. Sitenin güncellendiğini kontrol et (birkaç dakika sonra `data/index.json` latest = bugün).
+
+## Üslup
+- Türkçe: sade, gazete dili, kısa cümleler. Norveççe özet: günlük kelimeler, basit cümle yapısı.
+- Hassas haberlerde (suç, şiddet) ayrıntıya girmeden, saygılı dil.
+- Tarih/sayılar kaynakla birebir doğru olmalı; emin değilsen yazma.

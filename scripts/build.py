@@ -1,0 +1,86 @@
+#!/usr/bin/env python3
+"""Build data/index.json and data/words.json from data/issues/*.json.
+
+Run after adding or editing an issue:  python3 scripts/build.py
+Validates every issue so a broken JSON never reaches the site.
+"""
+import json
+import pathlib
+import sys
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+ISSUES = ROOT / "data" / "issues"
+SECTIONS = {"norge", "agder", "verden"}
+REQUIRED = ["id", "seksjon", "tittel_tr", "tittel_no", "tr", "bakgrunn", "no", "ord", "kilde"]
+
+
+def fail(msg):
+    print("FEIL:", msg, file=sys.stderr)
+    sys.exit(1)
+
+
+def validate(issue, path):
+    if issue.get("dato") != path.stem:
+        fail(f"{path.name}: dato ({issue.get('dato')}) må være lik filnavnet")
+    ids = set()
+    for a in issue.get("artikler", []):
+        for k in REQUIRED:
+            if k not in a or a[k] in ("", None, []):
+                fail(f"{path.name}: artikkel {a.get('id')} mangler '{k}'")
+        if a["seksjon"] not in SECTIONS:
+            fail(f"{path.name}: ukjent seksjon {a['seksjon']}")
+        if a["id"] in ids:
+            fail(f"{path.name}: dobbel id {a['id']}")
+        ids.add(a["id"])
+        if not a["kilde"].get("url", "").startswith("https://"):
+            fail(f"{path.name}: {a['id']} kilde.url må starte med https://")
+        for w in a["ord"]:
+            for k in ("no", "tr", "setning"):
+                if not w.get(k):
+                    fail(f"{path.name}: {a['id']} ord mangler '{k}'")
+        q = a.get("quiz")
+        if q and not (0 <= q.get("riktig", -1) < len(q.get("svar", []))):
+            fail(f"{path.name}: {a['id']} quiz.riktig utenfor svar")
+
+
+def main():
+    files = sorted(ISSUES.glob("*.json"))
+    if not files:
+        fail("ingen utgaver i data/issues")
+    issues = []
+    for f in files:
+        try:
+            issue = json.loads(f.read_text(encoding="utf-8"))
+        except json.JSONDecodeError as e:
+            fail(f"{f.name}: ugyldig JSON: {e}")
+        validate(issue, f)
+        issues.append(issue)
+
+    issues.sort(key=lambda i: i["dato"], reverse=True)
+    index = {
+        "latest": issues[0]["dato"],
+        "issues": [
+            {"dato": i["dato"], "nummer": i.get("nummer"), "leder_tr": i.get("leder_tr", "")}
+            for i in issues
+        ],
+    }
+    words, seen = [], set()
+    for i in issues:
+        for a in i.get("artikler", []):
+            for w in a.get("ord", []):
+                key = (w["no"].lower(), a["id"])
+                if key in seen:
+                    continue
+                seen.add(key)
+                words.append({
+                    "no": w["no"], "tr": w["tr"], "setning": w["setning"],
+                    "dato": i["dato"], "artikkel": a["id"], "tittel_tr": a["tittel_tr"],
+                    "url": a["kilde"]["url"],
+                })
+    (ROOT / "data" / "index.json").write_text(json.dumps(index, ensure_ascii=False, indent=1), encoding="utf-8")
+    (ROOT / "data" / "words.json").write_text(json.dumps(words, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(f"OK: {len(issues)} utgave(r), {len(words)} ord, siste {index['latest']}")
+
+
+if __name__ == "__main__":
+    main()
