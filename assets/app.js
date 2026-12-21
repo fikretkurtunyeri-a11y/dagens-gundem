@@ -3,7 +3,7 @@
   "use strict";
 
   const SECTIONS = [
-    { key: "norge", tr: "Norveç", no: "Norge", flag: "🇳🇴" },
+    { key: "norge", tr: "Norveç", no: "Norge", flag: "🏔️" },
     { key: "agder", tr: "Arendal / Agder", no: "Agder", flag: "⚓" },
     { key: "verden", tr: "Dünya", no: "Verden", flag: "🌍" }
   ];
