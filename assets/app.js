@@ -85,11 +85,21 @@
     if (i < 0) return esc(s);
     return esc(s.slice(0, i)) + "<b>" + esc(s.slice(i, i + form.length)) + "</b>" + esc(s.slice(i + form.length));
   }
+  // Cümleye dokununca Türkçe çevirisi açılır
+  function sentence(w) {
+    const tr = w.setning_tr ? `<span class="str">${esc(w.setning_tr)}</span><span class="shint">çeviri için dokun</span>` : "";
+    return `<blockquote class="sent"${w.setning_tr ? ' data-reveal role="button" tabindex="0" aria-expanded="false"' : ""}>«${highlight(w.setning, w.form)}»${tr}</blockquote>`;
+  }
   // Kelimeye dokununca Türkçesi açılır
   function wordFace(w) {
     return `<button class="wface" data-reveal aria-expanded="false"><span class="wlabel">${esc(label(w))}</span><span class="wtr">${esc(w.tr)}</span><span class="whint">anlamı için dokun</span></button>`;
   }
+  document.addEventListener("keydown", e => {
+    const b = e.target.closest && e.target.closest("blockquote[data-reveal]");
+    if (b && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); b.click(); }
+  });
   document.addEventListener("click", e => {
+    if (e.target.closest("a")) return;
     const b = e.target.closest("[data-reveal]");
     if (!b) return;
     const open = b.classList.toggle("open");
@@ -154,7 +164,7 @@
     return `<span class="thumb" style="--c1:${t.c1};--c2:${t.c2}" aria-hidden="true">${t.ikon}</span>`;
   }
   function wordObj(w, a, dato) {
-    return { no: w.no, klasse: w.klasse, kjonn: w.kjonn, form: w.form, tr: w.tr, setning: w.setning, artikkel: a.id, tittel_tr: a.tittel_tr, url: a.kilde && a.kilde.url, dato };
+    return { no: w.no, klasse: w.klasse, kjonn: w.kjonn, form: w.form, tr: w.tr, setning: w.setning, setning_tr: w.setning_tr, artikkel: a.id, tittel_tr: a.tittel_tr, url: a.kilde && a.kilde.url, dato };
   }
   function archiveBanner(is, isLatest) {
     return isLatest ? "" : `<div class="banner">📅 ${esc(trDate(is.dato))} sayısına bakıyorsun. <a href="#/">Bugüne dön</a></div>`;
@@ -201,7 +211,7 @@
     html += `</div><div class="tiles">
       ${is.prat && is.prat.length ? `<a class="tile t-prat" href="#/sohbet"><span class="ti">${esc(is.prat[0].ikon || "💬")}</span><b>Bugün bunu konuşabilirsin</b><span>${esc(is.prat[0].tema_tr)}${is.prat.length > 1 ? ` ve ${is.prat.length - 1} konu daha` : ""}</span></a>` : ""}
       <a class="tile t-quiz" href="#/quiz"><span class="ti">🧠</span><b>Haftalık quiz</b><span>Bu haftanın haber ve kelimeleri</span></a>
-      ${pick ? `<div class="tile t-word"><span class="ti">📌</span><b>Günün kelimesi</b>${wordFace(pick.w)}<span class="tsent">«${highlight(pick.w.setning, pick.w.form)}»</span></div>` : ""}
+      ${pick ? `<div class="tile t-word"><span class="ti">📌</span><b>Günün kelimesi</b>${wordFace(pick.w)}${sentence(pick.w)}</div>` : ""}
     </div>`;
     app.innerHTML = html;
   }
@@ -212,7 +222,7 @@
     const list = (is.artikler || []).filter(a => a.seksjon === key);
     app.innerHTML = archiveBanner(is, isLatest) + `<div class="sechead sec-${key}"><div class="issue-date">${esc(trDate(is.dato))}</div>
       <h1>${s.ikon} ${s.tr}</h1><p class="muted">${esc(s.sub)}</p></div>
-      ${list.length ? `<div class="grid sec-${key}">${list.map((a, i) => articleCard(a, s, i === 0, is.dato)).join("")}</div>` : `<p class="muted">Bu sayıda bu bölümde haber yok.</p>`}
+      ${list.length ? `<div class="grid sec-${key}">${list.map(a => articleCard(a, s, false, is.dato)).join("")}</div>` : `<p class="muted">Bu sayıda bu bölümde haber yok.</p>`}
       <div class="cta"><a class="btn alt" href="#/">← Bugün</a></div>`;
     if (focusId) {
       const el = document.getElementById(focusId);
@@ -256,7 +266,7 @@
 
   function wordCard(w) {
     return `<div class="wcard"><div class="wtop">${wordFace(w)}${addBtn(w)}</div>
-      <blockquote>«${highlight(w.setning, w.form)}»</blockquote>
+      ${sentence(w)}
       <div class="meta">${w.dato ? esc(trShort(w.dato)) + " · " : ""}${w.dato ? `<a href="#/sayi/${esc(w.dato)}">${esc(w.tittel_tr || "haber")}</a> · ` : ""}<a href="${esc(safeUrl(w.url))}" target="_blank" rel="noopener">orijinal ↗</a></div></div>`;
   }
 
@@ -328,7 +338,7 @@
       app.innerHTML = `<a class="backlink" href="#/listem">← Listem</a><div class="sechead"><h1>🃏 Kartlarla çalış</h1><p class="muted">Kelimeyi gör, anlamını hatırlamaya çalış, sonra karta dokun.</p></div>
         <div class="flash ${shown ? "flip" : ""}" tabindex="0" role="button" aria-label="Kartı çevir">
           <div class="fno">${esc(label(w))}</div>
-          ${shown ? `<div class="ftr">${esc(w.tr)}</div><blockquote>«${highlight(w.setning, w.form)}»</blockquote>` : `<div class="fhint">Anlamını görmek için dokun</div>`}
+          ${shown ? `<div class="ftr">${esc(w.tr)}</div><blockquote>«${highlight(w.setning, w.form)}»${w.setning_tr ? `<span class="str" style="display:block">${esc(w.setning_tr)}</span>` : ""}</blockquote>` : `<div class="fhint">Anlamını görmek için dokun</div>`}
         </div>
         <p class="muted center">${i + 1} / ${deck.length}</p>
         <div class="cta center"><button class="btn alt" id="prev" ${i ? "" : "disabled"}>← Önceki</button> <button class="btn" id="next">${i + 1 < deck.length ? "Sonraki →" : "Bitir"}</button></div>`;

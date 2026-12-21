@@ -19,14 +19,16 @@
           "klasse": "egennavn",
           "tr": "Yüksek Mahkeme (en üst mahkeme)",
           "setning": "Petter Stordalen og Strawberry fikk i Høyesterett medhold i en skattesak som har pågått siden 2015, skriver E24.",
-          "form": "Høyesterett"
+          "form": "Høyesterett",
+          "setning_tr": "E24'ün haberine göre Petter Stordalen ve Strawberry, 2015'ten beri süren bir vergi davasında Yüksek Mahkeme'de haklı bulundu."
         },
         {
           "no": "få medhold",
           "klasse": "uttrykk",
           "tr": "haklı bulunmak, davayı kazanmak",
           "setning": "Petter Stordalen og Strawberry fikk i Høyesterett medhold i en skattesak som har pågått siden 2015, skriver E24.",
-          "form": "medhold"
+          "form": "medhold",
+          "setning_tr": "E24'ün haberine göre Petter Stordalen ve Strawberry, 2015'ten beri süren bir vergi davasında Yüksek Mahkeme'de haklı bulundu."
         },
         {
           "no": "sakskostnad",
@@ -34,14 +36,16 @@
           "kjonn": "en",
           "tr": "dava masrafları",
           "setning": "Retten har også dømt Skatteetaten til å betale Strawberrys sakskostnader på 460.000 kroner.",
-          "form": "sakskostnader"
+          "form": "sakskostnader",
+          "setning_tr": "Mahkeme ayrıca vergi idaresinin Strawberry'nin 460.000 kronluk dava masraflarını ödemesine karar verdi."
         },
         {
           "no": "Skatteetaten",
           "klasse": "egennavn",
           "tr": "vergi idaresi",
           "setning": "Retten har også dømt Skatteetaten til å betale Strawberrys sakskostnader på 460.000 kroner.",
-          "form": "Skatteetaten"
+          "form": "Skatteetaten",
+          "setning_tr": "Mahkeme ayrıca vergi idaresinin Strawberry'nin 460.000 kronluk dava masraflarını ödemesine karar verdi."
         }
       ],
       "kilde": {
@@ -75,7 +79,8 @@
           "kjonn": "en",
           "tr": "işten ayrıldıktan sonra ödenen maaş",
           "setning": "Etterlønnsavtalen på 14 måneder gir Mathisen nær 2,3 millioner kroner på vei ut rådhus-døra.",
-          "form": "Etterlønnsavtalen"
+          "form": "Etterlønnsavtalen",
+          "setning_tr": "14 aylık işten ayrılma sonrası maaş anlaşması, Mathisen'e belediye binasının kapısından çıkarken yaklaşık 2,3 milyon kron kazandırıyor."
         },
         {
           "no": "sluttpakke",
@@ -83,7 +88,8 @@
           "kjonn": "en",
           "tr": "ayrılık (çıkış) paketi",
           "setning": "Det betyr at sluttpakken utgjorde 2 prosent av dette.",
-          "form": "sluttpakken"
+          "form": "sluttpakken",
+          "setning_tr": "Bu, ayrılık paketinin bunun yüzde 2'sine denk geldiği anlamına geliyor."
         },
         {
           "no": "mistillit",
@@ -91,14 +97,16 @@
           "kjonn": "en",
           "tr": "güvensizlik",
           "setning": "– Det oppstod mistillit, forklarer ordfører Bjørg Ireen Fønnebø (Ap).",
-          "form": "mistillit"
+          "form": "mistillit",
+          "setning_tr": "– Güvensizlik oluştu, diye açıklıyor belediye başkanı Bjørg Ireen Fønnebø (Ap)."
         },
         {
           "no": "spare",
           "klasse": "verb",
           "tr": "tasarruf etmek",
           "setning": "Nå skal det spares inn 2,5 million i lønnsutgifter, ifølge ordfører Bjørg Ireen Fønnebø.",
-          "form": "spares"
+          "form": "spares",
+          "setning_tr": "Belediye başkanı Bjørg Ireen Fønnebø'ye göre şimdi maaş giderlerinden 2,5 milyon tasarruf edilecek."
         }
       ],
       "kilde": {
@@ -132,7 +140,8 @@
           "kjonn": "et",
           "tr": "(yasal) boşluk, açık kapı",
           "setning": "NRK har avdekket et smutthull i lovverket som gjør at barn kan gifte seg og leve i ekteskap med voksne, uten at noen kan straffes.",
-          "form": "smutthull"
+          "form": "smutthull",
+          "setning_tr": "NRK, yasalarda çocukların evlenip yetişkinlerle evli yaşayabilmesine ve kimsenin cezalandırılmamasına yol açan bir boşluk ortaya çıkardı."
         },
         {
           "no": "ekteskap",
@@ -140,14 +149,16 @@
           "kjonn": "et",
           "tr": "evlilik",
           "setning": "NRK har avdekket et smutthull i lovverket som gjør at barn kan gifte seg og leve i ekteskap med voksne, uten at noen kan straffes.",
-          "form": "ekteskap"
+          "form": "ekteskap",
+          "setning_tr": "NRK, yasalarda çocukların evlenip yetişkinlerle evli yaşayabilmesine ve kimsenin cezalandırılmamasına yol açan bir boşluk ortaya çıkardı."
         },
         {
           "no": "somle",
           "klasse": "verb",
           "tr": "oyalanmak, işi ağırdan almak",
           "setning": "Regjeringen har somlet med anbefalingene til dette utvalget.",
-          "form": "somlet"
+          "form": "somlet",
+          "setning_tr": "Hükümet bu komisyonun önerileri konusunda oyalandı."
         },
         {
           "no": "aldersgrense",
@@ -155,7 +166,8 @@
           "kjonn": "en",
           "tr": "yaş sınırı",
           "setning": "Han synes det er «flaut og uakseptabelt» at Norge har en egen aldersgrense for barneekteskap.",
-          "form": "aldersgrense"
+          "form": "aldersgrense",
+          "setning_tr": "Norveç'te çocuk evliliği için ayrı bir yaş sınırı olmasını «utanç verici ve kabul edilemez» buluyor."
         }
       ],
       "kilde": {
@@ -188,7 +200,8 @@
           "klasse": "verb",
           "tr": "devralmak, yerine geçmek",
           "setning": "Rune Støstad (Ap) overtar som landbruks- og matminister etter Nils Kristen Sandtrøen (Ap), bekrefter regjeringen.",
-          "form": "overtar"
+          "form": "overtar",
+          "setning_tr": "Hükümetin doğruladığına göre Rune Støstad (Ap), Nils Kristen Sandtrøen'in (Ap) yerine Tarım ve Gıda Bakanı oluyor."
         },
         {
           "no": "statsråd",
@@ -196,7 +209,8 @@
           "kjonn": "et",
           "tr": "Kral'ın başkanlığındaki kabine toplantısı (ayrıca: bakan)",
           "setning": "Støstad overtar for Sandtrøen, opplyser regjeringen i en pressemelding etter statsråd på Slottet mandag klokken 11.",
-          "form": "statsråd"
+          "form": "statsråd",
+          "setning_tr": "Hükümet, pazartesi saat 11'deki saray toplantısından (statsråd) sonra yaptığı basın açıklamasında Støstad'ın Sandtrøen'in yerini aldığını bildiriyor."
         },
         {
           "no": "regjering",
@@ -204,7 +218,8 @@
           "kjonn": "en",
           "tr": "hükümet",
           "setning": "Rune Støstad (Ap) overtar som landbruks- og matminister etter Nils Kristen Sandtrøen (Ap), bekrefter regjeringen.",
-          "form": "regjeringen"
+          "form": "regjeringen",
+          "setning_tr": "Hükümetin doğruladığına göre Rune Støstad (Ap), Nils Kristen Sandtrøen'in (Ap) yerine Tarım ve Gıda Bakanı oluyor."
         }
       ],
       "kilde": {
@@ -239,7 +254,8 @@
           "kjonn": "et",
           "tr": "hidroelektrik baraj gölü",
           "setning": "Kraftmagasina i Sør-Noreg skulle ha vore fylt opp før vinteren.",
-          "form": "Kraftmagasina"
+          "form": "Kraftmagasina",
+          "setning_tr": "Güney Norveç'teki baraj gölleri kıştan önce dolmuş olmalıydı."
         },
         {
           "no": "fyllingsgrad",
@@ -247,14 +263,16 @@
           "kjonn": "en",
           "tr": "doluluk oranı",
           "setning": "Men på same tid er fyllingsgraden låg, og det gjer at vi følgjer situasjonen ekstra tett, seier Magnus Buvik, seksjonssjef i NVE.",
-          "form": "fyllingsgraden"
+          "form": "fyllingsgraden",
+          "setning_tr": "Ama aynı zamanda doluluk oranı düşük ve bu yüzden durumu çok yakından takip ediyoruz, diyor NVE bölüm şefi Magnus Buvik."
         },
         {
           "no": "snørik",
           "klasse": "adj",
           "tr": "bol karlı",
           "setning": "Det skal ein uvanleg snørik vinter til for å kome tilbake til normalen.",
-          "form": "snørik"
+          "form": "snørik",
+          "setning_tr": "Normale dönmek için alışılmadık derecede karlı bir kış gerekiyor."
         },
         {
           "no": "strøm (nyn. straum)",
@@ -262,7 +280,8 @@
           "kjonn": "en",
           "tr": "elektrik",
           "setning": "-Vi er ikkje bekymra for at vi skal gå tomme for vatn og at det ikkje skal vere straum i kontakten.",
-          "form": "straum"
+          "form": "straum",
+          "setning_tr": "– Suyun biteceğinden ve prizde elektrik olmayacağından endişe etmiyoruz."
         }
       ],
       "kilde": {
@@ -296,7 +315,8 @@
           "kjonn": "en",
           "tr": "bulaşma, enfeksiyon",
           "setning": "Sørlandet sykehus innfører smitteverntiltak på grunn av mye smitte og høyt sykefravær.",
-          "form": "smitte"
+          "form": "smitte",
+          "setning_tr": "Sørlandet sykehus, çok fazla bulaşma ve yüksek hastalık izni nedeniyle enfeksiyon önlemleri alıyor."
         },
         {
           "no": "sykefravær",
@@ -304,7 +324,8 @@
           "kjonn": "et",
           "tr": "hastalık nedeniyle işe gelmeme",
           "setning": "Sørlandet sykehus innfører smitteverntiltak på grunn av mye smitte og høyt sykefravær.",
-          "form": "sykefravær"
+          "form": "sykefravær",
+          "setning_tr": "Sørlandet sykehus, çok fazla bulaşma ve yüksek hastalık izni nedeniyle enfeksiyon önlemleri alıyor."
         },
         {
           "no": "besøkstid",
@@ -312,7 +333,8 @@
           "kjonn": "en",
           "tr": "ziyaret saati",
           "setning": "Ett av tiltakene er at besøkende bes om å forholde seg til besøkstidene.",
-          "form": "besøkstidene"
+          "form": "besøkstidene",
+          "setning_tr": "Önlemlerden biri, ziyaretçilerden ziyaret saatlerine uymalarının istenmesi."
         },
         {
           "no": "luftveissymptom",
@@ -320,7 +342,8 @@
           "kjonn": "et",
           "tr": "solunum yolu belirtileri (öksürük, nezle)",
           "setning": "Han ber om at besøkende ikke kommer om de har luftveissymptomer, og at munnbind benyttes der besøket er nødvendig.",
-          "form": "luftveissymptomer"
+          "form": "luftveissymptomer",
+          "setning_tr": "Solunum yolu belirtisi olan ziyaretçilerin gelmemesini, ziyaret gerekliyse maske kullanılmasını rica ediyor."
         },
         {
           "no": "munnbind",
@@ -328,7 +351,8 @@
           "kjonn": "et",
           "tr": "maske",
           "setning": "Han ber om at besøkende ikke kommer om de har luftveissymptomer, og at munnbind benyttes der besøket er nødvendig.",
-          "form": "munnbind"
+          "form": "munnbind",
+          "setning_tr": "Solunum yolu belirtisi olan ziyaretçilerin gelmemesini, ziyaret gerekliyse maske kullanılmasını rica ediyor."
         }
       ],
       "kilde": {
@@ -362,7 +386,8 @@
           "kjonn": "en",
           "tr": "anket (kamuoyu yoklaması)",
           "setning": "Frp er størst i Arendal på Agderpostens ferske måling.",
-          "form": "måling"
+          "form": "måling",
+          "setning_tr": "Agderposten'in yeni anketinde Arendal'da en büyük parti Frp."
         },
         {
           "no": "mandat",
@@ -370,14 +395,16 @@
           "kjonn": "et",
           "tr": "(mecliste) sandalye",
           "setning": "Sammen med Høyre har de nok mandater til å styre alene.",
-          "form": "mandater"
+          "form": "mandater",
+          "setning_tr": "Høyre ile birlikte tek başlarına yönetecek kadar sandalyeleri var."
         },
         {
           "no": "styre",
           "klasse": "verb",
           "tr": "yönetmek",
           "setning": "Sammen med Høyre har de nok mandater til å styre alene.",
-          "form": "styre"
+          "form": "styre",
+          "setning_tr": "Høyre ile birlikte tek başlarına yönetecek kadar sandalyeleri var."
         }
       ],
       "kilde": {
@@ -412,14 +439,16 @@
           "kjonn": "en",
           "tr": "artan, fazla yiyecek",
           "setning": "Organisasjonen tek imot overskotsmat og gir han vidare til ideelle organisasjonar.",
-          "form": "overskotsmat"
+          "form": "overskotsmat",
+          "setning_tr": "Kuruluş artan yiyecekleri alıp yardım kuruluşlarına veriyor."
         },
         {
           "no": "få endene til å møtes",
           "klasse": "uttrykk",
           "tr": "geçinebilmek, iki yakayı bir araya getirmek",
           "setning": "Fleire av dei som kjem innom er i full jobb, men får ikkje endane til å møtast.",
-          "form": "får ikkje endane til å møtast"
+          "form": "får ikkje endane til å møtast",
+          "setning_tr": "Uğrayanların birçoğu tam zamanlı çalışıyor ama geçinemiyor."
         },
         {
           "no": "behov",
@@ -427,14 +456,16 @@
           "kjonn": "et",
           "tr": "ihtiyaç",
           "setning": "Rekorden bekymrar Førland fordi det viser at behovet er stort.",
-          "form": "behovet"
+          "form": "behovet",
+          "setning_tr": "Rekor Førland'ı endişelendiriyor, çünkü ihtiyacın büyük olduğunu gösteriyor."
         },
         {
           "no": "arbeidende fattige",
           "klasse": "uttrykk",
           "tr": "çalışan yoksullar",
           "setning": "– Den aukande gruppa vi ser, er dessverre det vi kallar arbeidande fattige menneske, seier han og held fram:",
-          "form": "arbeidande fattige"
+          "form": "arbeidande fattige",
+          "setning_tr": "– Gördüğümüz büyüyen grup, ne yazık ki «çalışan yoksullar» dediğimiz insanlar, diyor ve devam ediyor:"
         }
       ],
       "kilde": {
@@ -469,21 +500,24 @@
           "kjonn": "en",
           "tr": "feribot",
           "setning": "Arendal havn bekrefter at det ikke blir noen ferje til Nederland før i 2029.",
-          "form": "ferje"
+          "form": "ferje",
+          "setning_tr": "Arendal limanı, 2029'dan önce Hollanda'ya feribot olmayacağını doğruluyor."
         },
         {
           "no": "bekrefte",
           "klasse": "verb",
           "tr": "doğrulamak, teyit etmek",
           "setning": "Arendal havn bekrefter at det ikke blir noen ferje til Nederland før i 2029.",
-          "form": "bekrefter"
+          "form": "bekrefter",
+          "setning_tr": "Arendal limanı, 2029'dan önce Hollanda'ya feribot olmayacağını doğruluyor."
         },
         {
           "no": "utsette",
           "klasse": "verb",
           "tr": "ertelemek",
           "setning": "Utsetter den nye ferja fra Arendal",
-          "form": "Utsetter"
+          "form": "Utsetter",
+          "setning_tr": "Arendal'dan kalkacak yeni feribot erteleniyor"
         }
       ],
       "kilde": {
@@ -516,7 +550,8 @@
           "kjonn": "en",
           "tr": "tehdit",
           "setning": "Russiske jagerfly slipper bomber i horisonten og droner utgjør en konstant trussel.",
-          "form": "trussel"
+          "form": "trussel",
+          "setning_tr": "Rus savaş uçakları ufukta bomba atıyor ve dronlar sürekli bir tehdit oluşturuyor."
         },
         {
           "no": "frontlinje",
@@ -524,14 +559,16 @@
           "kjonn": "en",
           "tr": "cephe hattı",
           "setning": "Nær den ukrainske frontlinjen er livet alltid i fare.",
-          "form": "frontlinjen"
+          "form": "frontlinjen",
+          "setning_tr": "Ukrayna cephe hattının yakınında hayat her zaman tehlikede."
         },
         {
           "no": "følge med",
           "klasse": "verb",
           "tr": "takip etmek, dikkat etmek",
           "setning": "– Følg med på himmelen, og følg med på skytterne for å unngå «friendly fire».",
-          "form": "Følg med"
+          "form": "Følg med",
+          "setning_tr": "– Gökyüzünü takip edin ve «dost ateşi»nden kaçınmak için nişancıları izleyin."
         },
         {
           "no": "drone",
@@ -539,7 +576,8 @@
           "kjonn": "en",
           "tr": "insansız hava aracı (dron)",
           "setning": "Russiske jagerfly slipper bomber i horisonten og droner utgjør en konstant trussel.",
-          "form": "droner"
+          "form": "droner",
+          "setning_tr": "Rus savaş uçakları ufukta bomba atıyor ve dronlar sürekli bir tehdit oluşturuyor."
         }
       ],
       "kilde": {
@@ -573,7 +611,8 @@
           "kjonn": "en",
           "tr": "ömür boyu (hapis)",
           "setning": "Livstidsdommen innebærer minst 24 år i fengsel uten mulighet for prøveløslatelse.",
-          "form": "Livstidsdommen"
+          "form": "Livstidsdommen",
+          "setning_tr": "Ömür boyu hapis cezası, şartlı tahliye imkânı olmadan en az 24 yıl cezaevi anlamına geliyor."
         },
         {
           "no": "prøveløslatelse",
@@ -581,14 +620,16 @@
           "kjonn": "en",
           "tr": "şartlı tahliye",
           "setning": "Livstidsdommen innebærer minst 24 år i fengsel uten mulighet for prøveløslatelse.",
-          "form": "prøveløslatelse"
+          "form": "prøveløslatelse",
+          "setning_tr": "Ömür boyu hapis cezası, şartlı tahliye imkânı olmadan en az 24 yıl cezaevi anlamına geliyor."
         },
         {
           "no": "tiltalt",
           "klasse": "adj",
           "tr": "sanık, suçlanmış",
           "setning": "Joanne Youngs eksmann var tiltalt for å ha dopet ned og forgrepet seg på henne i 13 år.",
-          "form": "tiltalt"
+          "form": "tiltalt",
+          "setning_tr": "Joanne Young'ın eski eşi, onu 13 yıl boyunca uyuşturup istismar etmekle suçlanıyordu."
         },
         {
           "no": "overgrep",
@@ -596,7 +637,8 @@
           "kjonn": "et",
           "tr": "istismar, saldırı",
           "setning": "Hun la til at hun aldri vil kunne vite det fulle omfanget av overgrepene hun ble utsatt for.",
-          "form": "overgrepene"
+          "form": "overgrepene",
+          "setning_tr": "Maruz kaldığı istismarın tam boyutunu asla bilemeyeceğini de ekledi."
         }
       ],
       "kilde": {
@@ -630,28 +672,32 @@
           "kjonn": "en",
           "tr": "veri sızıntısı",
           "setning": "Ikea utsatt for global datalekkasje – norske kunder rammet",
-          "form": "datalekkasje"
+          "form": "datalekkasje",
+          "setning_tr": "IKEA küresel bir veri sızıntısına uğradı – Norveçli müşteriler de etkilendi"
         },
         {
           "no": "rammet",
           "klasse": "adj",
           "tr": "etkilenmiş, mağdur olmuş",
           "setning": "Norske Ikea-kunder er blant dem som er rammet av et datainbrudd hos en av møbelgigantens tjenesteleverandører.",
-          "form": "rammet"
+          "form": "rammet",
+          "setning_tr": "Norveçli IKEA müşterileri, mobilya devinin hizmet sağlayıcılarından birine yapılan siber saldırıdan etkilenenler arasında."
         },
         {
           "no": "på avveie",
           "klasse": "uttrykk",
           "tr": "yanlış ellere geçmiş, kaybolmuş",
           "setning": "De har også kontroll på hva slags data som kan være på avveie.",
-          "form": "på avveie"
+          "form": "på avveie",
+          "setning_tr": "Ayrıca hangi tür verilerin yanlış ellere geçmiş olabileceğini de biliyorlar."
         },
         {
           "no": "Datatilsynet",
           "klasse": "egennavn",
           "tr": "Veri Koruma Kurumu",
           "setning": "De opplyser imidlertid at saken er meldt inn til Datatilsynet.",
-          "form": "Datatilsynet"
+          "form": "Datatilsynet",
+          "setning_tr": "Ancak konunun Veri Koruma Kurumu'na bildirildiğini söylüyorlar."
         }
       ],
       "kilde": {

@@ -15,9 +15,10 @@ h1,h2,h3{font-family:var(--serif);line-height:1.2;margin:0}
 /* header */
 .top{background:radial-gradient(120% 140% at 0% 0%,#18467a 0%,var(--navy) 55%,#061a30 100%);color:#fff;padding:18px 16px 0;padding-top:max(18px,env(safe-area-inset-top))}
 .brand{display:flex;gap:12px;align-items:center;color:#fff;text-decoration:none;max-width:980px;margin:0 auto;padding-bottom:16px}
-.logo{display:grid;place-items:center;width:46px;height:46px;border-radius:13px;background:#fff;color:var(--navy);font:700 20px var(--serif);flex:none;box-shadow:inset 0 -5px 0 var(--red),0 4px 14px rgba(0,0,0,.25)}
+.logo{display:grid;place-items:center;width:64px;height:48px;border-radius:13px;background:#fff;flex:none;box-shadow:0 4px 14px rgba(0,0,0,.25)}
+.logo img{width:52px;height:auto;display:block}
 .brand-text{display:flex;flex-direction:column}
-.brand-text strong{font:700 26px/1.1 var(--serif);letter-spacing:.3px}
+.brand-text strong{font:700 25px/1.1 "Avenir Next","Segoe UI",system-ui,sans-serif;letter-spacing:.2px}
 .brand-text small{opacity:.78;font-size:13px;margin-top:3px}
 .stripe{display:flex;height:4px;max-width:980px;margin:0 auto}
 .stripe i{flex:1}.stripe i:nth-child(1){background:var(--red)}.stripe i:nth-child(2){background:#fff}.stripe i:nth-child(3){background:#00205b}
@@ -247,3 +248,13 @@ blockquote b{font-style:normal;color:var(--navy);background:#fff2c2;padding:0 2p
 .ghead{font:800 15px system-ui,sans-serif;color:var(--red);margin:16px 0 8px;letter-spacing:.02em}
 .wcard .wtop{align-items:center}
 @media (max-width:759px){.menu a{font-size:10.5px;letter-spacing:-.1px;padding-left:0;padding-right:0}.brand-text small{font-size:12px}}
+
+/* v6 */
+.top{padding-bottom:2px}
+.sent{cursor:pointer;position:relative}
+.sent .str{display:none;font-style:normal;color:#2f363d;margin-top:6px;padding-top:6px;border-top:1px dashed var(--line);font-size:14.5px}
+.sent .shint{display:block;font-style:normal;font-size:11.5px;color:var(--muted);margin-top:4px}
+.sent.open .str{display:block}
+.sent.open .shint{display:none}
+.tile .sent{margin:6px 0 0;font-size:13.5px}
+@media (min-width:760px){.grid .hero{display:block}}
