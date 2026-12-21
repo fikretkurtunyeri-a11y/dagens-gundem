@@ -11,7 +11,8 @@ import sys
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 ISSUES = ROOT / "data" / "issues"
 SECTIONS = {"norge", "agder", "verden"}
-REQUIRED = ["id", "seksjon", "tittel_tr", "tittel_no", "tr", "bakgrunn", "no", "ord", "kilde"]
+REQUIRED = ["id", "seksjon", "tema", "tittel_tr", "tittel_no", "tr", "bakgrunn", "no", "ord", "kilde"]
+KLASSER = {"subst", "verb", "adj", "adv", "uttrykk", "egennavn", "annet"}
 
 
 def fail(msg):
@@ -35,9 +36,15 @@ def validate(issue, path):
         if not a["kilde"].get("url", "").startswith("https://"):
             fail(f"{path.name}: {a['id']} kilde.url må starte med https://")
         for w in a["ord"]:
-            for k in ("no", "tr", "setning"):
+            for k in ("no", "tr", "setning", "klasse", "form"):
                 if not w.get(k):
-                    fail(f"{path.name}: {a['id']} ord mangler '{k}'")
+                    fail(f"{path.name}: {a['id']} ord {w.get('no')} mangler '{k}'")
+            if w["klasse"] not in KLASSER:
+                fail(f"{path.name}: {a['id']} ord {w['no']}: ukjent klasse {w['klasse']}")
+            if w["klasse"] == "subst" and w.get("kjonn") not in ("en", "ei", "et"):
+                fail(f"{path.name}: {a['id']} substantiv {w['no']} mangler kjonn (en/ei/et)")
+            if w["form"].lower() not in w["setning"].lower():
+                fail(f"{path.name}: {a['id']} ord {w['no']}: form «{w['form']}» finnes ikke i setningen")
         q = a.get("quiz")
         if q and not (0 <= q.get("riktig", -1) < len(q.get("svar", []))):
             fail(f"{path.name}: {a['id']} quiz.riktig utenfor svar")
@@ -73,7 +80,8 @@ def main():
                     continue
                 seen.add(key)
                 words.append({
-                    "no": w["no"], "tr": w["tr"], "setning": w["setning"],
+                    "no": w["no"], "klasse": w["klasse"], "kjonn": w.get("kjonn"), "form": w["form"],
+                    "tr": w["tr"], "setning": w["setning"], "seksjon": a["seksjon"],
                     "dato": i["dato"], "artikkel": a["id"], "tittel_tr": a["tittel_tr"],
                     "url": a["kilde"]["url"],
                 })
