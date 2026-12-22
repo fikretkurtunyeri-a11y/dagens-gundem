@@ -326,6 +326,11 @@
   }
   const yeterli = l => l.length >= 5 && l.reduce((a, x) => a + x[1], 0) >= 30; // az veriyle sıralama yanıltır
 
+  // ---------- Bize yaz ----------
+  const POSTA = ["fikretkurtunyeri", "gmail.com"].join("@"); // toplayıcı robotlar için parçalı
+  const yazUrl = `mailto:${POSTA}?subject=${encodeURIComponent("Dagens Gündem")}`;
+  document.querySelectorAll("[data-yaz]").forEach(a => { a.href = yazUrl; });
+
   // ---------- paylaşma ----------
   // h/<id>.html sayfalarını scripts/build.py üretir: WhatsApp başlığı ve görseli oradan okur, okur ise habere yönlenir.
   const payUrl = id => new URL(`h/${id}.html`, location.origin + location.pathname.replace(/[^/]*$/, "")).href;
@@ -754,6 +759,8 @@
       <p>Haberler gün içinde eklenir; son güncelleme saati Haberler sayfasının başında yazar. Småprat konuları her sabah yenilenir. Önemli bir gelişme olursa ilgili haber güncellenir ve «Güncellendi» etiketi alır.</p>
       <h2>Kelime listem</h2>
       <p>Eklediğin kelimeler sadece kendi telefonunda/tarayıcında saklanır; kimseyle paylaşılmaz. Tarayıcı verilerini silersen liste de silinir.</p>
+      <h2>Bize yaz</h2>
+      <p>Bir hata mı gördün, bir önerin mi var? <a href="${esc(yazUrl)}">${esc(POSTA)}</a></p>
       <h2>Sayılar ve gizlilik</h2>
       <p>Site yalnızca toplamları sayar: kaç ziyaret oldu, hangi haber kaç kez okundu, hangi tepki ve anket şıkkı kaç kez seçildi. Ülke, cihazın saat diliminden kabaca tahmin edilir. İsim, kayıt ve çerez yoktur; kimin ne okuduğu ya da ne seçtiği saklanmaz. Kendi oyun ve tepkin yalnızca bu cihazda hatırlanır. Sayaçlar Google'ın Firebase hizmetinde durur; her internet bağlantısında olduğu gibi Google bağlantı sırasında IP adresini görür, biz görmeyiz. Tarayıcında «Beni izleme» açıksa ziyaretin sayılmaz. <a href="#/sayilar">Site istatistikleri</a></p>
       <h2>Telif ve görseller</h2>
