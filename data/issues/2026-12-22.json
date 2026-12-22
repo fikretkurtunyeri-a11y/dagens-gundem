@@ -1,7 +1,7 @@
 {
   "dato": "2026-12-22",
   "nummer": 2,
-  "oppdatert": "2026-12-22T17:01:26+01:00",
+  "oppdatert": "2026-12-22T18:51:19+01:00",
   "leder_tr": "Noel tatili öncesi siber saldırı uyarısı var ve Senterpartiet yeni liderini arıyor. Øst-Agder'de Arendal belediyesine eleştiri, Grimstad'da ise bir soygun ihbarı öne çıkıyor.",
   "leder_no": "God morgen! Det er to dager til julaften.",
   "artikler": [
@@ -1265,6 +1265,396 @@
         "side": "https://commons.wikimedia.org/wiki/File:Sparebanken_Norge_Arena_Kristiansand_,_building.jpg",
         "alt": "Start'ın stadı, Kristiansand"
       }
+    },
+    {
+      "id": "2026-12-22-vy-sorlandsbanen",
+      "seksjon": "agder",
+      "tema": "trafikk",
+      "tittel_tr": "Sørlandsbanen trenlerini Vy devralıyor: Sözleşme imzalandı",
+      "tittel_no": "Vy skal kjøre togene på Sørlandsbanen",
+      "tr": "Sørlandsbanen'de trenleri Aralık 2027'den itibaren Go-Ahead yerine Vy işletecek. Demiryolu Müdürlüğü (Jernbanedirektoratet) ile Vy arasındaki iki yıllık sözleşme imzalandı. Anlaşma Arendalsbanen'deki bölgesel trenleri de kapsıyor. Hatlar daha sonra yeniden ihaleye çıkacak.",
+      "bakgrunn": "Sørlandsbanen, Oslo–Kristiansand–Stavanger hattıdır; Arendalsbanen ise Arendal'ı Nelaug'da bu hatta bağlar. Go-Ahead ile sözleşmeyi yenileme görüşmeleri bu yıl sonuçsuz kalmıştı. Vy'nin devralacağı ekimde duyurulmuştu; yeni olan, sözleşmenin imzalanması.",
+      "no": "I dag kjører Go-Ahead togene på Sørlandsbanen. Fra desember 2027 skal Vy ta over. Avtalen er nå signert, og den varer i to år. Vy skal også kjøre togene på Arendalsbanen. Etter det skal det være en ny konkurranse om togene.",
+      "ord": [
+        {
+          "no": "avtale",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "anlaşma, sözleşme",
+          "setning": "Vy får forlenget avtale om Bergensbanen og overtar Sørlandsbanen.",
+          "form": "avtale",
+          "setning_tr": "Vy'nin Bergensbanen sözleşmesi uzatılıyor ve şirket Sørlandsbanen'i devralıyor."
+        },
+        {
+          "no": "overta",
+          "klasse": "verb",
+          "tr": "devralmak",
+          "setning": "Vy får forlenget avtale om Bergensbanen og overtar Sørlandsbanen.",
+          "form": "overtar",
+          "setning_tr": "Vy'nin Bergensbanen sözleşmesi uzatılıyor ve şirket Sørlandsbanen'i devralıyor."
+        },
+        {
+          "no": "bytte",
+          "klasse": "verb",
+          "tr": "değiştirmek",
+          "setning": "Togene på Sørlandsbanen bytter logo fra Go-Ahead til Vy fra desember 2027.",
+          "form": "bytter",
+          "setning_tr": "Sørlandsbanen trenlerinin logosu Aralık 2027'den itibaren Go-Ahead yerine Vy olacak."
+        }
+      ],
+      "kilde": {
+        "navn": "NRK Sørlandet",
+        "url": "https://www.nrk.no/artikkel/na-er-avtalen-signert-vy-overtar-sorlandsbanen-1536803",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Sørlandsbanen'i Aralık 2027'de hangi şirket devralacak?",
+        "svar": [
+          "SJ Nord",
+          "Vy",
+          "Flytoget"
+        ],
+        "riktig": 1
+      },
+      "publisert": "2026-12-22T17:53:22+01:00"
+    },
+    {
+      "id": "2026-12-22-flyktninger-grimstad",
+      "seksjon": "agder",
+      "tema": "samfunn",
+      "tittel_tr": "Grimstad 2027'de 50 mülteci kabul edecek",
+      "tittel_no": "Grimstad sier ja til 50 flyktninger",
+      "tr": "Grimstad belediye meclisi gelecek yıl 50 mülteci kabul etmeye karar verdi. Ancak meclis, 15 yaşından küçüklerin gönderilmesini istemiyor. Haberin ayrıntıları abonelere açık.",
+      "bakgrunn": "Norveç'te mültecilerin yerleştirilmesinde devlet belediyelerden belirli sayıda kişiyi kabul etmelerini ister, son kararı belediye meclisi verir. Bu haberin tamamı abonelere özel olduğu için burada yalnızca herkese açık bilgi var.",
+      "no": "Grimstad kommune skal ta imot flyktninger neste år. Kommunestyret har sagt ja til 50 personer. Men politikerne har et ønske. De vil ikke ta imot noen som er under 15 år.",
+      "ord": [
+        {
+          "no": "flyktning",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "mülteci",
+          "setning": "Kommunestyret sier ja til å ta imot 50 flyktninger neste år.",
+          "form": "flyktninger",
+          "setning_tr": "Belediye meclisi gelecek yıl 50 mülteci kabul etmeye evet diyor."
+        },
+        {
+          "no": "kommunestyre",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "belediye meclisi",
+          "setning": "Kommunestyret sier ja til å ta imot 50 flyktninger neste år.",
+          "form": "Kommunestyret",
+          "setning_tr": "Belediye meclisi gelecek yıl 50 mülteci kabul etmeye evet diyor."
+        },
+        {
+          "no": "ta imot",
+          "klasse": "uttrykk",
+          "tr": "kabul etmek, karşılamak",
+          "setning": "Kommunestyret sier ja til å ta imot 50 flyktninger neste år.",
+          "form": "ta imot",
+          "setning_tr": "Belediye meclisi gelecek yıl 50 mülteci kabul etmeye evet diyor."
+        },
+        {
+          "no": "ønske",
+          "klasse": "verb",
+          "tr": "istemek, dilemek",
+          "setning": "Men ingen under 15 år ønsker de å få tilsendt.",
+          "form": "ønsker",
+          "setning_tr": "Ancak 15 yaşından küçük kimsenin gönderilmesini istemiyorlar."
+        }
+      ],
+      "kilde": {
+        "navn": "Grimstad Adressetidende",
+        "url": "https://www.gat.no/nyheter/n/2v396B/vil-ikke-ta-imot-flyktninger-under-15-aar",
+        "abonnement": true
+      },
+      "quiz": {
+        "q": "Grimstad gelecek yıl kaç mülteci kabul edecek?",
+        "svar": [
+          "15",
+          "50",
+          "150"
+        ],
+        "riktig": 1
+      },
+      "publisert": "2026-12-22T17:45:00+01:00"
+    },
+    {
+      "id": "2026-12-22-rorosbanen",
+      "seksjon": "norge",
+      "tema": "trafikk",
+      "tittel_tr": "Noel yolunda tren arızası: Rørosbanen'de seferler durdu",
+      "tittel_no": "Et ødelagt tog stopper trafikken på Rørosbanen",
+      "tr": "Innlandet'teki Koppang yakınında bir yük treni salı öğleden sonra teknik arıza nedeniyle yolda kaldı. Hat tek raylı olduğu için yolcular bu bölümde otobüsle taşınıyor. İlk etkilenen iki trende yaklaşık 230 yolcu vardı. Bane Nor, akşamüstü yaptığı açıklamada hattın ne zaman açılacağını söyleyemedi.",
+      "bakgrunn": "Rørosbanen, Hamar ile Trondheim arasını Røros üzerinden bağlar. Noel öncesi günler Norveç'te trenlerin en dolu olduğu zamanlardandır. Yola çıkacakların tren şirketinin güncel bilgisine bakması iyi olur.",
+      "no": "Et godstog fikk en teknisk feil ved Koppang tirsdag ettermiddag. Toget kunne ikke kjøre videre. Det er bare ett spor her, og derfor kom ikke andre tog forbi. Passasjerene måtte ta buss i stedet for tog. Mange var på vei hjem til jul.",
+      "ord": [
+        {
+          "no": "påvirke",
+          "klasse": "verb",
+          "tr": "etkilemek",
+          "setning": "Et havarert lokomotiv påvirker reisen hjem til jul.",
+          "form": "påvirker",
+          "setning_tr": "Arızalanan bir lokomotif Noel için eve dönüş yolculuğunu etkiliyor."
+        },
+        {
+          "no": "reise",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "yolculuk",
+          "setning": "Et havarert lokomotiv påvirker reisen hjem til jul.",
+          "form": "reisen",
+          "setning_tr": "Arızalanan bir lokomotif Noel için eve dönüş yolculuğunu etkiliyor."
+        },
+        {
+          "no": "strekning",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "hat, güzergâh bölümü",
+          "setning": "Strekningen er enkeltsporet, og selve bergingen vil ta minst noen timer.",
+          "form": "Strekningen",
+          "setning_tr": "Hat tek raylı ve kurtarma işinin kendisi en az birkaç saat sürecek."
+        },
+        {
+          "no": "minst",
+          "klasse": "adv",
+          "tr": "en az",
+          "setning": "Strekningen er enkeltsporet, og selve bergingen vil ta minst noen timer.",
+          "form": "minst",
+          "setning_tr": "Hat tek raylı ve kurtarma işinin kendisi en az birkaç saat sürecek."
+        }
+      ],
+      "kilde": {
+        "navn": "NRK",
+        "url": "https://www.nrk.no/artikkel/full-stans-pa-rorosbanen-1536802",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Rørosbanen'de trafik neden durdu?",
+        "svar": [
+          "Kar fırtınası",
+          "Arızalanan bir yük treni",
+          "Grev"
+        ],
+        "riktig": 1
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Hanestad_stasjon.jpg/960px-Hanestad_stasjon.jpg",
+        "kreditt": "Vidaandr",
+        "lisens": "Public domain",
+        "lisens_url": "https://commons.wikimedia.org/wiki/File:Hanestad_stasjon.jpg",
+        "side": "https://commons.wikimedia.org/wiki/File:Hanestad_stasjon.jpg",
+        "alt": "Rørosbanen üzerindeki Hanestad istasyonu (arşiv)"
+      },
+      "publisert": "2026-12-22T17:51:33+01:00"
+    },
+    {
+      "id": "2026-12-22-syk-julereise",
+      "seksjon": "norge",
+      "tema": "helse",
+      "tittel_tr": "Nakstad'dan Noel yolcularına: Hastaysanız maske takın",
+      "tittel_no": "Er du syk på julereisen? Bruk munnbind",
+      "tr": "Eski sağlık müdür yardımcısı Espen Nakstad, Noel'de hasta hâlde yolculuk edenlere maske takmalarını öneriyor. Bulaşma riskinin özellikle uçakta yüksek olduğunu söylüyor. Ateşi olanlar ise mümkünse evde kalmalı.",
+      "bakgrunn": "Nakstad, korona döneminde Norveç'in en tanınan sağlık yetkililerinden biriydi. Noel'de birçok kişi yaşlı ya da kronik hastalığı olan yakınlarını ziyaret ediyor. Sørlandet hastanesi de bulaşıcı hastalıklar yüzünden ziyaretleri kısıtlamıştı.",
+      "no": "Mange reiser hjem til jul, og noen av dem er syke. Espen Nakstad har et enkelt råd til dem. De bør bruke munnbind på reisen. På fly er det ekstra lett å smitte andre. Har du feber, bør du helst bli hjemme.",
+      "ord": [
+        {
+          "no": "syk",
+          "klasse": "adj",
+          "tr": "hasta",
+          "setning": "Harald Valen irriterer seg over at flere reiser mens de er syke.",
+          "form": "syke",
+          "setning_tr": "Harald Valen, birçok kişinin hastayken yolculuk yapmasına sinirleniyor."
+        },
+        {
+          "no": "irritere seg",
+          "klasse": "verb",
+          "tr": "sinirlenmek",
+          "setning": "Harald Valen irriterer seg over at flere reiser mens de er syke.",
+          "form": "irriterer seg",
+          "setning_tr": "Harald Valen, birçok kişinin hastayken yolculuk yapmasına sinirleniyor."
+        },
+        {
+          "no": "munnbind",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "maske",
+          "setning": "Munnbind kan gjøre at man begrenser smitte, ifølge Espen Nakstad.",
+          "form": "Munnbind",
+          "setning_tr": "Espen Nakstad'a göre maske bulaşmayı sınırlayabilir."
+        },
+        {
+          "no": "smitte",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "bulaşma, enfeksiyon",
+          "setning": "Munnbind kan gjøre at man begrenser smitte, ifølge Espen Nakstad.",
+          "form": "smitte",
+          "setning_tr": "Espen Nakstad'a göre maske bulaşmayı sınırlayabilir."
+        },
+        {
+          "no": "høysesong",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "yoğun sezon",
+          "setning": "Jula er høysesong for både reiser og sykdom.",
+          "form": "høysesong",
+          "setning_tr": "Noel hem yolculukların hem de hastalıkların en yoğun olduğu dönemdir."
+        }
+      ],
+      "kilde": {
+        "navn": "NRK",
+        "url": "https://www.nrk.no/artikkel/syk-og-klar-for-juleferie-dette-er-radene-for-du-setter-deg-pa-flyet-1536731",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Nakstad hasta yolculara ne öneriyor?",
+        "svar": [
+          "Maske takmayı",
+          "Bol kahve içmeyi",
+          "Trene binmeyi"
+        ],
+        "riktig": 0
+      },
+      "publisert": "2026-12-22T18:04:21+01:00"
+    },
+    {
+      "id": "2026-12-22-maradona-lege",
+      "seksjon": "verden",
+      "tema": "rett",
+      "tittel_tr": "Maradona'nın doktoruna 10 yıl hapis",
+      "tittel_no": "Legen til Maradona må i fengsel",
+      "tr": "Arjantin'de bir mahkeme, Diego Maradona'nın doktoru Leopoldo Luque'yi on yıl hapse mahkûm etti. Dava, futbol efsanesinin 2020'deki ölümünde sağlık ekibinin sorumluluğunu ele alıyordu. Karar henüz kesin değil; temyize gidilmesi bekleniyor.",
+      "bakgrunn": "Maradona 25 Kasım 2020'de, beyin ameliyatından sonra iyileşmek için kaldığı evde 60 yaşında öldü. Savcılık, ekibin sağlığının kötüleştiğini gösteren işaretleri görmezden geldiğini savunuyor. İlk dava 2025'te, bir yargıcın izinsiz bir belgeselde yer aldığı ortaya çıkınca iptal edilmişti.",
+      "no": "Diego Maradona var en av verdens beste fotballspillere. Han døde hjemme i sengen i 2020. Nå har en domstol i Argentina dømt legen hans til ti år i fengsel. Aktor mener at Maradona ikke fikk god nok hjelp. Legen kan anke dommen.",
+      "ord": [
+        {
+          "no": "dømme",
+          "klasse": "verb",
+          "tr": "mahkûm etmek, yargılamak",
+          "setning": "Legen til Diego Maradona, Leopoldo Luque, er dømt til ti års fengsel av en argentinsk domstol i en rettssak om fotballegendens død.",
+          "form": "dømt",
+          "setning_tr": "Diego Maradona'nın doktoru Leopoldo Luque, futbol efsanesinin ölümüyle ilgili davada bir Arjantin mahkemesi tarafından on yıl hapse mahkûm edildi."
+        },
+        {
+          "no": "rettssak",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "dava",
+          "setning": "Legen til Diego Maradona, Leopoldo Luque, er dømt til ti års fengsel av en argentinsk domstol i en rettssak om fotballegendens død.",
+          "form": "rettssak",
+          "setning_tr": "Diego Maradona'nın doktoru Leopoldo Luque, futbol efsanesinin ölümüyle ilgili davada bir Arjantin mahkemesi tarafından on yıl hapse mahkûm edildi."
+        },
+        {
+          "no": "domstol",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "mahkeme",
+          "setning": "Legen til Diego Maradona, Leopoldo Luque, er dømt til ti års fengsel av en argentinsk domstol i en rettssak om fotballegendens død.",
+          "form": "domstol",
+          "setning_tr": "Diego Maradona'nın doktoru Leopoldo Luque, futbol efsanesinin ölümüyle ilgili davada bir Arjantin mahkemesi tarafından on yıl hapse mahkûm edildi."
+        },
+        {
+          "no": "rettskraftig",
+          "klasse": "adj",
+          "tr": "kesinleşmiş (karar)",
+          "setning": "Dommen er imidlertid ikke rettskraftig, og det er ventet at de tiltalte bruker samtlige ankeinnstanser.",
+          "form": "rettskraftig",
+          "setning_tr": "Ancak karar kesinleşmiş değil ve sanıkların bütün temyiz yollarını kullanması bekleniyor."
+        }
+      ],
+      "kilde": {
+        "navn": "NRK",
+        "url": "https://www.nrk.no/artikkel/maradonas-lege-domt-til-fengsel-1536798",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Maradona'nın doktoru kaç yıl hapis cezası aldı?",
+        "svar": [
+          "4",
+          "10",
+          "17"
+        ],
+        "riktig": 1
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Mural_maradona_en_munro.jpg/960px-Mural_maradona_en_munro.jpg",
+        "kreditt": "Fernando Martello",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Mural_maradona_en_munro.jpg",
+        "alt": "Arjantin'de Maradona duvar resmi"
+      },
+      "publisert": "2026-12-22T16:40:33+01:00"
+    },
+    {
+      "id": "2026-12-22-trump-rode-kors",
+      "seksjon": "verden",
+      "tema": "politikk",
+      "tittel_tr": "Trump'ın vakfı Kızılhaç'ın tarihi merkezini alıyor",
+      "tittel_no": "Trump vil kjøpe bygningen til Røde Kors",
+      "tr": "Donald Trump, vakfının Beyaz Saray'ın yanındaki Kızılhaç genel merkezini satın almak için sözleşme imzaladığını açıkladı. NRK'ye göre fiyat, piyasa değerinin dörtte biri. Trump binayı Beyaz Saray kompleksine katmak istiyor. Kızılhaç'ın binada kalıp kalmayacağını söylemedi.",
+      "bakgrunn": "Kızılhaç 1913'ten beri bu binada bulunuyor. O dönemde kuruma, burada süresiz kalabileceği sözü verilmişti. Trump, Beyaz Saray'ın batı kanadının çok küçük olduğunu ve daha fazla yere ihtiyaç duyulduğunu savunuyor.",
+      "no": "Røde Kors har en stor bygning ved Det hvite hus. De har vært der siden 1913. Nå sier Donald Trump at stiftelsen hans skal kjøpe bygningen. Han mener at Det hvite hus trenger mer plass. Han sier ikke hva som skal skje med Røde Kors.",
+      "ord": [
+        {
+          "no": "stiftelse",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "vakıf",
+          "setning": "Donald Trump sier stiftelsen hans har signert en kontrakt om å kjøpe Røde Kors-hovedkvarteret ved Det hvite hus.",
+          "form": "stiftelsen",
+          "setning_tr": "Donald Trump, vakfının Beyaz Saray'ın yanındaki Kızılhaç merkezini satın almak için sözleşme imzaladığını söylüyor."
+        },
+        {
+          "no": "kjøpe",
+          "klasse": "verb",
+          "tr": "satın almak",
+          "setning": "Donald Trump sier stiftelsen hans har signert en kontrakt om å kjøpe Røde Kors-hovedkvarteret ved Det hvite hus.",
+          "form": "kjøpe",
+          "setning_tr": "Donald Trump, vakfının Beyaz Saray'ın yanındaki Kızılhaç merkezini satın almak için sözleşme imzaladığını söylüyor."
+        },
+        {
+          "no": "hovedkvarter",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "genel merkez",
+          "setning": "Donald Trump sier stiftelsen hans har signert en kontrakt om å kjøpe Røde Kors-hovedkvarteret ved Det hvite hus.",
+          "form": "hovedkvarteret",
+          "setning_tr": "Donald Trump, vakfının Beyaz Saray'ın yanındaki Kızılhaç merkezini satın almak için sözleşme imzaladığını söylüyor."
+        },
+        {
+          "no": "love",
+          "klasse": "verb",
+          "tr": "söz vermek",
+          "setning": "Røde Kors har holdt til i bygningen siden 1913 og ble den gang lovet å kunne holde til der for evig tid.",
+          "form": "lovet",
+          "setning_tr": "Kızılhaç 1913'ten beri bu binada ve o zaman kendisine burada sonsuza kadar kalabileceği sözü verilmişti."
+        }
+      ],
+      "kilde": {
+        "navn": "NRK",
+        "url": "https://www.nrk.no/nyheter/trump-stiftelse-sikret-seg-rode-kors-bygning-1.18098097",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Kızılhaç bu binayı ne zamandan beri kullanıyor?",
+        "svar": [
+          "1913",
+          "1945",
+          "1990"
+        ],
+        "riktig": 0
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/American_Red_Cross_National_Headquarters_02.jpg/960px-American_Red_Cross_National_Headquarters_02.jpg",
+        "kreditt": "Blanche Higgins Schroer",
+        "lisens": "Public domain",
+        "lisens_url": "https://commons.wikimedia.org/wiki/File:American_Red_Cross_National_Headquarters_02.jpg",
+        "side": "https://commons.wikimedia.org/wiki/File:American_Red_Cross_National_Headquarters_02.jpg",
+        "alt": "Amerikan Kızılhaçı genel merkezi, Washington (arşiv)"
+      },
+      "publisert": "2026-12-22T17:50:39+01:00"
     }
   ],
   "prat": [

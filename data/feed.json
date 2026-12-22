@@ -1,6 +1,90 @@
 {
- "oppdatert": "2026-12-22T17:01:26+01:00",
+ "oppdatert": "2026-12-22T18:51:19+01:00",
  "haberler": [
+  {
+   "id": "2026-12-22-syk-julereise",
+   "seksjon": "norge",
+   "tema": "helse",
+   "tittel_tr": "Nakstad'dan Noel yolcularına: Hastaysanız maske takın",
+   "tittel_no": "Er du syk på julereisen? Bruk munnbind",
+   "publisert": "2026-12-22T18:04:21+01:00",
+   "dato": "2026-12-22",
+   "abonnement": false
+  },
+  {
+   "id": "2026-12-22-vy-sorlandsbanen",
+   "seksjon": "agder",
+   "tema": "trafikk",
+   "tittel_tr": "Sørlandsbanen trenlerini Vy devralıyor: Sözleşme imzalandı",
+   "tittel_no": "Vy skal kjøre togene på Sørlandsbanen",
+   "publisert": "2026-12-22T17:53:22+01:00",
+   "dato": "2026-12-22",
+   "abonnement": false
+  },
+  {
+   "id": "2026-12-22-rorosbanen",
+   "seksjon": "norge",
+   "tema": "trafikk",
+   "tittel_tr": "Noel yolunda tren arızası: Rørosbanen'de seferler durdu",
+   "tittel_no": "Et ødelagt tog stopper trafikken på Rørosbanen",
+   "publisert": "2026-12-22T17:51:33+01:00",
+   "dato": "2026-12-22",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Hanestad_stasjon.jpg/960px-Hanestad_stasjon.jpg",
+    "kreditt": "Vidaandr",
+    "lisens": "Public domain",
+    "lisens_url": "https://commons.wikimedia.org/wiki/File:Hanestad_stasjon.jpg",
+    "side": "https://commons.wikimedia.org/wiki/File:Hanestad_stasjon.jpg",
+    "alt": "Rørosbanen üzerindeki Hanestad istasyonu (arşiv)"
+   }
+  },
+  {
+   "id": "2026-12-22-trump-rode-kors",
+   "seksjon": "verden",
+   "tema": "politikk",
+   "tittel_tr": "Trump'ın vakfı Kızılhaç'ın tarihi merkezini alıyor",
+   "tittel_no": "Trump vil kjøpe bygningen til Røde Kors",
+   "publisert": "2026-12-22T17:50:39+01:00",
+   "dato": "2026-12-22",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/American_Red_Cross_National_Headquarters_02.jpg/960px-American_Red_Cross_National_Headquarters_02.jpg",
+    "kreditt": "Blanche Higgins Schroer",
+    "lisens": "Public domain",
+    "lisens_url": "https://commons.wikimedia.org/wiki/File:American_Red_Cross_National_Headquarters_02.jpg",
+    "side": "https://commons.wikimedia.org/wiki/File:American_Red_Cross_National_Headquarters_02.jpg",
+    "alt": "Amerikan Kızılhaçı genel merkezi, Washington (arşiv)"
+   }
+  },
+  {
+   "id": "2026-12-22-flyktninger-grimstad",
+   "seksjon": "agder",
+   "tema": "samfunn",
+   "tittel_tr": "Grimstad 2027'de 50 mülteci kabul edecek",
+   "tittel_no": "Grimstad sier ja til 50 flyktninger",
+   "publisert": "2026-12-22T17:45:00+01:00",
+   "dato": "2026-12-22",
+   "abonnement": true
+  },
+  {
+   "id": "2026-12-22-maradona-lege",
+   "seksjon": "verden",
+   "tema": "rett",
+   "tittel_tr": "Maradona'nın doktoruna 10 yıl hapis",
+   "tittel_no": "Legen til Maradona må i fengsel",
+   "publisert": "2026-12-22T16:40:33+01:00",
+   "dato": "2026-12-22",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Mural_maradona_en_munro.jpg/960px-Mural_maradona_en_munro.jpg",
+    "kreditt": "Fernando Martello",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Mural_maradona_en_munro.jpg",
+    "alt": "Arjantin'de Maradona duvar resmi"
+   }
+  },
   {
    "id": "2026-12-22-superspeed-kristiansand",
    "seksjon": "agder",
