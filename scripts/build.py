@@ -138,6 +138,19 @@ def validate(issue, path):
             fail(f"{path.name}: {a['id']} quiz.riktig utenfor svar")
 
 
+def validate_poll(issue, all_ids):
+    an, navn = issue.get("anket"), f"{issue['dato']}.json"
+    if not an:
+        return
+    if not an.get("soru") or not an.get("soru_no"):
+        fail(f"{navn}: anket mangler 'soru' eller 'soru_no'")
+    valg = an.get("secenekler", [])
+    if not 2 <= len(valg) <= 4 or any(not v.get("tr") or not v.get("no") for v in valg):
+        fail(f"{navn}: anket.secenekler må ha 2-4 valg med 'tr' og 'no'")
+    if an.get("haber") and an["haber"] not in all_ids:
+        fail(f"{navn}: anket.haber {an['haber']} finnes ikke")
+
+
 def main():
     files = sorted(ISSUES.glob("*.json"))
     if not files:
@@ -151,11 +164,15 @@ def main():
         validate(issue, f)
         issues.append(issue)
 
+    all_ids = {a["id"] for i in issues for a in i.get("artikler", [])}
+    for i in issues:
+        validate_poll(i, all_ids)
     issues.sort(key=lambda i: i["dato"], reverse=True)
     index = {
         "latest": issues[0]["dato"],
         "issues": [
-            {"dato": i["dato"], "nummer": i.get("nummer"), "leder_tr": i.get("leder_tr", "")}
+            {"dato": i["dato"], "nummer": i.get("nummer"), "leder_tr": i.get("leder_tr", ""),
+             **({"anket": i["anket"]} if i.get("anket") else {})}
             for i in issues
         ],
     }
@@ -179,6 +196,8 @@ def main():
     build_search(issues)
     build_share_pages(issues)
     print(f"OK: {len(issues)} utgave(r), {len(words)} ord, siste {index['latest']}")
+    if not issues[0].get("anket"):
+        print("NOT: günün anketi yok (sabah güncellemesinde eklenir)")
     stamp_assets()
 
 

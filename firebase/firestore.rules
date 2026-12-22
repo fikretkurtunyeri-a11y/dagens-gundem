@@ -1,0 +1,55 @@
+rules_version = '2';
+// Dagens Gündem: yalnızca toplam sayaçlar. Kişisel veri yok.
+// Herkes sayıları okuyabilir; yazan yalnızca tek bir sayacı 1 artırabilir. Silme ve başka her şey kapalı.
+service cloud.firestore {
+  match /databases/{db}/documents {
+    function eski() { return resource == null ? {} : resource.data; }
+    function yeni() { return request.resource.data; }
+
+    // "son" alanı hangi sayacın arttığını söyler: yalnızca o sayaç, yalnızca +1.
+    function birArtar(desen, enCok) {
+      return yeni().son is string
+        && yeni().son != 'son'
+        && yeni().son.matches(desen)
+        && yeni().diff(eski()).affectedKeys().hasOnly([yeni().son, 'son'])
+        && yeni()[yeni().son] is int
+        && yeni()[yeni().son] == eski().get(yeni().son, 0) + 1
+        && yeni().keys().size() <= enCok;
+    }
+    // Tepkisini değiştiren okur: yenisi +1, eskisi -1. Toplam azalmaz.
+    function degisir(desen) {
+      return resource != null
+        && yeni().son is string && yeni().son.matches(desen)
+        && yeni().geri is string && yeni().geri.matches(desen)
+        && yeni().son != yeni().geri
+        && yeni().diff(eski()).affectedKeys().hasOnly([yeni().son, yeni().geri, 'son', 'geri'])
+        && yeni()[yeni().son] == eski().get(yeni().son, 0) + 1
+        && yeni()[yeni().geri] == eski().get(yeni().geri, 0) - 1
+        && yeni()[yeni().geri] >= 0;
+    }
+    // Belge adı günle başlar; yalnızca yakın günlere yazılır.
+    function gun(id) { return timestamp.date(int(id[0:4]), int(id[5:7]), int(id[8:10])); }
+    function yakin(id, gunSayisi) {
+      return id.matches('^20[0-9]{2}-[01][0-9]-[0-3][0-9].*$')
+        && gun(id) <= request.time + duration.value(3, 'h')
+        && gun(id) >= request.time - duration.value(gunSayisi, 'd');
+    }
+
+    match /ziyaret/{id} {
+      allow get: if true;
+      allow create, update: if id.size() == 10 && yakin(id, 2) && birArtar('^(NO|TR|XX)-(tel|pc)$', 8);
+    }
+    match /okuma/{id} {
+      allow get: if true;
+      allow create, update: if id.size() == 10 && yakin(id, 2) && birArtar('^20[0-9]{2}-[0-9]{2}-[0-9]{2}-[a-z0-9-]{1,60}$', 500);
+    }
+    match /tepki/{id} {
+      allow get: if true;
+      allow create, update: if id.size() <= 72 && yakin(id, 90) && (birArtar('^[bksu]$', 6) || degisir('^[bksu]$'));
+    }
+    match /anket/{id} {
+      allow get: if true;
+      allow create, update: if id.size() == 10 && yakin(id, 14) && birArtar('^s[0-3]$', 5);
+    }
+  }
+}

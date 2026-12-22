@@ -206,6 +206,126 @@
   const secOf = a => SECTIONS.find(s => s.key === a.seksjon) || SECTIONS[0];
   const plusPill = `<span class="pill plus">Abone haberi</span>`;
 
+  // ---------- sayaç, tepki ve anket (Firebase Firestore, yalnızca toplam sayılar) ----------
+  // Kurallar: firebase/firestore.rules. Her yazma tek bir sayacı 1 artırır; okura ait hiçbir bilgi gönderilmez.
+  const FS = "https://firestore.googleapis.com/v1/projects/dagens-gundem-fk/databases/(default)/documents";
+  const canli = /\.github\.io$/.test(location.hostname); // deneme ortamı gerçek sayıları bozmasın
+  async function sayilar(yol) { // { sayaç: sayı }; ulaşılamazsa null
+    try {
+      const r = await fetch(`${FS}/${yol}`, { cache: "no-store" });
+      if (r.status === 404) return {};
+      if (!r.ok) return null;
+      const o = {}, f = (await r.json()).fields || {};
+      Object.keys(f).forEach(k => { if (f[k].integerValue != null) o[k] = Number(f[k].integerValue); });
+      return o;
+    } catch (e) { return null; }
+  }
+  async function artir(yol, son, geri) {
+    if (!canli) return true;
+    const art = (k, n) => ({ fieldPath: "`" + k + "`", increment: { integerValue: String(n) } });
+    const fields = { son: { stringValue: son } };
+    if (geri) fields.geri = { stringValue: geri };
+    try {
+      const r = await fetch(FS + ":commit", { method: "POST", keepalive: true, headers: { "Content-Type": "application/json" }, body: JSON.stringify({ writes: [{
+        update: { name: `${FS.slice(FS.indexOf("projects/"))}/${yol}`, fields }, updateMask: { fieldPaths: Object.keys(fields) },
+        updateTransforms: geri ? [art(son, 1), art(geri, -1)] : [art(son, 1)] }] }) });
+      return r.ok;
+    } catch (e) { return false; }
+  }
+  const toplam = o => Object.values(o || {}).reduce((a, b) => a + b, 0);
+  const gunOnce = n => oslo(new Date(Date.now() - n * 864e5)).gun;
+  const bellek = {
+    al(k) { try { return JSON.parse(localStorage.getItem(k)) || {}; } catch (e) { return {}; } },
+    yaz(k, id, v) { const o = this.al(k); o[id] = v; try { localStorage.setItem(k, JSON.stringify(o)); } catch (e) { /* gizli sekme */ } }
+  };
+  // «Beni izleme» ayarı açık olan okur sayılmaz.
+  const izleme = navigator.globalPrivacyControl || navigator.doNotTrack === "1";
+  let sonZiyaret = 0;
+  function ziyaret() {
+    if (izleme || document.hidden || Date.now() - sonZiyaret < 30 * 60e3) return;
+    sonZiyaret = Date.now();
+    let yer = ""; try { yer = Intl.DateTimeFormat().resolvedOptions().timeZone; } catch (e) { /* bilinmiyor */ }
+    artir("ziyaret/" + gunOnce(0), (yer === "Europe/Oslo" ? "NO" : yer === "Europe/Istanbul" ? "TR" : "XX") + (matchMedia("(pointer: coarse)").matches ? "-tel" : "-pc"));
+  }
+  const nav0 = performance.getEntriesByType && performance.getEntriesByType("navigation")[0];
+  if (nav0 && nav0.type === "reload") sonZiyaret = Date.now(); // yenileme yeni ziyaret değildir
+  setTimeout(ziyaret, 4000);
+  document.addEventListener("visibilitychange", () => setTimeout(ziyaret, 1000));
+  const okundu = new Set();
+  function okunduSay(id) { // haberde en az 4 saniye kalan, ziyaret başına bir kez
+    if (izleme || okundu.has(id)) return;
+    setTimeout(() => {
+      if (okundu.has(id) || document.hidden || !location.hash.includes(id)) return;
+      okundu.add(id); artir("okuma/" + gunOnce(0), id);
+    }, 4000);
+  }
+
+  const TEPKI = [["b", "👍", "Beğendim"], ["k", "❤️", "Sevdim"], ["s", "😮", "Şaşırdım"], ["u", "😢", "Üzüldüm"]];
+  const tepkiYeri = id => `<div class="tepki" data-tepki="${esc(id)}" role="group" aria-label="Tepkin">${TEPKI.map(([k, i, ad]) => `<button data-t="${k}" aria-label="${ad}" aria-pressed="false"><span aria-hidden="true">${i}</span><b></b></button>`).join("")}</div>`;
+  async function tepkiKur(id) {
+    const kutu = app.querySelector(".tepki"); if (!kutu) return;
+    let s = {}, mesgul = false;
+    const ciz = () => kutu.querySelectorAll("button").forEach(b => {
+      const on = bellek.al("dg-tepki")[id] === b.dataset.t;
+      b.classList.toggle("on", on); b.setAttribute("aria-pressed", on); b.querySelector("b").textContent = s[b.dataset.t] > 0 ? s[b.dataset.t] : "";
+    });
+    kutu.onclick = async e => {
+      const b = e.target.closest("button"); if (!b || mesgul) return;
+      const yeni = b.dataset.t, eski = bellek.al("dg-tepki")[id];
+      if (yeni === eski) return;
+      mesgul = true;
+      if (await artir("tepki/" + id, yeni, eski)) {
+        s[yeni] = (s[yeni] || 0) + 1; if (eski) s[eski] = Math.max(0, (s[eski] || 0) - 1);
+        bellek.yaz("dg-tepki", id, yeni); ciz();
+      } else toast("Gönderilemedi, sonra tekrar dene");
+      mesgul = false;
+    };
+    ciz(); s = (await sayilar("tepki/" + id)) || {}; ciz();
+  }
+
+  const ENAZ = 10; // bundan az oyda yüzde gösterilmez
+  const oyOf = id => bellek.al("dg-anket")[id];
+  function anketSonuc(an, s, oy) {
+    const n = an.secenekler.map((x, i) => s["s" + i] || 0), top = toplam(n);
+    if (top < ENAZ) return `<p class="an-az">${oy != null ? `Oyun: <b>${esc(an.secenekler[oy].tr)}</b>. ` : ""}İlk oy verenlerdensin! Yüzdeler ${ENAZ} oydan sonra burada görünür.</p>`;
+    return `<div class="an-son">${an.secenekler.map((x, i) => { const y = Math.round(n[i] / top * 100);
+      return `<div class="an-sat${oy === i ? " benim" : ""}"><i style="width:${y}%"></i><span>${esc(x.tr)}${oy === i ? " ✓" : ""}</span><b>%${y}</b></div>`; }).join("")}</div><p class="an-top">${top} oy</p>`;
+  }
+  const anketKart = (gun, an, haberde) => `<section class="anket" data-anket="${esc(gun)}"><small>📊 Günün sorusu</small><h2>${esc(an.soru)}</h2><p class="no-title" lang="nb">${esc(an.soru_no)}</p>
+      <div class="an-ic">${an.secenekler.map((x, i) => `<button class="opt" data-oy="${i}">${esc(x.tr)} <i lang="nb">${esc(x.no)}</i></button>`).join("")}</div>
+      ${an.haber && !haberde ? `<a class="an-link" href="#/haber/${esc(an.haber)}">Haberi oku</a>` : ""}<p class="an-dun" hidden></p></section>`;
+  async function anketKur() {
+    const kart = app.querySelector(".anket"); if (!kart) return;
+    const idx = await getIndex(), gun = kart.dataset.anket, an = idx.issues.find(i => i.dato === gun).anket;
+    const ic = kart.querySelector(".an-ic");
+    const kapali = gunSayisi(gunOnce(0)) - gunSayisi(gun) > 12;
+    const goster = async () => { const s = await sayilar("anket/" + gun); if (s) ic.innerHTML = kapali && toplam(s) < ENAZ ? `<p class="an-az">Bu anket kapandı.</p>` : anketSonuc(an, s, oyOf(gun)); };
+    ic.onclick = async e => {
+      const b = e.target.closest("[data-oy]"); if (!b || oyOf(gun) != null) return;
+      ic.querySelectorAll("button").forEach(x => { x.disabled = true; });
+      const oy = Number(b.dataset.oy);
+      if (await artir("anket/" + gun, "s" + oy)) { bellek.yaz("dg-anket", gun, oy); await goster(); }
+      else { toast("Oyun gönderilemedi, sonra tekrar dene"); ic.querySelectorAll("button").forEach(x => { x.disabled = false; }); }
+    };
+    if (kapali || oyOf(gun) != null) goster();
+    const once = !app.querySelector(".story") && idx.issues.find(i => i.dato < gun && i.anket);
+    if (once) {
+      const s = await sayilar("anket/" + once.dato), n = once.anket.secenekler.map((x, i) => (s || {})["s" + i] || 0), top = toplam(n);
+      if (top >= ENAZ) {
+        const m = Math.max(...n), d = kart.querySelector(".an-dun");
+        d.innerHTML = `Önceki soru: «${esc(once.anket.soru)}» <b>%${Math.round(m / top * 100)} «${esc(once.anket.secenekler[n.indexOf(m)].tr)}» dedi.</b>`; d.hidden = false;
+      }
+    }
+  }
+
+  // Son n günde en çok okunan haberler: [[haber, okunma], …]
+  async function enCok(n) {
+    const feed = await getFeed(), gunler = await Promise.all(Array.from({ length: n }, (_, i) => sayilar("okuma/" + gunOnce(i))));
+    const say = {}; gunler.forEach(g => Object.entries(g || {}).forEach(([id, k]) => { say[id] = (say[id] || 0) + k; }));
+    return feed.haberler.filter(a => say[a.id]).map(a => [a, say[a.id]]).sort((x, y) => y[1] - x[1]);
+  }
+  const yeterli = l => l.length >= 5 && l.reduce((a, x) => a + x[1], 0) >= 30; // az veriyle sıralama yanıltır
+
   // ---------- paylaşma ----------
   // h/<id>.html sayfalarını scripts/build.py üretir: WhatsApp başlığı ve görseli oradan okur, okur ise habere yönlenir.
   const payUrl = id => new URL(`h/${id}.html`, location.origin + location.pathname.replace(/[^/]*$/, "")).href;
@@ -237,6 +357,7 @@
         ${a.no ? `<div class="no-box"><span class="lbl">Lett norsk · A2–B1</span><p lang="nb">${esc(a.no)}</p></div>` : ""}
         ${words ? `<div class="words-h">Önemli kelimeler <span class="muted">· kelimeye dokun: anlamı · + listene ekle</span></div><ul class="words">${words}</ul>` : ""}
         <div class="src"><a href="${esc(safeUrl(a.kilde.url))}" target="_blank" rel="noopener">Orijinal haber: ${esc(a.kilde.navn)} ↗</a>${a.kilde.abonnement ? plusPill : ""}${nyn}</div>
+        ${tepkiYeri(a.id)}
         <div class="paylas"><span>Bu haberi arkadaşına gönder</span><a class="btn wa" href="${esc(waUrl(a))}" target="_blank" rel="noopener">WhatsApp</a><button class="btn alt" data-paylas="${esc(a.id)}" data-baslik="${esc(a.tittel_tr)}">Paylaş</button></div>
       </div>
     </article>`;
@@ -285,9 +406,11 @@
     const chips = [{ route: "", tr: "Hepsi" }, ...SECTIONS].map(s =>
       `<a class="chip${s.route === key ? " on" : ""}${s.key ? " sec-" + s.key : ""}" href="#/${s.route}"${s.route === key ? ' aria-current="true"' : ""}>${s.tr}</a>`).join("") + `<a class="chip ara" href="#/kesfet" aria-label="Keşfet: haber ara"><span aria-hidden="true">🔍</span><span class="ara-ad">Keşfet</span></a>`;
     const satir = key ? null : await satirlar();
+    const gunun = key ? null : (await getIndex()).issues[0];
+    const anket = gunun && gunun.anket ? anketKart(gunun.dato, gunun.anket) : "";
     const kartlar = (from, to) => list.slice(from, to).map((a, i) => {
       const sira = from + i + 1;
-      return feedCard(a) + (satir && sira % ARA === 0 && sira < list.length ? satir(sira / ARA - 1) : "");
+      return feedCard(a) + (sira === Math.min(3, list.length) ? anket : "") + (satir && sira % ARA === 0 && sira < list.length ? satir(sira / ARA - 1) : "");
     }).join("");
     app.innerHTML = `<h1 class="sr">${key ? SECTIONS.find(s => s.key === key).tr + " haberleri" : "Haberler"}</h1>
       <p class="guncel">Son güncelleme: <b>${esc(when(feed.oppdatert))}</b></p>
@@ -297,6 +420,11 @@
     const grid = app.querySelector(".feed"), more = app.querySelector("#more");
     app.dataset.shown = n;
     more.hidden = n >= list.length;
+    if (anket) anketKur();
+    if (!key && parseDate(gunOnce(0)).getDay() === 0) enCok(7).then(l => { // pazar günü: haftanın en çok okunanı
+      const yer = yeterli(l) && grid && grid.isConnected && grid.querySelector(".satir");
+      if (yer) yer.outerHTML = `<a class="satir s-quiz" href="#/haber/${esc(l[0][0].id)}"><span class="s-ikon" aria-hidden="true">🔥</span><span class="s-metin"><small>Bu hafta en çok okunan</small><b>${esc(l[0][0].tittel_tr)}</b></span><span class="s-ok" aria-hidden="true">›</span></a>`;
+    });
     more.onclick = () => {
       grid.insertAdjacentHTML("beforeend", kartlar(n, n + SAYFA));
       n += SAYFA; app.dataset.shown = n; more.hidden = n >= list.length;
@@ -310,6 +438,10 @@
     const a = /^\d{4}-\d\d-\d\d$/.test(dato) ? ((await getIssue(dato)).artikler || []).find(x => x.id === id) : null;
     app.innerHTML = geriBar(a) + (a ? articleView(a, dato) : `<p>Bu haber bulunamadı.</p>`);
     app.querySelector("[data-geri]").setAttribute("href", "#/" + suzgec);
+    if (!a) return;
+    const g = (await getIndex()).issues.find(i => i.anket && i.anket.haber === id);
+    if (g) app.insertAdjacentHTML("beforeend", anketKart(g.dato, g.anket, true));
+    anketKur(); tepkiKur(id); okunduSay(id);
   }
 
   async function renderDay(d) {
@@ -377,12 +509,12 @@
     const sec = (id, ad, ilk, liste) => `<label class="ksec"><span>${ad}</span><select data-k="${id}"><option value="">${ilk}</option>${liste.map(([k, v]) => `<option value="${k}"${kes[id] === k ? " selected" : ""}>${v}</option>`).join("")}</select></label>`;
     const varOlan = YER.filter(([k]) => feed.haberler.some(a => (a.yer || []).includes(k)));
     app.innerHTML = `<div class="sechead"><h1>🔍 Keşfet</h1><p class="muted">Bütün haberlerde ara. Türkçe ya da Norveççe yazabilirsin.</p></div>
-      <div id="kust"></div>
       <input class="search" type="search" placeholder="Kelime, yer ya da kişi adı…" aria-label="Haberlerde ara" enterkeyhint="search">
       <div class="ksecler">${sec("tarih", "Tarih", "Bütün günler", [["bugun", "Bugün"], ["7", "Son 7 gün"], ["30", "Son 30 gün"], ["gun", "Gün seç…"]])}
         ${sec("yer", "Yer", "Her yer", [["norge", "Norveç geneli"], ["agder", "Agder (hepsi)"], ...varOlan, ["verden", "Dünya"]])}
         ${sec("konu", "Konu", "Bütün konular", KONU.map(k => [k.key, k.ikon + " " + k.tr]))}</div>
       <input class="kgun" type="date" aria-label="Gün seç" max="${bugun}" min="${feed.haberler.map(gunOf).sort()[0] || ""}" hidden>
+      <div id="kust"></div>
       <div class="ksonuc"><p class="count" role="status"></p><button class="temizle" hidden>Süzgeçleri temizle</button></div>
       <div class="feed"></div><div class="cta center"><button class="btn alt" id="more">Daha fazla göster</button></div>`;
     const el = s => app.querySelector(s);
@@ -405,7 +537,7 @@
       const list = feed.haberler.filter(uyar), suzuk = kes.q.trim() || kes.tarih || kes.yer || kes.konu;
       gun.hidden = kes.tarih !== "gun";
       sayi.textContent = list.length ? `${list.length} haber` : kes.q.trim() && !hazir ? "Aranıyor…" : "Buna uyan haber yok. Daha kısa bir kelime dene ya da süzgeci kaldır.";
-      sil.hidden = !suzuk;
+      sil.hidden = !suzuk; el("#kust").hidden = !!suzuk;
       grid.innerHTML = list.slice(0, n).map(feedCard).join("");
       app.dataset.shown = n; more.hidden = n >= list.length;
     }
@@ -425,6 +557,33 @@
     more.onclick = () => { n += SAYFA; ciz(); };
     if (kes.q.trim()) await yukle();
     ciz();
+    kesfetUst(el("#kust"));
+  }
+
+  // Keşfet'in üstü: en çok okunanlar ve geçmiş anketler. Yeterli veri yoksa hiç görünmez.
+  async function kesfetUst(kutu) {
+    const idx = await getIndex(), bugun = gunOnce(0);
+    const eskiler = idx.issues.filter(i => i.anket && i.dato < bugun).slice(0, 7);
+    const [g1, g7, ...oylar] = await Promise.all([enCok(1), enCok(7), ...eskiler.map(i => sayilar("anket/" + i.dato))]);
+    const liste = (ad, l) => yeterli(l) ? `<h2>🔥 ${ad}</h2><ol class="encok">${l.slice(0, 5).map(([a]) => `<li><a href="#/haber/${esc(a.id)}">${esc(a.tittel_tr)}</a></li>`).join("")}</ol>` : "";
+    const anketler = eskiler.map((i, k) => toplam(oylar[k]) >= ENAZ ? `<details class="es-an"><summary>${esc(i.anket.soru)} <span class="muted">${esc(trShort(i.dato))}</span></summary>${anketSonuc(i.anket, oylar[k], oyOf(i.dato))}</details>` : "").join("");
+    const html = liste("Bugün en çok okunanlar", g1) + liste("Bu hafta en çok okunanlar", g7) + (anketler ? `<h2>📊 Anket sonuçları</h2>${anketler}` : "");
+    if (html) kutu.innerHTML = html + "<h2>Bütün haberler</h2>";
+  }
+
+  // Site istatistikleri: yalnızca toplam sayılar
+  async function renderSayilar() {
+    app.innerHTML = `<div class="sechead"><h1>📈 Site istatistikleri</h1><p class="muted">Yalnızca toplam sayılar. Kimin girdiği bilinmez ve saklanmaz.</p></div><div id="ist"><p class="loading">Yükleniyor…</p></div>`;
+    const kutu = app.querySelector("#ist"), gunler = Array.from({ length: 14 }, (_, i) => gunOnce(i));
+    const [z, okunan] = await Promise.all([Promise.all(gunler.map(g => sayilar("ziyaret/" + g))), enCok(7)]);
+    if (z.every(x => x === null)) { kutu.innerHTML = `<p>Sayılara şu an ulaşılamıyor, biraz sonra tekrar dene.</p>`; return; }
+    const n = z.map(toplam), enb = Math.max(1, ...n), hafta = {};
+    z.slice(0, 7).forEach(o => Object.entries(o || {}).forEach(([k, v]) => k.split("-").forEach(p => { hafta[p] = (hafta[p] || 0) + v; })));
+    const t7 = n.slice(0, 7).reduce((a, b) => a + b, 0), yuzde = k => t7 ? `%${Math.round((hafta[k] || 0) / t7 * 100)}` : "–";
+    kutu.innerHTML = `<div class="ist-ust"><div><b>${n[0]}</b>bugünkü ziyaret</div><div><b>${t7}</b>son 7 gün</div></div>
+      <h2>Günlük ziyaret</h2><div class="an-son">${gunler.map((g, i) => `<div class="an-sat"><i style="width:${n[i] / enb * 100}%"></i><span>${esc(trShort(g))}</span><b>${n[i]}</b></div>`).join("")}</div>
+      <h2>Nereden (son 7 gün)</h2><p>Norveç ${yuzde("NO")} · Türkiye ${yuzde("TR")} · Diğer ${yuzde("XX")}<br>Telefon ${yuzde("tel")} · Bilgisayar ${yuzde("pc")}</p>
+      <h2>En çok okunanlar (son 7 gün)</h2>${okunan.length ? `<ol class="encok">${okunan.slice(0, 15).map(([a, k]) => `<li><a href="#/haber/${esc(a.id)}">${esc(a.tittel_tr)}</a> <span class="muted">${k}</span></li>`).join("")}</ol>` : `<p class="muted">Henüz veri yok.</p>`}`;
   }
 
   function wordCard(w, mode) { // grup başlığında yazan (haber adı, gün) kartta tekrarlanmaz
@@ -595,6 +754,8 @@
       <p>Haberler gün içinde eklenir; son güncelleme saati Haberler sayfasının başında yazar. Småprat konuları her sabah yenilenir. Önemli bir gelişme olursa ilgili haber güncellenir ve «Güncellendi» etiketi alır.</p>
       <h2>Kelime listem</h2>
       <p>Eklediğin kelimeler sadece kendi telefonunda/tarayıcında saklanır; kimseyle paylaşılmaz. Tarayıcı verilerini silersen liste de silinir.</p>
+      <h2>Sayılar ve gizlilik</h2>
+      <p>Site yalnızca toplamları sayar: kaç ziyaret oldu, hangi haber kaç kez okundu, hangi tepki ve anket şıkkı kaç kez seçildi. Ülke, cihazın saat diliminden kabaca tahmin edilir. İsim, kayıt ve çerez yoktur; kimin ne okuduğu ya da ne seçtiği saklanmaz. Kendi oyun ve tepkin yalnızca bu cihazda hatırlanır. Sayaçlar Google'ın Firebase hizmetinde durur; her internet bağlantısında olduğu gibi Google bağlantı sırasında IP adresini görür, biz görmeyiz. Tarayıcında «Beni izleme» açıksa ziyaretin sayılmaz. <a href="#/sayilar">Site istatistikleri</a></p>
       <h2>Telif ve görseller</h2>
       <p>Haber metinleri kopyalanmaz. Özetler kendi sözlerimizle yazılır ve her zaman orijinal habere link verilir. Kelime arşivindeki örnek cümleler tek cümlelik kısa alıntılardır. Abonelik gerektiren haberler sadece kısa bilgi ve link olarak verilir. Haber sitelerinin fotoğrafları kullanılmaz; görseller sitenin kendi konu illüstrasyonları ya da serbest lisanslı Wikimedia Commons fotoğraflarıdır.</p>
       <h2>Kaynaklar</h2>
@@ -724,6 +885,7 @@
       else if (r === "kelimeler") await renderWords(arg);
       else if (r === "listem") renderListem();
       else if (r === "kesfet" || r === "arsiv") await renderKesfet(n); // #/arsiv: eski link
+      else if (r === "sayilar") await renderSayilar();
       else if (r === "hakkinda") renderAbout();
       else await renderFeed("", n);
       acik = hash;

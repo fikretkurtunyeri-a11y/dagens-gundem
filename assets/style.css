@@ -351,3 +351,38 @@ details.bg{padding-bottom:1px}
 .ksonuc{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:44px}
 .temizle{flex:none;font:700 14px/1 system-ui,sans-serif;min-height:40px;border:0;background:none;color:var(--navy-2);text-decoration:underline;cursor:pointer}
 @media (min-width:640px){.ksecler{grid-template-columns:repeat(3,1fr)}.ksec:nth-child(3){grid-column:auto}}
+
+/* tepkiler */
+.tepki{display:flex;gap:8px;margin-top:18px;flex-wrap:wrap}
+.tepki button{display:flex;align-items:center;gap:6px;min-height:46px;min-width:58px;justify-content:center;padding:0 13px;border-radius:999px;border:1px solid var(--line);background:#fff;font:700 15px/1 system-ui,sans-serif;color:var(--ink);cursor:pointer}
+.tepki span{font-size:22px}
+.tepki b:empty{display:none}
+.tepki button.on{border-color:var(--navy-2);background:var(--no);box-shadow:inset 0 0 0 1px var(--navy-2)}
+
+/* günün anketi */
+.anket{background:var(--paper);border:2px solid var(--navy-2);border-radius:var(--radius);padding:16px 18px}
+.feed .anket{grid-column:1 / -1}
+.story + .anket{max-width:720px;margin:16px auto 0}
+.anket small{font-size:14px;font-weight:800;color:var(--navy-2)}
+.anket h2{font-size:21px;margin:4px 0 2px}
+.an-ic{display:grid;gap:8px;max-width:640px}
+.an-ic .opt i{color:var(--navy-2);font-size:14px;margin-left:4px}
+.an-link{display:inline-block;padding:10px 0 0;font-weight:700}
+.an-az,.an-top,.an-dun{margin:6px 0 0;font-size:15px}
+.an-top{color:var(--muted)}
+.an-dun{margin-top:12px;padding-top:10px;border-top:1px solid var(--line)}
+.an-son{display:grid;gap:7px;max-width:640px}
+.an-sat{position:relative;display:flex;justify-content:space-between;gap:10px;padding:10px 13px;border-radius:11px;background:#fff;border:1px solid var(--line);overflow:hidden}
+.an-sat i{position:absolute;inset:0 auto 0 0;background:#dbe7f5}
+.an-sat span,.an-sat b{position:relative}
+.an-sat.benim{border-color:var(--navy-2);font-weight:700}
+
+/* en çok okunanlar, istatistik */
+#kust h2,#ist h2{font-size:20px;margin:20px 0 8px}
+.encok{margin:0;padding-left:26px;max-width:640px}
+.encok li{padding:7px 0;font-weight:650}
+.encok a{color:var(--ink)}
+.es-an{max-width:640px;border-bottom:1px solid var(--line);padding:4px 0 10px}
+.es-an summary{cursor:pointer;padding:8px 0;font-weight:650}
+.ist-ust{display:flex;gap:28px}
+.ist-ust b{display:block;font:700 38px/1.1 var(--serif);color:var(--navy)}
