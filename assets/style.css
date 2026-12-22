@@ -308,6 +308,14 @@ details.bg{padding-bottom:1px}
 .satir:active{background:#ece7dc}
 .satir:focus-visible{outline:3px solid var(--navy-2);outline-offset:2px}
 .s-sohbet{--sr:#9a5316}.s-kelime{--sr:var(--agder)}.s-listem{--sr:var(--red)}
-.hub + .t-word{margin-top:12px}
+.t-word{margin-bottom:12px}
 .foot{padding-top:10px;padding-bottom:22px;text-align:center}
 .foot a{display:inline-block;padding:10px;color:var(--muted)}
+.foot[hidden]{display:none}
+/* telefonda aktif sekme: dolu zemin */
+@media (max-width:759px){
+  .menu{gap:6px;padding:6px 8px max(6px,env(safe-area-inset-bottom))}
+  .menu a{font-size:12.5px;letter-spacing:0;border-radius:14px}
+  .menu a.on{background:var(--navy);color:#fff}
+  .menu a.on::after{display:none}
+}

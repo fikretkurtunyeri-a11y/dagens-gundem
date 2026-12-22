@@ -38,7 +38,6 @@
   const app = document.getElementById("app");
   const cache = {};
   const SAYFA = 18; // akışta bir seferde gösterilen haber sayısı
-  let icGezinme = false; // bu ziyarette site içinde en az bir kez gezinildi mi (Geri düğmesi için)
   let suzgec = "";       // son bakılan akış: "", "norge", "agder" ya da "verden"
 
   // ---------- helpers ----------
@@ -142,6 +141,12 @@
     const on = listem.has(w);
     return `<button class="add${on ? " on" : ""}" data-add="${id}" aria-pressed="${on}" title="${on ? "Listemden çıkar" : "Listeme ekle"}">${on ? "✓" : "+"}</button>`;
   }
+  // + düğmesini listenin şimdiki hâline göre göster
+  function isaretle(x) {
+    const w = wordStore[x.dataset.add]; if (!w) return;
+    const on = listem.has(w);
+    x.classList.toggle("on", on); x.textContent = on ? "✓" : "+"; x.setAttribute("aria-pressed", on); x.title = on ? "Listemden çıkar" : "Listeme ekle";
+  }
   let toastT;
   function toast(msg) {
     let t = document.querySelector(".toast");
@@ -154,10 +159,7 @@
     e.preventDefault();
     const w = wordStore[b.dataset.add]; if (!w) return;
     const added = listem.toggle(w);
-    document.querySelectorAll("[data-add]").forEach(x => {
-      const ww = wordStore[x.dataset.add];
-      if (ww && listem.key(ww) === listem.key(w)) { x.classList.toggle("on", added); x.textContent = added ? "✓" : "+"; x.setAttribute("aria-pressed", added); x.title = added ? "Listemden çıkar" : "Listeme ekle"; }
-    });
+    document.querySelectorAll("[data-add]").forEach(isaretle);
     toast(added ? `«${label(w)}» listene eklendi` : `«${label(w)}» listenden çıkarıldı`);
     if (!added && location.hash.startsWith("#/listem")) renderListem();
   });
@@ -227,7 +229,7 @@
     const n = listem.all().length;
     const turler = [];
     if (prat.length) turler.push(t => { const p = prat[t % prat.length]; return ["sohbet", p.ikon || "💬", "Sohbet", p.tema_tr, "sohbet"]; });
-    if (sorular.length) turler.push(t => ["quiz", "🧠", "Haftalık quiz", sorular[(gun + t) % sorular.length], "quiz"]);
+    if (sorular.length) turler.push(t => ["quiz", "🎯", "Haftalık quiz", sorular[(gun + t) % sorular.length], "quiz"]);
     if (kelimeler.length) turler.push(t => {
       const w = kelimeler[(gun + t * 7) % kelimeler.length], yalin = w.no.replace(/\s*\(.*\)$/, "");
       const soru = `«${w.klasse === "verb" ? "å" : w.kjonn} ${yalin}» ne demek?`;
@@ -303,16 +305,15 @@
     const n = listem.all().length;
     const idx = await getIndex(), is = await getIssue(idx.latest);
     const words = (is.artikler || []).flatMap(a => a.ord || []);
-    const pick = words.length ? words[parseDate(is.dato).getDate() % words.length] : null;
+    const pick = words.length ? words[parseDate(is.dato).getDate() % words.length] : null; // günün kelimesi
     app.innerHTML = `<div class="sechead"><h1>🎓 Öğren</h1><p class="muted">Haberlerden Norveççe öğrenmek için araçlar.</p></div>
+      ${pick ? `<div class="tile t-word"><span class="ti">📌</span><b>Günün kelimesi</b>${wordFace(pick)}${sentence(pick)}</div>` : ""}
       <div class="hub">
-        <a href="#/quiz"><span class="ti">🧠</span><b>Haftalık quiz</b><span>Bu haftanın haberleri ve kelimeleri</span></a>
+        <a href="#/quiz"><span class="ti">🎯</span><b>Haftalık quiz</b><span>Bu haftanın haberleri ve kelimeleri</span></a>
         <a href="#/kelimeler"><span class="ti">📚</span><b>Kelime arşivi</b><span>Bütün kelimeler, orijinal cümleleriyle</span></a>
         <a href="#/listem"><span class="ti">⭐</span><b>Kelime listem</b><span>${n ? n + " kelime · kartlarla çalış" : "+ ile eklediğin kelimeler"}</span></a>
         <a href="#/arsiv"><span class="ti">🗂️</span><b>Önceki günler</b><span>Haber arşivi</span></a>
-        <a href="#/hakkinda"><span class="ti">ℹ️</span><b>Hakkında</b><span>Site nasıl çalışır, kaynaklar, telif</span></a>
-      </div>
-      ${pick ? `<div class="tile t-word"><span class="ti">📌</span><b>Günün kelimesi</b>${wordFace(pick)}${sentence(pick)}</div>` : ""}`;
+      </div>`;
   }
   const back = `<a class="backlink" href="#/ogren">← Öğren</a>`;
 
@@ -440,7 +441,7 @@
     const best = Number(localStorage.getItem(key) || 0);
     let i = 0, score = 0;
     function intro() {
-      app.innerHTML = back + `<div class="sechead"><div class="issue-date">${wk.year} · ${wk.week}. hafta</div><h1>🧠 Haftalık quiz</h1>
+      app.innerHTML = back + `<div class="sechead"><div class="issue-date">${wk.year} · ${wk.week}. hafta</div><h1>🎯 Haftalık quiz</h1>
         <p class="muted">Bu haftanın haberlerinden ve kelimelerinden ${questions.length} soru (${days} günden). Yeni haberler geldikçe soru havuzu büyür.</p></div>
         <div class="quiz-box"><p>${best ? `Bu haftaki en iyi skorun: <b>${best}/${questions.length}</b>` : "Bu haftaki ilk denemen!"}</p>
         <button class="btn" id="start">Başla</button></div>`;
@@ -504,15 +505,60 @@
   addEventListener("scroll", () => basa.classList.toggle("show", scrollY > 700), { passive: true });
 
   // ---------- kaldığın yere dönüş ----------
-  // Bir linke basılırken sayfadaki yer, tarayıcı geçmişindeki kayda yazılır; geri gelince oradan okunur.
+  // 1) Tarayıcının geri tuşu: linke basılırken sayfadaki yer geçmiş kaydına yazılır, geri gelince okunur.
+  // 2) Menü sekmeleri: başka sekmeden gelince o sekmede en son bakılan sayfa, kaldığı yerden açılır.
+  //    Aynı sekmeye tekrar basınca: alt sayfadaysa sekmenin ana sayfasına (kaldığı yere), ana sayfadaysa en başa.
   history.scrollRestoration = "manual";
+  const OGREN = ["ogren", "quiz", "kelimeler", "listem", "arsiv", "hakkinda", "sayi"];
+  const norm = h => (!h || h === "#" ? "#/" : h);
+  const parca = h => norm(h).replace(/^#\/?/, "").split("/");
+  const sekmeOf = h => { const r = parca(h)[0]; return r === "sohbet" ? "sohbet" : OGREN.includes(r) ? "ogren" : ""; };
+  const anaSayfaMi = h => { const [r, arg] = parca(h); return !arg && (!r || r === "sohbet" || r === "ogren" || SECTIONS.some(x => x.route === r)); };
+  const sekmeler = {};   // sekme -> { son: hash, ana: hash }
+  const depo = {};       // hash -> { y, n, kart, ust, dom }
+  let acik = null;       // ekranda çizimi bitmiş sayfanın hash'i
+  let donulecek = null;  // sekmeyle dönülen hash: depodaki yerinden açılır
+  let nereden = null;    // linke basılan sayfa
+
+  function sakla() {
+    if (!acik) return;
+    const t = sekmeler[sekmeOf(acik)] || (sekmeler[sekmeOf(acik)] = {});
+    t.son = acik;
+    if (anaSayfaMi(acik)) t.ana = acik;
+    const k = { y: scrollY, n: Number(app.dataset.shown) || 0 };
+    // Akışta araya yeni haber girse de aynı kart aynı yerde dursun
+    const kart = [...app.querySelectorAll("a.fcard")].find(x => x.getBoundingClientRect().bottom > 120);
+    if (kart) { k.kart = kart.getAttribute("href"); k.ust = kart.getBoundingClientRect().top; }
+    // Yarım kalan quiz, açılmış kelimeler, arama gibi şeyler olduğu gibi saklanır
+    if (app.querySelector(".story, .quiz-box, .search, .flash")) { k.dom = document.createDocumentFragment(); k.dom.append(...app.childNodes); }
+    depo[acik] = k;
+    const tut = Object.values(sekmeler).flatMap(x => [x.son, x.ana]);
+    Object.keys(depo).forEach(h => { if (!tut.includes(h)) delete depo[h]; });
+    acik = null;
+  }
+  function don(hash) { donulecek = norm(hash); location.hash = donulecek; }
+  function sekmeyeBas(t) {
+    const simdi = norm(location.hash), kok = "#/" + t, k = sekmeler[t] || {};
+    if (sekmeOf(simdi) !== t) return don(k.son || kok);
+    if (!anaSayfaMi(simdi)) return don(k.ana || kok);
+    basa.onclick();
+  }
   document.addEventListener("click", e => {
     const a = e.target.closest('a[href^="#/"]');
     if (!a || e.ctrlKey || e.metaKey || e.shiftKey) return;
-    if (a.hasAttribute("data-geri") && icGezinme) { e.preventDefault(); history.back(); return; }
-    if (a.getAttribute("href") === (location.hash || "#/")) { e.preventDefault(); basa.onclick(); return; }
-    history.replaceState({ y: scrollY, n: Number(app.dataset.shown) || 0, href: a.getAttribute("href") }, "");
-    icGezinme = true;
+    const simdi = norm(location.hash), st = history.state || {};
+    if (a.hasAttribute("data-geri")) {
+      e.preventDefault();
+      if (st.nereden && anaSayfaMi(st.nereden) && sekmeOf(st.nereden) === "") history.back();
+      else don((sekmeler[""] || {}).ana || "#/");
+      return;
+    }
+    const menude = a.closest(".menu");
+    if (!menude && a.getAttribute("href") === simdi) { e.preventDefault(); basa.onclick(); return; }
+    if (!menude || sekmeOf(simdi) !== a.dataset.route || !anaSayfaMi(simdi))
+      history.replaceState({ ...st, y: scrollY, n: Number(app.dataset.shown) || 0, href: a.getAttribute("href") }, "");
+    if (menude) { e.preventDefault(); sekmeyeBas(a.dataset.route); return; }
+    nereden = simdi;
   });
 
   // ---------- açık kalan sayfada yeni haber var mı ----------
@@ -537,20 +583,34 @@
   });
 
   // ---------- router ----------
-  const OGREN = ["ogren", "quiz", "kelimeler", "listem", "arsiv", "hakkinda", "sayi"];
-  let sira = 0;
+  let calisiyor = false, tekrar = false;
   async function route() {
-    const benim = ++sira;
-    const [r, arg] = location.hash.replace(/^#\/?/, "").split("/");
-    const st = history.state;
+    if (calisiyor) { tekrar = true; return; } // önceki sayfanın çizimi bitsin, sonra en son adres açılsın
+    calisiyor = true;
+    const hash = norm(location.hash), [r, arg] = parca(hash);
+    sakla();
+    const yer = donulecek === hash ? depo[hash] : null;
+    donulecek = null;
+    if (nereden && !history.state) history.replaceState({ nereden }, "");
+    nereden = null;
+    const st = history.state || {};
+    const n = yer ? yer.n : st.n;
     const bolge = SECTIONS.some(s => s.route === r);
-    const active = !r || r === "haber" || bolge ? "" : (OGREN.includes(r) ? "ogren" : r);
-    document.querySelectorAll(".menu a").forEach(a => a.classList.toggle("on", a.dataset.route === active));
+    document.querySelectorAll(".menu a").forEach(a => {
+      const on = a.dataset.route === sekmeOf(hash);
+      a.classList.toggle("on", on);
+      if (on) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
+    });
+    document.querySelector(".foot").hidden = r === "hakkinda";
     document.querySelectorAll(".yeni").forEach(b => b.remove());
     delete app.dataset.shown;
     try {
-      if (r === "haber" || (bolge && arg)) await renderArticle(arg); // #/norge/<id>: eski paylaşılan linkler
-      else if (bolge) await renderFeed(r, st && st.n);
+      if (yer && yer.dom && !(r === "listem" && !yer.dom.querySelector(".flash"))) {
+        app.replaceChildren(yer.dom);
+        app.querySelectorAll("[data-add]").forEach(isaretle);
+      }
+      else if (r === "haber" || (bolge && arg)) await renderArticle(arg); // #/norge/<id>: eski paylaşılan linkler
+      else if (bolge) await renderFeed(r, n);
       else if (r === "sayi" && arg) await renderDay(arg);
       else if (r === "sohbet") await renderSohbet(arg);
       else if (r === "ogren") await renderOgren();
@@ -559,18 +619,25 @@
       else if (r === "listem") renderListem();
       else if (r === "arsiv") await renderArchive();
       else if (r === "hakkinda") renderAbout();
-      else await renderFeed("", st && st.n);
-      if (benim !== sira) return;
-      const geri = st && st.y != null;
-      window.scrollTo({ top: geri ? st.y : 0, behavior: "instant" });
-      if (geri) {
-        history.replaceState(null, "");
-        const el = [...app.querySelectorAll("a.fcard")].find(x => x.getAttribute("href") === st.href);
+      else await renderFeed("", n);
+      acik = hash;
+      const y = yer ? yer.y : st.y;
+      window.scrollTo({ top: y || 0, behavior: "instant" });
+      const bul = href => href && [...app.querySelectorAll("a.fcard")].find(x => x.getAttribute("href") === href);
+      if (yer && yer.y > 0) {
+        const el = bul(yer.kart);
+        if (el) window.scrollBy({ top: el.getBoundingClientRect().top - yer.ust, behavior: "instant" });
+      }
+      if (st.y != null) {
+        history.replaceState(st.nereden ? { nereden: st.nereden } : null, "");
+        const el = !yer && bul(st.href);
         if (el) el.focus({ preventScroll: true });
       }
     } catch (e) {
-      if (benim === sira) app.innerHTML = `<p>Bir sorun oldu, sayfayı yenilemeyi dene. <span class="muted">(${esc(e.message)})</span></p>`;
+      app.innerHTML = `<p>Bir sorun oldu, sayfayı yenilemeyi dene. <span class="muted">(${esc(e.message)})</span></p>`;
     }
+    calisiyor = false;
+    if (tekrar) { tekrar = false; route(); }
   }
   window.addEventListener("hashchange", route);
   updateBadge();
