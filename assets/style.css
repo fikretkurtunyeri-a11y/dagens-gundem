@@ -319,12 +319,15 @@ details.bg{padding-bottom:1px}
 .foot{padding-top:10px;padding-bottom:22px;text-align:center}
 .foot a{display:inline-block;padding:10px;color:var(--muted)}
 .foot[hidden]{display:none}
-/* telefonda aktif sekme: dolu zemin */
+/* telefonda aktif sekme: simgenin arkasında açık mavi zemin, lacivert yazı (dolu lacivert kutu fazla sırıtıyordu) */
 @media (max-width:759px){
   .menu{gap:6px;padding:6px 8px var(--alt)}
-  .menu a{font-size:12.5px;letter-spacing:0;border-radius:14px}
-  .menu a.on{background:var(--navy);color:#fff}
+  .menu a{font-size:12.5px;letter-spacing:0;font-weight:600;gap:2px;padding:3px 0 2px}
+  .menu .mi{padding:4px 17px;border-radius:999px;opacity:.65;transition:background-color .2s}
+  .menu a.on{font-weight:800}
+  .menu a.on .mi{background:#dbe7f4}
   .menu a.on::after{display:none}
+  .menu .n{top:2px;right:calc(50% - 31px);min-width:15px;height:15px;font-size:10px;font-weight:700;background:#e9e3d6;color:var(--navy)}
 }
 
 /* paylaşma */
