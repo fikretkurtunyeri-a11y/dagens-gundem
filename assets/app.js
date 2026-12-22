@@ -323,10 +323,10 @@
       <div class="arch">${idx.issues.map(i => `<a href="#/sayi/${esc(i.dato)}"><b>${esc(trDate(i.dato))}</b><br><span class="muted">${esc(i.leder_tr || "")}</span></a>`).join("")}</div>`;
   }
 
-  function wordCard(w) {
+  function wordCard(w, mode) { // grup başlığında yazan (haber adı, gün) kartta tekrarlanmaz
     return `<div class="wcard"><div class="wtop">${wordFace(w)}${addBtn(w)}</div>
       ${sentence(w)}
-      <div class="meta">${w.dato ? esc(trShort(w.dato)) + " · " : ""}${w.dato ? `<a href="#/haber/${esc(w.artikkel)}">${esc(w.tittel_tr || "haber")}</a> · ` : ""}<a href="${esc(safeUrl(w.url))}" target="_blank" rel="noopener">orijinal ↗</a></div></div>`;
+      <div class="meta">${w.dato && mode !== "haber" && mode !== "gun" ? esc(trShort(w.dato)) + " · " : ""}${w.dato && mode !== "haber" ? `<a href="#/haber/${esc(w.artikkel)}">${esc(w.tittel_tr || "haber")}</a> · ` : ""}<a href="${esc(safeUrl(w.url))}" target="_blank" rel="noopener">orijinal ↗</a></div></div>`;
   }
 
   function groupedWords(list, mode) {
@@ -337,7 +337,7 @@
       const m = new Map();
       if (mode === "haber") {
         arr.slice().sort((a, b) => (b.dato || "").localeCompare(a.dato || "") || az(a, b)).forEach(w => {
-          const k = w.artikkel || w.tittel_tr; if (!m.has(k)) m.set(k, { title: w.tittel_tr, sub: w.dato ? trShort(w.dato) : "", items: [] }); m.get(k).items.push(w);
+          const k = w.artikkel || w.tittel_tr; if (!m.has(k)) m.set(k, { title: w.tittel_tr, sub: w.dato ? trShort(w.dato) : "", id: w.artikkel, items: [] }); m.get(k).items.push(w);
         });
       } else if (mode === "gun") {
         arr.slice().sort((a, b) => (b.dato || "").localeCompare(a.dato || "") || az(a, b)).forEach(w => {
@@ -350,7 +350,9 @@
       }
       return [...m.values()];
     }
-    const draw = gs => gs.map(g => `<h3 class="ghead">${esc(g.title)}${g.sub ? ` <span class="muted">· ${esc(g.sub)}</span>` : ""}</h3><div class="wlist">${g.items.map(wordCard).join("")}</div>`).join("");
+    const draw = gs => gs.map(g => (g.id
+      ? `<h3 class="ghead g-haber"><small>📰 Haber${g.sub ? " · " + esc(g.sub) : ""}</small><a href="#/haber/${esc(g.id)}">${esc(g.title)}</a></h3>`
+      : `<h3 class="ghead">${esc(g.title)}</h3>`) + `<div class="wlist">${g.items.map(w => wordCard(w, mode)).join("")}</div>`).join("");
     let html = rest.length ? `<h2 class="wsec">Kelimeler ve ifadeler <span class="muted">(${rest.length})</span></h2>` + draw(groups(rest)) : "";
     if (verbs.length) html += `<h2 class="wsec">Fiiller <span class="muted">(${verbs.length})</span></h2>` + draw(groups(verbs));
     return html;
