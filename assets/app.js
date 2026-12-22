@@ -492,7 +492,7 @@
       <h2>Telif ve görseller</h2>
       <p>Haber metinleri kopyalanmaz. Özetler kendi sözlerimizle yazılır ve her zaman orijinal habere link verilir. Kelime arşivindeki örnek cümleler tek cümlelik kısa alıntılardır. Abonelik gerektiren haberler sadece kısa bilgi ve link olarak verilir. Haber sitelerinin fotoğrafları kullanılmaz; görseller sitenin kendi konu illüstrasyonları ya da serbest lisanslı Wikimedia Commons fotoğraflarıdır.</p>
       <h2>Kaynaklar</h2>
-      <p>NRK (Agder dahil), VG, Agderposten, Grimstad Adressetidende, Lillesands-Posten, Fædrelandsvennen ve diğer açık haber siteleri. Her haberin altında orijinaline link vardır.</p>
+      <p>NRK (Agder dahil), VG, Agderposten, Grimstad Adressetidende, Lillesands-Posten, Fædrelandsvennen ve diğer açık haber siteleri; ayrıca UDI, NAV, IMDi ve belediyeler gibi resmi kurumlar. Kural ve haklarla ilgili haberler genel bilgidir; kendi durumun için resmi sayfaya bak. Her haberin altında orijinaline link vardır.</p>
       <h2>İpucu</h2>
       <p>Telefonda tarayıcı menüsünden «Ana ekrana ekle»yi seçersen site bir uygulama gibi açılır.</p></div>`;
   }
