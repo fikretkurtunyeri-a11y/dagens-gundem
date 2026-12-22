@@ -1,6 +1,6 @@
 :root{
   --navy:#0b2a4a; --navy-2:#1d4f86; --red:#c8102e; --ink:#16191d; --muted:#626b75;
-  --ust:env(safe-area-inset-top,0px); --alt:max(6px,calc(env(safe-area-inset-bottom,0px) - 14px)); /* iPhone ana ekran: saat çubuğu / ana ekran çizgisi */
+  --ust:env(safe-area-inset-top,0px); --alt:max(6px,calc(env(safe-area-inset-bottom,0px) - 18px)); /* iPhone ana ekran: saat çubuğu / ana ekran çizgisi */
   --bg:#f4f1ea; --paper:#fffdf9; --line:#e6e0d3; --no:#eef4fb; --ok:#1f7a4a; --bad:#b3261e;
   --norge:#c8102e; --agder:#0f7a6b; --verden:#1d4f86; --prat:#b5651d;
   --radius:16px; --shadow:0 1px 2px rgba(16,24,40,.05),0 8px 24px rgba(11,42,74,.08);
