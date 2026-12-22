@@ -1,0 +1,823 @@
+{
+  "dato": "2026-12-22",
+  "nummer": 2,
+  "oppdatert": "2026-12-22T06:45:00+01:00",
+  "leder_tr": "Noel tatili öncesi siber saldırı uyarısı var ve Senterpartiet yeni liderini arıyor. Øst-Agder'de Arendal belediyesine eleştiri, Grimstad'da ise bir soygun ihbarı öne çıkıyor.",
+  "leder_no": "God morgen! Det er to dager til julaften.",
+  "artikler": [
+    {
+      "id": "2026-12-22-nsm-angrep",
+      "seksjon": "norge",
+      "tema": "teknologi",
+      "tittel_tr": "Noel tatilinde siber saldırı uyarısı",
+      "tittel_no": "NSM advarer mot dataangrep i julen",
+      "tr": "Ulusal güvenlik kurumu NSM, Noel tatilinde Norveç'teki şirket ve kurumlara dijital saldırılar bekliyor ve riskin yüksek olduğunu söylüyor. Kuruma göre durum son haftalarda ve aylarda çok kötüleşti; bunun bir nedeni yapay zekâ ile yapılan saldırılar. NSM, güvenliği yeterli olmayan sistemlerin internetten çıkarılmasını istiyor.",
+      "bakgrunn": "NSM (Nasjonal sikkerhetsmyndighet), Norveç'in dijital ve ulusal güvenliğinden sorumlu devlet kurumudur. Tatilde iş yerlerinde az kişi çalışır, bu yüzden bir saldırı daha geç fark edilebilir. Ticaret ve Sanayi Bakanı Cecilie Myrseth de özellikle küçük ve orta ölçekli şirketlerden Noel'den önce güvenliklerini gözden geçirmelerini istedi.",
+      "no": "Nasjonal sikkerhetsmyndighet, NSM, tror det kommer dataangrep i julen. Faren er høy for både store og små bedrifter. Kunstig intelligens gjør det lettere å angripe. NSM sier at bedriftene må oppdatere systemene sine hele tiden. Hvis et system ikke er sikkert nok, bør de koble det fra internett.",
+      "ord": [
+        {
+          "no": "angrep",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "saldırı",
+          "setning": "NSM forventer digitale angrep i julen og minner om at cyberrisikonivået er høyt.",
+          "form": "angrep",
+          "setning_tr": "NSM Noel'de dijital saldırılar bekliyor ve siber risk seviyesinin yüksek olduğunu hatırlatıyor."
+        },
+        {
+          "no": "forvente",
+          "klasse": "verb",
+          "tr": "beklemek, ummak",
+          "setning": "NSM forventer digitale angrep i julen og minner om at cyberrisikonivået er høyt.",
+          "form": "forventer",
+          "setning_tr": "NSM Noel'de dijital saldırılar bekliyor ve siber risk seviyesinin yüksek olduğunu hatırlatıyor."
+        },
+        {
+          "no": "virksomhet",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "kuruluş, işletme",
+          "setning": "Han mener mange virksomheter har teknologi koblet til internett uten at det er nødvendig, og at dette gjør dem sårbare for angrep.",
+          "form": "virksomheter",
+          "setning_tr": "Birçok kurumun gerekli olmadığı hâlde internete bağlı teknolojisi olduğunu ve bunun onları saldırılara karşı savunmasız bıraktığını düşünüyor."
+        },
+        {
+          "no": "sårbar",
+          "klasse": "adj",
+          "tr": "savunmasız, kırılgan",
+          "setning": "Han mener mange virksomheter har teknologi koblet til internett uten at det er nødvendig, og at dette gjør dem sårbare for angrep.",
+          "form": "sårbare",
+          "setning_tr": "Birçok kurumun gerekli olmadığı hâlde internete bağlı teknolojisi olduğunu ve bunun onları saldırılara karşı savunmasız bıraktığını düşünüyor."
+        },
+        {
+          "no": "ramme",
+          "klasse": "verb",
+          "tr": "vurmak, etkilemek",
+          "setning": "– Cyberangrep kan ramme både store og små bedrifter og få alvorlige økonomiske konsekvenser.",
+          "form": "ramme",
+          "setning_tr": "– Siber saldırılar hem büyük hem küçük şirketleri vurabilir ve ciddi ekonomik sonuçlar doğurabilir."
+        }
+      ],
+      "kilde": {
+        "navn": "Agderposten (NTB)",
+        "url": "https://www.agderposten.no/nyheter/n/lMzXxk/nsm-advarer-om-digitale-angrep-i-julen-ta-systemet-av-nett",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "NSM, güvenliği yeterli olmayan sistemler için ne öneriyor?",
+        "svar": [
+          "İnternetten çıkarılmalarını",
+          "Yılbaşından sonra güncellenmelerini",
+          "Yurt dışına taşınmalarını"
+        ],
+        "riktig": 0
+      }
+    },
+    {
+      "id": "2026-12-22-barneombud",
+      "seksjon": "norge",
+      "tema": "samfunn",
+      "tittel_tr": "Çocuk koruma masrafları hızla artıyor",
+      "tittel_no": "Kommunene bruker mer penger på barnevern",
+      "tr": "Belediyelerin çocukları koruyucu aileye veya kuruma yerleştirmek için yaptığı harcama 2020–2025 arasında yüzde 51 arttı. Çocuk Ombudsmanı Mina Gerhardsen, belediyelerin önleyici hizmetlerde kesinti yapmasının hem çocuklara hem de belediye bütçesine zarar verdiğini söylüyor. Kurumda bir yer yılda yaklaşık 2,4 milyon krona mal oluyor.",
+      "bakgrunn": "Barneombudet, çocukların haklarını savunan bağımsız bir devlet kurumudur. Okul sağlık hizmeti ve gençlik kulübü gibi herkese açık hizmetler çocuk başına yılda sadece birkaç bin kron tutuyor. Kurumun mesajı şu: Erken yardım hem daha iyi hem daha ucuz. Aynı dönemde belediyelerin diğer harcamaları yaklaşık yüzde 35 arttı. Haber nynorsk yazılmış (ör. «auke» = øke).",
+      "no": "Kommunene i Norge bruker mer og mer penger på fosterhjem og institusjoner. Fra 2020 til 2025 økte utgiftene med 51 prosent. Barneombudet mener at kommunene kutter for mye i skole, fritidstilbud og helsetjenester. Da får mange barn hjelp for sent. Det er både bedre og billigere å hjelpe barna tidlig.",
+      "nynorsk": true,
+      "ord": [
+        {
+          "no": "fosterhjem (nyn. fosterheim)",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "koruyucu aile",
+          "setning": "Norske kommunar bruker stadig meir pengar på å setje barn i fosterheimar eller på institusjon.",
+          "form": "fosterheimar",
+          "setning_tr": "Norveç belediyeleri çocukları koruyucu aileye veya kuruma yerleştirmek için giderek daha fazla para harcıyor."
+        },
+        {
+          "no": "kutte",
+          "klasse": "verb",
+          "tr": "kesmek, kısıntı yapmak",
+          "setning": "– Vi har sett over tid at kommunane ofte kuttar i førebygging, fordi det er lettast.",
+          "form": "kuttar",
+          "setning_tr": "– Uzun süredir belediyelerin sık sık önleyici çalışmalardan kıstığını görüyoruz, çünkü en kolayı bu."
+        },
+        {
+          "no": "forebygging (nyn. førebygging)",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "önleme, önleyici çalışma",
+          "setning": "– Vi har sett over tid at kommunane ofte kuttar i førebygging, fordi det er lettast.",
+          "form": "førebygging",
+          "setning_tr": "– Uzun süredir belediyelerin sık sık önleyici çalışmalardan kıstığını görüyoruz, çünkü en kolayı bu."
+        },
+        {
+          "no": "utgift",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "gider, masraf",
+          "setning": "Utgiftene til såkalla omsorgsovertaking har auka med 51 prosent frå 2020 til 2025.",
+          "form": "Utgiftene",
+          "setning_tr": "Çocuğun bakımının devletçe üstlenilmesi için yapılan giderler 2020'den 2025'e yüzde 51 arttı."
+        },
+        {
+          "no": "øke (nyn. auke)",
+          "klasse": "verb",
+          "tr": "artmak, artırmak",
+          "setning": "Utgiftene til såkalla omsorgsovertaking har auka med 51 prosent frå 2020 til 2025.",
+          "form": "auka",
+          "setning_tr": "Çocuğun bakımının devletçe üstlenilmesi için yapılan giderler 2020'den 2025'e yüzde 51 arttı."
+        }
+      ],
+      "kilde": {
+        "navn": "NRK",
+        "url": "https://www.nrk.no/artikkel/brukar-millionar-pa-fosterheimar-barneombodet-meiner-kommunane-tenkjer-kortsiktig-1536441",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Barneombudet'e göre belediyeler nerede fazla kesinti yapıyor?",
+        "svar": [
+          "Yol yapımında",
+          "Önleyici hizmetlerde (okul, boş zaman, sağlık)",
+          "Belediye başkanlarının maaşında"
+        ],
+        "riktig": 1
+      }
+    },
+    {
+      "id": "2026-12-22-sp-leder",
+      "seksjon": "norge",
+      "tema": "politikk",
+      "tittel_tr": "Senterpartiet'te liderlik yarışı: Mehl mi, Gram mı?",
+      "tittel_no": "Hvem blir ny leder i Senterpartiet?",
+      "tr": "Trygve Slagsvold Vedum, ilkbahardaki parti kongresinde yeniden Senterpartiet liderliğine aday olmayacağını açıkladı. NRK'nın parti içindeki kaynaklarına göre yarış iki isim arasında: eski Adalet Bakanı Emilie Enger Mehl (32) ve eski Savunma Bakanı Bjørn Arild Gram (54). Bazı kaynaklar, lider olamazsa Mehl'in siyaseti bırakmasından endişe ediyor.",
+      "bakgrunn": "Senterpartiet (Sp) kırsal bölgelerin ve çiftçilerin partisi olarak bilinir; 2025 kışında hükümetten ayrıldı. Gram şu anda partinin lider yardımcısı ve milletvekili, Mehl ise yedek milletvekili. Mehl daha çok tanınıyor, Gram ise deneyimli ve güvenilir biri olarak anlatılıyor. Eylül 2027'de yerel seçimler var, bu yüzden lider seçimi önemli.",
+      "no": "Trygve Slagsvold Vedum skal slutte som leder i Senterpartiet. Partiet velger en ny leder på landsmøtet til våren. NRK har snakket med kilder i partiet. De sier at det står mellom Emilie Enger Mehl og Bjørn Arild Gram. Noen er redde for at Mehl forlater politikken hvis hun ikke blir leder.",
+      "ord": [
+        {
+          "no": "gjenvalg",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "yeniden seçilme",
+          "setning": "Han tar ikke gjenvalg som Senterpartiets leder på landsmøtet til våren.",
+          "form": "gjenvalg",
+          "setning_tr": "İlkbahardaki kongrede Senterpartiet lideri olarak yeniden aday olmuyor."
+        },
+        {
+          "no": "landsmøte",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "(parti) genel kongresi",
+          "setning": "Han tar ikke gjenvalg som Senterpartiets leder på landsmøtet til våren.",
+          "form": "landsmøtet",
+          "setning_tr": "İlkbahardaki kongrede Senterpartiet lideri olarak yeniden aday olmuyor."
+        },
+        {
+          "no": "utfordrer",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "rakip, meydan okuyan",
+          "setning": "Den eneste reelle utfordreren er Bjørn Arild Gram, får NRK opplyst.",
+          "form": "utfordreren",
+          "setning_tr": "NRK'nın edindiği bilgiye göre tek gerçek rakip Bjørn Arild Gram."
+        },
+        {
+          "no": "frykte",
+          "klasse": "verb",
+          "tr": "korkmak, endişe etmek",
+          "setning": "Kilder i ulike deler av partiet frykter at Mehl vil velge en karriere utenfor politikken dersom hun ikke blir partileder.",
+          "form": "frykter",
+          "setning_tr": "Partinin farklı kesimlerinden kaynaklar, Mehl'in parti lideri olmazsa siyaset dışında bir kariyer seçmesinden korkuyor."
+        }
+      ],
+      "kilde": {
+        "navn": "NRK",
+        "url": "https://www.nrk.no/artikkel/kilder-til-nrk-frykter-mehl-vil-ga-tapt-for-sp-om-hun-ikke-blir-leder-1536680",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Senterpartiet liderliğini kim bırakıyor?",
+        "svar": [
+          "Jonas Gahr Støre",
+          "Bjørn Arild Gram",
+          "Trygve Slagsvold Vedum"
+        ],
+        "riktig": 2
+      }
+    },
+    {
+      "id": "2026-12-22-israel-norge",
+      "seksjon": "norge",
+      "tema": "politikk",
+      "tittel_tr": "İsrail'in Norveç'teki temsilcisi: «İlişkiyi düzeltmek Norveç'in sorumluluğu»",
+      "tittel_no": "Israel vil ha et bedre forhold til Norge",
+      "tr": "İsrail'in Norveç'teki en üst düzey diplomatı Eytan Halon, NRK'ya ülkesinin Norveç'le iyi ilişki istediğini, ama ilk adımı Norveç'in atması gerektiğini söyledi. Halon, Norveç'in yaptırım konuşmayı bırakmasını istiyor. Norveç hükümeti, Batı Şeria'daki İsrailli yerleşimcilerle ticarete karşı yeni yaptırımları değerlendiriyor.",
+      "bakgrunn": "Norveç 2024'te Filistin'i devlet olarak tanıdı; İsrail bunun üzerine büyükelçisini geri çekti ve o zamandan beri Oslo'da İsrail büyükelçisi yok. İsrail'de artık Gadi Eisenkot başbakan ve ton biraz yumuşadı. Eleştiriler ise sürüyor: BM rakamlarına göre 2025 sonbaharındaki ateşkesten bu yana Gazze'de 1400'den fazla Filistinli öldürüldü. Halon, yerleşimlerin barışa engel olmadığını savunuyor.",
+      "no": "Eytan Halon er Israels øverste diplomat i Norge. Han sier til NRK at Israel vil ha et godt forhold til Norge. Men han mener at Norge har hovedansvaret for å gjøre det bedre. I 2024 anerkjente Norge Palestina som en egen stat. Etter det har Israel ikke hatt en ambassadør i Norge.",
+      "ord": [
+        {
+          "no": "forhold",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "ilişki",
+          "setning": "– Israel ønsker et godt forhold til Norge.",
+          "form": "forhold",
+          "setning_tr": "– İsrail, Norveç'le iyi bir ilişki istiyor."
+        },
+        {
+          "no": "ambassadør",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "büyükelçi",
+          "setning": "Siden har landet ikke hatt en ambassadør i Norge.",
+          "form": "ambassadør",
+          "setning_tr": "O zamandan beri ülkenin Norveç'te büyükelçisi yok."
+        },
+        {
+          "no": "vurdere",
+          "klasse": "verb",
+          "tr": "değerlendirmek, düşünmek",
+          "setning": "Halon viser blant annet til at norske myndigheter vurderer nye sanksjoner mot handel med israelske bosettere.",
+          "form": "vurderer",
+          "setning_tr": "Halon, Norveç makamlarının İsrailli yerleşimcilerle ticarete karşı yeni yaptırımları değerlendirdiğine dikkat çekiyor."
+        },
+        {
+          "no": "bosetter",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "yerleşimci",
+          "setning": "Halon viser blant annet til at norske myndigheter vurderer nye sanksjoner mot handel med israelske bosettere.",
+          "form": "bosettere",
+          "setning_tr": "Halon, Norveç makamlarının İsrailli yerleşimcilerle ticarete karşı yeni yaptırımları değerlendirdiğine dikkat çekiyor."
+        }
+      ],
+      "kilde": {
+        "navn": "NRK",
+        "url": "https://www.nrk.no/artikkel/israels-overste-diplomat-i-norge-norges-ansvar-a-bedre-forholdet-1536333",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "İsrail büyükelçisini Norveç'ten neden geri çekti?",
+        "svar": [
+          "Norveç Filistin'i devlet olarak tanıdığı için",
+          "Norveç NATO'dan ayrıldığı için",
+          "Büyükelçilik binası kapandığı için"
+        ],
+        "riktig": 0
+      }
+    },
+    {
+      "id": "2026-12-22-arendal-refs",
+      "seksjon": "agder",
+      "tema": "helse",
+      "tittel_tr": "Arendal belediyesine sağlık hizmeti eleştirisi",
+      "tittel_no": "Arendal kommune får kritikk etter en nattevakt",
+      "tr": "Agderposten'in haberine göre il sağlık makamı (fylkeslegen), Arendal belediyesini eleştirdi. İki yıl önce bir gece, hasta bir belediye sakini ciddi sağlık sorunları yaşadı ve acil servisler çağrıldı. Yanındaki gece görevlisi yeniydi ve hastayı tanımıyordu. Haberin ayrıntıları abonelere açık; burada sadece açık kısımdaki bilgi var.",
+      "bakgrunn": "Norveç'te evde bakım ve bakımevleri belediyenin sorumluluğundadır. Fylkeslegen bu hizmetleri denetler ve kurallara uyulmadığında eleştiri yöneltebilir. Tatil dönemlerinde ve hastalık izinlerinde çok sayıda geçici çalışan (vikar) işe alınır. Bu yüzden yeni çalışanlara iyi bilgi verilmesi önemli bir konu.",
+      "no": "Arendal kommune får kritikk av fylkeslegen. For to år siden ble en syk innbygger veldig dårlig en sen kveld. Noen måtte kontakte nødetatene. Nattevakten var ny og kjente ikke pasienten. Fylkeslegen mener at dette ikke var godt nok.",
+      "ord": [
+        {
+          "no": "få refs",
+          "klasse": "uttrykk",
+          "tr": "resmî eleştiri almak, azar işitmek",
+          "setning": "Kommunen får refs - vikaren kjente ikke pasienten",
+          "form": "får refs",
+          "setning_tr": "Belediyeye eleştiri: geçici çalışan hastayı tanımıyordu"
+        },
+        {
+          "no": "vikar",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "geçici çalışan, yerine bakan kişi",
+          "setning": "Kommunen får refs - vikaren kjente ikke pasienten",
+          "form": "vikaren",
+          "setning_tr": "Belediyeye eleştiri: geçici çalışan hastayı tanımıyordu"
+        },
+        {
+          "no": "innbygger",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "sakin, o yerde yaşayan kişi",
+          "setning": "En sen kveld for to år siden fikk en syk innbygger i Arendal alvorlige helseproblemer.",
+          "form": "innbygger",
+          "setning_tr": "İki yıl önce geç bir akşam, Arendal'da hasta bir belediye sakini ciddi sağlık sorunları yaşadı."
+        },
+        {
+          "no": "slå fast",
+          "klasse": "verb",
+          "tr": "tespit etmek, kesin olarak belirtmek",
+          "setning": "Sammen med pasienten befant det seg en ny nattevakt, og nå har fylkeslegen slått fast at dette ikke fungerte godt nok.",
+          "form": "slått fast",
+          "setning_tr": "Hastanın yanında yeni bir gece görevlisi vardı ve il sağlık müdürlüğü şimdi bunun yeterince iyi işlemediğini tespit etti."
+        }
+      ],
+      "kilde": {
+        "navn": "Agderposten",
+        "url": "https://www.agderposten.no/nyheter/n/3B6pye/kommunen-faar-refs-vikaren-kjente-ikke-pasienten",
+        "abonnement": true
+      },
+      "quiz": {
+        "q": "«Vikar» ne demek?",
+        "svar": [
+          "Belediye başkanı",
+          "Geçici çalışan",
+          "Hasta yakını"
+        ],
+        "riktig": 1
+      }
+    },
+    {
+      "id": "2026-12-22-ran-grimstad",
+      "seksjon": "agder",
+      "tema": "krim",
+      "tittel_tr": "Grimstad'da soygun ihbarı: üç kişi yakalandı",
+      "tittel_no": "Tre pågrepet etter ran i Grimstad",
+      "tr": "Pazartesi akşamı Grimstad'daki Odden alışveriş merkezi yakınında iki gencin soyulduğu bildirildi. Polis üç kişiyi yakaladı: 20'li yaşlarında iki erkek ve ergenlik çağında bir kız. Gençler şiddete uğradıklarını söyledi, ama polise göre yaralanmış görünmüyorlar.",
+      "bakgrunn": "Polis ihbarı saat 18.01'de aldı ve olaya karışanların kontrol altında olduğunu açıkladı. Odden, Grimstad'ın merkezindeki alışveriş merkezidir ve Noel öncesi kalabalıktır. Yakalanmak suçlu bulunmak anlamına gelmez; olay henüz soruşturma aşamasında. Norveç'te acil durumda polisin numarası 112, acil olmayan durumda 02800'dür.",
+      "no": "Politiet fikk melding om et ran i Grimstad mandag kveld. Det skjedde ved Odden-senteret. To tenåringer sier at de ble ranet og utsatt for vold. Politiet mener at de ikke er skadet. To menn og en jente er pågrepet.",
+      "ord": [
+        {
+          "no": "pågripe",
+          "klasse": "verb",
+          "tr": "yakalamak, gözaltına almak",
+          "setning": "Tre personer er pågrepet etter melding om et ran i Grimstad.",
+          "form": "pågrepet",
+          "setning_tr": "Grimstad'da bir soygun ihbarının ardından üç kişi yakalandı."
+        },
+        {
+          "no": "ran",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "soygun, gasp",
+          "setning": "Tre personer er pågrepet etter melding om et ran i Grimstad.",
+          "form": "ran",
+          "setning_tr": "Grimstad'da bir soygun ihbarının ardından üç kişi yakalandı."
+        },
+        {
+          "no": "utsatt for",
+          "klasse": "uttrykk",
+          "tr": "(bir şeye) maruz kalmış",
+          "setning": "De to har oppgitt at de ble utsatt for vold, men ifølge politiet framstår de som uskadet.",
+          "form": "utsatt for",
+          "setning_tr": "İkisi şiddete maruz kaldıklarını söyledi, ama polise göre yaralanmamış görünüyorlar."
+        },
+        {
+          "no": "vold",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "şiddet",
+          "setning": "De to har oppgitt at de ble utsatt for vold, men ifølge politiet framstår de som uskadet.",
+          "form": "vold",
+          "setning_tr": "İkisi şiddete maruz kaldıklarını söyledi, ama polise göre yaralanmamış görünüyorlar."
+        },
+        {
+          "no": "uskadet",
+          "klasse": "adj",
+          "tr": "yaralanmamış, zarar görmemiş",
+          "setning": "De to har oppgitt at de ble utsatt for vold, men ifølge politiet framstår de som uskadet.",
+          "form": "uskadet",
+          "setning_tr": "İkisi şiddete maruz kaldıklarını söyledi, ama polise göre yaralanmamış görünüyorlar."
+        }
+      ],
+      "kilde": {
+        "navn": "NRK Sørlandet",
+        "url": "https://www.nrk.no/artikkel/pagrepet-etter-melding-om-ran-1536723",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Polis Grimstad'daki olayda kaç kişiyi yakaladı?",
+        "svar": [
+          "Bir",
+          "İki",
+          "Üç"
+        ],
+        "riktig": 2
+      }
+    },
+    {
+      "id": "2026-12-22-hovagveien",
+      "seksjon": "agder",
+      "tema": "trafikk",
+      "tittel_tr": "Lillesand: Høvågveien'de hız sınırı 60'a düşebilir",
+      "tittel_no": "Vil ha lavere fart på Høvågveien",
+      "tr": "Agder il yönetimi (fylkeskommune), Lillesand'daki Høvågveien yolunun bir bölümünde hız sınırını 80'den 60 km/saate indirmek istiyor. Değişiklik Vallesverdfjorden yakınındaki 1,6 kilometrelik kısım için planlanıyor ve istek yolun yakınında oturanlardan geldi. Haberin ayrıntıları abonelere açık.",
+      "bakgrunn": "Norveç'te büyük yolların bir kısmından devlet, bir kısmından il yönetimi (fylkeskommune), küçük yollardan belediye sorumludur. Høvåg, Lillesand ile Kristiansand arasında, kıyıda bir yerleşimdir. Bu şimdilik bir istek; tabelalar değişene kadar eski sınır geçerli. Norveç'te hız cezaları yüksektir, bu yüzden bu yolu kullananların tabelalara dikkat etmesi iyi olur.",
+      "no": "Agder fylkeskommune vil senke farten på Høvågveien i Lillesand. I dag er fartsgrensen 80 kilometer i timen. Den nye grensen skal være 60. Det gjelder en strekning på 1,6 kilometer. Folk som bor ved veien, har bedt om dette.",
+      "ord": [
+        {
+          "no": "senke",
+          "klasse": "verb",
+          "tr": "düşürmek, indirmek",
+          "setning": "Etter henvendelser fra beboere vil Agder fylkeskommune senke fartsgrensen fra 80 til 60 kilometer i timen på en 1,6 kilometer lang strekning ved Vallesverdfjorden.",
+          "form": "senke",
+          "setning_tr": "Bölge sakinlerinin başvuruları üzerine Agder il yönetimi, Vallesverdfjorden yakınındaki 1,6 kilometrelik bölümde hız sınırını saatte 80'den 60 kilometreye düşürmek istiyor."
+        },
+        {
+          "no": "fartsgrense",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "hız sınırı",
+          "setning": "Etter henvendelser fra beboere vil Agder fylkeskommune senke fartsgrensen fra 80 til 60 kilometer i timen på en 1,6 kilometer lang strekning ved Vallesverdfjorden.",
+          "form": "fartsgrensen",
+          "setning_tr": "Bölge sakinlerinin başvuruları üzerine Agder il yönetimi, Vallesverdfjorden yakınındaki 1,6 kilometrelik bölümde hız sınırını saatte 80'den 60 kilometreye düşürmek istiyor."
+        },
+        {
+          "no": "strekning",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "(yol) bölümü, mesafe",
+          "setning": "Etter henvendelser fra beboere vil Agder fylkeskommune senke fartsgrensen fra 80 til 60 kilometer i timen på en 1,6 kilometer lang strekning ved Vallesverdfjorden.",
+          "form": "strekning",
+          "setning_tr": "Bölge sakinlerinin başvuruları üzerine Agder il yönetimi, Vallesverdfjorden yakınındaki 1,6 kilometrelik bölümde hız sınırını saatte 80'den 60 kilometreye düşürmek istiyor."
+        },
+        {
+          "no": "beboer",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "sakin, oturan kişi",
+          "setning": "Etter henvendelser fra beboere vil Agder fylkeskommune senke fartsgrensen fra 80 til 60 kilometer i timen på en 1,6 kilometer lang strekning ved Vallesverdfjorden.",
+          "form": "beboere",
+          "setning_tr": "Bölge sakinlerinin başvuruları üzerine Agder il yönetimi, Vallesverdfjorden yakınındaki 1,6 kilometrelik bölümde hız sınırını saatte 80'den 60 kilometreye düşürmek istiyor."
+        }
+      ],
+      "kilde": {
+        "navn": "Lillesands-Posten",
+        "url": "https://www.lp.no/nyheter/n/Oy3EpA/vil-senke-fartsgrensen-paa-hoevaagveien",
+        "abonnement": true
+      },
+      "quiz": {
+        "q": "Høvågveien'in bir bölümünde yeni hız sınırı kaç olabilir?",
+        "svar": [
+          "50 km/saat",
+          "60 km/saat",
+          "70 km/saat"
+        ],
+        "riktig": 1
+      }
+    },
+    {
+      "id": "2026-12-22-taekwondo-lillesand",
+      "seksjon": "agder",
+      "tema": "sport",
+      "tittel_tr": "Lillesand Taekwondo'ya ısı pompası için 38.000 kron",
+      "tittel_no": "Lillesand Taekwondo får penger til varmepumper",
+      "tr": "Lillesand Taekwondo kulübü, ısı pompası almak için internette para topluyordu. Bir banka çalışanı kampanyayı Facebook'ta görünce yardım etmeye karar verdi ve kulübe 38.000 kronluk destek geldi. Haberin ayrıntıları abonelere açık; burada sadece açık kısımdaki bilgi var.",
+      "bakgrunn": "Norveç'te spor kulüpleri büyük ölçüde gönüllü çalışma (dugnad), üyelik ücreti ve yerel sponsorlarla ayakta durur. «Spleis», bir amaç için birlikte para toplamak demektir; Spleis.no da bu iş için çok kullanılan bir sitedir. Yerel bankalar spor ve kültüre sık sık destek verir. Isı pompası (varmepumpe) Norveç'te elektrik tasarrufu için çok yaygındır.",
+      "no": "Lillesand Taekwondo trenger varmepumper. Derfor samlet klubben inn penger på nettet. En mann som jobber i bank, så dette på Facebook. Han ville gjerne hjelpe. Nå har klubben fått 38 000 kroner.",
+      "ord": [
+        {
+          "no": "spleis",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "ortaklaşa para toplama",
+          "setning": "Kom over spleis på Facebook – stilte med 38.000 kroner",
+          "form": "spleis",
+          "setning_tr": "Facebook'ta para toplama kampanyasına rastladı, 38.000 kronla destek oldu"
+        },
+        {
+          "no": "samle inn",
+          "klasse": "verb",
+          "tr": "(para, eşya) toplamak",
+          "setning": "Da Erik Luu i Sparebanken Norge oppdaget at Lillesand Taekwondo samlet inn penger til varmepumper, bestemte han seg for å hjelpe.",
+          "form": "samlet inn",
+          "setning_tr": "Sparebanken Norge'den Erik Luu, Lillesand Taekwondo'nun ısı pompası için para topladığını fark edince yardım etmeye karar verdi."
+        },
+        {
+          "no": "varmepumpe",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "ısı pompası",
+          "setning": "Da Erik Luu i Sparebanken Norge oppdaget at Lillesand Taekwondo samlet inn penger til varmepumper, bestemte han seg for å hjelpe.",
+          "form": "varmepumper",
+          "setning_tr": "Sparebanken Norge'den Erik Luu, Lillesand Taekwondo'nun ısı pompası için para topladığını fark edince yardım etmeye karar verdi."
+        },
+        {
+          "no": "bestemme seg",
+          "klasse": "verb",
+          "tr": "karar vermek",
+          "setning": "Da Erik Luu i Sparebanken Norge oppdaget at Lillesand Taekwondo samlet inn penger til varmepumper, bestemte han seg for å hjelpe.",
+          "form": "bestemte han seg",
+          "setning_tr": "Sparebanken Norge'den Erik Luu, Lillesand Taekwondo'nun ısı pompası için para topladığını fark edince yardım etmeye karar verdi."
+        }
+      ],
+      "kilde": {
+        "navn": "Lillesands-Posten",
+        "url": "https://www.lp.no/kultur/n/aGWpaL/fikk-38-000-kroner-til-varmepumper",
+        "abonnement": true
+      },
+      "quiz": {
+        "q": "«Spleis» ne demek?",
+        "svar": [
+          "Bir amaç için birlikte para toplamak",
+          "Spor müsabakası",
+          "Banka kredisi"
+        ],
+        "riktig": 0
+      }
+    },
+    {
+      "id": "2026-12-22-iran-kuwait",
+      "seksjon": "verden",
+      "tema": "krig",
+      "tittel_tr": "İran, Kuveyt'teki hava üssüne saldırdığını açıkladı",
+      "tittel_no": "Iran sier at de har angrepet Kuwait",
+      "tr": "İran, Kuveyt'teki Ali Al Salem hava üssüne füzelerle saldırdığını açıkladı. İran'a göre üs, ABD'nin insansız hava aracı operasyonları için kullanılıyor. Kuveyt ordusu ise bunun bir drone saldırısı olduğunu söyledi, ayrıntı vermedi. Kuveyt Dışişleri Bakanlığı saldırıyı kınadı ve bölge güvenliği için «tehlikeli bir tırmanma» olarak niteledi.",
+      "bakgrunn": "İran haber ajansı Irna'ya göre saldırı, pazar gecesi Hürmüz Boğazı'ndaki Hengam adasında bir iletişim kulesine yapıldığı söylenen Amerikan hava saldırısına yanıt. ABD ve İsrail 28 Şubat'ta İran'a saldırmış, 8 Nisan'da geçici ateşkes yapılmıştı. Hürmüz Boğazı dünya petrol ticareti için çok önemli; oradaki gerginlik akaryakıt fiyatlarını Norveç'te de etkileyebilir.",
+      "no": "Iran sier at de har angrepet en flybase i Kuwait. De mener at USA bruker basen til droner. Kuwait sier at det var et droneangrep. Landet er sint og kaller angrepet farlig for hele regionen. I april ble USA, Israel og Iran enige om en foreløpig våpenhvile.",
+      "ord": [
+        {
+          "no": "fordømme",
+          "klasse": "verb",
+          "tr": "kınamak",
+          "setning": "Kuwaits utenriksdepartement fordømmer angrepet og sier at det har brutt landets suverenitet.",
+          "form": "fordømmer",
+          "setning_tr": "Kuveyt Dışişleri Bakanlığı saldırıyı kınıyor ve ülkenin egemenliğini ihlal ettiğini söylüyor."
+        },
+        {
+          "no": "suverenitet",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "egemenlik",
+          "setning": "Kuwaits utenriksdepartement fordømmer angrepet og sier at det har brutt landets suverenitet.",
+          "form": "suverenitet",
+          "setning_tr": "Kuveyt Dışişleri Bakanlığı saldırıyı kınıyor ve ülkenin egemenliğini ihlal ettiğini söylüyor."
+        },
+        {
+          "no": "dreie seg om",
+          "klasse": "uttrykk",
+          "tr": "söz konusu olmak, ... ile ilgili olmak",
+          "setning": "Militæret i Kuwait sier at det dreier seg om et droneangrep, men har ikke gitt detaljer.",
+          "form": "dreier seg om",
+          "setning_tr": "Kuveyt ordusu bunun bir drone saldırısı olduğunu söylüyor, ama ayrıntı vermedi."
+        },
+        {
+          "no": "våpenhvile",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "ateşkes",
+          "setning": "Natt til onsdag 8. april ble det inngått en foreløpig våpenhvile mellom USA, Israel og Iran.",
+          "form": "våpenhvile",
+          "setning_tr": "8 Nisan çarşamba gecesi ABD, İsrail ve İran arasında geçici bir ateşkes yapıldı."
+        }
+      ],
+      "kilde": {
+        "navn": "NRK (NTB)",
+        "url": "https://www.nrk.no/nyheter/iran-hevder-a-ha-angrepet-kuwait-1.18098001",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "«Våpenhvile» ne demek?",
+        "svar": [
+          "Silah satışı",
+          "Ateşkes",
+          "Hava üssü"
+        ],
+        "riktig": 1
+      }
+    },
+    {
+      "id": "2026-12-22-databrikker",
+      "seksjon": "verden",
+      "tema": "teknologi",
+      "tittel_tr": "ABD Kongresi Çin'e çip satışını sınırlıyor",
+      "tittel_no": "USA vil selge færre databrikker til Kina",
+      "tr": "ABD Kongresi, gelişmiş bilgisayar çiplerinin Çin'e ihracatını sınırlayan bir yasayı kabul etti. Yasa hem Senato'da hem Temsilciler Meclisi'nde büyük çoğunlukla geçti. Şimdi imzalaması için Başkan Donald Trump'a gönderiliyor.",
+      "bakgrunn": "Gelişmiş çipler yapay zekâ sistemlerini çalıştırmak için gerekli; bu yüzden ABD ile Çin arasındaki teknoloji yarışının merkezinde. Haberde, son dönemdeki Nvidia skandalının çiplerin yasa dışı yollarla Çin'e satılması konusundaki endişeyi artırdığı belirtiliyor. Bir yasanın yürürlüğe girmesi için normalde başkanın imzası gerekir.",
+      "no": "Kongressen i USA har sagt ja til en ny lov. Loven skal gjøre det vanskeligere å selge avanserte databrikker til Kina. Slike brikker er viktige for kunstig intelligens. Et stort flertall stemte for loven. Nå må president Donald Trump signere den.",
+      "ord": [
+        {
+          "no": "databrikke",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "bilgisayar çipi",
+          "setning": "Representantenes hus i den amerikanske Kongressen har vedtatt et lovforslag som skal begrense eksport av avanserte databrikker til Kina, melder AFP.",
+          "form": "databrikker",
+          "setning_tr": "AFP'nin bildirdiğine göre ABD Kongresi'nin Temsilciler Meclisi, gelişmiş çiplerin Çin'e ihracatını sınırlayacak bir yasa tasarısını kabul etti."
+        },
+        {
+          "no": "vedta",
+          "klasse": "verb",
+          "tr": "(yasa, karar) kabul etmek",
+          "setning": "Representantenes hus i den amerikanske Kongressen har vedtatt et lovforslag som skal begrense eksport av avanserte databrikker til Kina, melder AFP.",
+          "form": "vedtatt",
+          "setning_tr": "AFP'nin bildirdiğine göre ABD Kongresi'nin Temsilciler Meclisi, gelişmiş çiplerin Çin'e ihracatını sınırlayacak bir yasa tasarısını kabul etti."
+        },
+        {
+          "no": "lovforslag",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "yasa tasarısı",
+          "setning": "Representantenes hus i den amerikanske Kongressen har vedtatt et lovforslag som skal begrense eksport av avanserte databrikker til Kina, melder AFP.",
+          "form": "lovforslag",
+          "setning_tr": "AFP'nin bildirdiğine göre ABD Kongresi'nin Temsilciler Meclisi, gelişmiş çiplerin Çin'e ihracatını sınırlayacak bir yasa tasarısını kabul etti."
+        },
+        {
+          "no": "begrense",
+          "klasse": "verb",
+          "tr": "sınırlamak",
+          "setning": "Representantenes hus i den amerikanske Kongressen har vedtatt et lovforslag som skal begrense eksport av avanserte databrikker til Kina, melder AFP.",
+          "form": "begrense",
+          "setning_tr": "AFP'nin bildirdiğine göre ABD Kongresi'nin Temsilciler Meclisi, gelişmiş çiplerin Çin'e ihracatını sınırlayacak bir yasa tasarısını kabul etti."
+        },
+        {
+          "no": "flertall",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "çoğunluk",
+          "setning": "Loven som ble vedtatt med et stort flertall i både Senatet og Huset blir nå sendt videre til president Donald Trump for signering.",
+          "form": "flertall",
+          "setning_tr": "Hem Senato'da hem Temsilciler Meclisi'nde büyük çoğunlukla kabul edilen yasa şimdi imza için Başkan Donald Trump'a gönderiliyor."
+        }
+      ],
+      "kilde": {
+        "navn": "NRK",
+        "url": "https://www.nrk.no/nyheter/kongressen-har-vedtatt-eksportrestriksjoner-pa-databrikker-1.18098000",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Yasa şimdi kimin imzasını bekliyor?",
+        "svar": [
+          "BM Genel Sekreteri'nin",
+          "Başkan Trump'ın",
+          "Nvidia'nın"
+        ],
+        "riktig": 1
+      }
+    },
+    {
+      "id": "2026-12-22-fn-pollard",
+      "seksjon": "verden",
+      "tema": "politikk",
+      "tittel_tr": "BM'ye geçici genel sekreter: Catherine Pollard",
+      "tittel_no": "FN får en midlertidig leder",
+      "tr": "BM Güvenlik Konseyi, Guyanalı diplomat Catherine Pollard'ı geçici genel sekreter olarak atadı. Pollard, António Guterres yılbaşında görevden ayrılınca iki ay boyunca BM'yi yönetecek. Bu sürede Güvenlik Konseyi kalıcı bir lider üzerinde anlaşmaya çalışacak.",
+      "bakgrunn": "Guterres 2017'den beri BM Genel Sekreteri. Yeni lider için Güvenlik Konseyi'nin beş daimi üyesinin (ABD, Çin, Rusya, İngiltere, Fransa) veto hakkı var; bu yüzden anlaşmak zor olabilir. Norveçlilerin BM'yle özel bir bağı var: İlk genel sekreter Norveçli Trygve Lie'ydi.",
+      "no": "Antonio Guterres slutter som generalsekretær i FN ved nyttår. Catherine Pollard fra Guyana skal lede FN i to måneder. Pollard har jobbet i FN i mange år. Sikkerhetsrådet er ikke enig om en fast leder ennå. FN har 193 medlemsland.",
+      "ord": [
+        {
+          "no": "utnevne",
+          "klasse": "verb",
+          "tr": "atamak",
+          "setning": "Catherine Pollard er utnevnt av Sikkerhetsrådet til midlertidig generalsekretær for FN når Antonio Guterres går av ved nyttår.",
+          "form": "utnevnt",
+          "setning_tr": "Antonio Guterres yılbaşında görevden ayrılınca, Güvenlik Konseyi tarafından Catherine Pollard BM'nin geçici genel sekreteri olarak atandı."
+        },
+        {
+          "no": "midlertidig",
+          "klasse": "adj",
+          "tr": "geçici",
+          "setning": "Catherine Pollard er utnevnt av Sikkerhetsrådet til midlertidig generalsekretær for FN når Antonio Guterres går av ved nyttår.",
+          "form": "midlertidig",
+          "setning_tr": "Antonio Guterres yılbaşında görevden ayrılınca, Güvenlik Konseyi tarafından Catherine Pollard BM'nin geçici genel sekreteri olarak atandı."
+        },
+        {
+          "no": "gå av",
+          "klasse": "verb",
+          "tr": "görevden ayrılmak",
+          "setning": "Catherine Pollard er utnevnt av Sikkerhetsrådet til midlertidig generalsekretær for FN når Antonio Guterres går av ved nyttår.",
+          "form": "går av",
+          "setning_tr": "Antonio Guterres yılbaşında görevden ayrılınca, Güvenlik Konseyi tarafından Catherine Pollard BM'nin geçici genel sekreteri olarak atandı."
+        },
+        {
+          "no": "enes",
+          "klasse": "verb",
+          "tr": "anlaşmak, uzlaşmak",
+          "setning": "Pollard skal fungere i to måneder, mens Sikkerhetsrådet forsøker å enes om en permanent leder.",
+          "form": "enes",
+          "setning_tr": "Güvenlik Konseyi kalıcı bir lider üzerinde anlaşmaya çalışırken Pollard iki ay görev yapacak."
+        }
+      ],
+      "kilde": {
+        "navn": "NRK",
+        "url": "https://www.nrk.no/nyheter/sikkerhetsradet-utpeker-midlertidig-fn-topp-1.18097988",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Catherine Pollard BM'yi ne kadar süre yönetecek?",
+        "svar": [
+          "İki ay",
+          "Bir yıl",
+          "Beş yıl"
+        ],
+        "riktig": 0
+      }
+    }
+  ],
+  "prat": [
+    {
+      "tema_tr": "Beyaz Noel olacak mı?",
+      "tema_no": "Hvit eller grønn jul?",
+      "forklaring": "Meteorologlara göre ülkenin çoğunda Noel ılık ve yağmurlu geçecek; kıyı boyunca «yeşil Noel» bekleniyor. Alçak basınç yarın (23 Aralık) geliyor. Dağ yolundan geçecek olanlara, kar ve fırtınadan önce yola çıkmaları önerildi.",
+      "setninger": [
+        {
+          "no": "Det blir nok ingen hvit jul i år.",
+          "tr": "Bu yıl herhâlde beyaz Noel olmayacak."
+        },
+        {
+          "no": "Jeg savner snøen!",
+          "tr": "Karı özlüyorum!"
+        },
+        {
+          "no": "Skal dere kjøre over fjellet? Da bør dere dra tidlig.",
+          "tr": "Dağdan mı geçeceksiniz? O zaman erken yola çıkmalısınız."
+        }
+      ],
+      "kilde": {
+        "navn": "Agderposten (NTB)",
+        "url": "https://www.agderposten.no/nyheter/n/ezP6QR/julevaeret-folk-flest-kan-vente-en-vaat-julegave"
+      },
+      "ikon": "🌧️"
+    },
+    {
+      "tema_tr": "Yarın «küçük Noel arifesi»",
+      "tema_no": "Lille julaften",
+      "forklaring": "23 Aralık'a «lille julaften» denir. Birçok aile o akşam ağacı süsler, evi hazırlar ve televizyonda «Grevinnen og hovmesteren» adlı kısa komediyi izler. İçindeki «Same procedure as every year» cümlesini neredeyse herkes bilir; konuşurken şaka olarak kullanabilirsin.",
+      "setninger": [
+        {
+          "no": "Pynter dere juletreet på lille julaften?",
+          "tr": "Noel ağacını 23 Aralık'ta mı süslüyorsunuz?"
+        },
+        {
+          "no": "Vi ser alltid på «Grevinnen og hovmesteren».",
+          "tr": "Biz her zaman «Grevinnen og hovmesteren»i izleriz."
+        },
+        {
+          "no": "Hvilke juletradisjoner har du?",
+          "tr": "Senin hangi Noel geleneklerin var?"
+        }
+      ],
+      "ikon": "🎄"
+    },
+    {
+      "tema_tr": "Noel tatlısı: riskrem mi, multekrem mi?",
+      "tema_no": "Dessert på julaften",
+      "forklaring": "Riskrem (sütlaçlı krema, kırmızı sosla) Norveçlilerin Noel arifesindeki en sevdiği tatlı. İkincilik yarışında ise kutup böğürtleniyle yapılan multekrem geriliyor, karamelli puding yaklaşıyor. «Senin evinde ne yenir?» sorusu her zaman iyi bir sohbet açar.",
+      "setninger": [
+        {
+          "no": "Hva spiser dere til dessert på julaften?",
+          "tr": "Noel arifesinde tatlı olarak ne yiyorsunuz?"
+        },
+        {
+          "no": "Jeg har aldri smakt multekrem. Er det godt?",
+          "tr": "Hiç multekrem tatmadım. Güzel mi?"
+        },
+        {
+          "no": "Hos oss er det alltid riskrem med rød saus.",
+          "tr": "Bizde her zaman kırmızı soslu riskrem olur."
+        }
+      ],
+      "kilde": {
+        "navn": "Lillesands-Posten (abone)",
+        "url": "https://www.lp.no/nyheter/n/6PkBKe/multekremen-faller-riskremen-staar-stoett-paa-julaften"
+      },
+      "ikon": "🍮"
+    },
+    {
+      "tema_tr": "Gece yarısı soğan halkası peşinde",
+      "tema_no": "Mannen som ville ha løkringer",
+      "forklaring": "Oslo polisi bu gece Grünerløkka'da kapalı bir restorana hırsızlık ihbarıyla gitti. İçeride çok sarhoş bir adam, iPad'den soğan halkası sipariş etmeye çalışıyordu. Polis, adamın bu gece soğan halkası yiyemediğini yazdı. Norveçliler polisin böyle esprili notlarını çok sever.",
+      "setninger": [
+        {
+          "no": "Har du hørt om mannen som ville ha løkringer?",
+          "tr": "Soğan halkası isteyen adamı duydun mu?"
+        },
+        {
+          "no": "Så morsomt! Stakkars mann.",
+          "tr": "Ne komik! Zavallı adam."
+        },
+        {
+          "no": "Jeg blir også sulten om natten.",
+          "tr": "Ben de geceleri acıkıyorum."
+        }
+      ],
+      "kilde": {
+        "navn": "NRK",
+        "url": "https://www.nrk.no/nyheter/politiet-stoppet-full-manns-jakt-pa-lokringer-i-oslo-1.18098010"
+      },
+      "ikon": "🧅"
+    },
+    {
+      "tema_tr": "Savaş korkusu mu, siber saldırı korkusu mu?",
+      "tema_no": "Hva er folk redde for?",
+      "forklaring": "NRK'nın yeni anketine göre Nordland ve Troms'ta on kişiden dördü, hayatı boyunca Kuzey Norveç'in işgal edilmesinden korkuyor. Bu oran Mart 2025'e göre yaklaşık sekiz puan düşük. En az endişelenenler gençler; NRK'ya konuşan 15 yaşındaki Mille siber saldırılardan daha çok korkuyor.",
+      "setninger": [
+        {
+          "no": "Er du redd for at det skal bli krig?",
+          "tr": "Savaş çıkmasından korkuyor musun?"
+        },
+        {
+          "no": "Jeg prøver å ikke bekymre meg så mye.",
+          "tr": "Çok endişelenmemeye çalışıyorum."
+        },
+        {
+          "no": "Det hjelper å snakke om det.",
+          "tr": "Bunu konuşmak iyi geliyor."
+        }
+      ],
+      "kilde": {
+        "navn": "NRK",
+        "url": "https://www.nrk.no/artikkel/fire-av-ti-i-nord-fryktar-invasjon-ungdommen-fryktar-noko-heilt-anna-1536352"
+      },
+      "ikon": "🛡️"
+    }
+  ]
+}
