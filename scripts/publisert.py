@@ -2,8 +2,8 @@
 """Fill in "publisert" (the original publication time) for articles that lack it.
 
 Usage:  python3 scripts/publisert.py
-Reads article:published_time from each source page (NRK and Amedia both have
-it) and writes the time, in Norwegian time, into data/issues/*.json.
+Reads article:published_time from each source page (meta tag or
+JSON-LD; NRK, Amedia, VG and fvn.no all have it) and writes the time, in Norwegian time, into data/issues/*.json.
 Run before scripts/build.py.
 """
 import datetime
@@ -16,7 +16,7 @@ import zoneinfo
 
 ISSUES = pathlib.Path(__file__).resolve().parent.parent / "data" / "issues"
 OSLO = zoneinfo.ZoneInfo("Europe/Oslo")
-META = re.compile(r'<meta[^>]*property="article:published_time"[^>]*content="([^"]+)"')
+META = re.compile(r'<meta[^>]*property="article:published_time"[^>]*content="([^"]+)"|"datePublished":\s*"([^"]+)"')
 
 
 def published(url):
@@ -25,7 +25,7 @@ def published(url):
     m = META.search(page)
     if not m:
         raise ValueError("fant ikke article:published_time")
-    t = datetime.datetime.fromisoformat(m.group(1).replace("Z", "+00:00"))
+    t = datetime.datetime.fromisoformat((m.group(1) or m.group(2)).replace("Z", "+00:00"))
     return t.astimezone(OSLO).isoformat(timespec="seconds")
 
 

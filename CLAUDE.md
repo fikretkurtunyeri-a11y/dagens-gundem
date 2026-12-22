@@ -21,6 +21,8 @@ Kullanıcı teknik iş yapmaz: git, commit, push, yayın tamamen Claude'da.
 1. Kaynakları oku (önce ücretsizler):
    - NRK RSS: `https://www.nrk.no/toppsaker.rss`, `https://www.nrk.no/agder.rss` (Arendal ve Kristiansand dahil), `https://www.nrk.no/urix/toppsaker.rss`, en güncel dünya haberleri: `https://www.nrk.no/nyheter/siste.rss`
    - Agderposten `https://www.agderposten.no/`, Grimstad Adressetidende `https://www.gat.no/`, Lillesands-Posten `https://www.lp.no/` (hepsi Amedia). Açık/abone ayrımı için makale HTML'indeki `"accessLevel"` değerine bak: `"Paid"` ise abone haberi. NTB haberleri genelde açıktır.
+   - VG: `https://www.vg.no/rss/feed/` (spor, magazin, gündelik konular; `Sohbet` için de iyi). VG+ abone haberidir.
+   - Kristiansand: Fædrelandsvennen `https://www.fvn.no/rss` (Amedia; çoğu abone) ve NRK Agder.
    - Abone haberi önemliyse: makale **kopyalanmaz/okunmaya çalışılmaz**; sadece başlık + link, `"abonnement": true`, özet yalnızca açık kaynaklardaki bilgiden.
 2. Yeni `data/issues/<bugün>.json` yaz. `nummer` = önceki + 1 (sitede görünmez). Her haberin `id`'si `<bugün>-` ile başlar. Hedef: Norge 3–4, yerel 3–4, Verden 2–3, `prat` 3–5 konu.
    - **Yerel bölüm = Agder** (`"seksjon": "agder"`). Öncelik: Arendal, Grimstad, Lillesand ve Kristiansand; sonra Tvedestrand, Risør, Froland, Birkenes, Åmli, Gjerstad, Vegårshei. Mümkünse her gün en az 1 Arendal, 1 Grimstad/Lillesand ve 1 Kristiansand haberi olsun. Setesdal/Lister haberi ancak bütün bölgeyi ilgilendiriyorsa.

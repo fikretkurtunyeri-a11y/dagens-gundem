@@ -63,7 +63,15 @@
         "riktig": 1
       },
       "tema": "rett",
-      "publisert": "2026-12-21T16:09:00+01:00"
+      "publisert": "2026-12-21T16:09:00+01:00",
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Norges_H%C3%B8yesterett.jpg/960px-Norges_H%C3%B8yesterett.jpg",
+        "kreditt": "Andreas Haldorsen",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Norges_H%C3%B8yesterett.jpg",
+        "alt": "Høyesterett binası, Oslo"
+      }
     },
     {
       "id": "2026-12-21-etterlonn",
@@ -187,7 +195,15 @@
         "riktig": 0
       },
       "tema": "politikk",
-      "publisert": "2026-12-21T14:00:25+01:00"
+      "publisert": "2026-12-21T14:00:25+01:00",
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/2025-09-28-Stortingsbygningen-Stortingsgata-Oslo.jpg/960px-2025-09-28-Stortingsbygningen-Stortingsgata-Oslo.jpg",
+        "kreditt": "Gunnar Klack",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:2025-09-28-Stortingsbygningen-Stortingsgata-Oslo.jpg",
+        "alt": "Oslo'daki Stortinget binası"
+      }
     },
     {
       "id": "2026-12-21-landbruksminister",
@@ -428,7 +444,15 @@
         "riktig": 2
       },
       "tema": "valg",
-      "publisert": "2026-12-21T04:00:00+01:00"
+      "publisert": "2026-12-21T04:00:00+01:00",
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Arendal_Utsikt_02.JPG/960px-Arendal_Utsikt_02.JPG",
+        "kreditt": "Karl Ragnar Gjertsen / User:krg",
+        "lisens": "CC BY 2.5",
+        "lisens_url": "https://creativecommons.org/licenses/by/2.5",
+        "side": "https://commons.wikimedia.org/wiki/File:Arendal_Utsikt_02.JPG",
+        "alt": "Arendal'ın tepeden görünüşü"
+      }
     },
     {
       "id": "2026-12-21-matsentralen",
@@ -542,7 +566,15 @@
         ],
         "riktig": 1
       },
-      "publisert": "2026-12-21T12:40:09+01:00"
+      "publisert": "2026-12-21T12:40:09+01:00",
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/ArendalPollen.jpg/960px-ArendalPollen.jpg",
+        "kreditt": "Krg",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:ArendalPollen.jpg",
+        "alt": "Arendal, Pollen"
+      }
     },
     {
       "id": "2026-12-21-ukraina",
@@ -726,7 +758,15 @@
         "riktig": 1
       },
       "tema": "teknologi",
-      "publisert": "2026-12-21T06:46:13+01:00"
+      "publisert": "2026-12-21T06:46:13+01:00",
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/IKEA_Furuset_2010_3_30.JPG/960px-IKEA_Furuset_2010_3_30.JPG",
+        "kreditt": "C. Hill",
+        "lisens": "CC BY 2.5",
+        "lisens_url": "https://creativecommons.org/licenses/by/2.5",
+        "side": "https://commons.wikimedia.org/wiki/File:IKEA_Furuset_2010_3_30.JPG",
+        "alt": "IKEA mağazası, Furuset"
+      }
     }
   ],
   "prat": [

@@ -1,7 +1,7 @@
 {
   "dato": "2026-12-22",
   "nummer": 2,
-  "oppdatert": "2026-12-22T16:58:29+01:00",
+  "oppdatert": "2026-12-22T17:01:26+01:00",
   "leder_tr": "Noel tatili öncesi siber saldırı uyarısı var ve Senterpartiet yeni liderini arıyor. Øst-Agder'de Arendal belediyesine eleştiri, Grimstad'da ise bir soygun ihbarı öne çıkıyor.",
   "leder_no": "God morgen! Det er to dager til julaften.",
   "artikler": [
@@ -72,7 +72,15 @@
         ],
         "riktig": 0
       },
-      "publisert": "2026-12-21T15:29:04+01:00"
+      "publisert": "2026-12-21T15:29:04+01:00",
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/CERN_Computer_Center_02.jpg/960px-CERN_Computer_Center_02.jpg",
+        "kreditt": "SimonWaldherr",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:CERN_Computer_Center_02.jpg",
+        "alt": "Bir sunucu odası"
+      }
     },
     {
       "id": "2026-12-22-barneombud",
@@ -205,7 +213,15 @@
         ],
         "riktig": 2
       },
-      "publisert": "2026-12-21T18:33:56+01:00"
+      "publisert": "2026-12-21T18:33:56+01:00",
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/L%C3%B8ve_p%C3%A5_l%C3%B8vebakken_ved_norske_storting.jpg/960px-L%C3%B8ve_p%C3%A5_l%C3%B8vebakken_ved_norske_storting.jpg",
+        "kreditt": "Øyvind Holmstad",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:L%C3%B8ve_p%C3%A5_l%C3%B8vebakken_ved_norske_storting.jpg",
+        "alt": "Stortinget önündeki aslan heykeli"
+      }
     },
     {
       "id": "2026-12-22-israel-norge",
@@ -267,7 +283,15 @@
         ],
         "riktig": 0
       },
-      "publisert": "2026-12-21T23:04:08+01:00"
+      "publisert": "2026-12-21T23:04:08+01:00",
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/UD_Oslo.jpg/960px-UD_Oslo.jpg",
+        "kreditt": "Ssu",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:UD_Oslo.jpg",
+        "alt": "Norveç Dışişleri Bakanlığı binası, Oslo"
+      }
     },
     {
       "id": "2026-12-22-arendal-refs",
@@ -328,7 +352,15 @@
         ],
         "riktig": 1
       },
-      "publisert": "2026-12-22T04:00:00+01:00"
+      "publisert": "2026-12-22T04:00:00+01:00",
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Tyholmen_Arendal.jpg/960px-Tyholmen_Arendal.jpg",
+        "kreditt": "KEN",
+        "lisens": "CC BY 3.0",
+        "lisens_url": "https://creativecommons.org/licenses/by/3.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Tyholmen_Arendal.jpg",
+        "alt": "Tyholmen, Arendal"
+      }
     },
     {
       "id": "2026-12-22-ran-grimstad",
@@ -397,7 +429,15 @@
         ],
         "riktig": 2
       },
-      "publisert": "2026-12-21T20:46:00+01:00"
+      "publisert": "2026-12-21T20:46:00+01:00",
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Grimstad_05.jpg/960px-Grimstad_05.jpg",
+        "kreditt": "Colliekar",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Grimstad_05.jpg",
+        "alt": "Grimstad kıyısı ve deniz fenerleri"
+      }
     },
     {
       "id": "2026-12-22-hovagveien",
@@ -459,7 +499,15 @@
         ],
         "riktig": 1
       },
-      "publisert": "2026-12-21T05:15:00+01:00"
+      "publisert": "2026-12-21T05:15:00+01:00",
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/FV401P_x_FV226_H%C3%B8v%C3%A5g.jpg/960px-FV401P_x_FV226_H%C3%B8v%C3%A5g.jpg",
+        "kreditt": "Jan-Tore Egge",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:FV401P_x_FV226_H%C3%B8v%C3%A5g.jpg",
+        "alt": "Høvåg'da bir yol kavşağı"
+      }
     },
     {
       "id": "2026-12-22-taekwondo-lillesand",
@@ -831,7 +879,15 @@
         ],
         "riktig": 1
       },
-      "publisert": "2026-12-22T09:49:39+01:00"
+      "publisert": "2026-12-22T09:49:39+01:00",
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/%C3%98vreTyholmsveiKRG2013_%281%29.jpg/960px-%C3%98vreTyholmsveiKRG2013_%281%29.jpg",
+        "kreditt": "Krg",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:%C3%98vreTyholmsveiKRG2013_(1).jpg",
+        "alt": "Tyholmen'de bir sokak, Arendal"
+      }
     },
     {
       "id": "2026-12-22-barnehagestreik",
@@ -893,7 +949,15 @@
         ],
         "riktig": 2
       },
-      "publisert": "2026-12-22T16:00:00+01:00"
+      "publisert": "2026-12-22T16:00:00+01:00",
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Ein_leikeplass.JPG/960px-Ein_leikeplass.JPG",
+        "kreditt": "Øyvind Holmstad",
+        "lisens": "CC BY-SA 3.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Ein_leikeplass.JPG",
+        "alt": "Norveç'te bir çocuk parkı"
+      }
     },
     {
       "id": "2026-12-22-roblox",
@@ -1018,6 +1082,189 @@
         "riktig": 0
       },
       "publisert": "2026-12-21T13:35:24+01:00"
+    },
+    {
+      "id": "2026-12-22-julevaeret",
+      "seksjon": "norge",
+      "tema": "vaer",
+      "tittel_tr": "Beyaz Noel hayali suya düşüyor: Batıda bol yağmur",
+      "tittel_no": "Det blir regn mange steder i julen",
+      "tr": "Meteoroloji uzmanı Julie Solsvik Vågane'ye göre Noel'de özellikle Vestlandet'te çok yağmur yağacak. Østlandet daha az etkilenecek. Kuzeyde ve güneyde hava normalden ılık. Yılbaşına doğru birçok yerde hava serinleyip kuruyabilir.",
+      "bakgrunn": "«Hvit jul», yani karlı Noel, Norveçlilerin her yıl konuştuğu bir konudur. Uzmana göre Güney Norveç'in birçok yerinde beyaz Noel ihtimali zaten çok yüksek değil. Kayak yapmak isteyenlere yüksek dağlara çıkmaları ve ilk Noel günlerinin geçmesini beklemeleri öneriliyor.",
+      "no": "Mange nordmenn ønsker seg en hvit jul. Men i år blir det mye regn, særlig på Vestlandet. På Østlandet blir det litt bedre vær. Det er varmere enn vanlig både i nord og i sør. Mot nyttår kan det bli kaldere og tørrere.",
+      "ord": [
+        {
+          "no": "lavtrykk",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "alçak basınç",
+          "setning": "Lavtrykkene står i kø fra vest, og særlig Vestlandet får mye regn i julen.",
+          "form": "Lavtrykkene",
+          "setning_tr": "Alçak basınçlar batıdan sıraya girmiş durumda; özellikle Batı Norveç Noel'de çok yağmur alacak."
+        },
+        {
+          "no": "regn",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "yağmur",
+          "setning": "Lavtrykkene står i kø fra vest, og særlig Vestlandet får mye regn i julen.",
+          "form": "regn",
+          "setning_tr": "Alçak basınçlar batıdan sıraya girmiş durumda; özellikle Batı Norveç Noel'de çok yağmur alacak."
+        },
+        {
+          "no": "kjølig",
+          "klasse": "adj",
+          "tr": "serin",
+          "setning": "Mot nyttår kan det bli kjøligere og tørrere mange steder.",
+          "form": "kjøligere",
+          "setning_tr": "Yılbaşına doğru birçok yerde hava daha serin ve kuru olabilir."
+        },
+        {
+          "no": "slippe unna",
+          "klasse": "verb",
+          "tr": "kurtulmak, etkilenmemek",
+          "setning": "Østlandet slipper lettere unna.",
+          "form": "slipper lettere unna",
+          "setning_tr": "Doğu Norveç daha kolay kurtuluyor."
+        }
+      ],
+      "kilde": {
+        "navn": "VG",
+        "url": "https://www.vg.no/nyheter/i/oM6xQm/vaervarsel-julen-2023-regn-i-vest",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Noel'de en çok yağmur nerede bekleniyor?",
+        "svar": [
+          "Vestlandet",
+          "Østlandet",
+          "Finnmark"
+        ],
+        "riktig": 0
+      },
+      "publisert": "2026-12-22T10:49:13+01:00"
+    },
+    {
+      "id": "2026-12-22-idrettsgallaen",
+      "seksjon": "norge",
+      "tema": "sport",
+      "tittel_tr": "Yılın sporcuları: Haaland ve Klæbo adaylar arasında",
+      "tittel_no": "De er nominert til Idrettsgallaen",
+      "tr": "Norveç'in spor ödülleri Idrettsgallaen'in adayları açıklandı. Yılın erkek sporcusu adayları arasında Erling Braut Haaland, Johannes Høsflot Klæbo ve Karsten Warholm var. Kadınlarda Caroline Graham Hansen ve Henriette Jæger de aday. Ödüller 9 Ocak'ta Hamar'da veriliyor.",
+      "bakgrunn": "Idrettsgallaen, Norveç sporunun her yıl ocak ayında yapılan büyük ödül gecesidir. Geçen yıl erkek futbol milli takımı dört ödül aldı ve Haaland yılın erkek sporcusu seçildi. «Årets navn» ödülünün sahibini halk oylaması belirliyor.",
+      "no": "Idrettsgallaen er en stor fest for norsk idrett. Nå vet vi hvem som er nominert. Erling Braut Haaland, Johannes Høsflot Klæbo og Karsten Warholm kan bli årets mannlige utøver. Caroline Graham Hansen er en av de nominerte kvinnene. Vinnerne får prisene i Hamar 9. januar.",
+      "ord": [
+        {
+          "no": "vinner",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "kazanan",
+          "setning": "Vinnerne kåres i Hamar OL-amfi lørdag 9. januar 2027.",
+          "form": "Vinnerne",
+          "setning_tr": "Kazananlar 9 Ocak 2027 Cumartesi günü Hamar OL-amfi'de belirlenecek."
+        },
+        {
+          "no": "kåre",
+          "klasse": "verb",
+          "tr": "(ödüle) seçmek",
+          "setning": "Vinnerne kåres i Hamar OL-amfi lørdag 9. januar 2027.",
+          "form": "kåres",
+          "setning_tr": "Kazananlar 9 Ocak 2027 Cumartesi günü Hamar OL-amfi'de belirlenecek."
+        },
+        {
+          "no": "prestasjon",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "başarı, performans",
+          "setning": "Hvem har stått for de største prestasjonene?",
+          "form": "prestasjonene",
+          "setning_tr": "En büyük başarılara kimler imza attı?"
+        },
+        {
+          "no": "idrett",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "spor",
+          "setning": "Et historisk år for norsk idrett går mot slutten.",
+          "form": "idrett",
+          "setning_tr": "Norveç sporu için tarihî bir yıl sona eriyor."
+        }
+      ],
+      "kilde": {
+        "navn": "VG",
+        "url": "https://www.vg.no/sport/i/6PkdPz/dette-er-nominasjonene-til-idrettsgallaen-2027",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Idrettsgallaen ödülleri nerede verilecek?",
+        "svar": [
+          "Oslo",
+          "Hamar",
+          "Bergen"
+        ],
+        "riktig": 1
+      },
+      "publisert": "2026-12-22T13:40:22+01:00"
+    },
+    {
+      "id": "2026-12-22-start-kvinner",
+      "seksjon": "agder",
+      "tema": "sport",
+      "tittel_tr": "Start Kvinner ilk Toppserien maçında 5000 seyirci istiyor",
+      "tittel_no": "Start Kvinner håper på 5000 tilskuere",
+      "tr": "Kristiansand kulübü Start'ın kadın takımı, tarihinde ilk kez en üst ligde (Toppserien) oynayacak. Kulüp ilk maçta kendi seyirci rekorunu kırmayı umuyor ve hedef olarak 5000 kişi söyleniyor. Ayrıntılar abonelere açık.",
+      "bakgrunn": "Start, Kristiansand'ın en tanınmış futbol kulübüdür. Toppserien, Norveç'te kadın futbolunun en üst ligidir. Bu haberin tamamı abonelere özel olduğu için burada yalnızca herkese açık bilgi var.",
+      "no": "Start Kvinner er et fotballag fra Kristiansand. Laget skal spille i Toppserien for første gang. Den første kampen blir en drømmekamp. Klubben håper at 5000 mennesker kommer på stadion. Det vil være ny rekord for klubben.",
+      "ord": [
+        {
+          "no": "kamp",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "maç",
+          "setning": "Start Kvinner får en drømmekamp når de spiller sin første kamp i Toppserien noensinne.",
+          "form": "kamp",
+          "setning_tr": "Start Kvinner, Toppserien'deki ilk maçında rüya gibi bir karşılaşmaya çıkacak."
+        },
+        {
+          "no": "noensinne",
+          "klasse": "adv",
+          "tr": "şimdiye kadar, hiç",
+          "setning": "Start Kvinner får en drømmekamp når de spiller sin første kamp i Toppserien noensinne.",
+          "form": "noensinne",
+          "setning_tr": "Start Kvinner, Toppserien'deki ilk maçında rüya gibi bir karşılaşmaya çıkacak."
+        },
+        {
+          "no": "tro",
+          "klasse": "verb",
+          "tr": "inanmak, sanmak",
+          "setning": "– Tror det er mulig å få 5000 på stadion",
+          "form": "Tror",
+          "setning_tr": "– Stada 5000 kişi çekmenin mümkün olduğuna inanıyorum"
+        }
+      ],
+      "kilde": {
+        "navn": "Fædrelandsvennen",
+        "url": "https://www.fvn.no/sport/start/n/j3znE9/start-faar-droemmekamp-i-foerste-runde",
+        "abonnement": true
+      },
+      "quiz": {
+        "q": "Start Kvinner hangi ligde ilk kez oynayacak?",
+        "svar": [
+          "Eliteserien",
+          "Toppserien",
+          "Champions League"
+        ],
+        "riktig": 1
+      },
+      "publisert": "2026-12-22T15:18:11+01:00",
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Sparebanken_Norge_Arena_Kristiansand_%2C_building.jpg/960px-Sparebanken_Norge_Arena_Kristiansand_%2C_building.jpg",
+        "kreditt": "Aginarikar",
+        "lisens": "CC0",
+        "lisens_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "side": "https://commons.wikimedia.org/wiki/File:Sparebanken_Norge_Arena_Kristiansand_,_building.jpg",
+        "alt": "Start'ın stadı, Kristiansand"
+      }
     }
   ],
   "prat": [

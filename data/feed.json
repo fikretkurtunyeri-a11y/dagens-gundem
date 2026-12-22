@@ -1,5 +1,5 @@
 {
- "oppdatert": "2026-12-22T16:58:29+01:00",
+ "oppdatert": "2026-12-22T17:01:26+01:00",
  "haberler": [
   {
    "id": "2026-12-22-superspeed-kristiansand",
@@ -19,7 +19,33 @@
    "tittel_no": "Nytt møte i barnehagestreiken",
    "publisert": "2026-12-22T16:00:00+01:00",
    "dato": "2026-12-22",
-   "abonnement": false
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Ein_leikeplass.JPG/960px-Ein_leikeplass.JPG",
+    "kreditt": "Øyvind Holmstad",
+    "lisens": "CC BY-SA 3.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Ein_leikeplass.JPG",
+    "alt": "Norveç'te bir çocuk parkı"
+   }
+  },
+  {
+   "id": "2026-12-22-start-kvinner",
+   "seksjon": "agder",
+   "tema": "sport",
+   "tittel_tr": "Start Kvinner ilk Toppserien maçında 5000 seyirci istiyor",
+   "tittel_no": "Start Kvinner håper på 5000 tilskuere",
+   "publisert": "2026-12-22T15:18:11+01:00",
+   "dato": "2026-12-22",
+   "abonnement": true,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Sparebanken_Norge_Arena_Kristiansand_%2C_building.jpg/960px-Sparebanken_Norge_Arena_Kristiansand_%2C_building.jpg",
+    "kreditt": "Aginarikar",
+    "lisens": "CC0",
+    "lisens_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "side": "https://commons.wikimedia.org/wiki/File:Sparebanken_Norge_Arena_Kristiansand_,_building.jpg",
+    "alt": "Start'ın stadı, Kristiansand"
+   }
   },
   {
    "id": "2026-12-22-roblox",
@@ -32,6 +58,26 @@
    "abonnement": false
   },
   {
+   "id": "2026-12-22-idrettsgallaen",
+   "seksjon": "norge",
+   "tema": "sport",
+   "tittel_tr": "Yılın sporcuları: Haaland ve Klæbo adaylar arasında",
+   "tittel_no": "De er nominert til Idrettsgallaen",
+   "publisert": "2026-12-22T13:40:22+01:00",
+   "dato": "2026-12-22",
+   "abonnement": false
+  },
+  {
+   "id": "2026-12-22-julevaeret",
+   "seksjon": "norge",
+   "tema": "vaer",
+   "tittel_tr": "Beyaz Noel hayali suya düşüyor: Batıda bol yağmur",
+   "tittel_no": "Det blir regn mange steder i julen",
+   "publisert": "2026-12-22T10:49:13+01:00",
+   "dato": "2026-12-22",
+   "abonnement": false
+  },
+  {
    "id": "2026-12-22-barnetillegg-arendal",
    "seksjon": "agder",
    "tema": "okonomi",
@@ -39,7 +85,15 @@
    "tittel_no": "Familie i Arendal er redd for å miste huset",
    "publisert": "2026-12-22T09:49:39+01:00",
    "dato": "2026-12-22",
-   "abonnement": false
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/%C3%98vreTyholmsveiKRG2013_%281%29.jpg/960px-%C3%98vreTyholmsveiKRG2013_%281%29.jpg",
+    "kreditt": "Krg",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:%C3%98vreTyholmsveiKRG2013_(1).jpg",
+    "alt": "Tyholmen'de bir sokak, Arendal"
+   }
   },
   {
    "id": "2026-12-22-taekwondo-lillesand",
@@ -59,7 +113,15 @@
    "tittel_no": "Arendal kommune får kritikk etter en nattevakt",
    "publisert": "2026-12-22T04:00:00+01:00",
    "dato": "2026-12-22",
-   "abonnement": true
+   "abonnement": true,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Tyholmen_Arendal.jpg/960px-Tyholmen_Arendal.jpg",
+    "kreditt": "KEN",
+    "lisens": "CC BY 3.0",
+    "lisens_url": "https://creativecommons.org/licenses/by/3.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Tyholmen_Arendal.jpg",
+    "alt": "Tyholmen, Arendal"
+   }
   },
   {
    "id": "2026-12-22-iran-kuwait",
@@ -89,7 +151,15 @@
    "tittel_no": "Israel vil ha et bedre forhold til Norge",
    "publisert": "2026-12-21T23:04:08+01:00",
    "dato": "2026-12-22",
-   "abonnement": false
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/UD_Oslo.jpg/960px-UD_Oslo.jpg",
+    "kreditt": "Ssu",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:UD_Oslo.jpg",
+    "alt": "Norveç Dışişleri Bakanlığı binası, Oslo"
+   }
   },
   {
    "id": "2026-12-22-databrikker",
@@ -119,7 +189,15 @@
    "tittel_no": "Tre pågrepet etter ran i Grimstad",
    "publisert": "2026-12-21T20:46:00+01:00",
    "dato": "2026-12-22",
-   "abonnement": false
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Grimstad_05.jpg/960px-Grimstad_05.jpg",
+    "kreditt": "Colliekar",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Grimstad_05.jpg",
+    "alt": "Grimstad kıyısı ve deniz fenerleri"
+   }
   },
   {
    "id": "2026-12-22-sp-leder",
@@ -129,7 +207,15 @@
    "tittel_no": "Hvem blir ny leder i Senterpartiet?",
    "publisert": "2026-12-21T18:33:56+01:00",
    "dato": "2026-12-22",
-   "abonnement": false
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/L%C3%B8ve_p%C3%A5_l%C3%B8vebakken_ved_norske_storting.jpg/960px-L%C3%B8ve_p%C3%A5_l%C3%B8vebakken_ved_norske_storting.jpg",
+    "kreditt": "Øyvind Holmstad",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:L%C3%B8ve_p%C3%A5_l%C3%B8vebakken_ved_norske_storting.jpg",
+    "alt": "Stortinget önündeki aslan heykeli"
+   }
   },
   {
    "id": "2026-12-21-ukraina",
@@ -149,7 +235,15 @@
    "tittel_no": "Stordalen vant over Skatteetaten",
    "publisert": "2026-12-21T16:09:00+01:00",
    "dato": "2026-12-21",
-   "abonnement": false
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Norges_H%C3%B8yesterett.jpg/960px-Norges_H%C3%B8yesterett.jpg",
+    "kreditt": "Andreas Haldorsen",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Norges_H%C3%B8yesterett.jpg",
+    "alt": "Høyesterett binası, Oslo"
+   }
   },
   {
    "id": "2026-12-21-storbritannia",
@@ -169,7 +263,15 @@
    "tittel_no": "NSM advarer mot dataangrep i julen",
    "publisert": "2026-12-21T15:29:04+01:00",
    "dato": "2026-12-22",
-   "abonnement": false
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/CERN_Computer_Center_02.jpg/960px-CERN_Computer_Center_02.jpg",
+    "kreditt": "SimonWaldherr",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:CERN_Computer_Center_02.jpg",
+    "alt": "Bir sunucu odası"
+   }
   },
   {
    "id": "2026-12-21-sykehus",
@@ -189,7 +291,15 @@
    "tittel_no": "Justisministeren må svare om barneekteskap",
    "publisert": "2026-12-21T14:00:25+01:00",
    "dato": "2026-12-21",
-   "abonnement": false
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/2025-09-28-Stortingsbygningen-Stortingsgata-Oslo.jpg/960px-2025-09-28-Stortingsbygningen-Stortingsgata-Oslo.jpg",
+    "kreditt": "Gunnar Klack",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:2025-09-28-Stortingsbygningen-Stortingsgata-Oslo.jpg",
+    "alt": "Oslo'daki Stortinget binası"
+   }
   },
   {
    "id": "2026-12-22-theroux-kristiansand",
@@ -219,7 +329,15 @@
    "tittel_no": "Ferja fra Arendal til Nederland kommer senere",
    "publisert": "2026-12-21T12:40:09+01:00",
    "dato": "2026-12-21",
-   "abonnement": true
+   "abonnement": true,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/ArendalPollen.jpg/960px-ArendalPollen.jpg",
+    "kreditt": "Krg",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:ArendalPollen.jpg",
+    "alt": "Arendal, Pollen"
+   }
   },
   {
    "id": "2026-12-21-landbruksminister",
@@ -249,7 +367,15 @@
    "tittel_no": "Ikea-kunder rammet av datalekkasje",
    "publisert": "2026-12-21T06:46:13+01:00",
    "dato": "2026-12-21",
-   "abonnement": false
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/IKEA_Furuset_2010_3_30.JPG/960px-IKEA_Furuset_2010_3_30.JPG",
+    "kreditt": "C. Hill",
+    "lisens": "CC BY 2.5",
+    "lisens_url": "https://creativecommons.org/licenses/by/2.5",
+    "side": "https://commons.wikimedia.org/wiki/File:IKEA_Furuset_2010_3_30.JPG",
+    "alt": "IKEA mağazası, Furuset"
+   }
   },
   {
    "id": "2026-12-22-hovagveien",
@@ -259,7 +385,15 @@
    "tittel_no": "Vil ha lavere fart på Høvågveien",
    "publisert": "2026-12-21T05:15:00+01:00",
    "dato": "2026-12-22",
-   "abonnement": true
+   "abonnement": true,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/FV401P_x_FV226_H%C3%B8v%C3%A5g.jpg/960px-FV401P_x_FV226_H%C3%B8v%C3%A5g.jpg",
+    "kreditt": "Jan-Tore Egge",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:FV401P_x_FV226_H%C3%B8v%C3%A5g.jpg",
+    "alt": "Høvåg'da bir yol kavşağı"
+   }
   },
   {
    "id": "2026-12-21-maling-arendal",
@@ -269,7 +403,15 @@
    "tittel_no": "Måling: Frp er størst i Arendal",
    "publisert": "2026-12-21T04:00:00+01:00",
    "dato": "2026-12-21",
-   "abonnement": true
+   "abonnement": true,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Arendal_Utsikt_02.JPG/960px-Arendal_Utsikt_02.JPG",
+    "kreditt": "Karl Ragnar Gjertsen / User:krg",
+    "lisens": "CC BY 2.5",
+    "lisens_url": "https://creativecommons.org/licenses/by/2.5",
+    "side": "https://commons.wikimedia.org/wiki/File:Arendal_Utsikt_02.JPG",
+    "alt": "Arendal'ın tepeden görünüşü"
+   }
   },
   {
    "id": "2026-12-21-magasin",

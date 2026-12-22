@@ -58,7 +58,10 @@ def search(query, limit=6):
         lic = clean(md.get("LicenseShortName", {}).get("value"))
         if not FREE.match(lic) or ii.get("width", 0) < 640:
             continue
-        artist = clean(md.get("Artist", {}).get("value")) or "Ukjent"
+        artist = clean(md.get("Artist", {}).get("value"))
+        if not artist and lic.lower().startswith("cc by"):
+            continue  # CC BY requires naming the author
+        artist = artist or "Ukjent"
         out.append({
             "url": (ii.get("thumburl") or ii.get("url")).split("?")[0],
             "kreditt": artist.split(" This photo was taken by")[0][:80],
