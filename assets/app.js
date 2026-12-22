@@ -4,7 +4,7 @@
 
   const SECTIONS = [
     { key: "norge",  route: "norge",  tr: "Norveç",    no: "Norge",  ikon: "🏔️", sub: "Ülke gündemi" },
-    { key: "agder",  route: "agder",  tr: "Agder", no: "Arendal · Grimstad · Lillesand · Kristiansand", ikon: "⚓", sub: "Arendal, Grimstad, Lillesand, Kristiansand ve çevresi" },
+    { key: "agder",  route: "agder",  tr: "Agder", no: "Arendal · Grimstad · Lillesand · Kristiansand · Tvedestrand · Risør", ikon: "⚓", sub: "Arendal, Grimstad, Lillesand, Kristiansand, Tvedestrand, Risør ve çevresi" },
     { key: "verden", route: "verden", tr: "Dünya",     no: "Verden", ikon: "🌍", sub: "Norveç'in konuştuğu dünya haberleri" }
   ];
   // Konu illüstrasyonları (telifsiz: emoji + degrade). Yeni tema eklemek için buraya satır ekle.
@@ -47,6 +47,7 @@
     { key: "savas",     ikon: "🛡️", tr: "Savaş",            tema: ["krig"] }
   ];
   const YER = [["arendal", "Arendal"], ["grimstad", "Grimstad"], ["lillesand", "Lillesand"], ["kristiansand", "Kristiansand"], ["tvedestrand", "Tvedestrand"], ["risor", "Risør"], ["froland", "Froland"], ["birkenes", "Birkenes"], ["amli", "Åmli"], ["gjerstad", "Gjerstad"], ["vegarshei", "Vegårshei"]];
+  const ANA_YER = 6; // ilk altı yer (yerel odak), haberi olmasa da Keşfet listesinde görünür
   const AYLAR = ["Ocak","Şubat","Mart","Nisan","Mayıs","Haziran","Temmuz","Ağustos","Eylül","Ekim","Kasım","Aralık"];
   const GUNLER = ["Pazar","Pazartesi","Salı","Çarşamba","Perşembe","Cuma","Cumartesi"];
   const MANEDER = ["januar","februar","mars","april","mai","juni","juli","august","september","oktober","november","desember"];
@@ -512,7 +513,7 @@
     const bugun = oslo(new Date()).gun, gunOf = a => oslo(new Date(a.publisert)).gun;
     const metinler = {}; let hazir = false, n = Math.max(SAYFA, shown || 0);
     const sec = (id, ad, ilk, liste) => `<label class="ksec"><span>${ad}</span><select data-k="${id}"><option value="">${ilk}</option>${liste.map(([k, v]) => `<option value="${k}"${kes[id] === k ? " selected" : ""}>${v}</option>`).join("")}</select></label>`;
-    const varOlan = YER.filter(([k]) => feed.haberler.some(a => (a.yer || []).includes(k)));
+    const varOlan = YER.filter(([k], i) => i < ANA_YER || feed.haberler.some(a => (a.yer || []).includes(k)));
     app.innerHTML = `<div class="sechead"><h1>🔍 Keşfet</h1><p class="muted">Bütün haberlerde ara. Türkçe ya da Norveççe yazabilirsin.</p></div>
       <input class="search" type="search" placeholder="Kelime, yer ya da kişi adı…" aria-label="Haberlerde ara" enterkeyhint="search">
       <div class="ksecler">${sec("tarih", "Tarih", "Bütün günler", [["bugun", "Bugün"], ["7", "Son 7 gün"], ["30", "Son 30 gün"], ["gun", "Gün seç…"]])}
@@ -541,7 +542,8 @@
     function ciz() {
       const list = feed.haberler.filter(uyar), suzuk = kes.q.trim() || kes.tarih || kes.yer || kes.konu;
       gun.hidden = kes.tarih !== "gun";
-      sayi.textContent = list.length ? `${list.length} haber` : kes.q.trim() && !hazir ? "Aranıyor…" : "Buna uyan haber yok. Daha kısa bir kelime dene ya da süzgeci kaldır.";
+      sayi.textContent = list.length ? `${list.length} haber` : kes.q.trim() && !hazir ? "Aranıyor…"
+        : kes.yer && !feed.haberler.some(a => yerVar(a, kes.yer)) ? "Buradan henüz haber yok. İlk haber eklenince burada görünecek." : "Buna uyan haber yok. Daha kısa bir kelime dene ya da süzgeci kaldır.";
       sil.hidden = !suzuk; el("#kust").hidden = !!suzuk;
       grid.innerHTML = list.slice(0, n).map(feedCard).join("");
       app.dataset.shown = n; more.hidden = n >= list.length;
@@ -750,7 +752,7 @@
 
   function renderAbout() {
     app.innerHTML = back + `<div class="prose"><div class="sechead"><h1>ℹ️ Hakkında</h1></div>
-      <p><b>Dagens Gündem</b>, Norveç'te yaşayan Türkçe konuşanlar için yarı Türkçe yarı Norveççe bir haber sitesidir. Amaç: Norveç, Agder (Arendal, Grimstad, Lillesand, Kristiansand ve çevresi) ve dünya gündemini takip etmek, Norveçlilerle bu konularda sohbet edebilmek ve bu arada Norveççeyi geliştirmek.</p>
+      <p><b>Dagens Gündem</b>, Norveç'te yaşayan Türkçe konuşanlar için yarı Türkçe yarı Norveççe bir haber sitesidir. Amaç: Norveç, Agder (Arendal, Grimstad, Lillesand, Kristiansand, Tvedestrand, Risør ve çevresi) ve dünya gündemini takip etmek, Norveçlilerle bu konularda sohbet edebilmek ve bu arada Norveççeyi geliştirmek.</p>
       <h2>Nasıl kullanılır?</h2>
       <ul><li><b>Haberler</b>: bütün haberler tek akışta, en yenisi en üstte. Saat, orijinal haberin yayınlandığı saattir. Üstteki düğmelerle Norveç, Agder ya da Dünya haberlerini süzebilirsin.</li><li><b>Habere dokununca</b>: Türkçe özet, arka plan (Bakgrunn), basit Norveççe metin, önemli kelimeler ve orijinal haberin linki açılır. Geri dönünce kaldığın yerden devam edersin.</li><li><b>Småprat</b> (Norveççede «havadan sudan sohbet»): Norveçlilerle bugün konuşabileceğin konular ve hazır cümleler.</li><li><b>Öğren</b>: haftalık quiz, günün kelimesi, kelime arşivi ve kendi kelime listen.</li><li><b>Keşfet</b>: Haberler sayfasının üstündeki 🔍 düğmesi. Eski yeni bütün haberlerde kelime, tarih, yer ve konuya göre arama yaparsın.</li><li><b>Paylaş</b>: haberin üstündeki ya da altındaki düğmeyle haberi arkadaşlarına gönderirsin.</li></ul>
       <h2>Kelimeler</h2>
@@ -766,7 +768,7 @@
       <h2>Telif ve görseller</h2>
       <p>Haber metinleri kopyalanmaz. Özetler kendi sözlerimizle yazılır ve her zaman orijinal habere link verilir. Kelime arşivindeki örnek cümleler tek cümlelik kısa alıntılardır. Abonelik gerektiren haberler sadece kısa bilgi ve link olarak verilir. Haber sitelerinin fotoğrafları kullanılmaz; görseller sitenin kendi konu illüstrasyonları ya da serbest lisanslı Wikimedia Commons fotoğraflarıdır.</p>
       <h2>Kaynaklar</h2>
-      <p>NRK (Agder dahil), VG, Agderposten, Grimstad Adressetidende, Lillesands-Posten, Fædrelandsvennen ve diğer açık haber siteleri; ayrıca UDI, NAV, IMDi ve belediyeler gibi resmi kurumlar. Kural ve haklarla ilgili haberler genel bilgidir; kendi durumun için resmi sayfaya bak. Her haberin altında orijinaline link vardır.</p>
+      <p>NRK (Agder dahil), VG, Agderposten, Grimstad Adressetidende, Lillesands-Posten, Fædrelandsvennen, Tvedestrandsposten, Aust Agder Blad ve diğer açık haber siteleri; ayrıca UDI, NAV, IMDi ve belediyeler gibi resmi kurumlar. Kural ve haklarla ilgili haberler genel bilgidir; kendi durumun için resmi sayfaya bak. Her haberin altında orijinaline link vardır.</p>
       <h2>İpucu</h2>
       <p>Telefonda tarayıcı menüsünden «Ana ekrana ekle»yi seçersen site bir uygulama gibi açılır.</p></div>`;
   }
