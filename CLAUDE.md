@@ -12,6 +12,7 @@ Kullanıcı teknik iş yapmaz: git, commit, push, yayın tamamen Claude'da.
 - Akışta her 6 haberde bir ince satır çıkar (yalnızca «Hepsi»de; otomatik): Småprat konusu, quiz sorusu, kelime sorusu, Listem (kelime kaydedene). Günün kelimesi Öğren sayfasının en üstünde. Menü sekmesi: başka sekmeden gelince kaldığı yer (yarım quiz dahil), aynı sekmeye tekrar basınca en baş. Bakgrunn kapalı gelir. Sayfa altında yalnızca «Hakkında ve kaynaklar» linki var; kaynak listesi Hakkında sayfasında.
 - Logo: Fikret'in verdiği görsel birebir, hiç değiştirilmeden (gri arka plan ve yazı dahil): `assets/logo-original.png`; `assets/logo-sm.png` aynı görselin küçültülmüş kopyası. Logoyu yeniden çizme, kırpma, şeffaflaştırma; `assets/icon-180.png` telefon simgesi. Bütün haber görselleri aynı boyutta (büyük «hero» görsel yok).
 - Önbellek: `scripts/build.py` CSS/JS/logo için içerik hash'i üretir, `index.html`'deki `?v=` ve `DG_V` değerlerini ve `version.json`'u otomatik yazar. Eski sayfa açılırsa küçük script yeni sürümü yükler (iPhone Chrome eski sayfayı tutuyordu). Elle `?v` değiştirmeye gerek yok; sadece build'i çalıştır.
+- iPhone ana ekran uygulaması: iOS saat çubuğunun arkasına kayan içeriği bulanıklaştırıyor; `.tepe` şeridi orayı düz zeminle kapatır. Üste/alta yapışan her öğe `--ust` ve `--alt` değişkenlerini kullanmalı.
 - Haftalık quiz otomatik: o ISO haftasındaki sayıların `quiz` soruları + kelime soruları. Ayrı dosya yok.
 
 ## Güncellemeler (Europe/Oslo): sabah, öğlen, akşam
