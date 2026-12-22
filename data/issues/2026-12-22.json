@@ -1818,5 +1818,24 @@
       },
       "ikon": "🛡️"
     }
-  ]
+  ],
+  "anket": {
+    "soru": "Kreş çalışanlarının grevini haklı buluyor musun?",
+    "soru_no": "Støtter du streiken i barnehagene?",
+    "secenekler": [
+      {
+        "tr": "Evet",
+        "no": "Ja"
+      },
+      {
+        "tr": "Hayır",
+        "no": "Nei"
+      },
+      {
+        "tr": "Emin değilim",
+        "no": "Vet ikke"
+      }
+    ],
+    "haber": "2026-12-22-barnehagestreik"
+  }
 }

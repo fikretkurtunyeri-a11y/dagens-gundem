@@ -18,18 +18,18 @@
 <meta name="apple-mobile-web-app-title" content="Dagens Gündem">
 <script>
 /* Eski (önbellekteki) sayfa açılırsa yeni sürümü yükle. DG_V'yi scripts/build.py yazar. */
-var DG_V="35e69bcb";
+var DG_V="401cf491";
 (function(){try{fetch("version.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.json()}).then(function(j){
 if(j&&j.v&&j.v!==DG_V&&sessionStorage.getItem("dg-reload")!==j.v){sessionStorage.setItem("dg-reload",j.v);
 location.replace(location.pathname+"?v="+j.v+location.hash);}}).catch(function(){});}catch(e){}})();
 </script>
-<link rel="stylesheet" href="assets/style.css?v=35e69bcb">
+<link rel="stylesheet" href="assets/style.css?v=401cf491">
 </head>
 <body>
 <div class="tepe" aria-hidden="true"></div>
 <header class="top">
   <a class="brand" href="#/">
-    <span class="logo"><img src="assets/logo-sm.png?v=35e69bcb" alt="Dagens Gündem logosu" width="56" height="56"></span>
+    <span class="logo"><img src="assets/logo-sm.png?v=401cf491" alt="Dagens Gündem logosu" width="56" height="56"></span>
     <span class="brand-text"><strong>Dagens Gündem</strong><small>Norveç · Agder · Dünya — Türkçe + lett norsk</small></span>
   </a>
 </header>
@@ -43,6 +43,6 @@ location.replace(location.pathname+"?v="+j.v+location.hash);}}).catch(function()
 <main id="app" tabindex="-1"><p class="loading">Yükleniyor…</p></main>
 
 <footer class="foot"><a href="#/hakkinda">Hakkında ve kaynaklar</a></footer>
-<script src="assets/app.js?v=35e69bcb"></script>
+<script src="assets/app.js?v=401cf491"></script>
 </body>
 </html>

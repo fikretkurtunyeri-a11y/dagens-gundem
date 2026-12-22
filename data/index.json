@@ -4,7 +4,26 @@
   {
    "dato": "2026-12-22",
    "nummer": 2,
-   "leder_tr": "Noel tatili öncesi siber saldırı uyarısı var ve Senterpartiet yeni liderini arıyor. Øst-Agder'de Arendal belediyesine eleştiri, Grimstad'da ise bir soygun ihbarı öne çıkıyor."
+   "leder_tr": "Noel tatili öncesi siber saldırı uyarısı var ve Senterpartiet yeni liderini arıyor. Øst-Agder'de Arendal belediyesine eleştiri, Grimstad'da ise bir soygun ihbarı öne çıkıyor.",
+   "anket": {
+    "soru": "Kreş çalışanlarının grevini haklı buluyor musun?",
+    "soru_no": "Støtter du streiken i barnehagene?",
+    "secenekler": [
+     {
+      "tr": "Evet",
+      "no": "Ja"
+     },
+     {
+      "tr": "Hayır",
+      "no": "Nei"
+     },
+     {
+      "tr": "Emin değilim",
+      "no": "Vet ikke"
+     }
+    ],
+    "haber": "2026-12-22-barnehagestreik"
+   }
   },
   {
    "dato": "2026-12-21",
