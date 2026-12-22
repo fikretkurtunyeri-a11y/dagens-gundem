@@ -26,6 +26,8 @@ def published(url):
     if not m:
         raise ValueError("fant ikke article:published_time")
     t = datetime.datetime.fromisoformat((m.group(1) or m.group(2)).replace("Z", "+00:00"))
+    if t.tzinfo is None:  # official sites may omit the offset
+        t = t.replace(tzinfo=OSLO)
     return t.astimezone(OSLO).isoformat(timespec="seconds")
 
 
