@@ -30,6 +30,23 @@
     krim:      { ikon: "🚨", tr: "Asayiş",     no: "Krim",       c1: "#4a1f1f", c2: "#a34b4b" },
     nyheter:   { ikon: "📰", tr: "Haber",      no: "Nyheter",    c1: "#0b2a4a", c2: "#3f6d9e" }
   };
+  // Keşfet süzgeçleri. Konu, haberin temasından çıkar; haberde ek olarak "konular": ["hak"] gibi alan olabilir.
+  // Anahtarlar scripts/build.py içindeki KONULAR ve YERLER ile aynı olmalı.
+  const KONU = [
+    { key: "hak",       ikon: "🪪", tr: "NAV, UDI, haklar", tema: [] },
+    { key: "is",        ikon: "💼", tr: "İş ve para",       tema: ["okonomi", "landbruk", "energi"] },
+    { key: "suc",       ikon: "🚨", tr: "Suç ve hukuk",     tema: ["krim", "rett"] },
+    { key: "siyaset",   ikon: "🏛️", tr: "Siyaset",          tema: ["politikk", "valg"] },
+    { key: "toplum",    ikon: "🤝", tr: "Toplum",           tema: ["samfunn", "mat", "nyheter"] },
+    { key: "saglik",    ikon: "🏥", tr: "Sağlık",           tema: ["helse"] },
+    { key: "egitim",    ikon: "🎓", tr: "Eğitim",           tema: ["utdanning"] },
+    { key: "sanat",     ikon: "🎭", tr: "Kültür ve sanat",  tema: ["kultur", "jul"] },
+    { key: "spor",      ikon: "⚽", tr: "Spor",             tema: ["sport"] },
+    { key: "ulasim",    ikon: "🚆", tr: "Ulaşım ve hava",   tema: ["trafikk", "vaer", "natur"] },
+    { key: "teknoloji", ikon: "💻", tr: "Teknoloji",        tema: ["teknologi"] },
+    { key: "savas",     ikon: "🛡️", tr: "Savaş",            tema: ["krig"] }
+  ];
+  const YER = [["arendal", "Arendal"], ["grimstad", "Grimstad"], ["lillesand", "Lillesand"], ["kristiansand", "Kristiansand"], ["tvedestrand", "Tvedestrand"], ["risor", "Risør"], ["froland", "Froland"], ["birkenes", "Birkenes"], ["amli", "Åmli"], ["gjerstad", "Gjerstad"], ["vegarshei", "Vegårshei"]];
   const AYLAR = ["Ocak","Şubat","Mart","Nisan","Mayıs","Haziran","Temmuz","Ağustos","Eylül","Ekim","Kasım","Aralık"];
   const GUNLER = ["Pazar","Pazartesi","Salı","Çarşamba","Perşembe","Cuma","Cumartesi"];
   const MANEDER = ["januar","februar","mars","april","mai","juni","juli","august","september","oktober","november","desember"];
@@ -189,6 +206,22 @@
   const secOf = a => SECTIONS.find(s => s.key === a.seksjon) || SECTIONS[0];
   const plusPill = `<span class="pill plus">Abone haberi</span>`;
 
+  // ---------- paylaşma ----------
+  // h/<id>.html sayfalarını scripts/build.py üretir: WhatsApp başlığı ve görseli oradan okur, okur ise habere yönlenir.
+  const payUrl = id => new URL(`h/${id}.html`, location.origin + location.pathname.replace(/[^/]*$/, "")).href;
+  const waUrl = a => "https://wa.me/?text=" + encodeURIComponent(`${a.tittel_tr}\n${payUrl(a.id)}`);
+  document.addEventListener("click", async e => {
+    const b = e.target.closest("[data-paylas]");
+    if (!b) return;
+    const url = payUrl(b.dataset.paylas), title = b.dataset.baslik;
+    if (navigator.share) {
+      try { await navigator.share({ title, text: title, url }); return; }
+      catch (err) { if (err.name === "AbortError") return; } // okur vazgeçti
+    }
+    try { await navigator.clipboard.writeText(url); toast("Link kopyalandı"); }
+    catch (err) { prompt("Haberin linki:", url); }
+  });
+
   function articleView(a, dato) {
     const sec = secOf(a);
     const words = (a.ord || []).map(w => `<li>${wordFace(w)}${addBtn(wordObj(w, a, dato))}</li>`).join("");
@@ -204,6 +237,7 @@
         ${a.no ? `<div class="no-box"><span class="lbl">Lett norsk · A2–B1</span><p lang="nb">${esc(a.no)}</p></div>` : ""}
         ${words ? `<div class="words-h">Önemli kelimeler <span class="muted">· kelimeye dokun: anlamı · + listene ekle</span></div><ul class="words">${words}</ul>` : ""}
         <div class="src"><a href="${esc(safeUrl(a.kilde.url))}" target="_blank" rel="noopener">Orijinal haber: ${esc(a.kilde.navn)} ↗</a>${a.kilde.abonnement ? plusPill : ""}${nyn}</div>
+        <div class="paylas"><span>Bu haberi arkadaşına gönder</span><a class="btn wa" href="${esc(waUrl(a))}" target="_blank" rel="noopener">WhatsApp</a><button class="btn alt" data-paylas="${esc(a.id)}" data-baslik="${esc(a.tittel_tr)}">Paylaş</button></div>
       </div>
     </article>`;
   }
@@ -249,7 +283,7 @@
     let n = Math.max(SAYFA, shown || 0);
     suzgec = key;
     const chips = [{ route: "", tr: "Hepsi" }, ...SECTIONS].map(s =>
-      `<a class="chip${s.route === key ? " on" : ""}${s.key ? " sec-" + s.key : ""}" href="#/${s.route}"${s.route === key ? ' aria-current="true"' : ""}>${s.tr}</a>`).join("");
+      `<a class="chip${s.route === key ? " on" : ""}${s.key ? " sec-" + s.key : ""}" href="#/${s.route}"${s.route === key ? ' aria-current="true"' : ""}>${s.tr}</a>`).join("") + `<a class="chip ara" href="#/kesfet" aria-label="Keşfet: haber ara"><span aria-hidden="true">🔍</span><span class="ara-ad">Keşfet</span></a>`;
     const satir = key ? null : await satirlar();
     const kartlar = (from, to) => list.slice(from, to).map((a, i) => {
       const sira = from + i + 1;
@@ -269,18 +303,19 @@
     };
   }
 
-  const geriBar = `<div class="geribar"><a class="geri" data-geri href="#/">← Haberlere dön</a></div>`;
+  const kesfetten = () => parca((history.state || {}).nereden)[0] === "kesfet";
+  const geriBar = a => `<div class="geribar"><a class="geri" data-geri href="#/">← ${kesfetten() ? "Keşfet'e" : "Haberlere"} dön</a>${a ? `<button class="payb" data-paylas="${esc(a.id)}" data-baslik="${esc(a.tittel_tr)}">Paylaş</button>` : ""}</div>`;
   async function renderArticle(id) {
     const dato = String(id).slice(0, 10); // haber id'si her zaman günün tarihiyle başlar
     const a = /^\d{4}-\d\d-\d\d$/.test(dato) ? ((await getIssue(dato)).artikler || []).find(x => x.id === id) : null;
-    app.innerHTML = geriBar + (a ? articleView(a, dato) : `<p>Bu haber bulunamadı.</p>`);
+    app.innerHTML = geriBar(a) + (a ? articleView(a, dato) : `<p>Bu haber bulunamadı.</p>`);
     app.querySelector("[data-geri]").setAttribute("href", "#/" + suzgec);
   }
 
   async function renderDay(d) {
     const feed = await getFeed(), is = await getIssue(d);
     const list = feed.haberler.filter(a => a.dato === d);
-    app.innerHTML = `<a class="backlink" href="#/arsiv">← Önceki günler</a><div class="sechead"><h1>${esc(trDate(d))}</h1><p class="muted">${esc(is.leder_tr || "")}</p></div>
+    app.innerHTML = `<a class="backlink" href="#/kesfet">← Keşfet</a><div class="sechead"><h1>${esc(trDate(d))}</h1><p class="muted">${esc(is.leder_tr || "")}</p></div>
       <div class="feed">${list.map(feedCard).join("")}</div>
       ${is.prat && is.prat.length ? `<div class="cta"><a class="btn alt" href="#/sohbet/${esc(d)}">💬 O günün Småprat konuları</a></div>` : ""}`;
   }
@@ -312,15 +347,84 @@
         <a href="#/quiz"><span class="ti">🎯</span><b>Haftalık quiz</b><span>Bu haftanın haberleri ve kelimeleri</span></a>
         <a href="#/kelimeler"><span class="ti">📚</span><b>Kelime arşivi</b><span>Bütün kelimeler, orijinal cümleleriyle</span></a>
         <a href="#/listem"><span class="ti">⭐</span><b>Kelime listem</b><span>${n ? n + " kelime · kartlarla çalış" : "+ ile eklediğin kelimeler"}</span></a>
-        <a href="#/arsiv"><span class="ti">🗂️</span><b>Önceki günler</b><span>Haber arşivi</span></a>
       </div>`;
   }
   const back = `<a class="backlink" href="#/ogren">← Öğren</a>`;
 
-  async function renderArchive() {
-    const idx = await getIndex();
-    app.innerHTML = back + `<div class="sechead"><h1>🗂️ Önceki günler</h1></div>
-      <div class="arch">${idx.issues.map(i => `<a href="#/sayi/${esc(i.dato)}"><b>${esc(trDate(i.dato))}</b><br><span class="muted">${esc(i.leder_tr || "")}</span></a>`).join("")}</div>`;
+  // ---------- Keşfet: arama ve süzgeçler ----------
+  const kes = { q: "", tarih: "", gun: "", yer: "", konu: "" }; // habere girip dönünce aynı arama kalsın
+  const HARF = { "ı": "i", "ø": "o", "æ": "ae" };
+  const kucuk = s => " " + String(s || "").replace(/İ/g, "i").toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ") + " ";
+  const sade = s => kucuk(s).normalize("NFD").replace(/\p{M}/gu, "").replace(/[ıøæ]/g, c => HARF[c]);
+  // Kelime başından arar («arendal» → «Arendal'da»). Özel harfsiz yazılan kelime özel harfli olanı da bulur, tersi olmaz.
+  function eslesir(metin, q) {
+    return kucuk(q).trim().split(" ").filter(Boolean).every(k => {
+      const s = sade(k).trim();
+      return s === k ? metin.sade.includes(" " + k) : metin.tam.includes(" " + k) || metin.buyuk.includes(" " + k);
+    });
+  }
+  const konuVar = (a, key) => (a.konular || []).includes(key) || KONU.find(k => k.key === key).tema.includes(a.tema);
+  function yerVar(a, yer) {
+    if (SECTIONS.some(s => s.key === yer)) return a.seksjon === yer || (yer === "agder" && (a.yer || []).length > 0);
+    return (a.yer || []).includes(yer);
+  }
+
+  async function renderKesfet(shown) {
+    const feed = await getFeed();
+    const aylar = [...new Set(feed.haberler.map(a => a.dato.slice(0, 7)))];
+    const bugun = oslo(new Date()).gun, gunOf = a => oslo(new Date(a.publisert)).gun;
+    const metinler = {}; let hazir = false, n = Math.max(SAYFA, shown || 0);
+    const sec = (id, ad, ilk, liste) => `<label class="ksec"><span>${ad}</span><select data-k="${id}"><option value="">${ilk}</option>${liste.map(([k, v]) => `<option value="${k}"${kes[id] === k ? " selected" : ""}>${v}</option>`).join("")}</select></label>`;
+    const varOlan = YER.filter(([k]) => feed.haberler.some(a => (a.yer || []).includes(k)));
+    app.innerHTML = `<div class="sechead"><h1>🔍 Keşfet</h1><p class="muted">Bütün haberlerde ara. Türkçe ya da Norveççe yazabilirsin.</p></div>
+      <div id="kust"></div>
+      <input class="search" type="search" placeholder="Kelime, yer ya da kişi adı…" aria-label="Haberlerde ara" enterkeyhint="search">
+      <div class="ksecler">${sec("tarih", "Tarih", "Bütün günler", [["bugun", "Bugün"], ["7", "Son 7 gün"], ["30", "Son 30 gün"], ["gun", "Gün seç…"]])}
+        ${sec("yer", "Yer", "Her yer", [["norge", "Norveç geneli"], ["agder", "Agder (hepsi)"], ...varOlan, ["verden", "Dünya"]])}
+        ${sec("konu", "Konu", "Bütün konular", KONU.map(k => [k.key, k.ikon + " " + k.tr]))}</div>
+      <input class="kgun" type="date" aria-label="Gün seç" max="${bugun}" min="${feed.haberler.map(gunOf).sort()[0] || ""}" hidden>
+      <div class="ksonuc"><p class="count" role="status"></p><button class="temizle" hidden>Süzgeçleri temizle</button></div>
+      <div class="feed"></div><div class="cta center"><button class="btn alt" id="more">Daha fazla göster</button></div>`;
+    const el = s => app.querySelector(s);
+    const input = el(".search"), gun = el(".kgun"), grid = el(".feed"), more = el("#more"), sayi = el(".count"), sil = el(".temizle");
+    input.value = kes.q; gun.value = kes.gun;
+    function uyar(a) {
+      const g = gunOf(a), fark = gunSayisi(bugun) - gunSayisi(g);
+      if (kes.tarih === "bugun" && g !== bugun) return false;
+      if (kes.tarih === "gun" && kes.gun && g !== kes.gun) return false;
+      if (Number(kes.tarih) && fark >= Number(kes.tarih)) return false;
+      if (kes.yer && !yerVar(a, kes.yer)) return false;
+      if (kes.konu && !konuVar(a, kes.konu)) return false;
+      return !kes.q.trim() || eslesir(metinler[a.id] || (metinler[a.id] = metin(a, "")), kes.q);
+    }
+    function metin(a, ek) {
+      const ham = [a.tittel_tr, a.tittel_no, ek, ...(a.yer || []).map(y => (YER.find(x => x[0] === y) || [0, "Agder"])[1])].join(" ");
+      return { tam: kucuk(ham), buyuk: kucuk(ham.toLocaleLowerCase("tr")), sade: sade(ham) };
+    }
+    function ciz() {
+      const list = feed.haberler.filter(uyar), suzuk = kes.q.trim() || kes.tarih || kes.yer || kes.konu;
+      gun.hidden = kes.tarih !== "gun";
+      sayi.textContent = list.length ? `${list.length} haber` : kes.q.trim() && !hazir ? "Aranıyor…" : "Buna uyan haber yok. Daha kısa bir kelime dene ya da süzgeci kaldır.";
+      sil.hidden = !suzuk;
+      grid.innerHTML = list.slice(0, n).map(feedCard).join("");
+      app.dataset.shown = n; more.hidden = n >= list.length;
+    }
+    const degis = () => { n = SAYFA; ciz(); };
+    async function yukle() { // özetlerin metni yalnızca arama yapılınca, ay ay iner
+      if (hazir) return;
+      const parcalar = await Promise.all(aylar.map(m => getJSON(`data/arama/${m}.json`).catch(() => ({}))));
+      const hepsi = Object.assign({}, ...parcalar);
+      feed.haberler.forEach(a => { metinler[a.id] = metin(a, hepsi[a.id] || ""); });
+      hazir = true;
+    }
+    input.addEventListener("focus", yukle, { once: true });
+    input.addEventListener("input", async () => { kes.q = input.value; degis(); if (!hazir) { await yukle(); ciz(); } });
+    app.querySelectorAll("select").forEach(s => s.onchange = () => { kes[s.dataset.k] = s.value; if (s.value === "gun" && !kes.gun) { kes.gun = bugun; gun.value = bugun; } degis(); });
+    gun.onchange = () => { kes.gun = gun.value; degis(); };
+    sil.onclick = () => { Object.keys(kes).forEach(k => { kes[k] = ""; }); input.value = gun.value = ""; app.querySelectorAll("select").forEach(s => { s.value = ""; }); degis(); };
+    more.onclick = () => { n += SAYFA; ciz(); };
+    if (kes.q.trim()) await yukle();
+    ciz();
   }
 
   function wordCard(w, mode) { // grup başlığında yazan (haber adı, gün) kartta tekrarlanmaz
@@ -484,7 +588,7 @@
     app.innerHTML = back + `<div class="prose"><div class="sechead"><h1>ℹ️ Hakkında</h1></div>
       <p><b>Dagens Gündem</b>, Norveç'te yaşayan Türkçe konuşanlar için yarı Türkçe yarı Norveççe bir haber sitesidir. Amaç: Norveç, Agder (Arendal, Grimstad, Lillesand, Kristiansand ve çevresi) ve dünya gündemini takip etmek, Norveçlilerle bu konularda sohbet edebilmek ve bu arada Norveççeyi geliştirmek.</p>
       <h2>Nasıl kullanılır?</h2>
-      <ul><li><b>Haberler</b>: bütün haberler tek akışta, en yenisi en üstte. Saat, orijinal haberin yayınlandığı saattir. Üstteki düğmelerle Norveç, Agder ya da Dünya haberlerini süzebilirsin.</li><li><b>Habere dokununca</b>: Türkçe özet, arka plan (Bakgrunn), basit Norveççe metin, önemli kelimeler ve orijinal haberin linki açılır. Geri dönünce kaldığın yerden devam edersin.</li><li><b>Småprat</b> (Norveççede «havadan sudan sohbet»): Norveçlilerle bugün konuşabileceğin konular ve hazır cümleler.</li><li><b>Öğren</b>: haftalık quiz, günün kelimesi, kelime arşivi, kendi kelime listen ve önceki günler.</li></ul>
+      <ul><li><b>Haberler</b>: bütün haberler tek akışta, en yenisi en üstte. Saat, orijinal haberin yayınlandığı saattir. Üstteki düğmelerle Norveç, Agder ya da Dünya haberlerini süzebilirsin.</li><li><b>Habere dokununca</b>: Türkçe özet, arka plan (Bakgrunn), basit Norveççe metin, önemli kelimeler ve orijinal haberin linki açılır. Geri dönünce kaldığın yerden devam edersin.</li><li><b>Småprat</b> (Norveççede «havadan sudan sohbet»): Norveçlilerle bugün konuşabileceğin konular ve hazır cümleler.</li><li><b>Öğren</b>: haftalık quiz, günün kelimesi, kelime arşivi ve kendi kelime listen.</li><li><b>Keşfet</b>: Haberler sayfasının üstündeki 🔍 düğmesi. Eski yeni bütün haberlerde kelime, tarih, yer ve konuya göre arama yaparsın.</li><li><b>Paylaş</b>: haberin üstündeki ya da altındaki düğmeyle haberi arkadaşlarına gönderirsin.</li></ul>
       <h2>Kelimeler</h2>
       <p>İsimlerin artikeli parantez içinde (ör. <i>sluttpakke (en)</i>), fiiller «å» ile yazılır ve arşivde ayrı bölümde durur. Kelimeye dokununca Türkçesi açılır. Kelimenin haberde geçtiği cümlede kelime kalın yazılır.</p>
       <h2>Ne zaman yenilenir?</h2>
@@ -511,7 +615,7 @@
   // 2) Menü sekmeleri: başka sekmeden gelince o sekmede en son bakılan sayfa, kaldığı yerden açılır.
   //    Aynı sekmeye tekrar basınca: alt sayfadaysa sekmenin ana sayfasına (kaldığı yere), ana sayfadaysa en başa.
   history.scrollRestoration = "manual";
-  const OGREN = ["ogren", "quiz", "kelimeler", "listem", "arsiv", "hakkinda", "sayi"];
+  const OGREN = ["ogren", "quiz", "kelimeler", "listem", "hakkinda"];
   const norm = h => (!h || h === "#" ? "#/" : h);
   const parca = h => norm(h).replace(/^#\/?/, "").split("/");
   const sekmeOf = h => { const r = parca(h)[0]; return r === "sohbet" ? "sohbet" : OGREN.includes(r) ? "ogren" : ""; };
@@ -551,7 +655,7 @@
     const simdi = norm(location.hash), st = history.state || {};
     if (a.hasAttribute("data-geri")) {
       e.preventDefault();
-      if (st.nereden && anaSayfaMi(st.nereden) && sekmeOf(st.nereden) === "") history.back();
+      if (st.nereden && (kesfetten() || (anaSayfaMi(st.nereden) && sekmeOf(st.nereden) === ""))) history.back();
       else don((sekmeler[""] || {}).ana || "#/");
       return;
     }
@@ -619,7 +723,7 @@
       else if (r === "quiz") await renderQuiz();
       else if (r === "kelimeler") await renderWords(arg);
       else if (r === "listem") renderListem();
-      else if (r === "arsiv") await renderArchive();
+      else if (r === "kesfet" || r === "arsiv") await renderKesfet(n); // #/arsiv: eski link
       else if (r === "hakkinda") renderAbout();
       else await renderFeed("", n);
       acik = hash;

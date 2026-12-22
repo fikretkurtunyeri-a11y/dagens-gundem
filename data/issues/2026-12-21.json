@@ -133,7 +133,10 @@
         "riktig": 1
       },
       "tema": "okonomi",
-      "publisert": "2026-12-21T12:43:56+01:00"
+      "publisert": "2026-12-21T12:43:56+01:00",
+      "konular": [
+        "is"
+      ]
     },
     {
       "id": "2026-12-21-barneekteskap",
@@ -319,7 +322,10 @@
         "riktig": 1
       },
       "tema": "energi",
-      "publisert": "2026-12-19T15:03:28+01:00"
+      "publisert": "2026-12-19T15:03:28+01:00",
+      "yer": [
+        "agder"
+      ]
     },
     {
       "id": "2026-12-21-sykehus",
@@ -391,7 +397,12 @@
         "riktig": 1
       },
       "tema": "helse",
-      "publisert": "2026-12-21T14:11:38+01:00"
+      "publisert": "2026-12-21T14:11:38+01:00",
+      "yer": [
+        "agder",
+        "arendal",
+        "kristiansand"
+      ]
     },
     {
       "id": "2026-12-21-maling-arendal",
@@ -452,7 +463,10 @@
         "lisens_url": "https://creativecommons.org/licenses/by/2.5",
         "side": "https://commons.wikimedia.org/wiki/File:Arendal_Utsikt_02.JPG",
         "alt": "Arendal'ın tepeden görünüşü"
-      }
+      },
+      "yer": [
+        "arendal"
+      ]
     },
     {
       "id": "2026-12-21-matsentralen",
@@ -514,7 +528,13 @@
         "riktig": 0
       },
       "tema": "mat",
-      "publisert": "2026-12-21T11:01:46+01:00"
+      "publisert": "2026-12-21T11:01:46+01:00",
+      "yer": [
+        "agder"
+      ],
+      "konular": [
+        "is"
+      ]
     },
     {
       "id": "2026-12-21-ferje-arendal",
@@ -574,7 +594,10 @@
         "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
         "side": "https://commons.wikimedia.org/wiki/File:ArendalPollen.jpg",
         "alt": "Arendal, Pollen"
-      }
+      },
+      "yer": [
+        "arendal"
+      ]
     },
     {
       "id": "2026-12-21-ukraina",

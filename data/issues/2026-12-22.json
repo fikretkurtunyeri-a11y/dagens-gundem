@@ -360,7 +360,10 @@
         "lisens_url": "https://creativecommons.org/licenses/by/3.0",
         "side": "https://commons.wikimedia.org/wiki/File:Tyholmen_Arendal.jpg",
         "alt": "Tyholmen, Arendal"
-      }
+      },
+      "yer": [
+        "arendal"
+      ]
     },
     {
       "id": "2026-12-22-ran-grimstad",
@@ -437,7 +440,10 @@
         "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
         "side": "https://commons.wikimedia.org/wiki/File:Grimstad_05.jpg",
         "alt": "Grimstad kıyısı ve deniz fenerleri"
-      }
+      },
+      "yer": [
+        "grimstad"
+      ]
     },
     {
       "id": "2026-12-22-hovagveien",
@@ -507,7 +513,10 @@
         "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
         "side": "https://commons.wikimedia.org/wiki/File:FV401P_x_FV226_H%C3%B8v%C3%A5g.jpg",
         "alt": "Høvåg'da bir yol kavşağı"
-      }
+      },
+      "yer": [
+        "lillesand"
+      ]
     },
     {
       "id": "2026-12-22-taekwondo-lillesand",
@@ -568,7 +577,10 @@
         ],
         "riktig": 0
       },
-      "publisert": "2026-12-22T05:00:00+01:00"
+      "publisert": "2026-12-22T05:00:00+01:00",
+      "yer": [
+        "lillesand"
+      ]
     },
     {
       "id": "2026-12-22-iran-kuwait",
@@ -818,7 +830,10 @@
         ],
         "riktig": 0
       },
-      "publisert": "2026-12-22T16:18:59+01:00"
+      "publisert": "2026-12-22T16:18:59+01:00",
+      "yer": [
+        "kristiansand"
+      ]
     },
     {
       "id": "2026-12-22-barnetillegg-arendal",
@@ -887,7 +902,13 @@
         "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
         "side": "https://commons.wikimedia.org/wiki/File:%C3%98vreTyholmsveiKRG2013_(1).jpg",
         "alt": "Tyholmen'de bir sokak, Arendal"
-      }
+      },
+      "yer": [
+        "arendal"
+      ],
+      "konular": [
+        "hak"
+      ]
     },
     {
       "id": "2026-12-22-barnehagestreik",
@@ -957,7 +978,13 @@
         "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
         "side": "https://commons.wikimedia.org/wiki/File:Ein_leikeplass.JPG",
         "alt": "Norveç'te bir çocuk parkı"
-      }
+      },
+      "yer": [
+        "kristiansand"
+      ],
+      "konular": [
+        "is"
+      ]
     },
     {
       "id": "2026-12-22-roblox",
@@ -1081,7 +1108,10 @@
         ],
         "riktig": 0
       },
-      "publisert": "2026-12-21T13:35:24+01:00"
+      "publisert": "2026-12-21T13:35:24+01:00",
+      "yer": [
+        "kristiansand"
+      ]
     },
     {
       "id": "2026-12-22-julevaeret",
@@ -1264,7 +1294,10 @@
         "lisens_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
         "side": "https://commons.wikimedia.org/wiki/File:Sparebanken_Norge_Arena_Kristiansand_,_building.jpg",
         "alt": "Start'ın stadı, Kristiansand"
-      }
+      },
+      "yer": [
+        "kristiansand"
+      ]
     },
     {
       "id": "2026-12-22-vy-sorlandsbanen",
@@ -1316,7 +1349,12 @@
         ],
         "riktig": 1
       },
-      "publisert": "2026-12-22T17:53:22+01:00"
+      "publisert": "2026-12-22T17:53:22+01:00",
+      "yer": [
+        "agder",
+        "arendal",
+        "kristiansand"
+      ]
     },
     {
       "id": "2026-12-22-flyktninger-grimstad",
@@ -1377,7 +1415,13 @@
         ],
         "riktig": 1
       },
-      "publisert": "2026-12-22T17:45:00+01:00"
+      "publisert": "2026-12-22T17:45:00+01:00",
+      "yer": [
+        "grimstad"
+      ],
+      "konular": [
+        "hak"
+      ]
     },
     {
       "id": "2026-12-22-rorosbanen",
