@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Okur ilgisi: son 7 günde neler okundu, tepkiler ve anket sonuçları (yalnızca toplam sayılar).
+"""Okur ilgisi: son 7 günde neler okundu ve anket sonuçları (yalnızca toplam sayılar).
 
 python3 scripts/ilgi.py   – haber seçerken bakılır; nasıl kullanılacağı CLAUDE.md'de.
 """
@@ -38,8 +38,7 @@ def main():
     total = sum(reads.values())
     print(f"Okunan haber (7 gün): {total}")
     for i, n in reads.most_common(10):
-        react = counts("tepki/" + i)
-        print(f"  {n:4}  [{feed[i]['seksjon']}/{feed[i]['tema']}] {feed[i]['tittel_tr']}  tepki: {sum(react.values())}")
+        print(f"  {n:4}  [{feed[i]['seksjon']}/{feed[i]['tema']}] {feed[i]['tittel_tr']}")
     # Yayınlanan haber başına okunma: çok haber çıkan konu haksız avantaj almasın
     published = collections.Counter(a["tema"] for a in feed.values() if a["dato"] in days)
     by_theme = collections.Counter()

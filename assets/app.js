@@ -261,8 +261,9 @@
     }, 4000);
   }
 
+  const TEPKI_ACIK = false; // Fikret şimdilik istemedi (2026-12-23); geri açmak için true yap
   const TEPKI = [["b", "👍", "Beğendim"], ["k", "❤️", "Sevdim"], ["s", "😮", "Şaşırdım"], ["u", "😢", "Üzüldüm"]];
-  const tepkiYeri = id => `<div class="tepki" data-tepki="${esc(id)}" role="group" aria-label="Tepkin">${TEPKI.map(([k, i, ad]) => `<button data-t="${k}" aria-label="${ad}" aria-pressed="false"><span aria-hidden="true">${i}</span><b></b></button>`).join("")}</div>`;
+  const tepkiYeri = id => !TEPKI_ACIK ? "" : `<div class="tepki" data-tepki="${esc(id)}" role="group" aria-label="Tepkin">${TEPKI.map(([k, i, ad]) => `<button data-t="${k}" aria-label="${ad}" aria-pressed="false"><span aria-hidden="true">${i}</span><b></b></button>`).join("")}</div>`;
   async function tepkiKur(id) {
     const kutu = app.querySelector(".tepki"); if (!kutu) return;
     let s = {}, mesgul = false;
@@ -764,7 +765,7 @@
       <h2>Bize yaz</h2>
       <p>Bir hata mı gördün, bir önerin mi var? <a href="${esc(yazUrl)}">${esc(POSTA)}</a></p>
       <h2>Sayılar ve gizlilik</h2>
-      <p>Site yalnızca toplamları sayar: kaç ziyaret oldu, hangi haber kaç kez okundu, hangi tepki ve anket şıkkı kaç kez seçildi. Ülke, cihazın saat diliminden kabaca tahmin edilir. İsim, kayıt ve çerez yoktur; kimin ne okuduğu ya da ne seçtiği saklanmaz. Kendi oyun ve tepkin yalnızca bu cihazda hatırlanır. Sayaçlar Google'ın Firebase hizmetinde durur; her internet bağlantısında olduğu gibi Google bağlantı sırasında IP adresini görür, biz görmeyiz. Tarayıcında «Beni izleme» açıksa ziyaretin sayılmaz. <a href="#/sayilar">Site istatistikleri</a></p>
+      <p>Site yalnızca toplamları sayar: kaç ziyaret oldu, hangi haber kaç kez okundu, hangi anket şıkkı kaç kez seçildi. Ülke, cihazın saat diliminden kabaca tahmin edilir. İsim, kayıt ve çerez yoktur; kimin ne okuduğu ya da ne seçtiği saklanmaz. Kendi oyun yalnızca bu cihazda hatırlanır. Sayaçlar Google'ın Firebase hizmetinde durur; her internet bağlantısında olduğu gibi Google bağlantı sırasında IP adresini görür, biz görmeyiz. Tarayıcında «Beni izleme» açıksa ziyaretin sayılmaz. <a href="#/sayilar">Site istatistikleri</a></p>
       <h2>Telif ve görseller</h2>
       <p>Haber metinleri kopyalanmaz. Özetler kendi sözlerimizle yazılır ve her zaman orijinal habere link verilir. Kelime arşivindeki örnek cümleler tek cümlelik kısa alıntılardır. Abonelik gerektiren haberler sadece kısa bilgi ve link olarak verilir. Haber sitelerinin fotoğrafları kullanılmaz; görseller sitenin kendi konu illüstrasyonları ya da serbest lisanslı Wikimedia Commons fotoğraflarıdır.</p>
       <h2>Kaynaklar</h2>
