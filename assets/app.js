@@ -163,15 +163,23 @@
   });
 
   // ---------- shared pieces ----------
+  function cizim(tema) {
+    const t = TEMA[tema] || TEMA.nyheter;
+    return `<span class="art" style="--c1:${t.c1};--c2:${t.c2}" aria-hidden="true"><span class="art-ikon">${t.ikon}</span></span>`;
+  }
+  // Fotoğraf yüklenemezse kırık resim yerine konu çizimi gösterilir (error olayı yukarı çıkmaz, bu yüzden capture).
+  document.addEventListener("error", e => {
+    const f = e.target.closest && e.target.closest(".photo");
+    if (f) f.outerHTML = cizim(f.dataset.tema);
+  }, true);
   // Bütün görseller aynı oranda. link=false: kartın kendisi link olduğu için künye düz yazı olur.
   function visual(a, link) {
-    const t = TEMA[a.tema] || TEMA.nyheter;
     if (a.bilde && a.bilde.url) {
       const lis = esc(a.bilde.lisens || "Wikimedia Commons");
-      return `<span class="photo"><img src="${esc(safeUrl(a.bilde.url))}" alt="${esc(a.bilde.alt || "")}" loading="lazy" decoding="async">
+      return `<span class="photo" data-tema="${esc(a.tema)}"><img src="${esc(safeUrl(a.bilde.url))}" alt="${esc(a.bilde.alt || "")}" loading="lazy" decoding="async">
         <span class="cap">Foto: ${esc(a.bilde.kreditt || "")} · ${link ? `<a href="${esc(safeUrl(a.bilde.side))}" target="_blank" rel="noopener">${lis}</a>` : lis}</span></span>`;
     }
-    return `<span class="art" style="--c1:${t.c1};--c2:${t.c2}" aria-hidden="true"><span class="art-ikon">${t.ikon}</span></span>`;
+    return cizim(a.tema);
   }
   function wordObj(w, a, dato) {
     return { no: w.no, klasse: w.klasse, kjonn: w.kjonn, form: w.form, tr: w.tr, setning: w.setning, setning_tr: w.setning_tr, artikkel: a.id, tittel_tr: a.tittel_tr, url: a.kilde && a.kilde.url, dato };
@@ -190,7 +198,7 @@
         <h1>${esc(a.tittel_tr)}</h1>
         <p class="no-title" lang="nb">${esc(a.tittel_no)}</p>
         <p class="tr-text">${esc(a.tr)}</p>
-        ${a.bakgrunn ? `<details class="bg" open><summary>Bakgrunn – arka plan ve neden önemli</summary><p>${esc(a.bakgrunn)}</p></details>` : ""}
+        ${a.bakgrunn ? `<details class="bg"><summary>Bakgrunn – arka plan ve neden önemli</summary><p>${esc(a.bakgrunn)}</p></details>` : ""}
         ${a.no ? `<div class="no-box"><span class="lbl">Lett norsk · A2–B1</span><p lang="nb">${esc(a.no)}</p></div>` : ""}
         ${words ? `<div class="words-h">Önemli kelimeler <span class="muted">· kelimeye dokun: anlamı · + listene ekle</span></div><ul class="words">${words}</ul>` : ""}
         <div class="src"><a href="${esc(safeUrl(a.kilde.url))}" target="_blank" rel="noopener">Orijinal haber: ${esc(a.kilde.navn)} ↗</a>${a.kilde.abonnement ? plusPill : ""}${nyn}</div>
@@ -207,15 +215,30 @@
   }
 
   // ---------- pages ----------
-  async function tiles() {
+  const ARA = 6; // akışta kaç haberde bir ince satır gelir
+  const gunSayisi = d => Math.round(parseDate(d).getTime() / 864e5);
+  // Akıştaki ince satırlar: sırayla Sohbet, quiz, kelime arşivi, Listem (yalnızca kelime kaydedene).
+  // Dönen işlev k. satırı verir; her turda konu, soru ve kelime değişir.
+  async function satirlar() {
     const idx = await getIndex(), is = await getIssue(idx.latest);
-    const words = (is.artikler || []).flatMap(a => a.ord || []);
-    const pick = words.length ? words[parseDate(is.dato).getDate() % words.length] : null;
-    return `<div class="tiles">
-      ${is.prat && is.prat.length ? `<a class="tile t-prat" href="#/sohbet"><span class="ti">${esc(is.prat[0].ikon || "💬")}</span><b>Bugün bunu konuşabilirsin</b><span>${esc(is.prat[0].tema_tr)}${is.prat.length > 1 ? ` ve ${is.prat.length - 1} konu daha` : ""}</span></a>` : ""}
-      <a class="tile t-quiz" href="#/quiz"><span class="ti">🧠</span><b>Haftalık quiz</b><span>Bu haftanın haber ve kelimeleri</span></a>
-      ${pick ? `<div class="tile t-word"><span class="ti">📌</span><b>Günün kelimesi</b>${wordFace(pick)}${sentence(pick)}</div>` : ""}
-    </div>`;
+    const arts = is.artikler || [], prat = is.prat || [], gun = gunSayisi(is.dato);
+    const sorular = arts.filter(a => a.quiz).map(a => a.quiz.q);
+    const kelimeler = arts.flatMap(a => a.ord || []).filter(w => w.klasse === "subst" || w.klasse === "verb");
+    const n = listem.all().length;
+    const turler = [];
+    if (prat.length) turler.push(t => { const p = prat[t % prat.length]; return ["sohbet", p.ikon || "💬", "Sohbet", p.tema_tr, "sohbet"]; });
+    if (sorular.length) turler.push(t => ["quiz", "🧠", "Haftalık quiz", sorular[(gun + t) % sorular.length], "quiz"]);
+    if (kelimeler.length) turler.push(t => {
+      const w = kelimeler[(gun + t * 7) % kelimeler.length], yalin = w.no.replace(/\s*\(.*\)$/, "");
+      const soru = `«${w.klasse === "verb" ? "å" : w.kjonn} ${yalin}» ne demek?`;
+      return ["kelime", "📚", "Kelime arşivi", soru, "kelimeler/" + encodeURIComponent(yalin)];
+    });
+    if (n) turler.push(() => ["listem", "⭐", "Kelime listem", `Listende ${n} kelime var, kartlarla tekrar et`, "listem"]);
+    return k => {
+      if (!turler.length) return "";
+      const [tur, ikon, ad, metin, yol] = turler[k % turler.length](Math.floor(k / turler.length));
+      return `<a class="satir s-${tur}" href="#/${esc(yol)}"><span class="s-ikon" aria-hidden="true">${esc(ikon)}</span><span class="s-metin"><small>${ad}</small><b>${esc(metin)}</b></span><span class="s-ok" aria-hidden="true">›</span></a>`;
+    };
   }
 
   async function renderFeed(key, shown) {
@@ -225,18 +248,21 @@
     suzgec = key;
     const chips = [{ route: "", tr: "Hepsi" }, ...SECTIONS].map(s =>
       `<a class="chip${s.route === key ? " on" : ""}${s.key ? " sec-" + s.key : ""}" href="#/${s.route}"${s.route === key ? ' aria-current="true"' : ""}>${s.tr}</a>`).join("");
-    // Sohbet / quiz / günün kelimesi, akışın içinde altıncı haberden sonra
-    const extra = key ? "" : await tiles();
+    const satir = key ? null : await satirlar();
+    const kartlar = (from, to) => list.slice(from, to).map((a, i) => {
+      const sira = from + i + 1;
+      return feedCard(a) + (satir && sira % ARA === 0 && sira < list.length ? satir(sira / ARA - 1) : "");
+    }).join("");
     app.innerHTML = `<h1 class="sr">${key ? SECTIONS.find(s => s.key === key).tr + " haberleri" : "Haberler"}</h1>
       <p class="guncel">Son güncelleme: <b>${esc(when(feed.oppdatert))}</b></p>
       <nav class="chips" aria-label="Bölgeye göre süz">${chips}</nav>
-      ${list.length ? `<div class="feed">${list.slice(0, 6).map(feedCard).join("")}${extra}${list.slice(6, n).map(feedCard).join("")}</div>` : `<p class="muted">Bu bölgede henüz haber yok.</p>`}
+      ${list.length ? `<div class="feed">${kartlar(0, n)}</div>` : `<p class="muted">Bu bölgede henüz haber yok.</p>`}
       <div class="cta center"><button class="btn alt" id="more">Daha eski haberler</button></div>`;
     const grid = app.querySelector(".feed"), more = app.querySelector("#more");
     app.dataset.shown = n;
     more.hidden = n >= list.length;
     more.onclick = () => {
-      grid.insertAdjacentHTML("beforeend", list.slice(n, n + SAYFA).map(feedCard).join(""));
+      grid.insertAdjacentHTML("beforeend", kartlar(n, n + SAYFA));
       n += SAYFA; app.dataset.shown = n; more.hidden = n >= list.length;
     };
   }
@@ -273,16 +299,20 @@
       ${cards || `<p class="muted">Bugün için sohbet konusu yok.</p>`}`;
   }
 
-  function renderOgren() {
+  async function renderOgren() {
     const n = listem.all().length;
+    const idx = await getIndex(), is = await getIssue(idx.latest);
+    const words = (is.artikler || []).flatMap(a => a.ord || []);
+    const pick = words.length ? words[parseDate(is.dato).getDate() % words.length] : null;
     app.innerHTML = `<div class="sechead"><h1>🎓 Öğren</h1><p class="muted">Haberlerden Norveççe öğrenmek için araçlar.</p></div>
       <div class="hub">
         <a href="#/quiz"><span class="ti">🧠</span><b>Haftalık quiz</b><span>Bu haftanın haberleri ve kelimeleri</span></a>
         <a href="#/kelimeler"><span class="ti">📚</span><b>Kelime arşivi</b><span>Bütün kelimeler, orijinal cümleleriyle</span></a>
         <a href="#/listem"><span class="ti">⭐</span><b>Kelime listem</b><span>${n ? n + " kelime · kartlarla çalış" : "+ ile eklediğin kelimeler"}</span></a>
         <a href="#/arsiv"><span class="ti">🗂️</span><b>Önceki günler</b><span>Haber arşivi</span></a>
-        <a href="#/hakkinda"><span class="ti">ℹ️</span><b>Hakkında</b><span>Site nasıl çalışır, telif</span></a>
-      </div>`;
+        <a href="#/hakkinda"><span class="ti">ℹ️</span><b>Hakkında</b><span>Site nasıl çalışır, kaynaklar, telif</span></a>
+      </div>
+      ${pick ? `<div class="tile t-word"><span class="ti">📌</span><b>Günün kelimesi</b>${wordFace(pick)}${sentence(pick)}</div>` : ""}`;
   }
   const back = `<a class="backlink" href="#/ogren">← Öğren</a>`;
 
@@ -325,7 +355,7 @@
     return html;
   }
 
-  async function renderWords() {
+  async function renderWords(ara) {
     const words = await getJSON("data/words.json");
     app.innerHTML = back + `<div class="sechead"><h1>📚 Kelime arşivi</h1><p class="muted">Haberlerde geçen bütün kelimeler. Kelimeye dokununca Türkçesi açılır; <b>+</b> ile listene eklersin.</p></div>
       <input class="search" type="search" placeholder="Ara: Norveççe ya da Türkçe…" aria-label="Kelime ara">
@@ -343,6 +373,7 @@
       out.innerHTML = f.length ? groupedWords(f, mode) : `<p class="muted">Bulunamadı. Türkçe anlamıyla ya da cümledeki bir kelimeyle de arayabilirsin.</p>`;
     }
     app.querySelectorAll(".seg button").forEach(b => b.onclick = () => { mode = b.dataset.mode; localStorage.setItem("dg-sort", mode); draw(); });
+    if (ara) { try { input.value = decodeURIComponent(ara); } catch (e) { /* bozuk link: boş arama */ } }
     input.addEventListener("input", draw); draw();
   }
 
@@ -450,7 +481,7 @@
     app.innerHTML = back + `<div class="prose"><div class="sechead"><h1>ℹ️ Hakkında</h1></div>
       <p><b>Dagens Gündem</b>, Norveç'te yaşayan Türkçe konuşanlar için yarı Türkçe yarı Norveççe bir haber sitesidir. Amaç: Norveç, Agder (Arendal, Grimstad, Lillesand, Kristiansand ve çevresi) ve dünya gündemini takip etmek, Norveçlilerle bu konularda sohbet edebilmek ve bu arada Norveççeyi geliştirmek.</p>
       <h2>Nasıl kullanılır?</h2>
-      <ul><li><b>Haberler</b>: bütün haberler tek akışta, en yenisi en üstte. Saat, orijinal haberin yayınlandığı saattir. Üstteki düğmelerle Norveç, Agder ya da Dünya haberlerini süzebilirsin.</li><li><b>Habere dokununca</b>: Türkçe özet, arka plan (Bakgrunn), basit Norveççe metin, önemli kelimeler ve orijinal haberin linki açılır. Geri dönünce kaldığın yerden devam edersin.</li><li><b>Sohbet</b>: Norveçlilerle bugün konuşabileceğin konular ve hazır cümleler.</li><li><b>Öğren</b>: haftalık quiz, kelime arşivi, kendi kelime listen ve önceki günler.</li></ul>
+      <ul><li><b>Haberler</b>: bütün haberler tek akışta, en yenisi en üstte. Saat, orijinal haberin yayınlandığı saattir. Üstteki düğmelerle Norveç, Agder ya da Dünya haberlerini süzebilirsin.</li><li><b>Habere dokununca</b>: Türkçe özet, arka plan (Bakgrunn), basit Norveççe metin, önemli kelimeler ve orijinal haberin linki açılır. Geri dönünce kaldığın yerden devam edersin.</li><li><b>Sohbet</b>: Norveçlilerle bugün konuşabileceğin konular ve hazır cümleler.</li><li><b>Öğren</b>: haftalık quiz, günün kelimesi, kelime arşivi, kendi kelime listen ve önceki günler.</li></ul>
       <h2>Kelimeler</h2>
       <p>İsimlerin artikeli parantez içinde (ör. <i>sluttpakke (en)</i>), fiiller «å» ile yazılır ve arşivde ayrı bölümde durur. Kelimeye dokununca Türkçesi açılır. Kelimenin haberde geçtiği cümlede kelime kalın yazılır.</p>
       <h2>Ne zaman yenilenir?</h2>
@@ -459,6 +490,8 @@
       <p>Eklediğin kelimeler sadece kendi telefonunda/tarayıcında saklanır; kimseyle paylaşılmaz. Tarayıcı verilerini silersen liste de silinir.</p>
       <h2>Telif ve görseller</h2>
       <p>Haber metinleri kopyalanmaz. Özetler kendi sözlerimizle yazılır ve her zaman orijinal habere link verilir. Kelime arşivindeki örnek cümleler tek cümlelik kısa alıntılardır. Abonelik gerektiren haberler sadece kısa bilgi ve link olarak verilir. Haber sitelerinin fotoğrafları kullanılmaz; görseller sitenin kendi konu illüstrasyonları ya da serbest lisanslı Wikimedia Commons fotoğraflarıdır.</p>
+      <h2>Kaynaklar</h2>
+      <p>NRK (Agder dahil), VG, Agderposten, Grimstad Adressetidende, Lillesands-Posten, Fædrelandsvennen ve diğer açık haber siteleri. Her haberin altında orijinaline link vardır.</p>
       <h2>İpucu</h2>
       <p>Telefonda tarayıcı menüsünden «Ana ekrana ekle»yi seçersen site bir uygulama gibi açılır.</p></div>`;
   }
@@ -520,9 +553,9 @@
       else if (bolge) await renderFeed(r, st && st.n);
       else if (r === "sayi" && arg) await renderDay(arg);
       else if (r === "sohbet") await renderSohbet(arg);
-      else if (r === "ogren") renderOgren();
+      else if (r === "ogren") await renderOgren();
       else if (r === "quiz") await renderQuiz();
-      else if (r === "kelimeler") await renderWords();
+      else if (r === "kelimeler") await renderWords(arg);
       else if (r === "listem") renderListem();
       else if (r === "arsiv") await renderArchive();
       else if (r === "hakkinda") renderAbout();
