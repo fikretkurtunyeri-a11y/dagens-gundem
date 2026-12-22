@@ -5,6 +5,7 @@ Run after adding or editing an issue:  python3 scripts/build.py
 Validates every issue so a broken JSON never reaches the site.
 """
 import hashlib
+import html as htmllib
 import datetime
 import json
 import pathlib
@@ -15,6 +16,11 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 ISSUES = ROOT / "data" / "issues"
 SECTIONS = {"norge", "agder", "verden"}
 REQUIRED = ["id", "seksjon", "tema", "tittel_tr", "tittel_no", "tr", "bakgrunn", "no", "ord", "kilde", "publisert"]
+SITE = "https://fikretkurtunyeri-a11y.github.io/dagens-gundem/"
+# Keşfet süzgeçleri; assets/app.js içindeki KONU ve YER ile aynı olmalı.
+KONULAR = {"hak", "is", "suc", "siyaset", "toplum", "saglik", "egitim", "sanat", "spor", "ulasim", "teknoloji", "savas"}
+YERLER = {"agder", "arendal", "grimstad", "lillesand", "kristiansand", "tvedestrand", "risor", "froland",
+          "birkenes", "amli", "gjerstad", "vegarshei"}
 KLASSER = {"subst", "verb", "adj", "adv", "uttrykk", "egennavn", "annet"}
 
 
@@ -35,13 +41,55 @@ def build_feed(issues):
             item = {k: a[k] for k in ("id", "seksjon", "tema", "tittel_tr", "tittel_no", "publisert")}
             item["dato"] = i["dato"]
             item["abonnement"] = bool(a["kilde"].get("abonnement"))
-            for k in ("bilde", "oppdatert"):
+            for k in ("bilde", "oppdatert", "yer", "konular"):
                 if a.get(k):
                     item[k] = a[k]
             items.append(item)
     items.sort(key=lambda a: parse_time(a["publisert"]), reverse=True)
     updated = max((i["oppdatert"] for i in issues if i.get("oppdatert")), key=parse_time)
     return {"oppdatert": updated, "haberler": items}
+
+
+def build_search(issues):
+    """Search text per month (data/arama/YYYY-MM.json), fetched only when someone searches."""
+    months = {}
+    for i in issues:
+        for a in i.get("artikler", []):
+            words = " ".join(w["no"] for w in a["ord"])
+            months.setdefault(i["dato"][:7], {})[a["id"]] = " ".join([a["tr"], a["bakgrunn"], a["no"], words, a["kilde"]["navn"]])
+    out = ROOT / "data" / "arama"
+    out.mkdir(exist_ok=True)
+    for m, texts in months.items():
+        (out / f"{m}.json").write_text(json.dumps(texts, ensure_ascii=False, indent=0), encoding="utf-8")
+
+
+def build_share_pages(issues):
+    """h/<id>.html: title and picture for WhatsApp/Facebook previews; people are sent on to the story."""
+    out = ROOT / "h"
+    out.mkdir(exist_ok=True)
+    keep = set()
+    e = lambda s: htmllib.escape(str(s), quote=True)
+    for i in issues:
+        for a in i.get("artikler", []):
+            img = (a.get("bilde") or {}).get("url") or f"{SITE}assets/paylas/{a['tema']}.jpg"
+            to = f"../#/haber/{a['id']}"
+            (out / f"{a['id']}.html").write_text(f"""<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{e(a['tittel_tr'])} – Dagens Gündem</title>
+<meta name="description" content="{e(a['tr'])}">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Dagens Gündem">
+<meta property="og:title" content="{e(a['tittel_tr'])}">
+<meta property="og:description" content="{e(a['tr'])}">
+<meta property="og:url" content="{SITE}h/{e(a['id'])}.html">
+<meta property="og:image" content="{e(img)}">
+<meta name="twitter:card" content="summary_large_image">
+<script>location.replace("{to}")</script>
+</head><body><p><a href="{to}">{e(a['tittel_tr'])}</a></p></body></html>
+""", encoding="utf-8")
+            keep.add(f"{a['id']}.html")
+    for f in out.glob("*.html"):
+        if f.name not in keep:
+            f.unlink()
 
 
 def validate(issue, path):
@@ -56,6 +104,13 @@ def validate(issue, path):
                 fail(f"{path.name}: artikkel {a.get('id')} mangler '{k}'")
         if a["seksjon"] not in SECTIONS:
             fail(f"{path.name}: ukjent seksjon {a['seksjon']}")
+        if not re.fullmatch(r"[a-z0-9-]+", a["id"]):
+            fail(f"{path.name}: id {a['id']} kan bare ha a-z, 0-9 og -")
+        if a["seksjon"] == "agder" and not a.get("yer"):
+            fail(f"{path.name}: {a['id']} mangler 'yer' (f.eks. [\"arendal\"], eller [\"agder\"] for hele fylket)")
+        for felt, lov in (("yer", YERLER), ("konular", KONULAR)):
+            if not isinstance(a.get(felt, []), list) or not set(a.get(felt, [])) <= lov:
+                fail(f"{path.name}: {a['id']} '{felt}' må være en liste med verdier fra: {', '.join(sorted(lov))}")
         if a["id"] in ids:
             fail(f"{path.name}: dobbel id {a['id']}")
         ids.add(a["id"])
@@ -121,6 +176,8 @@ def main():
     (ROOT / "data" / "index.json").write_text(json.dumps(index, ensure_ascii=False, indent=1), encoding="utf-8")
     (ROOT / "data" / "feed.json").write_text(json.dumps(build_feed(issues), ensure_ascii=False, indent=1), encoding="utf-8")
     (ROOT / "data" / "words.json").write_text(json.dumps(words, ensure_ascii=False, indent=1), encoding="utf-8")
+    build_search(issues)
+    build_share_pages(issues)
     print(f"OK: {len(issues)} utgave(r), {len(words)} ord, siste {index['latest']}")
     stamp_assets()
 
