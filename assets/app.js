@@ -4,7 +4,7 @@
 
   const SECTIONS = [
     { key: "norge",  route: "norge",  tr: "Norveç",    no: "Norge",  ikon: "🏔️", sub: "Ülke gündemi" },
-    { key: "agder",  route: "agder",  tr: "Øst-Agder", no: "Arendal · Grimstad · Lillesand", ikon: "⚓", sub: "Arendal, Grimstad, Lillesand ve çevresi" },
+    { key: "agder",  route: "agder",  tr: "Agder", no: "Arendal · Grimstad · Lillesand · Kristiansand", ikon: "⚓", sub: "Arendal, Grimstad, Lillesand, Kristiansand ve çevresi" },
     { key: "verden", route: "verden", tr: "Dünya",     no: "Verden", ikon: "🌍", sub: "Norveç'in konuştuğu dünya haberleri" }
   ];
   // Konu illüstrasyonları (telifsiz: emoji + degrade). Yeni tema eklemek için buraya satır ekle.
@@ -37,7 +37,9 @@
 
   const app = document.getElementById("app");
   const cache = {};
-  let curDate = sessionStorage.getItem("dg-date") || null; // seçili sayı (arşivden gelince)
+  const SAYFA = 18; // akışta bir seferde gösterilen haber sayısı
+  let icGezinme = false; // bu ziyarette site içinde en az bir kez gezinildi mi (Geri düğmesi için)
+  let suzgec = "";       // son bakılan akış: "", "norge", "agder" ya da "verden"
 
   // ---------- helpers ----------
   function esc(s) {
@@ -63,11 +65,22 @@
   }
   const getIndex = () => getJSON("data/index.json");
   const getIssue = d => getJSON(`data/issues/${d}.json`);
-  async function currentIssue() {
-    const idx = await getIndex();
-    const d = curDate && idx.issues.some(i => i.dato === curDate) ? curDate : idx.latest;
-    return { idx, is: await getIssue(d), isLatest: d === idx.latest };
+  const getFeed = () => getJSON("data/feed.json");
+
+  // ---------- time (always Norwegian time) ----------
+  const osloFmt = new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Oslo", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", hourCycle: "h23" });
+  function oslo(t) {
+    const p = {}; osloFmt.formatToParts(t).forEach(x => { p[x.type] = x.value; });
+    return { gun: `${p.year}-${p.month}-${p.day}`, saat: `${p.hour}.${p.minute}` };
   }
+  // "Bugün 14.53", "Dün 17.33", "19 Aralık 15.03"
+  function when(iso) {
+    const t = oslo(new Date(iso)), now = oslo(new Date()).gun;
+    const y = parseDate(now); y.setDate(y.getDate() - 1);
+    const dun = `${y.getFullYear()}-${String(y.getMonth() + 1).padStart(2, "0")}-${String(y.getDate()).padStart(2, "0")}`;
+    return `${t.gun === now ? "Bugün" : t.gun === dun ? "Dün" : trShort(t.gun)} ${t.saat}`;
+  }
+  const timeTag = iso => `<time datetime="${esc(iso)}">${esc(when(iso))}</time>`;
   const collator = new Intl.Collator("nb");
 
   // ---------- word helpers ----------
@@ -150,89 +163,104 @@
   });
 
   // ---------- shared pieces ----------
-  function visual(a, big) {
+  // Bütün görseller aynı oranda. link=false: kartın kendisi link olduğu için künye düz yazı olur.
+  function visual(a, link) {
     const t = TEMA[a.tema] || TEMA.nyheter;
     if (a.bilde && a.bilde.url) {
-      return `<figure class="photo${big ? " big" : ""}"><img src="${esc(safeUrl(a.bilde.url))}" alt="${esc(a.bilde.alt || a.tittel_tr)}" loading="lazy">
-        <figcaption>Foto: ${esc(a.bilde.kreditt || "")} · <a href="${esc(safeUrl(a.bilde.side))}" target="_blank" rel="noopener">${esc(a.bilde.lisens || "Wikimedia Commons")}</a></figcaption></figure>`;
+      const lis = esc(a.bilde.lisens || "Wikimedia Commons");
+      return `<span class="photo"><img src="${esc(safeUrl(a.bilde.url))}" alt="${esc(a.bilde.alt || "")}" loading="lazy" decoding="async">
+        <span class="cap">Foto: ${esc(a.bilde.kreditt || "")} · ${link ? `<a href="${esc(safeUrl(a.bilde.side))}" target="_blank" rel="noopener">${lis}</a>` : lis}</span></span>`;
     }
-    return `<div class="art${big ? " big" : ""}" style="--c1:${t.c1};--c2:${t.c2}" aria-hidden="true">
-      <span class="art-ikon">${t.ikon}</span><span class="art-lbl">${esc(t.tr)} · ${esc(t.no)}</span></div>`;
-  }
-  function thumb(a) {
-    const t = TEMA[a.tema] || TEMA.nyheter;
-    return `<span class="thumb" style="--c1:${t.c1};--c2:${t.c2}" aria-hidden="true">${t.ikon}</span>`;
+    return `<span class="art" style="--c1:${t.c1};--c2:${t.c2}" aria-hidden="true"><span class="art-ikon">${t.ikon}</span></span>`;
   }
   function wordObj(w, a, dato) {
     return { no: w.no, klasse: w.klasse, kjonn: w.kjonn, form: w.form, tr: w.tr, setning: w.setning, setning_tr: w.setning_tr, artikkel: a.id, tittel_tr: a.tittel_tr, url: a.kilde && a.kilde.url, dato };
   }
-  function archiveBanner(is, isLatest) {
-    return isLatest ? "" : `<div class="banner">📅 ${esc(trDate(is.dato))} sayısına bakıyorsun. <a href="#/">Bugüne dön</a></div>`;
-  }
+  const secOf = a => SECTIONS.find(s => s.key === a.seksjon) || SECTIONS[0];
+  const plusPill = `<span class="pill plus">Abone haberi</span>`;
 
-  function articleCard(a, sec, big, dato) {
+  function articleView(a, dato) {
+    const sec = secOf(a);
     const words = (a.ord || []).map(w => `<li>${wordFace(w)}${addBtn(wordObj(w, a, dato))}</li>`).join("");
-    const plus = a.kilde && a.kilde.abonnement ? `<span class="pill plus">Abone haberi</span>` : "";
     const nyn = a.nynorsk ? `<span class="pill nyn">nynorsk</span>` : "";
-    const upd = a.oppdatert ? `<span class="updated-badge">Güncellendi ${esc(a.oppdatert)}</span>` : "";
-    return `<article class="card ${big ? "hero" : ""}" id="${esc(a.id)}">
-      ${visual(a, big)}
+    return `<article class="card story sec-${sec.key}">
+      ${visual(a, true)}
       <div class="card-body">
-        <div class="kicker">${esc(sec.tr)}${upd}</div>
-        <h3>${esc(a.tittel_tr)}</h3>
-        <p class="no-title">${esc(a.tittel_no)}</p>
+        <div class="fmeta"><span class="bolge">${esc(sec.tr)}</span>${timeTag(a.publisert)}<span>${esc(a.kilde.navn)}</span>${a.oppdatert ? `<span class="updated-badge">Güncellendi ${esc(a.oppdatert)}</span>` : ""}</div>
+        <h1>${esc(a.tittel_tr)}</h1>
+        <p class="no-title" lang="nb">${esc(a.tittel_no)}</p>
         <p class="tr-text">${esc(a.tr)}</p>
-        ${a.bakgrunn ? `<details class="bg"><summary>Bakgrunn – arka plan ve neden önemli</summary><p>${esc(a.bakgrunn)}</p></details>` : ""}
-        ${a.no ? `<div class="no-box"><span class="lbl">Lett norsk · A2–B1</span><p>${esc(a.no)}</p></div>` : ""}
+        ${a.bakgrunn ? `<details class="bg" open><summary>Bakgrunn – arka plan ve neden önemli</summary><p>${esc(a.bakgrunn)}</p></details>` : ""}
+        ${a.no ? `<div class="no-box"><span class="lbl">Lett norsk · A2–B1</span><p lang="nb">${esc(a.no)}</p></div>` : ""}
         ${words ? `<div class="words-h">Önemli kelimeler <span class="muted">· kelimeye dokun: anlamı · + listene ekle</span></div><ul class="words">${words}</ul>` : ""}
-        <div class="src"><a href="${esc(safeUrl(a.kilde && a.kilde.url))}" target="_blank" rel="noopener">Orijinal haber: ${esc(a.kilde ? a.kilde.navn : "")} ↗</a>${plus}${nyn}</div>
+        <div class="src"><a href="${esc(safeUrl(a.kilde.url))}" target="_blank" rel="noopener">Orijinal haber: ${esc(a.kilde.navn)} ↗</a>${a.kilde.abonnement ? plusPill : ""}${nyn}</div>
       </div>
     </article>`;
   }
 
+  // Akıştaki kart: görsel + başlık. Dokununca haberin sayfası açılır.
+  function feedCard(a) {
+    const sec = secOf(a);
+    return `<a class="fcard sec-${sec.key}" href="#/haber/${esc(a.id)}">${visual(a, false)}
+      <span class="fbody"><span class="fmeta"><span class="bolge">${esc(sec.tr)}</span>${timeTag(a.publisert)}${a.abonnement ? plusPill : ""}${a.oppdatert ? `<span class="updated-badge">Güncellendi ${esc(a.oppdatert)}</span>` : ""}</span>
+      <b>${esc(a.tittel_tr)}</b><i lang="nb">${esc(a.tittel_no)}</i></span></a>`;
+  }
+
   // ---------- pages ----------
-  async function renderToday() {
-    const { is, isLatest } = await currentIssue();
-    const arts = is.artikler || [];
-    const words = arts.flatMap(a => (a.ord || []).map(w => ({ w, a })));
+  async function tiles() {
+    const idx = await getIndex(), is = await getIssue(idx.latest);
+    const words = (is.artikler || []).flatMap(a => a.ord || []);
     const pick = words.length ? words[parseDate(is.dato).getDate() % words.length] : null;
-    let html = archiveBanner(is, isLatest) + `<div class="masthead">
-      <div class="issue-date">${esc(trDate(is.dato))} · Sayı ${esc(is.nummer)}</div>
-      <h1>${isLatest ? "Bugün" : "O gün"}</h1>
-      <p class="lead">${esc(is.leder_tr || "")}</p>
-      ${is.leder_no ? `<p class="lead-no">${esc(is.leder_no)} <span>– ${esc(noDate(is.dato))}</span></p>` : ""}
-    </div><div class="today">`;
-    for (const s of SECTIONS) {
-      const list = arts.filter(a => a.seksjon === s.key);
-      if (!list.length) continue;
-      html += `<section class="tblock sec-${s.key}"><a class="thead" href="#/${s.route}"><span>${s.ikon} ${s.tr}</span></a>
-        ${list.map(a => `<a class="trow" href="#/${s.route}/${esc(a.id)}">${thumb(a)}<span><b>${esc(a.tittel_tr)}</b><i>${esc(a.tittel_no)}</i></span></a>`).join("")}</section>`;
-    }
-    html += `</div><div class="tiles">
+    return `<div class="tiles">
       ${is.prat && is.prat.length ? `<a class="tile t-prat" href="#/sohbet"><span class="ti">${esc(is.prat[0].ikon || "💬")}</span><b>Bugün bunu konuşabilirsin</b><span>${esc(is.prat[0].tema_tr)}${is.prat.length > 1 ? ` ve ${is.prat.length - 1} konu daha` : ""}</span></a>` : ""}
       <a class="tile t-quiz" href="#/quiz"><span class="ti">🧠</span><b>Haftalık quiz</b><span>Bu haftanın haber ve kelimeleri</span></a>
-      ${pick ? `<div class="tile t-word"><span class="ti">📌</span><b>Günün kelimesi</b>${wordFace(pick.w)}${sentence(pick.w)}</div>` : ""}
+      ${pick ? `<div class="tile t-word"><span class="ti">📌</span><b>Günün kelimesi</b>${wordFace(pick)}${sentence(pick)}</div>` : ""}
     </div>`;
-    app.innerHTML = html;
   }
 
-  async function renderSection(key, focusId) {
-    const s = SECTIONS.find(x => x.key === key);
-    const { is, isLatest } = await currentIssue();
-    const list = (is.artikler || []).filter(a => a.seksjon === key);
-    app.innerHTML = archiveBanner(is, isLatest) + `<div class="sechead sec-${key}"><div class="issue-date">${esc(trDate(is.dato))}</div>
-      <h1>${s.ikon} ${s.tr}</h1><p class="muted">${esc(s.sub)}</p></div>
-      ${list.length ? `<div class="grid sec-${key}">${list.map(a => articleCard(a, s, false, is.dato)).join("")}</div>` : `<p class="muted">Bu sayıda bu bölümde haber yok.</p>`}
-      <div class="cta"><a class="btn alt" href="#/">← Bugün</a></div>`;
-    if (focusId) {
-      const el = document.getElementById(focusId);
-      if (el) { el.scrollIntoView(); el.classList.add("focus"); return true; }
-    }
-    return false;
+  async function renderFeed(key, shown) {
+    const feed = await getFeed();
+    const list = key ? feed.haberler.filter(a => a.seksjon === key) : feed.haberler;
+    let n = Math.max(SAYFA, shown || 0);
+    suzgec = key;
+    const chips = [{ route: "", tr: "Hepsi" }, ...SECTIONS].map(s =>
+      `<a class="chip${s.route === key ? " on" : ""}${s.key ? " sec-" + s.key : ""}" href="#/${s.route}"${s.route === key ? ' aria-current="true"' : ""}>${s.tr}</a>`).join("");
+    // Sohbet / quiz / günün kelimesi, akışın içinde altıncı haberden sonra
+    const extra = key ? "" : await tiles();
+    app.innerHTML = `<h1 class="sr">${key ? SECTIONS.find(s => s.key === key).tr + " haberleri" : "Haberler"}</h1>
+      <p class="guncel">Son güncelleme: <b>${esc(when(feed.oppdatert))}</b></p>
+      <nav class="chips" aria-label="Bölgeye göre süz">${chips}</nav>
+      ${list.length ? `<div class="feed">${list.slice(0, 6).map(feedCard).join("")}${extra}${list.slice(6, n).map(feedCard).join("")}</div>` : `<p class="muted">Bu bölgede henüz haber yok.</p>`}
+      <div class="cta center"><button class="btn alt" id="more">Daha eski haberler</button></div>`;
+    const grid = app.querySelector(".feed"), more = app.querySelector("#more");
+    app.dataset.shown = n;
+    more.hidden = n >= list.length;
+    more.onclick = () => {
+      grid.insertAdjacentHTML("beforeend", list.slice(n, n + SAYFA).map(feedCard).join(""));
+      n += SAYFA; app.dataset.shown = n; more.hidden = n >= list.length;
+    };
   }
 
-  async function renderSohbet() {
-    const { is, isLatest } = await currentIssue();
+  const geriBar = `<div class="geribar"><a class="geri" data-geri href="#/">← Haberlere dön</a></div>`;
+  async function renderArticle(id) {
+    const dato = String(id).slice(0, 10); // haber id'si her zaman günün tarihiyle başlar
+    const a = /^\d{4}-\d\d-\d\d$/.test(dato) ? ((await getIssue(dato)).artikler || []).find(x => x.id === id) : null;
+    app.innerHTML = geriBar + (a ? articleView(a, dato) : `<p>Bu haber bulunamadı.</p>`);
+    app.querySelector("[data-geri]").setAttribute("href", "#/" + suzgec);
+  }
+
+  async function renderDay(d) {
+    const feed = await getFeed(), is = await getIssue(d);
+    const list = feed.haberler.filter(a => a.dato === d);
+    app.innerHTML = `<a class="backlink" href="#/arsiv">← Önceki günler</a><div class="sechead"><h1>${esc(trDate(d))}</h1><p class="muted">${esc(is.leder_tr || "")}</p></div>
+      <div class="feed">${list.map(feedCard).join("")}</div>
+      ${is.prat && is.prat.length ? `<div class="cta"><a class="btn alt" href="#/sohbet/${esc(d)}">💬 O günün sohbet konuları</a></div>` : ""}`;
+  }
+
+  async function renderSohbet(d) {
+    const idx = await getIndex();
+    const eski = d && d !== idx.latest && idx.issues.some(i => i.dato === d);
+    const is = await getIssue(eski ? d : idx.latest);
     const cards = (is.prat || []).map(p => {
       const ph = (p.setninger || []).map(s => `<li><span class="pno">${esc(s.no)}</span><span class="ptr">${esc(s.tr)}</span></li>`).join("");
       const src = p.kilde ? `<div class="src"><a href="${esc(safeUrl(p.kilde.url))}" target="_blank" rel="noopener">Haber: ${esc(p.kilde.navn)} ↗</a></div>` : "";
@@ -240,9 +268,9 @@
         <h3>${esc(p.tema_tr)}</h3><p class="no-title">${esc(p.tema_no)}</p></div></div><p>${esc(p.forklaring)}</p>
         <ul class="phrases">${ph}</ul>${src}</article>`;
     }).join("");
-    app.innerHTML = archiveBanner(is, isLatest) + `<div class="sechead sec-prat"><div class="issue-date">${esc(trDate(is.dato))}</div>
+    app.innerHTML = (eski ? `<div class="banner">📅 ${esc(trDate(is.dato))} gününün konularına bakıyorsun. <a href="#/sohbet">Bugüne dön</a></div>` : "") + `<div class="sechead sec-prat"><div class="issue-date">${esc(trDate(is.dato))}</div>
       <h1>💬 Bugün Norveçlilerle bunu konuşabilirsin</h1><p class="muted">Kahve molasında, markette ya da aile sofrasında açabileceğin konular ve hazır cümleler.</p></div>
-      ${cards || `<p class="muted">Bu sayıda sohbet konusu yok.</p>`}`;
+      ${cards || `<p class="muted">Bugün için sohbet konusu yok.</p>`}`;
   }
 
   function renderOgren() {
@@ -252,7 +280,7 @@
         <a href="#/quiz"><span class="ti">🧠</span><b>Haftalık quiz</b><span>Bu haftanın haberleri ve kelimeleri</span></a>
         <a href="#/kelimeler"><span class="ti">📚</span><b>Kelime arşivi</b><span>Bütün kelimeler, orijinal cümleleriyle</span></a>
         <a href="#/listem"><span class="ti">⭐</span><b>Kelime listem</b><span>${n ? n + " kelime · kartlarla çalış" : "+ ile eklediğin kelimeler"}</span></a>
-        <a href="#/arsiv"><span class="ti">🗂️</span><b>Önceki sayılar</b><span>Arşiv</span></a>
+        <a href="#/arsiv"><span class="ti">🗂️</span><b>Önceki günler</b><span>Haber arşivi</span></a>
         <a href="#/hakkinda"><span class="ti">ℹ️</span><b>Hakkında</b><span>Site nasıl çalışır, telif</span></a>
       </div>`;
   }
@@ -260,14 +288,14 @@
 
   async function renderArchive() {
     const idx = await getIndex();
-    app.innerHTML = back + `<div class="sechead"><h1>🗂️ Önceki sayılar</h1></div>
-      <div class="arch">${idx.issues.map(i => `<a href="#/sayi/${esc(i.dato)}"><b>${esc(trDate(i.dato))}</b> · Sayı ${esc(i.nummer)}<br><span class="muted">${esc(i.leder_tr || "")}</span></a>`).join("")}</div>`;
+    app.innerHTML = back + `<div class="sechead"><h1>🗂️ Önceki günler</h1></div>
+      <div class="arch">${idx.issues.map(i => `<a href="#/sayi/${esc(i.dato)}"><b>${esc(trDate(i.dato))}</b><br><span class="muted">${esc(i.leder_tr || "")}</span></a>`).join("")}</div>`;
   }
 
   function wordCard(w) {
     return `<div class="wcard"><div class="wtop">${wordFace(w)}${addBtn(w)}</div>
       ${sentence(w)}
-      <div class="meta">${w.dato ? esc(trShort(w.dato)) + " · " : ""}${w.dato ? `<a href="#/sayi/${esc(w.dato)}">${esc(w.tittel_tr || "haber")}</a> · ` : ""}<a href="${esc(safeUrl(w.url))}" target="_blank" rel="noopener">orijinal ↗</a></div></div>`;
+      <div class="meta">${w.dato ? esc(trShort(w.dato)) + " · " : ""}${w.dato ? `<a href="#/haber/${esc(w.artikkel)}">${esc(w.tittel_tr || "haber")}</a> · ` : ""}<a href="${esc(safeUrl(w.url))}" target="_blank" rel="noopener">orijinal ↗</a></div></div>`;
   }
 
   function groupedWords(list, mode) {
@@ -382,7 +410,7 @@
     let i = 0, score = 0;
     function intro() {
       app.innerHTML = back + `<div class="sechead"><div class="issue-date">${wk.year} · ${wk.week}. hafta</div><h1>🧠 Haftalık quiz</h1>
-        <p class="muted">Bu haftanın haberlerinden ve kelimelerinden ${questions.length} soru (${days} sayıdan). Her sabah yeni haberlerle soru havuzu büyür.</p></div>
+        <p class="muted">Bu haftanın haberlerinden ve kelimelerinden ${questions.length} soru (${days} günden). Yeni haberler geldikçe soru havuzu büyür.</p></div>
         <div class="quiz-box"><p>${best ? `Bu haftaki en iyi skorun: <b>${best}/${questions.length}</b>` : "Bu haftaki ilk denemen!"}</p>
         <button class="btn" id="start">Başla</button></div>`;
       app.querySelector("#start").onclick = () => { i = 0; score = 0; ask(); };
@@ -420,13 +448,13 @@
 
   function renderAbout() {
     app.innerHTML = back + `<div class="prose"><div class="sechead"><h1>ℹ️ Hakkında</h1></div>
-      <p><b>Dagens Gündem</b>, Norveç'te yaşayan Türkçe konuşanlar için yarı Türkçe yarı Norveççe günlük bir haber özetidir. Amaç: Norveç, Øst-Agder (Arendal, Grimstad, Lillesand ve çevresi) ve dünya gündemini takip etmek, Norveçlilerle bu konularda sohbet edebilmek ve bu arada Norveççeyi geliştirmek.</p>
+      <p><b>Dagens Gündem</b>, Norveç'te yaşayan Türkçe konuşanlar için yarı Türkçe yarı Norveççe bir haber sitesidir. Amaç: Norveç, Agder (Arendal, Grimstad, Lillesand, Kristiansand ve çevresi) ve dünya gündemini takip etmek, Norveçlilerle bu konularda sohbet edebilmek ve bu arada Norveççeyi geliştirmek.</p>
       <h2>Nasıl kullanılır?</h2>
-      <ul><li><b>Bugün</b>: günün manşetleri. Bir habere dokununca o bölüm açılır.</li><li><b>Norveç, Øst-Agder, Dünya</b>: haberlerin tamamı: Türkçe özet, arka plan (Bakgrunn), basit Norveççe metin, önemli kelimeler ve orijinal haberin linki.</li><li><b>Sohbet</b>: Norveçlilerle bugün konuşabileceğin konular ve hazır cümleler.</li><li><b>Öğren</b>: haftalık quiz, kelime arşivi, kendi kelime listen ve eski sayılar.</li></ul>
+      <ul><li><b>Haberler</b>: bütün haberler tek akışta, en yenisi en üstte. Saat, orijinal haberin yayınlandığı saattir. Üstteki düğmelerle Norveç, Agder ya da Dünya haberlerini süzebilirsin.</li><li><b>Habere dokununca</b>: Türkçe özet, arka plan (Bakgrunn), basit Norveççe metin, önemli kelimeler ve orijinal haberin linki açılır. Geri dönünce kaldığın yerden devam edersin.</li><li><b>Sohbet</b>: Norveçlilerle bugün konuşabileceğin konular ve hazır cümleler.</li><li><b>Öğren</b>: haftalık quiz, kelime arşivi, kendi kelime listen ve önceki günler.</li></ul>
       <h2>Kelimeler</h2>
       <p>İsimlerin artikeli parantez içinde (ör. <i>sluttpakke (en)</i>), fiiller «å» ile yazılır ve arşivde ayrı bölümde durur. Kelimeye dokununca Türkçesi açılır. Kelimenin haberde geçtiği cümlede kelime kalın yazılır.</p>
       <h2>Ne zaman yenilenir?</h2>
-      <p>Her sabah yeni bir sayı çıkar. Önemli bir gelişme olursa ilgili haber güncellenir ve «Güncellendi» etiketi alır.</p>
+      <p>Haberler gün içinde eklenir; son güncelleme saati Haberler sayfasının başında yazar. Sohbet konuları her sabah yenilenir. Önemli bir gelişme olursa ilgili haber güncellenir ve «Güncellendi» etiketi alır.</p>
       <h2>Kelime listem</h2>
       <p>Eklediğin kelimeler sadece kendi telefonunda/tarayıcında saklanır; kimseyle paylaşılmaz. Tarayıcı verilerini silersen liste de silinir.</p>
       <h2>Telif ve görseller</h2>
@@ -435,39 +463,88 @@
       <p>Telefonda tarayıcı menüsünden «Ana ekrana ekle»yi seçersen site bir uygulama gibi açılır.</p></div>`;
   }
 
-  // ---------- router ----------
-  const OGREN = ["ogren", "quiz", "kelimeler", "listem", "arsiv", "hakkinda"];
-  async function route() {
-    const h = location.hash.replace(/^#\/?/, "");
-    const [r, arg] = h.split("/");
-    if (!r) { curDate = null; sessionStorage.removeItem("dg-date"); }
-    if (r === "sayi" && arg) { curDate = arg; sessionStorage.setItem("dg-date", arg); }
-    const active = r === "sayi" || !r ? "" : (OGREN.includes(r) ? "ogren" : r);
-    document.querySelectorAll(".menu a").forEach(a => a.classList.toggle("on", a.dataset.route === active));
-    app.innerHTML = `<p class="loading">Yükleniyor…</p>`;
-    let scrolled = false;
+  // ---------- başa dön ----------
+  const basa = document.createElement("button");
+  basa.className = "basa"; basa.type = "button"; basa.innerHTML = "↑"; basa.title = "Başa dön"; basa.setAttribute("aria-label", "Başa dön");
+  basa.onclick = () => window.scrollTo({ top: 0, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth" });
+  document.body.appendChild(basa);
+  addEventListener("scroll", () => basa.classList.toggle("show", scrollY > 700), { passive: true });
+
+  // ---------- kaldığın yere dönüş ----------
+  // Bir linke basılırken sayfadaki yer, tarayıcı geçmişindeki kayda yazılır; geri gelince oradan okunur.
+  history.scrollRestoration = "manual";
+  document.addEventListener("click", e => {
+    const a = e.target.closest('a[href^="#/"]');
+    if (!a || e.ctrlKey || e.metaKey || e.shiftKey) return;
+    if (a.hasAttribute("data-geri") && icGezinme) { e.preventDefault(); history.back(); return; }
+    if (a.getAttribute("href") === (location.hash || "#/")) { e.preventDefault(); basa.onclick(); return; }
+    history.replaceState({ y: scrollY, n: Number(app.dataset.shown) || 0, href: a.getAttribute("href") }, "");
+    icGezinme = true;
+  });
+
+  // ---------- açık kalan sayfada yeni haber var mı ----------
+  let sonKontrol = Date.now();
+  document.addEventListener("visibilitychange", async () => {
+    if (document.hidden || Date.now() - sonKontrol < 5 * 60e3) return;
+    sonKontrol = Date.now();
     try {
-      if (!r || r === "sayi") await renderToday();
-      else if (SECTIONS.some(s => s.route === r)) scrolled = await renderSection(r, arg);
-      else if (r === "sohbet") await renderSohbet();
+      const eski = await getFeed();
+      const r = await fetch("data/feed.json", { cache: "no-cache" });
+      const yeni = r.ok ? await r.json() : eski;
+      if (yeni.oppdatert === eski.oppdatert) return;
+      Object.keys(cache).forEach(k => delete cache[k]);
+      if (!app.querySelector(".chips")) return; // başka sayfadaysa bir sonraki açılışta yenisi gelir
+      if (scrollY < 200) { route(); return; }
+      if (document.querySelector(".yeni")) return;
+      const b = document.createElement("button");
+      b.className = "yeni"; b.textContent = "↑ Yeni haberler var";
+      b.onclick = () => { b.remove(); route(); };
+      document.body.appendChild(b);
+    } catch (e) { /* çevrimdışı: eski liste kalsın */ }
+  });
+
+  // ---------- router ----------
+  const OGREN = ["ogren", "quiz", "kelimeler", "listem", "arsiv", "hakkinda", "sayi"];
+  let sira = 0;
+  async function route() {
+    const benim = ++sira;
+    const [r, arg] = location.hash.replace(/^#\/?/, "").split("/");
+    const st = history.state;
+    const bolge = SECTIONS.some(s => s.route === r);
+    const active = !r || r === "haber" || bolge ? "" : (OGREN.includes(r) ? "ogren" : r);
+    document.querySelectorAll(".menu a").forEach(a => a.classList.toggle("on", a.dataset.route === active));
+    document.querySelectorAll(".yeni").forEach(b => b.remove());
+    delete app.dataset.shown;
+    try {
+      if (r === "haber" || (bolge && arg)) await renderArticle(arg); // #/norge/<id>: eski paylaşılan linkler
+      else if (bolge) await renderFeed(r, st && st.n);
+      else if (r === "sayi" && arg) await renderDay(arg);
+      else if (r === "sohbet") await renderSohbet(arg);
       else if (r === "ogren") renderOgren();
       else if (r === "quiz") await renderQuiz();
       else if (r === "kelimeler") await renderWords();
       else if (r === "listem") renderListem();
       else if (r === "arsiv") await renderArchive();
       else if (r === "hakkinda") renderAbout();
-      else await renderToday();
-      if (!scrolled) window.scrollTo(0, 0);
+      else await renderFeed("", st && st.n);
+      if (benim !== sira) return;
+      const geri = st && st.y != null;
+      window.scrollTo({ top: geri ? st.y : 0, behavior: "instant" });
+      if (geri) {
+        history.replaceState(null, "");
+        const el = [...app.querySelectorAll("a.fcard")].find(x => x.getAttribute("href") === st.href);
+        if (el) el.focus({ preventScroll: true });
+      }
     } catch (e) {
-      app.innerHTML = `<p>Bir sorun oldu, sayfayı yenilemeyi dene. <span class="muted">(${esc(e.message)})</span></p>`;
+      if (benim === sira) app.innerHTML = `<p>Bir sorun oldu, sayfayı yenilemeyi dene. <span class="muted">(${esc(e.message)})</span></p>`;
     }
   }
   window.addEventListener("hashchange", route);
   updateBadge();
-  // Site yeni açıldığında (tarayıcı son sekmeyi hatırlasa bile) Bugün ile başla.
-  // Sadece tek bir haberin ya da eski bir sayının linki olduğu gibi açılır (paylaşılan linkler).
+  // Site yeni açıldığında (tarayıcı son sekmeyi hatırlasa bile) haber akışının başından başla.
+  // Sadece tek bir haberin ya da eski bir günün linki olduğu gibi açılır (paylaşılan linkler).
   const first = location.hash.replace(/^#\/?/, "");
-  if (first && !/^(norge|agder|verden)\/.+/.test(first) && !/^sayi\//.test(first)) {
+  if (!/^(haber|norge|agder|verden)\/.+/.test(first) && !/^sayi\//.test(first)) {
     history.replaceState(null, "", location.pathname + location.search);
   }
   route();

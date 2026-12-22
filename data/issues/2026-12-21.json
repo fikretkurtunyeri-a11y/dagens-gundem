@@ -62,7 +62,8 @@
         ],
         "riktig": 1
       },
-      "tema": "rett"
+      "tema": "rett",
+      "publisert": "2026-12-21T16:09:00+01:00"
     },
     {
       "id": "2026-12-21-etterlonn",
@@ -123,7 +124,8 @@
         ],
         "riktig": 1
       },
-      "tema": "okonomi"
+      "tema": "okonomi",
+      "publisert": "2026-12-21T12:43:56+01:00"
     },
     {
       "id": "2026-12-21-barneekteskap",
@@ -184,7 +186,8 @@
         ],
         "riktig": 0
       },
-      "tema": "politikk"
+      "tema": "politikk",
+      "publisert": "2026-12-21T14:00:25+01:00"
     },
     {
       "id": "2026-12-21-landbruksminister",
@@ -236,7 +239,8 @@
         ],
         "riktig": 1
       },
-      "tema": "landbruk"
+      "tema": "landbruk",
+      "publisert": "2026-12-21T11:26:05+01:00"
     },
     {
       "id": "2026-12-21-magasin",
@@ -298,7 +302,8 @@
         ],
         "riktig": 1
       },
-      "tema": "energi"
+      "tema": "energi",
+      "publisert": "2026-12-19T15:03:28+01:00"
     },
     {
       "id": "2026-12-21-sykehus",
@@ -369,7 +374,8 @@
         ],
         "riktig": 1
       },
-      "tema": "helse"
+      "tema": "helse",
+      "publisert": "2026-12-21T14:11:38+01:00"
     },
     {
       "id": "2026-12-21-maling-arendal",
@@ -421,7 +427,8 @@
         ],
         "riktig": 2
       },
-      "tema": "valg"
+      "tema": "valg",
+      "publisert": "2026-12-21T04:00:00+01:00"
     },
     {
       "id": "2026-12-21-matsentralen",
@@ -482,7 +489,8 @@
         ],
         "riktig": 0
       },
-      "tema": "mat"
+      "tema": "mat",
+      "publisert": "2026-12-21T11:01:46+01:00"
     },
     {
       "id": "2026-12-21-ferje-arendal",
@@ -533,7 +541,8 @@
           "2030"
         ],
         "riktig": 1
-      }
+      },
+      "publisert": "2026-12-21T12:40:09+01:00"
     },
     {
       "id": "2026-12-21-ukraina",
@@ -594,7 +603,8 @@
         ],
         "riktig": 0
       },
-      "tema": "krig"
+      "tema": "krig",
+      "publisert": "2026-12-21T17:59:32+01:00"
     },
     {
       "id": "2026-12-21-storbritannia",
@@ -655,7 +665,8 @@
         ],
         "riktig": 1
       },
-      "tema": "rett"
+      "tema": "rett",
+      "publisert": "2026-12-21T15:53:22+01:00"
     },
     {
       "id": "2026-12-21-ikea",
@@ -714,7 +725,8 @@
         ],
         "riktig": 1
       },
-      "tema": "teknologi"
+      "tema": "teknologi",
+      "publisert": "2026-12-21T06:46:13+01:00"
     }
   ],
   "prat": [

@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
-"""Build data/index.json and data/words.json from data/issues/*.json.
+"""Build data/index.json, data/feed.json and data/words.json from data/issues/*.json.
 
 Run after adding or editing an issue:  python3 scripts/build.py
 Validates every issue so a broken JSON never reaches the site.
 """
 import hashlib
+import datetime
 import json
 import pathlib
 import re
@@ -13,7 +14,7 @@ import sys
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 ISSUES = ROOT / "data" / "issues"
 SECTIONS = {"norge", "agder", "verden"}
-REQUIRED = ["id", "seksjon", "tema", "tittel_tr", "tittel_no", "tr", "bakgrunn", "no", "ord", "kilde"]
+REQUIRED = ["id", "seksjon", "tema", "tittel_tr", "tittel_no", "tr", "bakgrunn", "no", "ord", "kilde", "publisert"]
 KLASSER = {"subst", "verb", "adj", "adv", "uttrykk", "egennavn", "annet"}
 
 
@@ -22,7 +23,30 @@ def fail(msg):
     sys.exit(1)
 
 
+def parse_time(s):
+    return datetime.datetime.fromisoformat(s.replace("Z", "+00:00"))
+
+
+def build_feed(issues):
+    """One stream across all days, newest original publication time first."""
+    items = []
+    for i in issues:
+        for a in i.get("artikler", []):
+            item = {k: a[k] for k in ("id", "seksjon", "tema", "tittel_tr", "tittel_no", "publisert")}
+            item["dato"] = i["dato"]
+            item["abonnement"] = bool(a["kilde"].get("abonnement"))
+            for k in ("bilde", "oppdatert"):
+                if a.get(k):
+                    item[k] = a[k]
+            items.append(item)
+    items.sort(key=lambda a: parse_time(a["publisert"]), reverse=True)
+    updated = max((i["oppdatert"] for i in issues if i.get("oppdatert")), key=parse_time)
+    return {"oppdatert": updated, "haberler": items}
+
+
 def validate(issue, path):
+    if not issue.get("oppdatert"):
+        fail(f"{path.name}: mangler 'oppdatert' (tidspunkt for siste oppdatering)")
     if issue.get("dato") != path.stem:
         fail(f"{path.name}: dato ({issue.get('dato')}) må være lik filnavnet")
     ids = set()
@@ -35,6 +59,13 @@ def validate(issue, path):
         if a["id"] in ids:
             fail(f"{path.name}: dobbel id {a['id']}")
         ids.add(a["id"])
+        if not a["id"].startswith(path.stem + "-"):
+            fail(f"{path.name}: id {a['id']} må begynne med datoen {path.stem}-")
+        try:
+            if parse_time(a["publisert"]).tzinfo is None:
+                raise ValueError
+        except ValueError:
+            fail(f"{path.name}: {a['id']} publisert må være ISO-tid med tidssone (kjør scripts/publisert.py)")
         if not a["kilde"].get("url", "").startswith("https://"):
             fail(f"{path.name}: {a['id']} kilde.url må starte med https://")
         for w in a["ord"]:
@@ -88,6 +119,7 @@ def main():
                     "url": a["kilde"]["url"],
                 })
     (ROOT / "data" / "index.json").write_text(json.dumps(index, ensure_ascii=False, indent=1), encoding="utf-8")
+    (ROOT / "data" / "feed.json").write_text(json.dumps(build_feed(issues), ensure_ascii=False, indent=1), encoding="utf-8")
     (ROOT / "data" / "words.json").write_text(json.dumps(words, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"OK: {len(issues)} utgave(r), {len(words)} ord, siste {index['latest']}")
     stamp_assets()

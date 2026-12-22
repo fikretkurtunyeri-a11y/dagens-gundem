@@ -1,0 +1,285 @@
+{
+ "oppdatert": "2026-12-22T16:58:29+01:00",
+ "haberler": [
+  {
+   "id": "2026-12-22-superspeed-kristiansand",
+   "seksjon": "agder",
+   "tema": "trafikk",
+   "tittel_tr": "Kristiansand limanında 14 kişi feribot geçidinde mahsur kaldı",
+   "tittel_no": "14 personer ble sperret inne ved Superspeed",
+   "publisert": "2026-12-22T16:18:59+01:00",
+   "dato": "2026-12-22",
+   "abonnement": false
+  },
+  {
+   "id": "2026-12-22-barnehagestreik",
+   "seksjon": "norge",
+   "tema": "utdanning",
+   "tittel_tr": "Kreş grevi: Taraflar 29 Aralık'ta yeniden masaya çağrıldı",
+   "tittel_no": "Nytt møte i barnehagestreiken",
+   "publisert": "2026-12-22T16:00:00+01:00",
+   "dato": "2026-12-22",
+   "abonnement": false
+  },
+  {
+   "id": "2026-12-22-roblox",
+   "seksjon": "verden",
+   "tema": "teknologi",
+   "tittel_tr": "ABD'de Roblox'a dava: «Çocukları korumuyor»",
+   "tittel_no": "USA går til sak mot Roblox",
+   "publisert": "2026-12-22T15:06:10+01:00",
+   "dato": "2026-12-22",
+   "abonnement": false
+  },
+  {
+   "id": "2026-12-22-barnetillegg-arendal",
+   "seksjon": "agder",
+   "tema": "okonomi",
+   "tittel_tr": "Arendal'da beş çocuklu aile evini kaybetmekten korkuyor",
+   "tittel_no": "Familie i Arendal er redd for å miste huset",
+   "publisert": "2026-12-22T09:49:39+01:00",
+   "dato": "2026-12-22",
+   "abonnement": false
+  },
+  {
+   "id": "2026-12-22-taekwondo-lillesand",
+   "seksjon": "agder",
+   "tema": "sport",
+   "tittel_tr": "Lillesand Taekwondo'ya ısı pompası için 38.000 kron",
+   "tittel_no": "Lillesand Taekwondo får penger til varmepumper",
+   "publisert": "2026-12-22T05:00:00+01:00",
+   "dato": "2026-12-22",
+   "abonnement": true
+  },
+  {
+   "id": "2026-12-22-arendal-refs",
+   "seksjon": "agder",
+   "tema": "helse",
+   "tittel_tr": "Arendal belediyesine sağlık hizmeti eleştirisi",
+   "tittel_no": "Arendal kommune får kritikk etter en nattevakt",
+   "publisert": "2026-12-22T04:00:00+01:00",
+   "dato": "2026-12-22",
+   "abonnement": true
+  },
+  {
+   "id": "2026-12-22-iran-kuwait",
+   "seksjon": "verden",
+   "tema": "krig",
+   "tittel_tr": "İran, Kuveyt'teki hava üssüne saldırdığını açıkladı",
+   "tittel_no": "Iran sier at de har angrepet Kuwait",
+   "publisert": "2026-12-22T00:14:02+01:00",
+   "dato": "2026-12-22",
+   "abonnement": false
+  },
+  {
+   "id": "2026-12-22-barneombud",
+   "seksjon": "norge",
+   "tema": "samfunn",
+   "tittel_tr": "Çocuk koruma masrafları hızla artıyor",
+   "tittel_no": "Kommunene bruker mer penger på barnevern",
+   "publisert": "2026-12-21T23:49:15+01:00",
+   "dato": "2026-12-22",
+   "abonnement": false
+  },
+  {
+   "id": "2026-12-22-israel-norge",
+   "seksjon": "norge",
+   "tema": "politikk",
+   "tittel_tr": "İsrail'in Norveç'teki temsilcisi: «İlişkiyi düzeltmek Norveç'in sorumluluğu»",
+   "tittel_no": "Israel vil ha et bedre forhold til Norge",
+   "publisert": "2026-12-21T23:04:08+01:00",
+   "dato": "2026-12-22",
+   "abonnement": false
+  },
+  {
+   "id": "2026-12-22-databrikker",
+   "seksjon": "verden",
+   "tema": "teknologi",
+   "tittel_tr": "ABD Kongresi Çin'e çip satışını sınırlıyor",
+   "tittel_no": "USA vil selge færre databrikker til Kina",
+   "publisert": "2026-12-21T22:51:33+01:00",
+   "dato": "2026-12-22",
+   "abonnement": false
+  },
+  {
+   "id": "2026-12-22-fn-pollard",
+   "seksjon": "verden",
+   "tema": "politikk",
+   "tittel_tr": "BM'ye geçici genel sekreter: Catherine Pollard",
+   "tittel_no": "FN får en midlertidig leder",
+   "publisert": "2026-12-21T22:05:40+01:00",
+   "dato": "2026-12-22",
+   "abonnement": false
+  },
+  {
+   "id": "2026-12-22-ran-grimstad",
+   "seksjon": "agder",
+   "tema": "krim",
+   "tittel_tr": "Grimstad'da soygun ihbarı: üç kişi yakalandı",
+   "tittel_no": "Tre pågrepet etter ran i Grimstad",
+   "publisert": "2026-12-21T20:46:00+01:00",
+   "dato": "2026-12-22",
+   "abonnement": false
+  },
+  {
+   "id": "2026-12-22-sp-leder",
+   "seksjon": "norge",
+   "tema": "politikk",
+   "tittel_tr": "Senterpartiet'te liderlik yarışı: Mehl mi, Gram mı?",
+   "tittel_no": "Hvem blir ny leder i Senterpartiet?",
+   "publisert": "2026-12-21T18:33:56+01:00",
+   "dato": "2026-12-22",
+   "abonnement": false
+  },
+  {
+   "id": "2026-12-21-ukraina",
+   "seksjon": "verden",
+   "tema": "krig",
+   "tittel_tr": "Ukrayna cephesinde: «Gökyüzünü izle»",
+   "tittel_no": "Livet nær fronten i Ukraina",
+   "publisert": "2026-12-21T17:59:32+01:00",
+   "dato": "2026-12-21",
+   "abonnement": false
+  },
+  {
+   "id": "2026-12-21-stordalen",
+   "seksjon": "norge",
+   "tema": "rett",
+   "tittel_tr": "Stordalen vergi davasını Yüksek Mahkeme'de kazandı",
+   "tittel_no": "Stordalen vant over Skatteetaten",
+   "publisert": "2026-12-21T16:09:00+01:00",
+   "dato": "2026-12-21",
+   "abonnement": false
+  },
+  {
+   "id": "2026-12-21-storbritannia",
+   "seksjon": "verden",
+   "tema": "rett",
+   "tittel_tr": "İngiltere'nin «Pelicot davası»nda ömür boyu hapis",
+   "tittel_no": "Britisk mann dømt til livstid",
+   "publisert": "2026-12-21T15:53:22+01:00",
+   "dato": "2026-12-21",
+   "abonnement": false
+  },
+  {
+   "id": "2026-12-22-nsm-angrep",
+   "seksjon": "norge",
+   "tema": "teknologi",
+   "tittel_tr": "Noel tatilinde siber saldırı uyarısı",
+   "tittel_no": "NSM advarer mot dataangrep i julen",
+   "publisert": "2026-12-21T15:29:04+01:00",
+   "dato": "2026-12-22",
+   "abonnement": false
+  },
+  {
+   "id": "2026-12-21-sykehus",
+   "seksjon": "agder",
+   "tema": "helse",
+   "tittel_tr": "Arendal'daki hastanede de ziyaret kısıtlaması",
+   "tittel_no": "Sykehusene på Sørlandet innfører besøksregler",
+   "publisert": "2026-12-21T14:11:38+01:00",
+   "dato": "2026-12-21",
+   "abonnement": false
+  },
+  {
+   "id": "2026-12-21-barneekteskap",
+   "seksjon": "norge",
+   "tema": "politikk",
+   "tittel_tr": "Çocuk evliliği: Adalet Bakanı meclise çağrıldı",
+   "tittel_no": "Justisministeren må svare om barneekteskap",
+   "publisert": "2026-12-21T14:00:25+01:00",
+   "dato": "2026-12-21",
+   "abonnement": false
+  },
+  {
+   "id": "2026-12-22-theroux-kristiansand",
+   "seksjon": "agder",
+   "tema": "kultur",
+   "tittel_tr": "Ünlü belgeselci Louis Theroux Kristiansand'a geliyor",
+   "tittel_no": "Louis Theroux kommer til Kristiansand",
+   "publisert": "2026-12-21T13:35:24+01:00",
+   "dato": "2026-12-22",
+   "abonnement": false
+  },
+  {
+   "id": "2026-12-21-etterlonn",
+   "seksjon": "norge",
+   "tema": "okonomi",
+   "tittel_tr": "Belediyeler, ayrılan yöneticilere milyonlar ödüyor",
+   "tittel_no": "Kommuner betaler millioner til sjefer som slutter",
+   "publisert": "2026-12-21T12:43:56+01:00",
+   "dato": "2026-12-21",
+   "abonnement": false
+  },
+  {
+   "id": "2026-12-21-ferje-arendal",
+   "seksjon": "agder",
+   "tema": "trafikk",
+   "tittel_tr": "Arendal'dan Hollanda'ya feribot 2029'a ertelendi",
+   "tittel_no": "Ferja fra Arendal til Nederland kommer senere",
+   "publisert": "2026-12-21T12:40:09+01:00",
+   "dato": "2026-12-21",
+   "abonnement": true
+  },
+  {
+   "id": "2026-12-21-landbruksminister",
+   "seksjon": "norge",
+   "tema": "landbruk",
+   "tittel_tr": "Yeni Tarım Bakanı: Rune Støstad",
+   "tittel_no": "Rune Støstad blir ny landbruksminister",
+   "publisert": "2026-12-21T11:26:05+01:00",
+   "dato": "2026-12-21",
+   "abonnement": false
+  },
+  {
+   "id": "2026-12-21-matsentralen",
+   "seksjon": "agder",
+   "tema": "mat",
+   "tittel_tr": "Rekor sayıda insan gıda yardımı istiyor",
+   "tittel_no": "Rekordmange trenger mathjelp på Sørlandet",
+   "publisert": "2026-12-21T11:01:46+01:00",
+   "dato": "2026-12-21",
+   "abonnement": false
+  },
+  {
+   "id": "2026-12-21-ikea",
+   "seksjon": "verden",
+   "tema": "teknologi",
+   "tittel_tr": "Küresel veri sızıntısı: Norveçli IKEA müşterileri de etkilendi",
+   "tittel_no": "Ikea-kunder rammet av datalekkasje",
+   "publisert": "2026-12-21T06:46:13+01:00",
+   "dato": "2026-12-21",
+   "abonnement": false
+  },
+  {
+   "id": "2026-12-22-hovagveien",
+   "seksjon": "agder",
+   "tema": "trafikk",
+   "tittel_tr": "Lillesand: Høvågveien'de hız sınırı 60'a düşebilir",
+   "tittel_no": "Vil ha lavere fart på Høvågveien",
+   "publisert": "2026-12-21T05:15:00+01:00",
+   "dato": "2026-12-22",
+   "abonnement": true
+  },
+  {
+   "id": "2026-12-21-maling-arendal",
+   "seksjon": "agder",
+   "tema": "valg",
+   "tittel_tr": "Anket: Arendal'da en büyük parti Frp",
+   "tittel_no": "Måling: Frp er størst i Arendal",
+   "publisert": "2026-12-21T04:00:00+01:00",
+   "dato": "2026-12-21",
+   "abonnement": true
+  },
+  {
+   "id": "2026-12-21-magasin",
+   "seksjon": "norge",
+   "tema": "energi",
+   "tittel_tr": "Barajlarda su tarihi düşük seviyede",
+   "tittel_no": "Historisk lite vann i kraftmagasinene",
+   "publisert": "2026-12-19T15:03:28+01:00",
+   "dato": "2026-12-21",
+   "abonnement": false
+  }
+ ]
+}

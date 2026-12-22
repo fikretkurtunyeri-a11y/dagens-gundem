@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Dagens Gündem</title>
-<meta name="description" content="Norveç, Øst-Agder (Arendal, Grimstad, Lillesand) ve dünya gündemi – Türkçe özet ve basit Norveççe ile her sabah.">
+<meta name="description" content="Norveç, Agder (Arendal, Grimstad, Lillesand, Kristiansand) ve dünya gündemi – Türkçe özet ve basit Norveççe ile, en yenisi en üstte.">
 <meta name="theme-color" content="#0b2a4a">
 <link rel="icon" type="image/png" href="assets/logo-sm.png">
 <link rel="apple-touch-icon" href="assets/icon-180.png">
@@ -12,26 +12,23 @@
 <meta name="apple-mobile-web-app-title" content="Dagens Gündem">
 <script>
 /* Eski (önbellekteki) sayfa açılırsa yeni sürümü yükle. DG_V'yi scripts/build.py yazar. */
-var DG_V="ee4a065a";
+var DG_V="5b95baff";
 (function(){try{fetch("version.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.json()}).then(function(j){
 if(j&&j.v&&j.v!==DG_V&&sessionStorage.getItem("dg-reload")!==j.v){sessionStorage.setItem("dg-reload",j.v);
 location.replace(location.pathname+"?v="+j.v+location.hash);}}).catch(function(){});}catch(e){}})();
 </script>
-<link rel="stylesheet" href="assets/style.css?v=ee4a065a">
+<link rel="stylesheet" href="assets/style.css?v=5b95baff">
 </head>
 <body>
 <header class="top">
   <a class="brand" href="#/">
-    <span class="logo"><img src="assets/logo-sm.png?v=ee4a065a" alt="Dagens Gündem logosu" width="56" height="56"></span>
-    <span class="brand-text"><strong>Dagens Gündem</strong><small>Norveç · Øst-Agder · Dünya — Türkçe + lett norsk</small></span>
+    <span class="logo"><img src="assets/logo-sm.png?v=5b95baff" alt="Dagens Gündem logosu" width="56" height="56"></span>
+    <span class="brand-text"><strong>Dagens Gündem</strong><small>Norveç · Agder · Dünya — Türkçe + lett norsk</small></span>
   </a>
 </header>
 
 <nav class="menu" aria-label="Ana menü">
-  <a href="#/" data-route=""><span class="mi">☀️</span><span class="ml">Bugün</span></a>
-  <a href="#/norge" data-route="norge"><span class="mi">🏔️</span><span class="ml">Norveç</span></a>
-  <a href="#/agder" data-route="agder"><span class="mi">⚓</span><span class="ml">Øst-Agder</span></a>
-  <a href="#/verden" data-route="verden"><span class="mi">🌍</span><span class="ml">Dünya</span></a>
+  <a href="#/" data-route=""><span class="mi">📰</span><span class="ml">Haberler</span></a>
   <a href="#/sohbet" data-route="sohbet"><span class="mi">💬</span><span class="ml">Sohbet</span></a>
   <a href="#/ogren" data-route="ogren"><span class="mi">🎓</span><span class="ml">Öğren</span><span class="n js-listem-n" hidden></span></a>
 </nav>
@@ -42,6 +39,6 @@ location.replace(location.pathname+"?v="+j.v+location.hash);}}).catch(function()
   <p>Haber metinleri kopyalanmaz: özetler kendi sözlerimizle yazılır, orijinal habere link verilir. Kelime örneklerindeki kısa cümleler kaynağından alıntıdır.</p>
   <p>Kaynaklar: NRK, NRK Sørlandet, Agderposten, Grimstad Adressetidende, Lillesands-Posten ve diğer açık haber siteleri.</p>
 </footer>
-<script src="assets/app.js?v=ee4a065a"></script>
+<script src="assets/app.js?v=5b95baff"></script>
 </body>
 </html>

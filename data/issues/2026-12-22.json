@@ -1,7 +1,7 @@
 {
   "dato": "2026-12-22",
   "nummer": 2,
-  "oppdatert": "2026-12-22T06:45:00+01:00",
+  "oppdatert": "2026-12-22T16:58:29+01:00",
   "leder_tr": "Noel tatili öncesi siber saldırı uyarısı var ve Senterpartiet yeni liderini arıyor. Øst-Agder'de Arendal belediyesine eleştiri, Grimstad'da ise bir soygun ihbarı öne çıkıyor.",
   "leder_no": "God morgen! Det er to dager til julaften.",
   "artikler": [
@@ -71,7 +71,8 @@
           "Yurt dışına taşınmalarını"
         ],
         "riktig": 0
-      }
+      },
+      "publisert": "2026-12-21T15:29:04+01:00"
     },
     {
       "id": "2026-12-22-barneombud",
@@ -141,7 +142,8 @@
           "Belediye başkanlarının maaşında"
         ],
         "riktig": 1
-      }
+      },
+      "publisert": "2026-12-21T23:49:15+01:00"
     },
     {
       "id": "2026-12-22-sp-leder",
@@ -202,7 +204,8 @@
           "Trygve Slagsvold Vedum"
         ],
         "riktig": 2
-      }
+      },
+      "publisert": "2026-12-21T18:33:56+01:00"
     },
     {
       "id": "2026-12-22-israel-norge",
@@ -263,7 +266,8 @@
           "Büyükelçilik binası kapandığı için"
         ],
         "riktig": 0
-      }
+      },
+      "publisert": "2026-12-21T23:04:08+01:00"
     },
     {
       "id": "2026-12-22-arendal-refs",
@@ -323,7 +327,8 @@
           "Hasta yakını"
         ],
         "riktig": 1
-      }
+      },
+      "publisert": "2026-12-22T04:00:00+01:00"
     },
     {
       "id": "2026-12-22-ran-grimstad",
@@ -391,7 +396,8 @@
           "Üç"
         ],
         "riktig": 2
-      }
+      },
+      "publisert": "2026-12-21T20:46:00+01:00"
     },
     {
       "id": "2026-12-22-hovagveien",
@@ -452,7 +458,8 @@
           "70 km/saat"
         ],
         "riktig": 1
-      }
+      },
+      "publisert": "2026-12-21T05:15:00+01:00"
     },
     {
       "id": "2026-12-22-taekwondo-lillesand",
@@ -512,7 +519,8 @@
           "Banka kredisi"
         ],
         "riktig": 0
-      }
+      },
+      "publisert": "2026-12-22T05:00:00+01:00"
     },
     {
       "id": "2026-12-22-iran-kuwait",
@@ -572,7 +580,8 @@
           "Hava üssü"
         ],
         "riktig": 1
-      }
+      },
+      "publisert": "2026-12-22T00:14:02+01:00"
     },
     {
       "id": "2026-12-22-databrikker",
@@ -641,7 +650,8 @@
           "Nvidia'nın"
         ],
         "riktig": 1
-      }
+      },
+      "publisert": "2026-12-21T22:51:33+01:00"
     },
     {
       "id": "2026-12-22-fn-pollard",
@@ -699,7 +709,315 @@
           "Beş yıl"
         ],
         "riktig": 0
-      }
+      },
+      "publisert": "2026-12-21T22:05:40+01:00"
+    },
+    {
+      "id": "2026-12-22-superspeed-kristiansand",
+      "seksjon": "agder",
+      "tema": "trafikk",
+      "tittel_tr": "Kristiansand limanında 14 kişi feribot geçidinde mahsur kaldı",
+      "tittel_no": "14 personer ble sperret inne ved Superspeed",
+      "tr": "Kristiansand'da Color Line'ın Superspeed feribotuna giden kapalı geçitte 14 kişinin içeride kilitli kaldığı bildirildi. Polis bunun bilerek yapılmış olabileceğini söylüyor. Bir kişi gözaltına alındı. Ciddi yaralanma bildirilmedi.",
+      "bakgrunn": "Superspeed, Kristiansand ile Danimarka'daki Hirtshals arasında çalışan feribottur ve Noel öncesi çok kullanılır. Yolcular gemiye rıhtımdaki tüp şeklindeki kapalı geçitten biner. Bazı yolcular şiddete uğradığını söyledi; polis soruşturma başlatıyor. Olayla ilgili bilgiler henüz sınırlı.",
+      "no": "Fjorten personer ble trolig sperret inne ved Superspeed i Kristiansand. De var i tuben som går til båten. Politiet tror at noen kan ha gjort det med vilje. Én person er i arresten. Ingen er meldt alvorlig skadet.",
+      "ord": [
+        {
+          "no": "sperre inne",
+          "klasse": "verb",
+          "tr": "içeri kilitlemek",
+          "setning": "14 personer skal ha blitt sperret inne i tuben som fører til Superspeed i Kristiansand.",
+          "form": "sperret inne",
+          "setning_tr": "İddiaya göre 14 kişi, Kristiansand'da Superspeed'e giden tüp geçitte mahsur bırakıldı."
+        },
+        {
+          "no": "føre til",
+          "klasse": "verb",
+          "tr": "(bir yere) gitmek, götürmek",
+          "setning": "14 personer skal ha blitt sperret inne i tuben som fører til Superspeed i Kristiansand.",
+          "form": "fører til",
+          "setning_tr": "İddiaya göre 14 kişi, Kristiansand'da Superspeed'e giden tüp geçitte mahsur bırakıldı."
+        },
+        {
+          "no": "sted",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "yer",
+          "setning": "Politiet er på stedet og har kontroll på en person.",
+          "form": "stedet",
+          "setning_tr": "Polis olay yerinde ve bir kişiyi kontrol altında tutuyor."
+        },
+        {
+          "no": "med vilje",
+          "klasse": "uttrykk",
+          "tr": "bilerek, kasten",
+          "setning": "– Mulig dette ble gjort med vilje, skriver operasjonsleder Jarl Bernhard Nilsen.",
+          "form": "med vilje",
+          "setning_tr": "– Bu bilerek yapılmış olabilir, diye yazıyor operasyon şefi Jarl Bernhard Nilsen."
+        }
+      ],
+      "kilde": {
+        "navn": "NRK",
+        "url": "https://www.nrk.no/artikkel/sperret-inne-i-tuben-ved-superspeed-1536796",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Kristiansand'daki olay nerede oldu?",
+        "svar": [
+          "Superspeed feribotuna giden geçitte",
+          "Tren istasyonunda",
+          "Bir alışveriş merkezinde"
+        ],
+        "riktig": 0
+      },
+      "publisert": "2026-12-22T16:18:59+01:00"
+    },
+    {
+      "id": "2026-12-22-barnetillegg-arendal",
+      "seksjon": "agder",
+      "tema": "okonomi",
+      "tittel_tr": "Arendal'da beş çocuklu aile evini kaybetmekten korkuyor",
+      "tittel_no": "Familie i Arendal er redd for å miste huset",
+      "tr": "Hükümet, malulen emekli olanların aldığı çocuk ekini değiştirmek istiyor. Arendal'da yaşayan beş çocuk babası Atle (46), kendi hesabına göre vergiden önce ayda yaklaşık 14.000 kron kaybedecek. Aile bu durumda ev kredisini ödeyemeyeceğinden endişeli.",
+      "bakgrunn": "Uføretrygd, sağlık nedeniyle çalışamayanlara verilen devlet ödemesidir. Bugün çocuk eki ailenin gelirine göre hesaplanıyor; öneri, çocuk başına sabit bir tutar getiriyor. Bakanlık kuralların basitleşeceğini ve çalışmanın daha kârlı olacağını söylüyor. Barneombudet ise çocuk yoksulluğunun artmasından korkuyor. Öneri henüz kesinleşmedi; şu an ek alanlar için üç yıllık geçiş süresi öngörülüyor.",
+      "no": "Atle bor i Arendal og har fem barn. Han er ufør og får barnetillegg fra staten. Regjeringen vil endre reglene for dette tillegget. Da kan familien få omtrent 14.000 kroner mindre i måneden. Atle er redd for at de må selge huset.",
+      "ord": [
+        {
+          "no": "tillegg",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "ek ödeme, ek",
+          "setning": "Regjeringen foreslår å erstatte dagens ordning med et fast tillegg, noe som kan gi familien 14.000 kroner mindre i måneden.",
+          "form": "tillegg",
+          "setning_tr": "Hükümet bugünkü düzenin yerine sabit bir ek ödeme getirmeyi öneriyor; bu, ailenin ayda 14.000 kron daha az almasına yol açabilir."
+        },
+        {
+          "no": "foreslå",
+          "klasse": "verb",
+          "tr": "önermek",
+          "setning": "Regjeringen foreslår å erstatte dagens ordning med et fast tillegg, noe som kan gi familien 14.000 kroner mindre i måneden.",
+          "form": "foreslår",
+          "setning_tr": "Hükümet bugünkü düzenin yerine sabit bir ek ödeme getirmeyi öneriyor; bu, ailenin ayda 14.000 kron daha az almasına yol açabilir."
+        },
+        {
+          "no": "tvinge",
+          "klasse": "verb",
+          "tr": "zorlamak",
+          "setning": "Familien frykter at inntektskuttet vil gjøre det umulig å betjene Husbank-lånet og tvinge dem til å selge huset.",
+          "form": "tvinge",
+          "setning_tr": "Aile, gelir kaybının Husbank kredisini ödemeyi imkânsız hâle getirmesinden ve evi satmak zorunda kalmaktan korkuyor."
+        },
+        {
+          "no": "lån",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "kredi, borç",
+          "setning": "– Jeg vil ikke ha sjanse til å betjene lånet, sier faren.",
+          "form": "lånet",
+          "setning_tr": "– Krediyi ödeme şansım olmayacak, diyor baba."
+        }
+      ],
+      "kilde": {
+        "navn": "NRK",
+        "url": "https://www.nrk.no/artikkel/ufor-fembarnsfar-kan-miste-huset-1536176",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Hükümet hangi ödemeyi değiştirmek istiyor?",
+        "svar": [
+          "Öğrenci kredisini",
+          "Malulen emeklilerin çocuk ekini",
+          "Elektrik desteğini"
+        ],
+        "riktig": 1
+      },
+      "publisert": "2026-12-22T09:49:39+01:00"
+    },
+    {
+      "id": "2026-12-22-barnehagestreik",
+      "seksjon": "norge",
+      "tema": "utdanning",
+      "tittel_tr": "Kreş grevi: Taraflar 29 Aralık'ta yeniden masaya çağrıldı",
+      "tittel_no": "Nytt møte i barnehagestreiken",
+      "tr": "İşveren örgütü NHO, özel FUS kreşlerindeki grev için sendikaları 29 Aralık'ta yeni bir görüşmeye davet etti. Üçüncü haftasına giren grevde ülke genelinde 52 kreşten 648 çalışan var. Kristiansand'daki Vågsbygd kreşi de listede. Anlaşma olmazsa grev 4 Ocak'ta büyüyecek.",
+      "bakgrunn": "Grev 8 Aralık'ta başladı ve konusu emeklilik. İşveren tarafı «innskuddspensjon» (katkıya dayalı emeklilik) sunuyor; sendikalar Fagforbundet, Utdanningsforbundet ve Delta ise «hybridpensjon» istiyor. Norveç'te sendikaların grev hakkı güçlüdür ve grevler genelde kademeli olarak büyütülür. 4 Ocak'ta 216 kişi daha greve çıkarsa sayı 864'e yükselecek.",
+      "no": "Ansatte i 52 private barnehager streiker. De vil ha en bedre pensjon. Streiken startet 8. desember, og mange foreldre har problemer med barnepass. Nå har NHO invitert til et nytt møte 29. desember. Hvis de ikke blir enige, blir streiken større i januar.",
+      "ord": [
+        {
+          "no": "streik",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "grev",
+          "setning": "Barnehagestreiken i de private FUS-barnehagene er inne i sin tredje uke.",
+          "form": "streiken",
+          "setning_tr": "Özel FUS kreşlerindeki grev üçüncü haftasında."
+        },
+        {
+          "no": "enighet",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "anlaşma, uzlaşma",
+          "setning": "Småbarnsforeldre håper på enighet før nyttår.",
+          "form": "enighet",
+          "setning_tr": "Küçük çocuklu ebeveynler yılbaşından önce anlaşma umuyor."
+        },
+        {
+          "no": "håpe",
+          "klasse": "verb",
+          "tr": "ummak",
+          "setning": "Småbarnsforeldre håper på enighet før nyttår.",
+          "form": "håper",
+          "setning_tr": "Küçük çocuklu ebeveynler yılbaşından önce anlaşma umuyor."
+        },
+        {
+          "no": "nyttår",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "yılbaşı",
+          "setning": "Småbarnsforeldre håper på enighet før nyttår.",
+          "form": "nyttår",
+          "setning_tr": "Küçük çocuklu ebeveynler yılbaşından önce anlaşma umuyor."
+        }
+      ],
+      "kilde": {
+        "navn": "NRK",
+        "url": "https://www.nrk.no/artikkel/foreldre-haper-pa-losning-na-inviterer-nho-til-nytt-mote-1536783",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Kreş grevinin nedeni ne?",
+        "svar": [
+          "Çalışma saatleri",
+          "Tatil günleri",
+          "Emeklilik"
+        ],
+        "riktig": 2
+      },
+      "publisert": "2026-12-22T16:00:00+01:00"
+    },
+    {
+      "id": "2026-12-22-roblox",
+      "seksjon": "verden",
+      "tema": "teknologi",
+      "tittel_tr": "ABD'de Roblox'a dava: «Çocukları korumuyor»",
+      "tittel_no": "USA går til sak mot Roblox",
+      "tr": "Amerikan tüketici kurumu FTC ve birçok eyalet, oyun platformu Roblox'a dava açıyor. Suçlamalar, çocukların istismara karşı korunmaması, özel hayatlarının ihlali ve yanıltıcı güvenlik ayarları.",
+      "bakgrunn": "Roblox'u her gün 150 milyondan fazla kişi oynuyor ve bunların büyük bölümü çocuk. Oyun Norveç'te de çocuklar arasında yaygın, bu yüzden haber birçok aileyi ilgilendiriyor. Bunlar şimdilik iddia; mahkeme henüz karar vermedi.",
+      "no": "Roblox er et spill som mange barn liker. Myndighetene i USA mener at spillet ikke er trygt nok for barn. Derfor går de til sak mot selskapet. De sier også at sikkerhetsinnstillingene er villedende. Over 150 millioner mennesker spiller Roblox hver dag.",
+      "ord": [
+        {
+          "no": "søksmål",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "dava",
+          "setning": "Det amerikanske forbrukertilsynet (FTC) og flere delstater går til søksmål mot spillplattformen Roblox.",
+          "form": "søksmål",
+          "setning_tr": "Amerikan tüketici kurumu FTC ve birçok eyalet, oyun platformu Roblox'a dava açıyor."
+        },
+        {
+          "no": "delstat",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "eyalet",
+          "setning": "Det amerikanske forbrukertilsynet (FTC) og flere delstater går til søksmål mot spillplattformen Roblox.",
+          "form": "delstater",
+          "setning_tr": "Amerikan tüketici kurumu FTC ve birçok eyalet, oyun platformu Roblox'a dava açıyor."
+        },
+        {
+          "no": "bruke",
+          "klasse": "verb",
+          "tr": "kullanmak",
+          "setning": "Roblox brukes av over 150 millioner spillere daglig.",
+          "form": "brukes",
+          "setning_tr": "Roblox'u her gün 150 milyondan fazla oyuncu kullanıyor."
+        },
+        {
+          "no": "daglig",
+          "klasse": "adv",
+          "tr": "her gün, günlük",
+          "setning": "Roblox brukes av over 150 millioner spillere daglig.",
+          "form": "daglig",
+          "setning_tr": "Roblox'u her gün 150 milyondan fazla oyuncu kullanıyor."
+        }
+      ],
+      "kilde": {
+        "navn": "NRK",
+        "url": "https://www.nrk.no/nyheter/gar-til-soksmal-mot-roblox-1.18098076",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Roblox'a kim dava açıyor?",
+        "svar": [
+          "Norveç hükümeti",
+          "Amerikan tüketici kurumu FTC ve eyaletler",
+          "Avrupa Birliği"
+        ],
+        "riktig": 1
+      },
+      "publisert": "2026-12-22T15:06:10+01:00"
+    },
+    {
+      "id": "2026-12-22-theroux-kristiansand",
+      "seksjon": "agder",
+      "tema": "kultur",
+      "nynorsk": true,
+      "tittel_tr": "Ünlü belgeselci Louis Theroux Kristiansand'a geliyor",
+      "tittel_no": "Louis Theroux kommer til Kristiansand",
+      "tr": "İngiliz belgeselci ve gazeteci Louis Theroux, 12 Ocak 2027'de Kristiansand'daki Agderkonferansen'de konuşacak. Konferans Kilden'de yapılıyor ve bu yılki başlığı «Ingen vinner alene» (Kimse tek başına kazanmaz).",
+      "bakgrunn": "Theroux, 30 yılı aşkın süredir toplumun kıyısındaki grupları ve kapalı çevreleri anlatan belgeselleriyle tanınıyor. Kilden, Kristiansand'ın büyük tiyatro ve konser binasıdır. Konferansın arkasında bölgedeki iş dünyası örgütleri var. Haber nynorsk yazılmış (ör. «kjem» = kommer).",
+      "no": "Louis Theroux er en kjent dokumentarskaper fra Storbritannia. Han kommer til Kristiansand 12. januar 2027. Der skal han snakke på Agderkonferansen i Kilden. Theroux har møtt mange uvanlige mennesker og miljøer i over 30 år. Arrangøren er veldig glad for besøket.",
+      "ord": [
+        {
+          "no": "scene",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "sahne",
+          "setning": "Den britiske dokumentarskaparen Louis Theroux skal på scena i Kilden i Kristiansand.",
+          "form": "scena",
+          "setning_tr": "İngiliz belgeselci Louis Theroux, Kristiansand'daki Kilden'de sahneye çıkacak."
+        },
+        {
+          "no": "dokumentarskaper (nyn. dokumentarskapar)",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "belgeselci",
+          "setning": "Den britiske dokumentarskaparen Louis Theroux skal på scena i Kilden i Kristiansand.",
+          "form": "dokumentarskaparen",
+          "setning_tr": "İngiliz belgeselci Louis Theroux, Kristiansand'daki Kilden'de sahneye çıkacak."
+        },
+        {
+          "no": "oppsøke (nyn. oppsøkje)",
+          "klasse": "verb",
+          "tr": "arayıp bulmak, ziyaret etmek",
+          "setning": "Theroux har oppsøkt menneske og miljø langt utanfor det etablerte samfunnet i over 30 år.",
+          "form": "oppsøkt",
+          "setning_tr": "Theroux 30 yılı aşkın süredir yerleşik toplumun çok dışındaki insanları ve çevreleri ziyaret ediyor."
+        },
+        {
+          "no": "samfunn",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "toplum",
+          "setning": "Theroux har oppsøkt menneske og miljø langt utanfor det etablerte samfunnet i over 30 år.",
+          "form": "samfunnet",
+          "setning_tr": "Theroux 30 yılı aşkın süredir yerleşik toplumun çok dışındaki insanları ve çevreleri ziyaret ediyor."
+        }
+      ],
+      "kilde": {
+        "navn": "NRK",
+        "url": "https://www.nrk.no/artikkel/louis-theroux-kjem-til-kristiansand-1536678",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Louis Theroux Kristiansand'a ne için geliyor?",
+        "svar": [
+          "Agderkonferansen'de konuşmak için",
+          "Futbol maçı için",
+          "Yeni bir film çekmek için"
+        ],
+        "riktig": 0
+      },
+      "publisert": "2026-12-21T13:35:24+01:00"
     }
   ],
   "prat": [

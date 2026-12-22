@@ -12,16 +12,18 @@ import html
 import json
 import re
 import sys
+import time
+import urllib.error
 import urllib.parse
 import urllib.request
 
 API = "https://commons.wikimedia.org/w/api.php"
-UA = "DagensGundem/1.0 (static news-summary site; image search)"
+UA = "news-image-search/1.0"
 FREE = re.compile(r"^(cc0|public domain|pd|cc by(-sa)? ?\d)", re.I)
 
 
 def clean(s):
-    return html.unescape(re.sub(r"<[^>]+>", "", s or "")).strip()
+    return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", s or ""))).strip()
 
 
 def search(query, limit=6):
@@ -31,11 +33,23 @@ def search(query, limit=6):
         "prop": "imageinfo", "iiprop": "url|extmetadata|size", "iiurlwidth": "960",
     }
     req = urllib.request.Request(API + "?" + urllib.parse.urlencode(params), headers={"User-Agent": UA})
-    try:
-        data = json.load(urllib.request.urlopen(req, timeout=30))
-    except Exception as e:  # Commons rate-limits shared cloud IPs (HTTP 429)
-        print(f"Commons ikke tilgjengelig ({e}); bruk tema-illustrasjon.", file=sys.stderr)
-        return []
+    data = None
+    for attempt in range(4):
+        try:
+            data = json.load(urllib.request.urlopen(req, timeout=30))
+            if "error" not in data:
+                break
+            if attempt == 3:  # e.g. cirrussearch-too-busy-error, sent as HTTP 200
+                print(f"Commons ikke tilgjengelig ({data['error'].get('code')}); bruk tema-illustrasjon.", file=sys.stderr)
+                return []
+            time.sleep(5)
+        except Exception as e:  # Commons rate-limits shared cloud IPs (HTTP 429)
+            wait = e.headers.get("Retry-After", "") if isinstance(e, urllib.error.HTTPError) and e.code == 429 else ""
+            if attempt < 3 and wait.isdigit() and int(wait) <= 60:
+                time.sleep(int(wait) + 1)
+                continue
+            print(f"Commons ikke tilgjengelig ({e}); bruk tema-illustrasjon.", file=sys.stderr)
+            return []
     out = []
     pages = sorted((data.get("query", {}).get("pages", {}) or {}).values(), key=lambda p: p.get("index", 0))
     for p in pages:
@@ -46,8 +60,9 @@ def search(query, limit=6):
             continue
         artist = clean(md.get("Artist", {}).get("value")) or "Ukjent"
         out.append({
-            "url": ii.get("thumburl") or ii.get("url"),
-            "kreditt": artist[:80],
+            "url": (ii.get("thumburl") or ii.get("url")).split("?")[0],
+            "kreditt": artist.split(" This photo was taken by")[0][:80],
+            "_original": ii.get("url", "").split("?")[0],
             "lisens": lic,
             "lisens_url": clean(md.get("LicenseUrl", {}).get("value")) or ii.get("descriptionurl"),
             "side": ii.get("descriptionurl"),
