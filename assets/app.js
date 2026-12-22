@@ -337,7 +337,7 @@
       const m = new Map();
       if (mode === "haber") {
         arr.slice().sort((a, b) => (b.dato || "").localeCompare(a.dato || "") || az(a, b)).forEach(w => {
-          const k = w.artikkel || w.tittel_tr; if (!m.has(k)) m.set(k, { title: w.tittel_tr, sub: w.dato ? trShort(w.dato) : "", id: w.artikkel, items: [] }); m.get(k).items.push(w);
+          const k = w.artikkel || w.tittel_tr; if (!m.has(k)) m.set(k, { title: w.tittel_tr, sub: w.dato ? trShort(w.dato) : "", id: w.artikkel, sek: w.seksjon, items: [] }); m.get(k).items.push(w);
         });
       } else if (mode === "gun") {
         arr.slice().sort((a, b) => (b.dato || "").localeCompare(a.dato || "") || az(a, b)).forEach(w => {
@@ -351,7 +351,7 @@
       return [...m.values()];
     }
     const draw = gs => gs.map(g => (g.id
-      ? `<h3 class="ghead g-haber"><small>📰 Haber${g.sub ? " · " + esc(g.sub) : ""}</small><a href="#/haber/${esc(g.id)}">${esc(g.title)}</a></h3>`
+      ? `<h3 class="ghead g-haber sec-${esc(g.sek || "norge")}"><a href="#/haber/${esc(g.id)}"><small>📰 Haber${g.sub ? " · " + esc(g.sub) : ""}</small>${esc(g.title)}</a></h3>`
       : `<h3 class="ghead">${esc(g.title)}</h3>`) + `<div class="wlist">${g.items.map(w => wordCard(w, mode)).join("")}</div>`).join("");
     let html = rest.length ? `<h2 class="wsec">Kelimeler ve ifadeler <span class="muted">(${rest.length})</span></h2>` + draw(groups(rest)) : "";
     if (verbs.length) html += `<h2 class="wsec">Fiiller <span class="muted">(${verbs.length})</span></h2>` + draw(groups(verbs));
