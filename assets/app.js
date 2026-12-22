@@ -219,7 +219,7 @@
   // ---------- pages ----------
   const ARA = 6; // akışta kaç haberde bir ince satır gelir
   const gunSayisi = d => Math.round(parseDate(d).getTime() / 864e5);
-  // Akıştaki ince satırlar: sırayla Sohbet, quiz, kelime arşivi, Listem (yalnızca kelime kaydedene).
+  // Akıştaki ince satırlar: sırayla Småprat, quiz, kelime arşivi, Listem (yalnızca kelime kaydedene).
   // Dönen işlev k. satırı verir; her turda konu, soru ve kelime değişir.
   async function satirlar() {
     const idx = await getIndex(), is = await getIssue(idx.latest);
@@ -228,7 +228,7 @@
     const kelimeler = arts.flatMap(a => a.ord || []).filter(w => w.klasse === "subst" || w.klasse === "verb");
     const n = listem.all().length;
     const turler = [];
-    if (prat.length) turler.push(t => { const p = prat[t % prat.length]; return ["sohbet", p.ikon || "💬", "Sohbet", p.tema_tr, "sohbet"]; });
+    if (prat.length) turler.push(t => { const p = prat[t % prat.length]; return ["sohbet", p.ikon || "💬", "Småprat", p.tema_tr, "sohbet"]; });
     if (sorular.length) turler.push(t => ["quiz", "🎯", "Haftalık quiz", sorular[(gun + t) % sorular.length], "quiz"]);
     if (kelimeler.length) turler.push(t => {
       const w = kelimeler[(gun + t * 7) % kelimeler.length], yalin = w.no.replace(/\s*\(.*\)$/, "");
@@ -282,7 +282,7 @@
     const list = feed.haberler.filter(a => a.dato === d);
     app.innerHTML = `<a class="backlink" href="#/arsiv">← Önceki günler</a><div class="sechead"><h1>${esc(trDate(d))}</h1><p class="muted">${esc(is.leder_tr || "")}</p></div>
       <div class="feed">${list.map(feedCard).join("")}</div>
-      ${is.prat && is.prat.length ? `<div class="cta"><a class="btn alt" href="#/sohbet/${esc(d)}">💬 O günün sohbet konuları</a></div>` : ""}`;
+      ${is.prat && is.prat.length ? `<div class="cta"><a class="btn alt" href="#/sohbet/${esc(d)}">💬 O günün Småprat konuları</a></div>` : ""}`;
   }
 
   async function renderSohbet(d) {
@@ -298,7 +298,7 @@
     }).join("");
     app.innerHTML = (eski ? `<div class="banner">📅 ${esc(trDate(is.dato))} gününün konularına bakıyorsun. <a href="#/sohbet">Bugüne dön</a></div>` : "") + `<div class="sechead sec-prat"><div class="issue-date">${esc(trDate(is.dato))}</div>
       <h1>💬 Bugün Norveçlilerle bunu konuşabilirsin</h1><p class="muted">Kahve molasında, markette ya da aile sofrasında açabileceğin konular ve hazır cümleler.</p></div>
-      ${cards || `<p class="muted">Bugün için sohbet konusu yok.</p>`}`;
+      ${cards || `<p class="muted">Bugün için Småprat konusu yok.</p>`}`;
   }
 
   async function renderOgren() {
@@ -482,11 +482,11 @@
     app.innerHTML = back + `<div class="prose"><div class="sechead"><h1>ℹ️ Hakkında</h1></div>
       <p><b>Dagens Gündem</b>, Norveç'te yaşayan Türkçe konuşanlar için yarı Türkçe yarı Norveççe bir haber sitesidir. Amaç: Norveç, Agder (Arendal, Grimstad, Lillesand, Kristiansand ve çevresi) ve dünya gündemini takip etmek, Norveçlilerle bu konularda sohbet edebilmek ve bu arada Norveççeyi geliştirmek.</p>
       <h2>Nasıl kullanılır?</h2>
-      <ul><li><b>Haberler</b>: bütün haberler tek akışta, en yenisi en üstte. Saat, orijinal haberin yayınlandığı saattir. Üstteki düğmelerle Norveç, Agder ya da Dünya haberlerini süzebilirsin.</li><li><b>Habere dokununca</b>: Türkçe özet, arka plan (Bakgrunn), basit Norveççe metin, önemli kelimeler ve orijinal haberin linki açılır. Geri dönünce kaldığın yerden devam edersin.</li><li><b>Sohbet</b>: Norveçlilerle bugün konuşabileceğin konular ve hazır cümleler.</li><li><b>Öğren</b>: haftalık quiz, günün kelimesi, kelime arşivi, kendi kelime listen ve önceki günler.</li></ul>
+      <ul><li><b>Haberler</b>: bütün haberler tek akışta, en yenisi en üstte. Saat, orijinal haberin yayınlandığı saattir. Üstteki düğmelerle Norveç, Agder ya da Dünya haberlerini süzebilirsin.</li><li><b>Habere dokununca</b>: Türkçe özet, arka plan (Bakgrunn), basit Norveççe metin, önemli kelimeler ve orijinal haberin linki açılır. Geri dönünce kaldığın yerden devam edersin.</li><li><b>Småprat</b> (Norveççede «havadan sudan sohbet»): Norveçlilerle bugün konuşabileceğin konular ve hazır cümleler.</li><li><b>Öğren</b>: haftalık quiz, günün kelimesi, kelime arşivi, kendi kelime listen ve önceki günler.</li></ul>
       <h2>Kelimeler</h2>
       <p>İsimlerin artikeli parantez içinde (ör. <i>sluttpakke (en)</i>), fiiller «å» ile yazılır ve arşivde ayrı bölümde durur. Kelimeye dokununca Türkçesi açılır. Kelimenin haberde geçtiği cümlede kelime kalın yazılır.</p>
       <h2>Ne zaman yenilenir?</h2>
-      <p>Haberler gün içinde eklenir; son güncelleme saati Haberler sayfasının başında yazar. Sohbet konuları her sabah yenilenir. Önemli bir gelişme olursa ilgili haber güncellenir ve «Güncellendi» etiketi alır.</p>
+      <p>Haberler gün içinde eklenir; son güncelleme saati Haberler sayfasının başında yazar. Småprat konuları her sabah yenilenir. Önemli bir gelişme olursa ilgili haber güncellenir ve «Güncellendi» etiketi alır.</p>
       <h2>Kelime listem</h2>
       <p>Eklediğin kelimeler sadece kendi telefonunda/tarayıcında saklanır; kimseyle paylaşılmaz. Tarayıcı verilerini silersen liste de silinir.</p>
       <h2>Telif ve görseller</h2>

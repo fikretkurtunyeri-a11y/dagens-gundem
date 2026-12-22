@@ -12,30 +12,30 @@
 <meta name="apple-mobile-web-app-title" content="Dagens Gündem">
 <script>
 /* Eski (önbellekteki) sayfa açılırsa yeni sürümü yükle. DG_V'yi scripts/build.py yazar. */
-var DG_V="16fc23dd";
+var DG_V="bc335aa6";
 (function(){try{fetch("version.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.json()}).then(function(j){
 if(j&&j.v&&j.v!==DG_V&&sessionStorage.getItem("dg-reload")!==j.v){sessionStorage.setItem("dg-reload",j.v);
 location.replace(location.pathname+"?v="+j.v+location.hash);}}).catch(function(){});}catch(e){}})();
 </script>
-<link rel="stylesheet" href="assets/style.css?v=16fc23dd">
+<link rel="stylesheet" href="assets/style.css?v=bc335aa6">
 </head>
 <body>
 <header class="top">
   <a class="brand" href="#/">
-    <span class="logo"><img src="assets/logo-sm.png?v=16fc23dd" alt="Dagens Gündem logosu" width="56" height="56"></span>
+    <span class="logo"><img src="assets/logo-sm.png?v=bc335aa6" alt="Dagens Gündem logosu" width="56" height="56"></span>
     <span class="brand-text"><strong>Dagens Gündem</strong><small>Norveç · Agder · Dünya — Türkçe + lett norsk</small></span>
   </a>
 </header>
 
 <nav class="menu" aria-label="Ana menü">
   <a href="#/" data-route=""><span class="mi">📰</span><span class="ml">Haberler</span></a>
-  <a href="#/sohbet" data-route="sohbet"><span class="mi">💬</span><span class="ml">Sohbet</span></a>
+  <a href="#/sohbet" data-route="sohbet"><span class="mi">💬</span><span class="ml">Småprat</span></a>
   <a href="#/ogren" data-route="ogren"><span class="mi">🎓</span><span class="ml">Öğren</span><span class="n js-listem-n" hidden></span></a>
 </nav>
 
 <main id="app" tabindex="-1"><p class="loading">Yükleniyor…</p></main>
 
 <footer class="foot"><a href="#/hakkinda">Hakkında ve kaynaklar</a></footer>
-<script src="assets/app.js?v=16fc23dd"></script>
+<script src="assets/app.js?v=bc335aa6"></script>
 </body>
 </html>
