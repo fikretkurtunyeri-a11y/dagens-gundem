@@ -1,0 +1,336 @@
+{
+"2026-12-23": [
+{
+"tema_tr": "Kral Haakon: «Onu kaybetmekten korktum»",
+"tema_no": "Kongen om dronning Mette-Marit",
+"forklaring": "Kral Haakon, NRK'ya Kraliçe Mette-Marit'in ağır hastalığını anlattı. Kraliçe haziranda akciğer nakli oldu ve hâlâ rehabilitasyonda. «Året med kongefamilien» programı 25 Aralık'ta NRK1'de yayınlanacak; birçok aile izleyip üzerine konuşur.",
+"setninger": [
+{
+"no": "Hørte du intervjuet med kongen?",
+"tr": "Kralla yapılan röportajı duydun mu?"
+},
+{
+"no": "Det må ha vært en tøff tid for familien.",
+"tr": "Aile için zor bir dönem olmuş olmalı."
+},
+{
+"no": "Jeg håper dronningen blir frisk igjen.",
+"tr": "Umarım kraliçe yeniden sağlığına kavuşur."
+}
+],
+"kilde": {
+"navn": "NRK",
+"url": "https://www.nrk.no/artikkel/kong-haakon-om-dronning-mette-marit-var-redd-for-a-miste-henne-1536009"
+},
+"ikon": "👑"
+},
+{
+"tema_tr": "2027'de tatil günü az",
+"tema_no": "Få fridager i 2027",
+"forklaring": "VG'ye göre 2027, resmi tatiller açısından en kötü yıllardan biri: Mümkün olan 10 ekstra izin gününden yalnızca 6'sı hafta içine geliyor. 1 Mayıs cumartesi, Noel günleri hafta sonu, 17 Mayıs ise pinse tatiliyle aynı gün. İş yerinde herkes bundan yakınacak!",
+"setninger": [
+{
+"no": "Har du sett kalenderen for 2027? Det blir få fridager.",
+"tr": "2027 takvimini gördün mü? Tatil günü az olacak."
+},
+{
+"no": "Så dumt at 1. mai er på en lørdag!",
+"tr": "1 Mayıs'ın cumartesiye gelmesi ne kötü!"
+},
+{
+"no": "Når skal du ta ferie neste år?",
+"tr": "Gelecek yıl ne zaman izin alacaksın?"
+}
+],
+"kilde": {
+"navn": "VG",
+"url": "https://www.vg.no/nyheter/i/GPQXRQ/faa-fridager-i-2027"
+},
+"ikon": "📅"
+},
+{
+"tema_tr": "Yılbaşında havai fişek: Evet mi, hayır mı?",
+"tema_no": "Fyrverkeri på nyttårsaften",
+"forklaring": "Yılbaşı yaklaşırken her yıl aynı tartışma: Bazıları havai fişeği çok sever, bazıları hayvanlar ve güvenlik için yasak ister. Komşunun köpeğini sormak iyi bir başlangıç olabilir.",
+"setninger": [
+{
+"no": "Skal dere skyte opp fyrverkeri på nyttårsaften?",
+"tr": "Yılbaşı gecesi havai fişek atacak mısınız?"
+},
+{
+"no": "Hunden vår blir veldig redd for smellene.",
+"tr": "Köpeğimiz patlamalardan çok korkuyor."
+},
+{
+"no": "Jeg liker bedre å se på enn å skyte opp selv.",
+"tr": "Kendim atmaktansa izlemeyi tercih ederim."
+}
+],
+"kilde": {
+"navn": "Agderposten (NTB)",
+"url": "https://www.agderposten.no/nyheter/n/JnEwVP/innbyggerforslag-mot-privat-fyrverkeri-opprettet-i-over-117-kommuner"
+},
+"ikon": "🎇"
+},
+{
+"tema_tr": "Multe (kutup böğürtleni) altın değerinde",
+"tema_no": "Dyre multer til jul",
+"forklaring": "Noel tatlısı multekrem bu yıl pahalı: Multenin kilosu birçok markette 800 krona yaklaşıyor. Araştırmacı Inger Martinussen'e göre sıcak, kurak hava ve az böcek yüzünden meyve azaldı; ayrıca insanlar artık daha az topluyor. Norveçliler multe topladıkları yeri genelde kimseye söylemez, bu da iyi bir şaka konusu.",
+"setninger": [
+{
+"no": "Multene er så dyre i år!",
+"tr": "Multe bu yıl çok pahalı!"
+},
+{
+"no": "Plukker du bær om høsten?",
+"tr": "Sonbaharda yabani meyve topluyor musun?"
+},
+{
+"no": "Hvor finner du multer? – Det er hemmelig!",
+"tr": "Multeyi nerede buluyorsun? – O bir sır!"
+}
+],
+"kilde": {
+"navn": "NRK",
+"url": "https://www.nrk.no/artikkel/blodpris-pa-multer-klimaendringer-gir-farre-bar-1536687"
+},
+"ikon": "🫐"
+}
+],
+"2026-12-22": [
+{
+"tema_tr": "Beyaz Noel olacak mı?",
+"tema_no": "Hvit eller grønn jul?",
+"forklaring": "Meteorologlara göre ülkenin çoğunda Noel ılık ve yağmurlu geçecek; kıyı boyunca «yeşil Noel» bekleniyor. Alçak basınç yarın (23 Aralık) geliyor. Dağ yolundan geçecek olanlara, kar ve fırtınadan önce yola çıkmaları önerildi.",
+"setninger": [
+{
+"no": "Det blir nok ingen hvit jul i år.",
+"tr": "Bu yıl herhâlde beyaz Noel olmayacak."
+},
+{
+"no": "Jeg savner snøen!",
+"tr": "Karı özlüyorum!"
+},
+{
+"no": "Skal dere kjøre over fjellet? Da bør dere dra tidlig.",
+"tr": "Dağdan mı geçeceksiniz? O zaman erken yola çıkmalısınız."
+}
+],
+"kilde": {
+"navn": "Agderposten (NTB)",
+"url": "https://www.agderposten.no/nyheter/n/ezP6QR/julevaeret-folk-flest-kan-vente-en-vaat-julegave"
+},
+"ikon": "🌧️"
+},
+{
+"tema_tr": "Yarın «küçük Noel arifesi»",
+"tema_no": "Lille julaften",
+"forklaring": "23 Aralık'a «lille julaften» denir. Birçok aile o akşam ağacı süsler, evi hazırlar ve televizyonda «Grevinnen og hovmesteren» adlı kısa komediyi izler. İçindeki «Same procedure as every year» cümlesini neredeyse herkes bilir; konuşurken şaka olarak kullanabilirsin.",
+"setninger": [
+{
+"no": "Pynter dere juletreet på lille julaften?",
+"tr": "Noel ağacını 23 Aralık'ta mı süslüyorsunuz?"
+},
+{
+"no": "Vi ser alltid på «Grevinnen og hovmesteren».",
+"tr": "Biz her zaman «Grevinnen og hovmesteren»i izleriz."
+},
+{
+"no": "Hvilke juletradisjoner har du?",
+"tr": "Senin hangi Noel geleneklerin var?"
+}
+],
+"ikon": "🎄"
+},
+{
+"tema_tr": "Noel tatlısı: riskrem mi, multekrem mi?",
+"tema_no": "Dessert på julaften",
+"forklaring": "Riskrem (sütlaçlı krema, kırmızı sosla) Norveçlilerin Noel arifesindeki en sevdiği tatlı. İkincilik yarışında ise kutup böğürtleniyle yapılan multekrem geriliyor, karamelli puding yaklaşıyor. «Senin evinde ne yenir?» sorusu her zaman iyi bir sohbet açar.",
+"setninger": [
+{
+"no": "Hva spiser dere til dessert på julaften?",
+"tr": "Noel arifesinde tatlı olarak ne yiyorsunuz?"
+},
+{
+"no": "Jeg har aldri smakt multekrem. Er det godt?",
+"tr": "Hiç multekrem tatmadım. Güzel mi?"
+},
+{
+"no": "Hos oss er det alltid riskrem med rød saus.",
+"tr": "Bizde her zaman kırmızı soslu riskrem olur."
+}
+],
+"kilde": {
+"navn": "Lillesands-Posten (abone)",
+"url": "https://www.lp.no/nyheter/n/6PkBKe/multekremen-faller-riskremen-staar-stoett-paa-julaften"
+},
+"ikon": "🍮"
+},
+{
+"tema_tr": "Gece yarısı soğan halkası peşinde",
+"tema_no": "Mannen som ville ha løkringer",
+"forklaring": "Oslo polisi bu gece Grünerløkka'da kapalı bir restorana hırsızlık ihbarıyla gitti. İçeride çok sarhoş bir adam, iPad'den soğan halkası sipariş etmeye çalışıyordu. Polis, adamın bu gece soğan halkası yiyemediğini yazdı. Norveçliler polisin böyle esprili notlarını çok sever.",
+"setninger": [
+{
+"no": "Har du hørt om mannen som ville ha løkringer?",
+"tr": "Soğan halkası isteyen adamı duydun mu?"
+},
+{
+"no": "Så morsomt! Stakkars mann.",
+"tr": "Ne komik! Zavallı adam."
+},
+{
+"no": "Jeg blir også sulten om natten.",
+"tr": "Ben de geceleri acıkıyorum."
+}
+],
+"kilde": {
+"navn": "NRK",
+"url": "https://www.nrk.no/nyheter/politiet-stoppet-full-manns-jakt-pa-lokringer-i-oslo-1.18098010"
+},
+"ikon": "🧅"
+},
+{
+"tema_tr": "Savaş korkusu mu, siber saldırı korkusu mu?",
+"tema_no": "Hva er folk redde for?",
+"forklaring": "NRK'nın yeni anketine göre Nordland ve Troms'ta on kişiden dördü, hayatı boyunca Kuzey Norveç'in işgal edilmesinden korkuyor. Bu oran Mart 2025'e göre yaklaşık sekiz puan düşük. En az endişelenenler gençler; NRK'ya konuşan 15 yaşındaki Mille siber saldırılardan daha çok korkuyor.",
+"setninger": [
+{
+"no": "Er du redd for at det skal bli krig?",
+"tr": "Savaş çıkmasından korkuyor musun?"
+},
+{
+"no": "Jeg prøver å ikke bekymre meg så mye.",
+"tr": "Çok endişelenmemeye çalışıyorum."
+},
+{
+"no": "Det hjelper å snakke om det.",
+"tr": "Bunu konuşmak iyi geliyor."
+}
+],
+"kilde": {
+"navn": "NRK",
+"url": "https://www.nrk.no/artikkel/fire-av-ti-i-nord-fryktar-invasjon-ungdommen-fryktar-noko-heilt-anna-1536352"
+},
+"ikon": "🛡️"
+}
+],
+"2026-12-21": [
+{
+"tema_tr": "Yılın en karanlık günü: kış gündönümü",
+"tema_no": "Vintersolverv – årets mørkeste dag",
+"forklaring": "Bugün (21 Aralık) saat 21.50'de kış gündönümü. Norveçliler için bu çok sevilen bir dönüm noktası: «Artık günler uzuyor!» Ama astrofizikçiler, yılbaşına kadar Oslo'da günün sadece 8 dakika uzayacağını ve en soğuk günlerin henüz önümüzde olduğunu söylüyor.",
+"setninger": [
+{
+"no": "Endelig snur det! Nå blir dagene lysere.",
+"tr": "Sonunda dönüyor! Artık günler aydınlanıyor."
+},
+{
+"no": "Jeg gleder meg sånn til våren.",
+"tr": "Baharı çok dört gözle bekliyorum."
+},
+{
+"no": "Visste du at dagen bare blir åtte minutter lenger fram til nyttår?",
+"tr": "Yılbaşına kadar günün sadece sekiz dakika uzayacağını biliyor muydun?"
+}
+],
+"kilde": {
+"navn": "Agderposten (NTB)",
+"url": "https://www.agderposten.no/nyheter/n/g30B3J/i-dag-er-aarets-moerkeste-dag"
+},
+"ikon": "🌅"
+},
+{
+"tema_tr": "Noel'e son günler",
+"tema_no": "Siste innspurt før jul",
+"forklaring": "Noel arifesine (julaften, 24 Aralık) üç gün kaldı. Norveç'te asıl kutlama 24 Aralık akşamı yapılır. İş yerinde, markette, komşuyla en çok sorulan sorular hediyeler ve Noel'in nerede geçirileceği. Noel ile yılbaşı arasındaki günlere «romjul» denir.",
+"setninger": [
+{
+"no": "Er du klar til jul?",
+"tr": "Noel'e hazır mısın?"
+},
+{
+"no": "Har du kjøpt alle julegavene ennå?",
+"tr": "Bütün Noel hediyelerini aldın mı?"
+},
+{
+"no": "Skal dere feire jul hjemme eller hos familien?",
+"tr": "Noel'i evde mi kutlayacaksınız, ailenin yanında mı?"
+},
+{
+"no": "God jul og godt nytt år!",
+"tr": "Mutlu Noeller ve iyi yıllar!"
+}
+],
+"ikon": "🎄"
+},
+{
+"tema_tr": "Herkes hasta: grip ve covid",
+"tema_no": "Influensa og forkjølelse",
+"forklaring": "Agder'de çok fazla grip var ve hastaneler ziyaret kuralları getirdi. Birisi hastaysa ya da öksürüyorsa bu cümleleri kullanabilirsin.",
+"setninger": [
+{
+"no": "Det går mye influensa nå, så pass på deg selv!",
+"tr": "Şu an çok grip var, kendine dikkat et!"
+},
+{
+"no": "God bedring!",
+"tr": "Geçmiş olsun!"
+},
+{
+"no": "Jeg holder meg hjemme i dag, jeg er litt forkjølet.",
+"tr": "Bugün evde kalıyorum, biraz nezleyim."
+}
+],
+"kilde": {
+"navn": "NRK Sørlandet",
+"url": "https://www.nrk.no/artikkel/innforer-besoksrestriksjoner-pa-sykehusene-1536691"
+},
+"ikon": "🤧"
+},
+{
+"tema_tr": "Sinema ve dizi: Dune, Avengers ve Harry Hole",
+"tema_no": "Kino og TV-serier",
+"forklaring": "Geçen hafta sonu 277.000'den fazla kişi «Avengers: Doomsday» ve «Dune: Part Three»i izledi; sinemalar rekor yıla gidiyor. Ayrıca Jo Nesbø'nun ünlü dedektifi Harry Hole'un Netflix dizisinin yeni sezonu doğrulandı. Noel tatilinde film ve dizi sohbeti çok yaygın.",
+"setninger": [
+{
+"no": "Har du sett den nye Dune-filmen?",
+"tr": "Yeni Dune filmini izledin mi?"
+},
+{
+"no": "Kinoen var nesten utsolgt.",
+"tr": "Sinema neredeyse tamamen doluydu (biletler tükenmişti)."
+},
+{
+"no": "Harry Hole kommer tilbake på Netflix – har du lest bøkene til Jo Nesbø?",
+"tr": "Harry Hole Netflix'e geri dönüyor – Jo Nesbø'nun kitaplarını okudun mu?"
+}
+],
+"kilde": {
+"navn": "NRK",
+"url": "https://www.nrk.no/artikkel/over-277000-sa-dunesday-i-helgen-var-i-praksis-utsolgt-1536516"
+},
+"ikon": "🎬"
+},
+{
+"tema_tr": "Elektrik fiyatı",
+"tema_no": "Strømprisen",
+"forklaring": "Norveçliler elektrik fiyatını hava durumu kadar çok konuşur. Barajlarda su az olduğu için bu kış fiyatların yüksek olabileceği konuşuluyor.",
+"setninger": [
+{
+"no": "Strømprisen kan bli høy i vinter, det er jo så lite vann i magasinene.",
+"tr": "Bu kış elektrik pahalı olabilir, barajlarda su çok az."
+},
+{
+"no": "Vi trenger en skikkelig snøvinter.",
+"tr": "Bize gerçek, karlı bir kış lazım."
+}
+],
+"kilde": {
+"navn": "NRK Sørlandet",
+"url": "https://www.nrk.no/artikkel/skjerpar-kontrollen-uvanleg-tiltak-1536536"
+},
+"ikon": "⚡"
+}
+]
+}

@@ -88,6 +88,31 @@ def build_search(issues):
         (out / f"{m}.json").write_text(json.dumps(texts, ensure_ascii=False, indent=0), encoding="utf-8")
 
 
+def validate_prat(topics, where):
+    """Småprat topics: a day's "prat" list or the evergreen data/prat-her-zaman.json."""
+    for p in topics:
+        for k in ("ikon", "tema_tr", "tema_no", "forklaring", "setninger"):
+            if not p.get(k):
+                fail(f"{where}: Småprat-emne «{p.get('tema_tr', '?')}» mangler {k}")
+        if any(not s.get("no") or not s.get("tr") for s in p["setninger"]):
+            fail(f"{where}: Småprat-emne «{p['tema_tr']}» har en setning uten no eller tr")
+
+
+def build_prat(issues):
+    """Småprat topics per month (data/prat/YYYY-MM.json), so the archive never loads whole issues."""
+    evergreen = ROOT / "data" / "prat-her-zaman.json"
+    validate_prat(json.loads(evergreen.read_text(encoding="utf-8")), evergreen.name)
+    months = {}
+    for i in issues:
+        if i.get("prat"):
+            validate_prat(i["prat"], i["dato"])
+            months.setdefault(i["dato"][:7], {})[i["dato"]] = i["prat"]
+    out = ROOT / "data" / "prat"
+    out.mkdir(exist_ok=True)
+    for m, days in months.items():
+        (out / f"{m}.json").write_text(json.dumps(days, ensure_ascii=False, indent=0), encoding="utf-8")
+
+
 def with_kose(issue):
     """The day's articles plus the opinion piece, which has the same words, share page and reading page."""
     return issue.get("artikler", []) + ([issue["kose"]] if issue.get("kose") else [])
@@ -335,6 +360,7 @@ def main():
     (ROOT / "data" / "feed.json").write_text(json.dumps(feed, ensure_ascii=False, indent=1), encoding="utf-8")
     (ROOT / "data" / "words.json").write_text(json.dumps(words, ensure_ascii=False, indent=1), encoding="utf-8")
     build_search(issues)
+    build_prat(issues)
     build_share_pages(issues)
     print(f"OK: {len(issues)} utgave(r), {len(words)} ord, siste {index['latest']}")
     if not issues[0].get("anket"):
