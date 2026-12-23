@@ -465,6 +465,13 @@ details.bg{padding-bottom:1px}
 .feed .kose-kart,.kose-liste .kose-kart{margin-top:0}
 
 /* telefona uygulama gibi ekleme */
+.ekle-kart{grid-column:1 / -1;position:relative;display:flex;gap:14px;padding:16px 18px;background:#e9f3ee;border:1px solid #bfdccf;border-radius:var(--radius)}
+.ekle-kart img{flex:none;border-radius:14px}
+.ekle-kart div{flex:1;min-width:0}
+.ekle-kart b{display:block;padding-right:26px;font:700 20px/1.25 var(--serif);text-wrap:pretty}
+.ekle-kart span{display:block;margin-top:5px;font-size:15px;line-height:1.4}
+.ekle-kart .btn{min-height:44px;margin-top:12px}
+.ekle-kart .ek-x{position:absolute;top:2px;right:2px;margin:0}
 .ekle{position:fixed;left:10px;right:10px;bottom:calc(76px + var(--alt));z-index:11;display:flex;align-items:center;gap:11px;max-width:520px;margin:0 auto;padding:10px 4px 10px 12px;background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);box-shadow:0 6px 28px rgba(11,42,74,.28)}
 .ekle img{flex:none;border-radius:11px}
 .ekle div{flex:1;min-width:0;line-height:1.3}
