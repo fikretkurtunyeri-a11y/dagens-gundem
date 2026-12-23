@@ -257,7 +257,8 @@
   // ---------- sayaç, tepki ve anket (Firebase Firestore, yalnızca toplam sayılar) ----------
   // Kurallar: firebase/firestore.rules. Her yazma tek bir sayacı 1 artırır; okura ait hiçbir bilgi gönderilmez.
   const FS = "https://firestore.googleapis.com/v1/projects/dagens-gundem-fk/databases/(default)/documents";
-  const canli = /\.github\.io$/.test(location.hostname); // deneme ortamı gerçek sayıları bozmasın
+  const eskiAdres = /\.github\.io$/.test(location.hostname); // eski adres açık kalır, sayılar iki adreste ortaktır
+  const canli = eskiAdres || location.origin === new URL(DG_SITE).origin; // deneme ortamı gerçek sayıları bozmasın
   async function sayilar(yol) { // { sayaç: sayı }; ulaşılamazsa null
     try {
       const r = await fetch(`${FS}/${yol}`, { cache: "no-store" });
@@ -383,7 +384,7 @@
 
   // ---------- paylaşma ----------
   // h/<id>.html sayfalarını scripts/build.py üretir: WhatsApp başlığı ve görseli oradan okur, okur ise habere yönlenir.
-  const payUrl = id => new URL(`h/${id}.html`, location.origin + location.pathname.replace(/[^/]*$/, "")).href;
+  const payUrl = id => new URL(`h/${id}.html`, DG_SITE).href; // hangi adresten açılırsa açılsın yeni adres paylaşılır
   const waUrl = a => "https://wa.me/?text=" + encodeURIComponent(`${a.tittel_tr}\n${payUrl(a.id)}`);
   document.addEventListener("click", async e => {
     const b = e.target.closest("[data-paylas]");
@@ -1115,6 +1116,7 @@
       `Çıkan pencerede onayla.`];
   }
   async function ekleBaslat() {
+    if (eskiAdres) { location.href = DG_SITE + "?ekle"; return; } // ana ekrana yeni adres eklensin; orada kart hemen çıkar
     if (yukle) {
       const e = yukle; yukle = null; // tarayıcı bu pencereyi yalnızca bir kez açtırır
       e.prompt();
@@ -1135,11 +1137,13 @@
     document.body.appendChild(d); d.showModal();
   }
   let ekleT;
+  const ekleIstendi = new URLSearchParams(location.search).has("ekle"); // eski adresteki «Ekle» düğmesinden geldi
   function ekleBak(r) { // her sayfa değişiminde
     clearTimeout(ekleT); ekleKapat();
     document.querySelectorAll(".ekle-adim").forEach(d => d.close());
     const b = bellek.al(EKLE);
-    if (!telefon || uygulamada || r === "haber" || r === "hakkinda" || b.eklendi || (b.okunan || []).length < 3 || Date.now() - (b.kapandi || 0) < 60 * 864e5) return;
+    if (!telefon || uygulamada || r === "haber" || r === "hakkinda" || b.eklendi || document.querySelector(".adres")) return;
+    if (!ekleIstendi && ((b.okunan || []).length < 3 || Date.now() - (b.kapandi || 0) < 60 * 864e5)) return;
     ekleT = setTimeout(() => {
       const k = document.createElement("section");
       k.className = "ekle"; k.setAttribute("aria-label", "Telefonuna ekle");
@@ -1150,6 +1154,20 @@
     }, 1500);
   }
   document.addEventListener("click", e => { if (e.target.closest("[data-ekle]")) ekleBaslat(); });
+
+  // ---------- eski adreste küçük «yeni adresimiz» notu ----------
+  // Kimse zorla yönlendirilmez. Ana ekrandan açan görmez: orada her şey aynen çalışır.
+  const ADRES = "dg-adres";
+  function adresNotu() {
+    if (!eskiAdres || uygulamada || bellek.al(ADRES).kapandi || document.querySelector(".adres")) return;
+    const n = document.createElement("aside");
+    n.className = "adres"; n.setAttribute("aria-label", "Yeni adresimiz");
+    n.innerHTML = `<p><b>Yeni adresimiz:</b> <a href="${esc(DG_SITE)}">${esc(new URL(DG_SITE).host)}</a>
+      <small>Burası da açık kalıyor.${listem.all().length ? ` Kelime listeni taşımak için: <a href="#/listem">Listem</a>` : ""}</small></p><button class="ek-x" aria-label="Kapat">×</button>`;
+    n.querySelector("button").onclick = () => { bellek.yaz(ADRES, "kapandi", Date.now()); n.remove(); };
+    app.before(n);
+  }
+  adresNotu();
 
   // ---------- başa dön ----------
   const basa = document.createElement("button");
@@ -1255,10 +1273,11 @@
     kontrolde = true;
     let oldu = false;
     try {
-      const [yeni, surum] = await Promise.all([tazeJSON("data/feed.json"), tazeJSON("version.json").catch(() => null)]);
+      // Önce küçük version.json: akış değişmediyse bütün liste boşuna yeniden inmesin (aylık trafik sınırı).
+      const surum = await tazeJSON("version.json").catch(() => null), eski = cache["data/feed.json"];
+      const yeni = surum && surum.o && eski && surum.o === eski.oppdatert ? eski : await tazeJSON("data/feed.json");
       oldu = true; sonKontrol = Date.now();
       if (surum && surum.v && surum.v !== window.DG_V) yeniSurum = surum.v;
-      const eski = cache["data/feed.json"];
       if (!eski || yeni.oppdatert !== eski.oppdatert) {
         Object.keys(cache).forEach(k => delete cache[k]);
         cache["data/feed.json"] = yeni;

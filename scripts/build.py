@@ -16,7 +16,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 ISSUES = ROOT / "data" / "issues"
 SECTIONS = {"norge", "agder", "verden"}
 REQUIRED = ["id", "seksjon", "tema", "tittel_tr", "tittel_no", "tr", "bakgrunn", "no", "ord", "kilde", "publisert"]
-SITE = "https://fikretkurtunyeri-a11y.github.io/dagens-gundem/"
+SITE = "https://dagensgundem.web.app/"  # paylaşılan adres; eski github.io adresi de aynı siteyi gösterir
 # Keşfet araması; assets/app.js içindeki KONU ve YER ile aynı olmalı.
 KONULAR = {"hak", "is", "suc", "siyaset", "toplum", "saglik", "egitim", "sanat", "spor", "ulasim", "teknoloji", "savas"}
 YERLER = {"agder", "arendal", "grimstad", "lillesand", "kristiansand", "tvedestrand", "risor", "froland",
@@ -343,17 +343,18 @@ def main():
         print("NOT: günün dosyası yok (sabah güncellemesinde eklenir)")
     if not issues[0].get("kose"):
         print("NOT: günün köşe yazısı yok (sabah güncellemesinde eklenir)")
-    stamp_assets()
+    stamp_assets(feed["oppdatert"])
 
 
-def stamp_assets():
+def stamp_assets(updated):
     """Give CSS/JS/logo a content-hash version and write version.json.
 
     index.html carries the same version in a small inline script; when a
     browser serves a stale index.html (iPhone Chrome does), the script sees
-    that version.json differs and reloads with a fresh URL.
+    that version.json differs and reloads with a fresh URL. version.json also
+    carries the last update time, so open pages fetch the feed only when it changed.
     """
-    h = hashlib.sha1()
+    h = hashlib.sha1(SITE.encode())
     for f in ["assets/style.css", "assets/app.js", "assets/logo-sm.png"]:
         h.update((ROOT / f).read_bytes())
     v = h.hexdigest()[:8]
@@ -361,8 +362,11 @@ def stamp_assets():
     html = page.read_text(encoding="utf-8")
     html = re.sub(r'(assets/(?:style\.css|app\.js|logo-sm\.png))\?v=[\w]+', rf"\1?v={v}", html)
     html = re.sub(r'var DG_V="[\w]*"', f'var DG_V="{v}"', html)
+    html = re.sub(r'var DG_SITE="[^"]*"', f'var DG_SITE="{SITE}"', html)
+    html = re.sub(r'(<meta property="og:url" content=")[^"]*', rf"\g<1>{SITE}", html)
+    html = re.sub(r'(<meta property="og:image" content=")[^"]*', rf"\g<1>{SITE}assets/logo-sm.png", html)
     page.write_text(html, encoding="utf-8")
-    (ROOT / "version.json").write_text(json.dumps({"v": v}) + "\n", encoding="utf-8")
+    (ROOT / "version.json").write_text(json.dumps({"v": v, "o": updated}) + "\n", encoding="utf-8")
     print(f"Sürüm: {v}")
 
 
