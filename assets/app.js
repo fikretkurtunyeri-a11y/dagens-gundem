@@ -191,6 +191,16 @@
     const f = e.target.closest && e.target.closest(".photo");
     if (f) f.outerHTML = cizim(f.dataset.tema);
   }, true);
+  // Haberin görseli: gerçek fotoğraf (bilde), yoksa galerideki çizim (galeri: data/galeri.json içindeki id).
+  function gorselUrl(a) {
+    if (a.bilde && a.bilde.url) return safeUrl(a.bilde.url);
+    return /^[a-z0-9-]+$/.test(a.galeri || "") ? `assets/galeri/${a.galeri}.jpg` : "";
+  }
+  // Küçük kartlardaki görsel, künyesiz.
+  function kucukGorsel(a) {
+    const url = gorselUrl(a);
+    return url ? `<span class="photo" data-tema="${esc(a.tema)}"><img src="${esc(url)}" alt="" loading="lazy" decoding="async"></span>` : cizim(a.tema);
+  }
   // Bütün görseller aynı oranda. link=false: kartın kendisi link olduğu için künye düz yazı olur.
   function visual(a, link) {
     if (a.bilde && a.bilde.url) {
@@ -198,6 +208,8 @@
       return `<span class="photo" data-tema="${esc(a.tema)}"><img src="${esc(safeUrl(a.bilde.url))}" alt="${esc(a.bilde.alt || "")}" loading="lazy" decoding="async">
         <span class="cap">Foto: ${esc(a.bilde.kreditt || "")} · ${link ? `<a href="${esc(safeUrl(a.bilde.side))}" target="_blank" rel="noopener">${lis}</a>` : lis}</span></span>`;
     }
+    const url = gorselUrl(a);
+    if (url) return `<span class="photo" data-tema="${esc(a.tema)}"><img src="${esc(url)}" alt="" loading="lazy" decoding="async"><span class="cap">Çizim: yapay zekâ</span></span>`;
     return cizim(a.tema);
   }
   function wordObj(w, a, dato) {
@@ -364,7 +376,7 @@
     const ortak = (x, y) => (x || []).filter(k => k !== "agder" && (y || []).includes(k)).length;
     const puan = x => 2 * ortak(a.yer, x.yer) + 2 * ortak(a.konular, x.konular) + (x.tema === a.tema ? 2 : 0) + (x.seksjon === a.seksjon ? 1 : 0);
     const siradaki = digerleri.filter(x => !bagli.includes(x)).sort((x, y) => puan(y) - puan(x)).slice(0, 3 - bagli.length);
-    const kart = x => `<a class="dkart sec-${secOf(x).key}" href="#/haber/${esc(x.id)}">${x.bilde && x.bilde.url ? `<span class="photo" data-tema="${esc(x.tema)}"><img src="${esc(safeUrl(x.bilde.url))}" alt="" loading="lazy" decoding="async"></span>` : cizim(x.tema)}
+    const kart = x => `<a class="dkart sec-${secOf(x).key}" href="#/haber/${esc(x.id)}">${kucukGorsel(x)}
       <span><span class="fmeta"><span class="bolge">${esc(secOf(x).tr)}</span>${timeTag(x.publisert)}</span><b>${esc(x.tittel_tr)}</b></span></a>`;
     return [["Bununla ilgili", bagli], ["Sıradaki haberler", siradaki]].map(([ad, l]) => l.length ? `<section class="devam"><h2>${ad}</h2>${l.map(kart).join("")}</section>` : "").join("");
   }
@@ -644,7 +656,7 @@
     const eskiler = idx.issues.filter(i => i.anket && i.dato < bugun).slice(0, 7);
     const [g1, g7, ...oylar] = await Promise.all([enCok(1), enCok(7), ...eskiler.map(i => sayilar("anket/" + i.dato))]);
     const listeler = [["Bugün", g1], ["Bu hafta", g7]].filter(x => yeterli(x[1])); // iki liste çok benzer: aynı anda yalnızca biri görünür
-    const satirlar = l => l.slice(0, 5).map(([a], i) => `<li><a class="ec-sat sec-${secOf(a).key}" href="#/haber/${esc(a.id)}"><span class="ec-no" aria-hidden="true">${i + 1}</span><span class="ec-ad"><small class="bolge">${esc(secOf(a).tr)}</small><b>${esc(a.tittel_tr)}</b></span>${a.bilde && a.bilde.url ? `<span class="photo" data-tema="${esc(a.tema)}"><img src="${esc(safeUrl(a.bilde.url))}" alt="" loading="lazy" decoding="async"></span>` : cizim(a.tema)}</a></li>`).join("");
+    const satirlar = l => l.slice(0, 5).map(([a], i) => `<li><a class="ec-sat sec-${secOf(a).key}" href="#/haber/${esc(a.id)}"><span class="ec-no" aria-hidden="true">${i + 1}</span><span class="ec-ad"><small class="bolge">${esc(secOf(a).tr)}</small><b>${esc(a.tittel_tr)}</b></span>${kucukGorsel(a)}</a></li>`).join("");
     const enCokHtml = listeler.length ? `<section class="ec"><div class="ec-bas"><h2>🔥 En çok okunanlar</h2>${listeler.length > 1 ? `<div class="seg" role="group" aria-label="Süre">${listeler.map(([ad], i) => `<button data-ec="${i}">${ad}</button>`).join("")}</div>` : `<span class="muted">${listeler[0][0]}</span>`}</div><ol></ol></section>` : "";
     const anketler = eskiler.map((i, k) => toplam(oylar[k]) >= ENAZ ? `<details class="es-an"><summary>${esc(i.anket.soru)} <span class="muted">${esc(trShort(i.dato))}</span></summary>${anketSonuc(i.anket, oylar[k], oyOf(i.dato))}</details>` : "").join("");
     const html = enCokHtml + (anketler ? `<h2>📊 Anket sonuçları</h2>${anketler}` : "");
@@ -847,7 +859,7 @@
       <h2>Sayılar ve gizlilik</h2>
       <p>Site yalnızca toplamları sayar: kaç ziyaret oldu, hangi haber kaç kez okundu, hangi anket şıkkı kaç kez seçildi. Ülke, cihazın saat diliminden kabaca tahmin edilir. İsim, kayıt ve çerez yoktur; kimin ne okuduğu ya da ne seçtiği saklanmaz. Kendi oyun yalnızca bu cihazda hatırlanır. Sayaçlar Google'ın Firebase hizmetinde durur; her internet bağlantısında olduğu gibi Google bağlantı sırasında IP adresini görür, biz görmeyiz. Tarayıcında «Beni izleme» açıksa ziyaretin sayılmaz. <a href="#/sayilar">Site istatistikleri</a></p>
       <h2>Telif ve görseller</h2>
-      <p>Haber metinleri kopyalanmaz. Özetler kendi sözlerimizle yazılır ve her zaman orijinal habere link verilir. Kelime arşivindeki örnek cümleler ve köşe yazılarındaki alıntılar kısadır, kaynağı yanında yazar. Abonelik gerektiren haberler sadece kısa bilgi ve link olarak verilir. Haber sitelerinin fotoğrafları kullanılmaz; görseller sitenin kendi konu illüstrasyonları ya da serbest lisanslı Wikimedia Commons fotoğraflarıdır.</p>
+      <p>Haber metinleri kopyalanmaz. Özetler kendi sözlerimizle yazılır ve her zaman orijinal habere link verilir. Kelime arşivindeki örnek cümleler ve köşe yazılarındaki alıntılar kısadır, kaynağı yanında yazar. Abonelik gerektiren haberler sadece kısa bilgi ve link olarak verilir. Haber sitelerinin fotoğrafları kullanılmaz; görseller sitenin kendi konu illüstrasyonları, yapay zekâ ile yapılmış çizimler ya da serbest lisanslı Wikimedia Commons fotoğraflarıdır. Çizimler konuyu anlatır, haberdeki olayı ya da kişileri göstermez.</p>
       <h2>Kaynaklar</h2>
       <p>NRK (Agder dahil), VG, Agderposten, Grimstad Adressetidende, Lillesands-Posten, Fædrelandsvennen, Tvedestrandsposten, Aust Agder Blad ve diğer açık haber siteleri; ayrıca UDI, NAV, IMDi ve belediyeler gibi resmi kurumlar. Kural ve haklarla ilgili haberler genel bilgidir; kendi durumun için resmi sayfaya bak. Her haberin altında orijinaline link vardır.</p>
       <h2>İpucu</h2>

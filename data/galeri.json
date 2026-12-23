@@ -1,0 +1,121 @@
+[
+ {
+  "id": "helse-legetime-01",
+  "tema": "helse",
+  "baslik": "Doktor randevusu",
+  "uygun": "doktor, fastlege, sağlık hizmeti",
+  "etiketler": [
+   "doktor",
+   "randevu",
+   "sağlık"
+  ]
+ },
+ {
+  "id": "helse-sykehus-01",
+  "tema": "helse",
+  "baslik": "Hastane, sağlık hizmeti",
+  "uygun": "hastane, doktor, aşı, salgın ve ziyaret kuralı haberleri",
+  "etiketler": [
+   "sağlık",
+   "hastane",
+   "doktor",
+   "salgın"
+  ]
+ },
+ {
+  "id": "krig-konflikt-01",
+  "tema": "krig",
+  "baslik": "Savaş ve çatışma",
+  "uygun": "savaş, saldırı, ateşkes ve sivillerin durumu haberleri",
+  "etiketler": [
+   "savaş",
+   "çatışma",
+   "ateşkes",
+   "siviller"
+  ]
+ },
+ {
+  "id": "okonomi-husholdning-01",
+  "tema": "okonomi",
+  "baslik": "Ev bütçesi, ödemeler",
+  "uygun": "yardım ödemeleri, kira, fatura, fiyat ve maaş haberleri",
+  "etiketler": [
+   "ekonomi",
+   "ödeme",
+   "kira",
+   "fatura",
+   "NAV",
+   "bütçe"
+  ]
+ },
+ {
+  "id": "okonomi-nav-brev-01",
+  "tema": "okonomi",
+  "baslik": "Yardım ödemesi, resmi mektup",
+  "uygun": "NAV yardımları, yeni tutarlar, resmi mektup",
+  "etiketler": [
+   "NAV",
+   "yardım",
+   "ödeme",
+   "mektup"
+  ]
+ },
+ {
+  "id": "politikk-storting-01",
+  "tema": "politikk",
+  "baslik": "Meclis, siyaset",
+  "uygun": "meclis, hükümet, siyasi tartışma",
+  "etiketler": [
+   "meclis",
+   "hükümet",
+   "siyaset"
+  ]
+ },
+ {
+  "id": "rett-domstol-01",
+  "tema": "rett",
+  "baslik": "Mahkeme",
+  "uygun": "dava, ceza, mahkeme kararı",
+  "etiketler": [
+   "mahkeme",
+   "dava",
+   "hukuk"
+  ]
+ },
+ {
+  "id": "samfunn-fellesskap-02",
+  "tema": "samfunn",
+  "baslik": "Birlikte yaşam, komşuluk",
+  "uygun": "göçmen ve mülteci, belediye, gönüllülük, komşuluk",
+  "etiketler": [
+   "toplum",
+   "göçmen",
+   "mülteci",
+   "komşuluk"
+  ]
+ },
+ {
+  "id": "trafikk-tog-01",
+  "tema": "trafikk",
+  "baslik": "Tren, toplu taşıma",
+  "uygun": "tren, istasyon, gecikme ve bilet haberleri",
+  "etiketler": [
+   "ulaşım",
+   "tren",
+   "istasyon",
+   "yolculuk"
+  ]
+ },
+ {
+  "id": "utdanning-norskkurs-01",
+  "tema": "utdanning",
+  "baslik": "Norveççe kursu, yetişkin eğitimi",
+  "uygun": "Norveççe kursu, norskprøve, introduksjonsprogram",
+  "etiketler": [
+   "dil",
+   "Norveççe",
+   "kurs",
+   "sınav"
+  ]
+ }
+]
