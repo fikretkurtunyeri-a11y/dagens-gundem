@@ -42,7 +42,11 @@
    "publisert": "2026-12-23T01:00:55+01:00",
    "eklendi": "2026-12-23T06:35:49+01:00",
    "dato": "2026-12-23",
-   "abonnement": false
+   "abonnement": false,
+   "ilgili": [
+    "2026-12-22-israel-norge",
+    "2026-12-22-iran-kuwait"
+   ]
   },
   {
    "id": "2026-12-23-norgespris",
@@ -56,7 +60,11 @@
    "abonnement": false,
    "konular": [
     "hak"
-   ]
+   ],
+   "ilgili": [
+    "2026-12-21-magasin"
+   ],
+   "etki": true
   },
   {
    "id": "2026-12-23-fyrverkeri",
@@ -101,6 +109,10 @@
    },
    "yer": [
     "arendal"
+   ],
+   "ilgili": [
+    "2026-12-22-arendal-refs",
+    "2026-12-21-sykehus"
    ]
   },
   {
@@ -132,6 +144,9 @@
    "konular": [
     "is",
     "hak"
+   ],
+   "ilgili": [
+    "2026-12-23-nav-satser"
    ]
   },
   {
@@ -173,7 +188,11 @@
    "abonnement": false,
    "konular": [
     "hak"
-   ]
+   ],
+   "ilgili": [
+    "2026-12-22-barnetillegg-arendal"
+   ],
+   "etki": true
   },
   {
    "id": "2026-12-23-faktura-grimstad",
@@ -190,7 +209,8 @@
    ],
    "konular": [
     "hak"
-   ]
+   ],
+   "etki": true
   },
   {
    "id": "2026-12-23-rostyslav-risor",
@@ -207,6 +227,9 @@
    ],
    "konular": [
     "hak"
+   ],
+   "ilgili": [
+    "2026-12-21-maling-arendal"
    ]
   },
   {
@@ -231,7 +254,11 @@
    },
    "yer": [
     "tvedestrand"
-   ]
+   ],
+   "ilgili": [
+    "2026-12-22-barnehagestreik"
+   ],
+   "etki": true
   },
   {
    "id": "2026-12-23-minstelonn",
@@ -246,7 +273,11 @@
    "konular": [
     "hak",
     "is"
-   ]
+   ],
+   "ilgili": [
+    "2026-12-21-landbruksminister"
+   ],
+   "etki": true
   },
   {
    "id": "2026-12-23-tolk",
@@ -260,7 +291,11 @@
    "abonnement": false,
    "konular": [
     "hak"
-   ]
+   ],
+   "ilgili": [
+    "2026-12-22-flyktninger-grimstad"
+   ],
+   "dosya": 5
   },
   {
    "id": "2026-12-22-syk-julereise",
@@ -271,7 +306,10 @@
    "publisert": "2026-12-22T18:04:21+01:00",
    "eklendi": "2026-12-22T18:51:19+01:00",
    "dato": "2026-12-22",
-   "abonnement": false
+   "abonnement": false,
+   "ilgili": [
+    "2026-12-21-sykehus"
+   ]
   },
   {
    "id": "2026-12-22-vy-sorlandsbanen",
@@ -306,7 +344,10 @@
     "lisens_url": "https://commons.wikimedia.org/wiki/File:Hanestad_stasjon.jpg",
     "side": "https://commons.wikimedia.org/wiki/File:Hanestad_stasjon.jpg",
     "alt": "Rørosbanen üzerindeki Hanestad istasyonu (arşiv)"
-   }
+   },
+   "ilgili": [
+    "2026-12-22-vy-sorlandsbanen"
+   ]
   },
   {
    "id": "2026-12-22-trump-rode-kors",
@@ -375,6 +416,9 @@
    "abonnement": false,
    "yer": [
     "kristiansand"
+   ],
+   "ilgili": [
+    "2026-12-21-ferje-arendal"
    ]
   },
   {
@@ -530,6 +574,9 @@
    },
    "yer": [
     "arendal"
+   ],
+   "ilgili": [
+    "2026-12-21-sykehus"
    ]
   },
   {
@@ -634,7 +681,10 @@
     "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "side": "https://commons.wikimedia.org/wiki/File:L%C3%B8ve_p%C3%A5_l%C3%B8vebakken_ved_norske_storting.jpg",
     "alt": "Stortinget önündeki aslan heykeli"
-   }
+   },
+   "ilgili": [
+    "2026-12-21-landbruksminister"
+   ]
   },
   {
    "id": "2026-12-22-nsm-angrep",

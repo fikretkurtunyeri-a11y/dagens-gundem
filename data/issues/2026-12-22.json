@@ -224,7 +224,10 @@
         "side": "https://commons.wikimedia.org/wiki/File:L%C3%B8ve_p%C3%A5_l%C3%B8vebakken_ved_norske_storting.jpg",
         "alt": "Stortinget önündeki aslan heykeli"
       },
-      "eklendi": "2026-12-22T06:45:00+01:00"
+      "eklendi": "2026-12-22T06:45:00+01:00",
+      "ilgili": [
+        "2026-12-21-landbruksminister"
+      ]
     },
     {
       "id": "2026-12-22-israel-norge",
@@ -368,7 +371,10 @@
       "yer": [
         "arendal"
       ],
-      "eklendi": "2026-12-22T06:45:00+01:00"
+      "eklendi": "2026-12-22T06:45:00+01:00",
+      "ilgili": [
+        "2026-12-21-sykehus"
+      ]
     },
     {
       "id": "2026-12-22-ran-grimstad",
@@ -845,7 +851,10 @@
       "yer": [
         "kristiansand"
       ],
-      "eklendi": "2026-12-22T17:01:26+01:00"
+      "eklendi": "2026-12-22T17:01:26+01:00",
+      "ilgili": [
+        "2026-12-21-ferje-arendal"
+      ]
     },
     {
       "id": "2026-12-22-barnetillegg-arendal",
@@ -1512,7 +1521,10 @@
         "alt": "Rørosbanen üzerindeki Hanestad istasyonu (arşiv)"
       },
       "publisert": "2026-12-22T17:51:33+01:00",
-      "eklendi": "2026-12-22T18:51:19+01:00"
+      "eklendi": "2026-12-22T18:51:19+01:00",
+      "ilgili": [
+        "2026-12-22-vy-sorlandsbanen"
+      ]
     },
     {
       "id": "2026-12-22-syk-julereise",
@@ -1583,7 +1595,10 @@
         "riktig": 0
       },
       "publisert": "2026-12-22T18:04:21+01:00",
-      "eklendi": "2026-12-22T18:51:19+01:00"
+      "eklendi": "2026-12-22T18:51:19+01:00",
+      "ilgili": [
+        "2026-12-21-sykehus"
+      ]
     },
     {
       "id": "2026-12-22-maradona-lege",

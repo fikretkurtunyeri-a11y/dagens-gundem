@@ -31,10 +31,14 @@ def main():
     today = datetime.datetime.now(zoneinfo.ZoneInfo("Europe/Oslo")).date()
     days = [(today - datetime.timedelta(days=i)).isoformat() for i in range(7)]
     feed = {a["id"]: a for a in json.loads((ROOT / "data/feed.json").read_text(encoding="utf-8"))["haberler"]}
-    reads = collections.Counter()
+    index = json.loads((ROOT / "data/index.json").read_text(encoding="utf-8"))["issues"]
+    columns = {i["kose"]["id"]: i["kose"] for i in index if i.get("kose")}
+    reads, column_reads = collections.Counter(), collections.Counter()
     print("Ziyaret:", ", ".join(f"{d[5:]}: {sum(counts('ziyaret/' + d).values())}" for d in days))
     for d in days:
-        reads.update({k: v for k, v in counts("okuma/" + d).items() if k in feed})
+        c = counts("okuma/" + d)
+        reads.update({k: v for k, v in c.items() if k in feed})
+        column_reads.update({k: v for k, v in c.items() if k in columns})
     total = sum(reads.values())
     print(f"Okunan haber (7 gün): {total}")
     for i, n in reads.most_common(10):
@@ -48,8 +52,9 @@ def main():
         f"{t} {n / published[t]:.1f}" for t, n in by_theme.most_common() if published[t]))
     if total < 100:
         print("UYARI: 100'den az okuma var; bu sayılara göre seçim yapma.")
+    print("Köşe yazıları:", ", ".join(f"{columns[k]['tittel_tr']} {n}" for k, n in column_reads.most_common()) or "henüz okuma yok")
     print("Anketler:")
-    for i in json.loads((ROOT / "data/index.json").read_text(encoding="utf-8"))["issues"][:14]:
+    for i in index[:14]:
         an = i.get("anket")
         if an:
             c = counts("anket/" + i["dato"])

@@ -67,7 +67,36 @@
         "hak"
       ],
       "publisert": "2026-12-22T22:23:28+01:00",
-      "eklendi": "2026-12-23T06:35:49+01:00"
+      "eklendi": "2026-12-23T06:35:49+01:00",
+      "etki": {
+        "sorular": [
+          {
+            "s": "Kimler için geçerli?",
+            "c": "Evlerin ve yazlıkların (hytte) elektrik tüketimi için. İşletmeler kapsam dışında. Elhub'a göre siparişi, elektrik faturasını alan ve Elhub Min side sayfasında sayacına erişimi olan kişi verebiliyor."
+          },
+          {
+            "s": "2026'da Norgespris'im vardı, devam eder mi?",
+            "c": "Hayır, kendiliğinden devam etmiyor. 2027 için yeniden sipariş vermek gerekiyor."
+          },
+          {
+            "s": "Ne zaman, nereden sipariş veriliyor?",
+            "c": "Sipariş 5 Ocak 2027 saat 09.00'da Elhub Min side'da açılıyor. 5–20 Ocak arasında verilen siparişte fiyat 1 Ocak'tan itibaren geçerli. 20 Ocak'tan sonra verilen sipariş ise verildiği günden başlıyor."
+          },
+          {
+            "s": "Ne kadar ve ne kadar süre bağlıyor?",
+            "c": "Fiyat kilovatsaat başına KDV dahil 56,25 øre. Anlaşma, sipariş verildiği günden 31 Aralık 2027'ye kadar bağlayıcı."
+          }
+        ],
+        "kaynaklar": [
+          {
+            "navn": "Elhub",
+            "url": "https://elhub.no/stromkunde/norgespris"
+          }
+        ]
+      },
+      "ilgili": [
+        "2026-12-21-magasin"
+      ]
     },
     {
       "id": "2026-12-23-nav-satser",
@@ -133,7 +162,48 @@
         "hak"
       ],
       "publisert": "2026-12-22T09:00:00+01:00",
-      "eklendi": "2026-12-23T06:35:49+01:00"
+      "eklendi": "2026-12-23T06:35:49+01:00",
+      "etki": {
+        "sorular": [
+          {
+            "s": "Dagpenger ya da AAP alıyorum, ne değişiyor?",
+            "c": "Listede çocuk eki için artış var: 38 krondan 39 krona. Artış hem şu anda ödeme alanlar hem de 1 Ocak'tan sonra başvurusu kabul edilenler için geçerli."
+          },
+          {
+            "s": "Tiltakspenger kimler için?",
+            "c": "NAV'a göre bir iş piyasası önlemine (arbeidsmarkedstiltak) katılan ve 18 yaşını geçmiş kişilerin hakkı olabiliyor. Kvalifiseringsprogrammet'e katılanlar, NAV'dan başka bir ödeme alanlar ya da önlem sırasında çalışan olarak maaş alanlar kapsam dışında. Yeni tutar günde 327 kron, çocuk eki 58 kron; şu anki tutarlar 312 ve 56 kron."
+          },
+          {
+            "s": "Çocuk bakımı desteği herkese mi?",
+            "c": "Hayır. «Stønad til barnetilsyn», çocuğuna tek başına bakan anne ya da babalar için ve kreş, SFO ya da bakıcı masrafının bir kısmını karşılıyor. NAV'ın başka şartları da var: Kural olarak çalışıyor olmak ve son 5 yıldır folketrygden üyesi olmak gerekiyor. 1 Temmuz 2026'dan sonra ilk kez başvuranlar için yeni kurallar geçerli: Bu kurallarda destek kural olarak çocuk 14 aylık olana kadar, eski kurallarda ise 4. sınıfın sonuna kadar veriliyor."
+          },
+          {
+            "s": "NAV'ın kararına itirazım reddedilirse?",
+            "c": "Bu kural, itiraz biriminden (Navs klageinstans) gelen yanıta karşı bir üst başvuru (anke) yapmak isteyenler için. Yanıt 1 Ocak 2027 ya da sonrası tarihliyse başvuru doğrudan Trygderetten'e gidiyor. Daha eski tarihliyse yine önce NAV'ın itiraz birimine gönderiliyor. İlk itirazın nasıl yapılacağı ve son tarihi, gelen kararda yazıyor."
+          }
+        ],
+        "kaynaklar": [
+          {
+            "navn": "NAV: 2027 değişiklikleri",
+            "url": "https://www.nav.no/regelendringer-2027"
+          },
+          {
+            "navn": "NAV: tiltakspenger",
+            "url": "https://www.nav.no/tiltakspenger"
+          },
+          {
+            "navn": "NAV: barnetilsyn",
+            "url": "https://www.nav.no/barnetilsyn-enslig"
+          },
+          {
+            "navn": "NAV: anke",
+            "url": "https://www.nav.no/endring-i-hvordan-du-anker"
+          }
+        ]
+      },
+      "ilgili": [
+        "2026-12-22-barnetillegg-arendal"
+      ]
     },
     {
       "id": "2026-12-23-tolk",
@@ -198,7 +268,77 @@
         "hak"
       ],
       "publisert": "2026-12-15T09:00:00+01:00",
-      "eklendi": "2026-12-23T06:35:49+01:00"
+      "eklendi": "2026-12-23T06:35:49+01:00",
+      "dosya": {
+        "bolumler": [
+          {
+            "baslik": "Ne değişiyor?",
+            "metin": "Tercümanlık yasası (tolkeloven) 1 Ocak 2022'de yürürlüğe girdi. Yasa, kamu kurumlarının nitelikli tercüman kullanmasını istiyordu. Ama kurumlara alışmaları için geçici bir istisna tanındı; bu arada tercüman eğitimi de güçlendirildi. Bu istisna 31 Aralık 2026'da bitiyor.\nYani yılbaşından sonra niteliksiz tercüman kullanmak genel bir alışkanlık olamaz. İstisna yalnızca tek tek olaylarda mümkün: acil bir durum varsa, beklemek sakıncalıysa ya da başka güçlü bir neden varsa. Entegrasyon kurumu IMDi, kurumların bunu sonradan gerekçelendirebilmesi gerektiğini yazıyor. Kurumdan önce ekran ya da telefonla tercüme gibi yolları denemesi bekleniyor."
+          },
+          {
+            "baslik": "Kurum ne zaman tercüman kullanmak zorunda?",
+            "metin": "Yasaya göre kurum, kişinin haklarını korumak ya da ona doğru yardım verebilmek için gerekliyse tercüman kullanmak zorunda. IMDi'nin rehberi örnekler veriyor: çocuk koruma, ceza ve oturum dosyaları, ayrıca NAV, okul ve sağlık hizmetleriyle önemli görüşmeler.\nHer konuşma bu kapsamda değil. Çocuğu kreşten alırken yapılan kısa sohbet için genelde tercüman gerekmiyor. Buna karşılık günlük Norveççesi iyi olan biri de hastanede ya da mahkemede tercümana ihtiyaç duyabilir, çünkü orada uzmanlık dili konuşuluyor. Stres ve hastalık da dil becerisini zayıflatabiliyor."
+          },
+          {
+            "baslik": "Tercümanı kim ayarlıyor?",
+            "metin": "Tercüman ihtiyacını değerlendirmek ve tercümanı ayarlamak kurumun görevi. Kişi tercümansız idare etmek istese bile, kurum sağlıklı bir görüşmenin mümkün olmadığına karar verirse tercüman kullanılması gerekiyor.\nDil ve lehçe de önemli. IMDi, kurumlara tercüman istemeden önce kişinin hangi dili ve lehçeyi konuştuğundan emin olmalarını öneriyor; Kürtçe ve Arapçayı örnek gösteriyor. Rehberde bazı belediyelerin kendi tercüme hizmeti olduğu da yazıyor; Kristiansand bunlardan biri."
+          },
+          {
+            "baslik": "Çocuklar tercüman olamaz",
+            "metin": "Kamu kurumları 18 yaşından küçükleri tercüman olarak kullanamıyor. Çocuk ya da anne baba razı olsa bile bu yasak geçerli. Amaç çocuğu korumak: IMDi'ye göre bir çocuk, doktorda ya da çocuk koruma dosyasında anne babası için tercümanlık yapmak zorunda kalmamalı. Yazılı bir kararı çocuğa açıklatmak da yasak kapsamında.\nİki dar istisna var: gerçek acil durumlar ve çocuk için sakıncası olmayan basit, gündelik konular. IMDi, aile üyelerinin ve iki dilli çalışanların da tercümanlık yapmaması gerektiğini belirtiyor."
+          },
+          {
+            "baslik": "Tercümanın görevi ve sır saklama",
+            "metin": "Nitelikli tercüman en azından iki dilli bir sınavı geçmiş ve tercümanın sorumlulukları kursunu bitirmiş kişi demek. Çoğunun ayrıca tercümanlık eğitimi ya da devlet yetki belgesi var. Bu kişiler Nasjonalt tolkeregister adlı ulusal kayıtta aranabiliyor.\nTercüman tarafsız olmak zorunda ve sır saklama yükümlülüğü var: Görüşmede duyduğunu başkasına anlatamaz. Buna uymayan bir tercümanı herkes IMDi'ye bildirebiliyor, isimsiz bildirim de mümkün. IMDi, isimsiz bildirimin incelemeyi zorlaştırabileceğini ve tercümanın bildirimi görme hakkı olduğunu hatırlatıyor."
+          },
+          {
+            "baslik": "Ücret ve randevuya gelmemek",
+            "metin": "Tercümanlık yasasında ücreti kimin ödeyeceğine dair kural yok; bu, her alanın kendi yasalarına bağlı. Kurum kişiden katkı payı isteyecekse bunun başka bir yasada ya da yönetmelikte açıkça yazması gerekiyor. Örneğin ehliyet sınavında tercüman ücretini aday ödüyor.\nBir noktaya dikkat: Tercüman ayarlanmış bir görüşmeye haber vermeden gelmeyen kişiden kurum ücret isteyebiliyor. Bunun için kişinin hem tercüman ayarlandığını hem de gelmezse ücret ödeyebileceğini anlamış olması şart. Tutar, devletin temel harcının (rettsgebyr) yarısını geçemiyor."
+          },
+          {
+            "baslik": "Rakamlar ne diyor?",
+            "metin": "Kamu sektöründe 2025'te yaklaşık 1,44 milyon tercüme görevi yapıldı. Nitelikli tercümanların payı 2020'de yüzde 48'di, 2025'te yüzde 74'e çıktı. Sözlü dillerde en çok istenen tercüme Ukraynaca (yüzde 20), Arapça (yüzde 19) ve Rusça (yüzde 14) oldu. Türkçenin payı yaklaşık yüzde 2. Bütün görevlerin yaklaşık yüzde 76'sı telefonla yapıldı.\nRapora göre özellikle Ukraynaca, Arapça ve Rusçada yeterli nitelikli tercüman yok. Yani kural değişse de bazı dillerde ve bölgelerde beklemek gerekebilir."
+          },
+          {
+            "baslik": "Bundan sonra ne olacak?",
+            "metin": "Kurallara uyulup uyulmadığını, o kurumu zaten denetleyen makamlar kontrol ediyor. Çocuk koruma hizmetlerinde bu makam valilik (statsforvalteren). IMDi yol gösteriyor, ama kurumlar hakkında şikayet makamı değil.\nAsıl sınav uygulamada: 2025'te kurumların yalnızca yüzde 17'sinin tercüman kullanımı için bütün şartları karşılayan bir yönergesi vardı. Bu yazı genel bilgidir; kendi durumunuz için IMDi'nin sayfalarına ya da ilgili kuruma bakmak gerekir."
+          }
+        ],
+        "no": "Fra 1. januar 2027 blir reglene for tolk strengere. Sykehus, Nav, politi, skoler og barnehager må vanligvis bruke en kvalifisert tolk. Det betyr at tolken har bestått en språktest og tatt et kurs.\nDet er kontoret eller sykehuset som skal vurdere om det trengs tolk, og som skal bestille tolken. Du kan snakke godt norsk til vanlig, men likevel trenge tolk hos legen eller i retten. Der bruker folk ofte vanskelige ord.\nBarn under 18 år skal ikke være tolk for det offentlige. Regelen gjelder også når barnet og foreldrene sier ja. Det finnes noen få unntak, for eksempel i en nødsituasjon.\nTolken har taushetsplikt. Det betyr at tolken ikke kan fortelle andre hva du har sagt. Hvis du ikke kommer til en avtale med tolk, kan du i noen tilfeller få et gebyr. I 2025 var 74 prosent av tolkeoppdragene med kvalifisert tolk.",
+        "kaynaklar": [
+          {
+            "navn": "IMDi: istisna bitiyor",
+            "url": "https://www.imdi.no/tolk/ingen-dispensasjon-fra-tolkeloven/"
+          },
+          {
+            "navn": "IMDi: ne zaman tercüman gerekir",
+            "url": "https://www.imdi.no/tolk/nar-skal-du-bruke-tolk/"
+          },
+          {
+            "navn": "IMDi: çocuklar tercüman olamaz",
+            "url": "https://www.imdi.no/regelverk/veileder-til-tolkeloven-og-tolkeforskriften/2.-forbud-mot-bruk-av-barn-som-tolk"
+          },
+          {
+            "navn": "IMDi: kurumların görevleri",
+            "url": "https://www.imdi.no/regelverk/veileder-til-tolkeloven-og-tolkeforskriften/3-krav-til-offentlige-organer/"
+          },
+          {
+            "navn": "IMDi: ücret ve gelmeme",
+            "url": "https://www.imdi.no/regelverk/veileder-til-tolkeloven-og-tolkeforskriften/4.-dekning-av-tolkeutgifter-egenandel-og-gebyr"
+          },
+          {
+            "navn": "IMDi: tercümanı bildirme",
+            "url": "https://www.imdi.no/regelverk/tolkeloven/brudd-pa-tolkelovens-krav-til-tolker/"
+          },
+          {
+            "navn": "IMDi: 2025 raporları",
+            "url": "https://www.imdi.no/tolk/tolkemonitor/"
+          }
+        ]
+      },
+      "ilgili": [
+        "2026-12-22-flyktninger-grimstad"
+      ]
     },
     {
       "id": "2026-12-23-minstelonn",
@@ -264,7 +404,44 @@
         "is"
       ],
       "publisert": "2026-12-17T09:00:00+01:00",
-      "eklendi": "2026-12-23T06:35:49+01:00"
+      "eklendi": "2026-12-23T06:35:49+01:00",
+      "etki": {
+        "sorular": [
+          {
+            "s": "Kimler için geçerli?",
+            "c": "Tarım, bahçe ve sera işlerinde çalışanlar için, 22 Aralık 2026'dan itibaren. Tutarlar 16 yaşından küçükler ve 70 yaşından büyükler için geçerli değil; onların ücreti anlaşmayla belirleniyor."
+          },
+          {
+            "s": "Kadrolu çalışanın en düşük saat ücreti ne kadar?",
+            "c": "Vasıfsız çalışan için 193,30 kron, 18 yaşından küçükler için 162,90 kron. Meslek belgesi olan çalışana saatte 14,50 kron ek ödeniyor."
+          },
+          {
+            "s": "Mevsimlik işçiysem?",
+            "c": "Tatil ve hasat işçisi için, 18 yaşından büyükse ilk 12 hafta en az 173,40 kron, sonra 6. aya kadar 178,90 kron. 6 aydan fazla çalışan, vasıfsız kadrolu çalışan gibi ücret almalı. 18 yaşından küçükler için tutar 153,40 kron. Belgeli eski deneyim de hesaba katılıyor."
+          },
+          {
+            "s": "Fazla mesai yaparsam?",
+            "c": "Fazla mesaide, anlaşılan saat ücretine en az yüzde 40 ek ödenmesi gerekiyor."
+          },
+          {
+            "s": "Ücretim daha düşükse nereye bildirilir?",
+            "c": "Arbeidstilsynet, sorunun önce iş yerinde söylenmesini öneriyor: yöneticiye, sendika temsilcisine ya da iş güvenliği temsilcisine (verneombud). Kurumun internet sayfasında bildirim formu da var; isim vermeden de gönderilebiliyor."
+          }
+        ],
+        "kaynaklar": [
+          {
+            "navn": "Arbeidstilsynet: asgari ücret",
+            "url": "https://www.arbeidstilsynet.no/lonn-og-ansettelse/lonn/minstelonn/"
+          },
+          {
+            "navn": "Arbeidstilsynet: bildirim",
+            "url": "https://www.arbeidstilsynet.no/kontakt-oss/tips/"
+          }
+        ]
+      },
+      "ilgili": [
+        "2026-12-21-landbruksminister"
+      ]
     },
     {
       "id": "2026-12-23-fyrverkeri",
@@ -410,7 +587,10 @@
         "alt": "Tvedestrand rıhtımı"
       },
       "publisert": "2026-12-22T12:05:30+01:00",
-      "eklendi": "2026-12-23T06:35:49+01:00"
+      "eklendi": "2026-12-23T06:35:49+01:00",
+      "ilgili": [
+        "2026-12-23-nav-satser"
+      ]
     },
     {
       "id": "2026-12-23-sfo-tvedestrand",
@@ -477,7 +657,32 @@
         "_tittel": "File:Tvedestrand med kirken og middelskolen.jpg",
         "alt": "Tvedestrand'dan görünüm"
       },
-      "eklendi": "2026-12-23T06:35:49+01:00"
+      "eklendi": "2026-12-23T06:35:49+01:00",
+      "etki": {
+        "sorular": [
+          {
+            "s": "Hangi aileleri ilgilendiriyor?",
+            "c": "Tvedestrand barneskole'nin SFO'sunu kullananları ve çocuğu Bronsbu, Holt ya da Lyngbakken belediye kreşine giden aileleri."
+          },
+          {
+            "s": "SFO'da ne, ne zaman değişiyor?",
+            "c": "1 Nisan 2027'den itibaren SFO 07.30–16.00 arasında açık. Tatil SFO'sunun günlük ücreti aynı gün 300 krondan 400 krona çıkıyor. SFO her yıl paskalya tatilinde kapalı olacak."
+          },
+          {
+            "s": "Kreş hangi günler kapalı olacak?",
+            "c": "Planlama günleri yılda 5'ten 7'ye çıkıyor. Tarihler henüz belli değil; belediye, kreşlerin tarihleri en kısa sürede duyuracağını yazıyor."
+          }
+        ],
+        "kaynaklar": [
+          {
+            "navn": "Tvedestrand belediyesi",
+            "url": "https://www.tvedestrand.kommune.no/informasjon-og-kunngjoringer-fra-kommunen/kommunestyrets-budsjettvedtaks-betydning-for-barnehage-og-sfo.38828.aspx"
+          }
+        ]
+      },
+      "ilgili": [
+        "2026-12-22-barnehagestreik"
+      ]
     },
     {
       "id": "2026-12-23-faktura-grimstad",
@@ -545,7 +750,29 @@
         "hak"
       ],
       "publisert": "2026-12-21T10:18:00+01:00",
-      "eklendi": "2026-12-23T06:35:49+01:00"
+      "eklendi": "2026-12-23T06:35:49+01:00",
+      "etki": {
+        "sorular": [
+          {
+            "s": "Kimleri ilgilendiriyor?",
+            "c": "Grimstad'da belediye konutunda ya da 24 saat bakımlı belediye konutunda (heldøgns omsorgsbolig) oturan ve aralık kira faturası alanları."
+          },
+          {
+            "s": "Eski fatura neden ödenemiyor?",
+            "c": "Üzerindeki KID numarası yanlış. Bu yüzden normal yoldan ödenemiyor, AvtaleGiro da çalışmıyor."
+          },
+          {
+            "s": "Yeni fatura ne zaman geliyor?",
+            "c": "Belediye, doğru KID numaralı yeni faturaların 21 Aralık'ta gönderildiğini duyurdu. Duyuruda yeni son ödeme tarihi yazmıyor; tarih için yeni faturaya ya da belediyeye bakmak gerekir."
+          }
+        ],
+        "kaynaklar": [
+          {
+            "navn": "Grimstad belediyesi",
+            "url": "https://www.grimstad.kommune.no/nyheter/feil-pa-faktura-for-desember.51806.aspx"
+          }
+        ]
+      }
     },
     {
       "id": "2026-12-23-ja-forskning",
@@ -696,7 +923,11 @@
         "alt": "Arendal belediye ve kültür binası"
       },
       "publisert": "2026-12-22T14:15:40+01:00",
-      "eklendi": "2026-12-23T06:35:49+01:00"
+      "eklendi": "2026-12-23T06:35:49+01:00",
+      "ilgili": [
+        "2026-12-22-arendal-refs",
+        "2026-12-21-sykehus"
+      ]
     },
     {
       "id": "2026-12-23-rostyslav-risor",
@@ -756,7 +987,10 @@
         "hak"
       ],
       "publisert": "2026-12-20T18:00:00+01:00",
-      "eklendi": "2026-12-23T06:35:49+01:00"
+      "eklendi": "2026-12-23T06:35:49+01:00",
+      "ilgili": [
+        "2026-12-21-maling-arendal"
+      ]
     },
     {
       "id": "2026-12-23-eastwood",
@@ -890,7 +1124,11 @@
         "riktig": 1
       },
       "publisert": "2026-12-23T01:00:55+01:00",
-      "eklendi": "2026-12-23T06:35:49+01:00"
+      "eklendi": "2026-12-23T06:35:49+01:00",
+      "ilgili": [
+        "2026-12-22-israel-norge",
+        "2026-12-22-iran-kuwait"
+      ]
     },
     {
       "id": "2026-12-23-afghanistan-angrep",
@@ -1066,5 +1304,64 @@
       }
     ],
     "haber": "2026-12-23-fyrverkeri"
+  },
+  "kose": {
+    "id": "2026-12-23-kose",
+    "tur": "Kronikk",
+    "tema": "jul",
+    "yazar": "Øivind Augland ve 8 kişi",
+    "yazar_kim": "Beveg Kristiansand yönetim kurulu (kiliseler ve kuruluşlar arası iş birliği)",
+    "tittel_tr": "Noel yalnızlığın da bayramı: Bu yıl kim tek başına oturuyor?",
+    "tittel_no": "Julen er ensomhetens høytid – hvem sitter alene i år?",
+    "tr": "Yazarlara göre Noel, var olanı büyüten bir zaman. Hayat iyiyse daha sıcak geçiyor. Yanında kimse olmayan için ise yılın en ağır günlerine dönüşebiliyor. Eksik olan da çoğu zaman hediye ya da yemek değil, birlikte olacak insan.\n\nYalnızlık deyince akla yaşlılar geliyor. Yazarlar bunun çok daha geniş olduğunu söylüyor: bir yere ait hissetmeyen gençler, çocuğunu tek başına büyütenler, hastalık ya da ayrılık yaşayanlar. Dili öğrenen, iş bulan, topluma katılan ama hâlâ yakın arkadaşı olmayan mülteci ve göçmenleri de özellikle anıyorlar. İnsan işe gidip kalabalığın içinde yaşarken de yalnız olabilir, diyorlar.\n\nÇözümü yalnızca belediyeden beklemiyorlar. Kamu hizmeti destek verebilir, ama telefon açacak bir dostun yerini tutamaz. Önerileri küçük: yaşlı komşuyu kahveye çağırmak, Noel sofrasına bir sandalye daha koymak, çevresi dar olan iş arkadaşını ya da mülteciyi aramak. Kendi kiliselerine ve derneklerine de soruyorlar: Bize henüz ait olmayanlara gerçekten ne kadar açığız?",
+    "alinti": {
+      "no": "Et måltid. En invitasjon. En telefon. En plass ved bordet.",
+      "tr": "Bir yemek. Bir davet. Bir telefon. Sofrada bir yer."
+    },
+    "bakgrunn": "Yazı bir «kronikk», yani gazeteye dışarıdan gönderilen uzunca bir görüş yazısı. Yazarlar Kristiansand'daki Hristiyan toplulukları ve kuruluşları bir araya getiren Beveg Kristiansand'ın yönetiminde; bu yüzden kiliselerin rolünü öne çıkarıyorlar. Norveç'te Noel çoğunlukla aile içinde kutlanır, bu nedenle yeni gelenler bu günlerde kendini dışarıda hissedebilir.",
+    "no": "Mange gleder seg til jul, men noen sitter alene. Forfatterne skriver at ensomhet ikke bare gjelder eldre. Også unge, aleneforeldre, flyktninger og innvandrere kan mangle nære venner. Kommunen kan hjelpe, men den kan ikke gi folk vennskap. Derfor ber forfatterne oss om å gjøre noe lite: Inviter en nabo på kaffe, eller ring til en du kjenner.",
+    "ord": [
+      {
+        "no": "ensomhet",
+        "klasse": "subst",
+        "kjonn": "en",
+        "tr": "yalnızlık",
+        "setning": "Men ensomhet rammer langt bredere enn som så.",
+        "form": "ensomhet",
+        "setning_tr": "Ama yalnızlık bundan çok daha geniş bir kesimi etkiliyor."
+      },
+      {
+        "no": "invitere",
+        "klasse": "verb",
+        "tr": "davet etmek",
+        "setning": "Kanskje er det hvem vi kan invitere.",
+        "form": "invitere",
+        "setning_tr": "Belki de soru, kimi davet edebileceğimizdir."
+      },
+      {
+        "no": "tilhørighet",
+        "klasse": "subst",
+        "kjonn": "en",
+        "tr": "aidiyet, bir yere ait olma",
+        "setning": "Felles for mange er ikke nødvendigvis mangel på tilbud eller tjenester, men mangel på tilhørighet.",
+        "form": "tilhørighet",
+        "setning_tr": "Birçoğunun ortak noktası mutlaka imkân ya da hizmet eksikliği değil, aidiyet eksikliğidir."
+      },
+      {
+        "no": "nettverk",
+        "klasse": "subst",
+        "kjonn": "et",
+        "tr": "çevre, tanıdık ağı",
+        "setning": "Mennesker som har flyttet hit fra andre steder i landet eller fra andre land, og som ennå ikke har funnet et nettverk.",
+        "form": "nettverk",
+        "setning_tr": "Ülkenin başka yerlerinden ya da başka ülkelerden buraya taşınmış ve henüz bir çevre edinememiş insanlar."
+      }
+    ],
+    "kilde": {
+      "navn": "Fædrelandsvennen",
+      "url": "https://www.fvn.no/mening/kronikk/o/vkOxkL/julen-er-ensomhetens-hoeytid-hvem-sitter-alene-i-aar",
+      "abonnement": false
+    },
+    "publisert": "2026-12-20T13:15:00+01:00"
   }
 }
