@@ -1,0 +1,182 @@
+[
+  {
+    "ikon": "👋",
+    "tema_tr": "Tanışma ve ilk söz",
+    "tema_no": "Å bli kjent",
+    "forklaring": "Yeni biriyle konuşmaya ortak bir yerden başlamak en kolayıdır: aynı kurs, aynı iş, aynı kreş, aynı apartman. Kısa bir soru yeter.",
+    "setninger": [
+      { "no": "Hei! Jeg tror ikke vi har møtt hverandre før.", "tr": "Merhaba! Sanırım daha önce tanışmadık." },
+      { "no": "Har du jobbet her lenge?", "tr": "Uzun zamandır mı burada çalışıyorsun?" },
+      { "no": "Er du herfra?", "tr": "Buralı mısın?" },
+      { "no": "Hyggelig å møte deg!", "tr": "Tanıştığımıza memnun oldum!" }
+    ]
+  },
+  {
+    "ikon": "🌦️",
+    "tema_tr": "Hava",
+    "tema_no": "Været",
+    "forklaring": "Norveç'te sohbetin en güvenli başlangıcı havadır; durakta, asansörde, kasada, her yerde işe yarar. «Kötü hava yoktur, kötü kıyafet vardır» sözünü de sık duyarsın.",
+    "setninger": [
+      { "no": "For et fint vær vi har i dag!", "tr": "Bugün hava ne güzel!" },
+      { "no": "Uff, det regner igjen.", "tr": "Of, yine yağmur yağıyor." },
+      { "no": "Vet du hvordan været blir i helgen?", "tr": "Hafta sonu hava nasıl olacak, biliyor musun?" },
+      { "no": "Det finnes ikke dårlig vær, bare dårlige klær!", "tr": "Kötü hava yoktur, kötü kıyafet vardır!" }
+    ]
+  },
+  {
+    "ikon": "☕",
+    "tema_tr": "İş yerinde kahve molası",
+    "tema_no": "Kaffepausen på jobben",
+    "forklaring": "Kahve ve öğle molası, iş arkadaşlarını tanımanın en iyi yeridir. Uzun konuşman gerekmez; yanlarına oturup bir soru sorman yeter.",
+    "setninger": [
+      { "no": "Er det ledig her?", "tr": "Burası boş mu?" },
+      { "no": "Vil du ha en kopp kaffe?", "tr": "Bir fincan kahve ister misin?" },
+      { "no": "Har du mye å gjøre i dag?", "tr": "Bugün işin çok mu?" },
+      { "no": "Nå trenger jeg virkelig en pause.", "tr": "Şimdi gerçekten bir molaya ihtiyacım var." }
+    ]
+  },
+  {
+    "ikon": "🛋️",
+    "tema_tr": "Hafta sonu",
+    "tema_no": "Helgen",
+    "forklaring": "Cuma günü «Hafta sonu ne yapıyorsun?», pazartesi günü «Hafta sonun nasıldı?» diye sorulur. «Evde dinlendim» de gayet iyi bir cevaptır.",
+    "setninger": [
+      { "no": "Har du noen planer for helgen?", "tr": "Hafta sonu için planın var mı?" },
+      { "no": "Hvordan var helgen din?", "tr": "Hafta sonun nasıldı?" },
+      { "no": "Jeg tok det helt med ro.", "tr": "Tamamen dinlendim, hiç acele etmedim." },
+      { "no": "God helg!", "tr": "İyi hafta sonları!" }
+    ]
+  },
+  {
+    "ikon": "🏖️",
+    "tema_tr": "Tatil planları",
+    "tema_no": "Ferieplaner",
+    "forklaring": "Yaz tatili, sonbahar tatili, Noel, paskalya: Bir sonraki tatil her zaman iyi bir konudur. Bir yere gitmiyorsan da sorun yok, evde kalan çok kişi var.",
+    "setninger": [
+      { "no": "Skal dere reise bort i ferien?", "tr": "Tatilde bir yere gidecek misiniz?" },
+      { "no": "Vi skal bare være hjemme og slappe av.", "tr": "Evde kalıp dinleneceğiz." },
+      { "no": "Har du et tips til en fin tur i nærheten?", "tr": "Yakınlarda güzel bir gezi için önerin var mı?" },
+      { "no": "Jeg gleder meg til ferien!", "tr": "Tatili dört gözle bekliyorum!" }
+    ]
+  },
+  {
+    "ikon": "🛖",
+    "tema_tr": "Hytte (dağ ya da deniz evi)",
+    "tema_no": "Hytta",
+    "forklaring": "«Hytte», dağda ya da deniz kenarındaki tatil evidir ve Norveçlilerin çok sevdiği bir konudur. Hyttesi olan birine oranın nasıl olduğunu sor, anlatmaktan mutlu olur.",
+    "setninger": [
+      { "no": "Har dere hytte på fjellet eller ved sjøen?", "tr": "Hytteniz dağda mı, deniz kenarında mı?" },
+      { "no": "Hva pleier dere å gjøre på hytta?", "tr": "Hyttede genelde ne yaparsınız?" },
+      { "no": "Jeg har aldri vært på hytte. Hvordan er det?", "tr": "Hiç hyttede kalmadım. Nasıl bir şey?" },
+      { "no": "Det høres koselig ut!", "tr": "Kulağa çok hoş geliyor!" }
+    ]
+  },
+  {
+    "ikon": "🥾",
+    "tema_tr": "Yürüyüş ve doğa",
+    "tema_no": "På tur",
+    "forklaring": "«Gå på tur» doğada yürüyüşe çıkmak demektir. Yürüyüş yolunda karşılaştığın kişiye kısa bir «hei» demek yaygındır. Güzel yer sormak, hem sohbet açar hem de yeni yerler öğretir.",
+    "setninger": [
+      { "no": "Liker du å gå på tur?", "tr": "Doğada yürüyüş yapmayı sever misin?" },
+      { "no": "Hvor er det fint å gå tur her?", "tr": "Burada nerede yürüyüş yapmak güzel?" },
+      { "no": "Skal vi gå en tur sammen en dag?", "tr": "Bir gün birlikte yürüyüşe çıkalım mı?" },
+      { "no": "Det er godt å komme seg ut litt.", "tr": "Biraz dışarı çıkmak iyi geliyor." }
+    ]
+  },
+  {
+    "ikon": "🎒",
+    "tema_tr": "Çocuklar, kreş ve okul",
+    "tema_no": "Barn, barnehage og skole",
+    "forklaring": "Çocuğunu bırakırken ya da alırken diğer velilerle konuşmak için bire bir. Çocukların birlikte oynamasını önermek, aileleri de yaklaştırır.",
+    "setninger": [
+      { "no": "Hvor gammelt er barnet ditt?", "tr": "Çocuğun kaç yaşında?" },
+      { "no": "Trives hun i barnehagen?", "tr": "Kreşte mutlu mu? (kız çocuğu için)" },
+      { "no": "Barna våre går i samme klasse.", "tr": "Çocuklarımız aynı sınıfta." },
+      { "no": "Kanskje de kan leke sammen en dag?", "tr": "Belki bir gün birlikte oynarlar?" }
+    ]
+  },
+  {
+    "ikon": "🏡",
+    "tema_tr": "Komşular ve dugnad",
+    "tema_no": "Naboer og dugnad",
+    "forklaring": "«Dugnad», komşuların ya da velilerin bir işi gönüllü olarak birlikte yapmasıdır: bahçe temizliği, boya, kermes. Sonunda çoğu zaman kahve içilir; komşularla tanışmak için çok iyi bir fırsattır.",
+    "setninger": [
+      { "no": "Hei, vi er de nye naboene.", "tr": "Merhaba, biz yeni komşularız." },
+      { "no": "Når er det dugnad?", "tr": "Dugnad ne zaman?" },
+      { "no": "Hva kan jeg hjelpe til med?", "tr": "Neye yardım edebilirim?" },
+      { "no": "Bare si fra hvis dere trenger noe.", "tr": "Bir şeye ihtiyacınız olursa söylemeniz yeter." }
+    ]
+  },
+  {
+    "ikon": "🌮",
+    "tema_tr": "Yemek",
+    "tema_no": "Mat",
+    "forklaring": "Norveç'te birçok aile cuma akşamı taco yer; buna «fredagstaco» denir. Türk mutfağı da çok merak edilir, yani bu konuda anlatacak çok şeyin var.",
+    "setninger": [
+      { "no": "Hva skal dere ha til middag i dag?", "tr": "Bugün akşam yemeğinde ne yiyeceksiniz?" },
+      { "no": "Det lukter godt! Hva er det?", "tr": "Güzel kokuyor! O ne?" },
+      { "no": "Har du smakt tyrkisk mat?", "tr": "Türk yemeği tattın mı?" },
+      { "no": "Du må få oppskriften av meg!", "tr": "Tarifini sana mutlaka vermeliyim!" }
+    ]
+  },
+  {
+    "ikon": "⚽",
+    "tema_tr": "Spor",
+    "tema_no": "Sport",
+    "forklaring": "Kışın kayak, yılın her zamanında futbol konuşulur. Spordan anlamasan da «Dün maçı izledin mi?» sorusu yeter, gerisini karşındaki anlatır.",
+    "setninger": [
+      { "no": "Så du kampen i går?", "tr": "Dün maçı izledin mi?" },
+      { "no": "Hvilket lag heier du på?", "tr": "Hangi takımı tutuyorsun?" },
+      { "no": "Går du på ski om vinteren?", "tr": "Kışın kayak yapar mısın?" },
+      { "no": "Jeg har aldri lært å gå på ski, men jeg har lyst til å prøve.", "tr": "Kayak yapmayı hiç öğrenmedim ama denemek istiyorum." }
+    ]
+  },
+  {
+    "ikon": "🗣️",
+    "tema_tr": "Norveççe öğreniyorum",
+    "tema_no": "Jeg lærer norsk",
+    "forklaring": "Karşındaki İngilizceye geçerse ya da hızlı konuşursa bunları söyleyebilirsin. Norveççe konuşmak istediğini söylemek ayıp değildir, çoğu kişi memnun olur.",
+    "setninger": [
+      { "no": "Kan du snakke litt saktere?", "tr": "Biraz daha yavaş konuşabilir misin?" },
+      { "no": "Jeg vil gjerne øve på norsk.", "tr": "Norveççe pratik yapmak istiyorum." },
+      { "no": "Hva betyr det ordet?", "tr": "O kelime ne demek?" },
+      { "no": "Si gjerne fra hvis jeg sier noe feil.", "tr": "Yanlış bir şey söylersem lütfen söyle." }
+    ]
+  },
+  {
+    "ikon": "🌍",
+    "tema_tr": "«Nerelisin?» sorusu",
+    "tema_no": "Hvor kommer du fra?",
+    "forklaring": "Bu soruyu sık duyarsın, çoğu zaman meraktan sorulur. Ne kadar anlatacağına sen karar verirsin; anlatmak istemezsen kısa bir cevapla konuyu kibarca değiştirebilirsin.",
+    "setninger": [
+      { "no": "Jeg kommer fra Tyrkia, men nå bor jeg her.", "tr": "Türkiye'den geliyorum ama artık burada yaşıyorum." },
+      { "no": "Jeg trives godt her.", "tr": "Burada mutluyum." },
+      { "no": "Det er en lang historie. Kanskje en annen gang.", "tr": "Uzun hikâye. Belki başka zaman." },
+      { "no": "Hva med deg? Har du alltid bodd her?", "tr": "Ya sen? Hep burada mı yaşadın?" }
+    ]
+  },
+  {
+    "ikon": "🎂",
+    "tema_tr": "Kutlama ve iyi dilek",
+    "tema_no": "Gratulasjoner og gode ønsker",
+    "forklaring": "Doğum günü, yeni iş, yeni bebek, sınav ya da hastalık: Doğru anda söylenen tek bir cümle, uzun bir sohbetten daha çok hatırlanır.",
+    "setninger": [
+      { "no": "Gratulerer med dagen!", "tr": "Doğum günün kutlu olsun!" },
+      { "no": "Så hyggelig å høre!", "tr": "Bunu duyduğuma çok sevindim!" },
+      { "no": "Lykke til!", "tr": "Başarılar, bol şans!" },
+      { "no": "God bedring!", "tr": "Geçmiş olsun!" }
+    ]
+  },
+  {
+    "ikon": "🙂",
+    "tema_tr": "Sohbeti kibarca bitirmek",
+    "tema_no": "Å avslutte samtalen",
+    "forklaring": "Kısa sohbet kısa olur; birkaç cümleden sonra ayrılmak kabalık değildir. Bu cümlelerle iyi bir izlenim bırakırsın.",
+    "setninger": [
+      { "no": "Det var hyggelig å snakke med deg!", "tr": "Seninle konuşmak güzeldi!" },
+      { "no": "Nå må jeg dessverre gå.", "tr": "Maalesef şimdi gitmem gerekiyor." },
+      { "no": "Ha en fin dag videre!", "tr": "Günün güzel geçsin!" },
+      { "no": "Vi snakkes!", "tr": "Görüşürüz!" }
+    ]
+  }
+]

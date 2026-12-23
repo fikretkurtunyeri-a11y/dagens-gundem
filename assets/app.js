@@ -581,20 +581,52 @@
       ${is.prat && is.prat.length ? `<div class="cta"><a class="btn alt" href="#/sohbet/${esc(d)}">💬 O günün Småprat konuları</a></div>` : ""}`;
   }
 
+  // ---------- Småprat: günün konuları, her zaman işe yarayanlar, önceki günler ----------
+  const pratAd = p => `<span class="prat-ikon" aria-hidden="true">${esc(p.ikon || "💬")}</span>`;
+  const pratIc = p => `<p>${esc(p.forklaring)}</p>
+        <ul class="phrases">${(p.setninger || []).map(s => `<li><span class="pno" lang="nb">${esc(s.no)}</span><span class="ptr">${esc(s.tr)}</span></li>`).join("")}</ul>${p.kilde ? `<div class="src"><a href="${esc(safeUrl(p.kilde.url))}" target="_blank" rel="noopener">Haber: ${esc(p.kilde.navn)} ↗</a></div>` : ""}`;
+  // Yalnızca başlık görünür, dokununca hazır cümleler açılır
+  const pratSatir = p => `<details class="prat-sat"><summary>${pratAd(p)}<span class="pb"><b>${esc(p.tema_tr)}</b><i lang="nb">${esc(p.tema_no)}</i></span></summary><div class="prat-ic">${pratIc(p)}</div></details>`;
+  const PRAT_GUN = 7; // önceki günlerden bir seferde gösterilen
+  // Günlerin konuları aylık dosyalarda (build üretir); yalnızca gereken ay iner
+  async function pratGunleri(gunler) {
+    const aylar = [...new Set(gunler.map(g => g.slice(0, 7)))];
+    const hepsi = Object.assign({}, ...await Promise.all(aylar.map(ay => getJSON(`data/prat/${ay}.json`))));
+    return gunler.filter(g => hepsi[g]).map(g => `<section class="prat-gun"><h3>${esc(trDate(g))}</h3>${hepsi[g].map(pratSatir).join("")}</section>`).join("");
+  }
+
   async function renderSohbet(d) {
     const idx = await getIndex();
     const eski = d && d !== idx.latest && idx.issues.some(i => i.dato === d);
     const is = await getIssue(eski ? d : idx.latest);
-    const cards = (is.prat || []).map(p => {
-      const ph = (p.setninger || []).map(s => `<li><span class="pno">${esc(s.no)}</span><span class="ptr">${esc(s.tr)}</span></li>`).join("");
-      const src = p.kilde ? `<div class="src"><a href="${esc(safeUrl(p.kilde.url))}" target="_blank" rel="noopener">Haber: ${esc(p.kilde.navn)} ↗</a></div>` : "";
-      return `<article class="prat-card"><div class="prat-head"><span class="prat-ikon" aria-hidden="true">${esc(p.ikon || "💬")}</span><div>
-        <h3>${esc(p.tema_tr)}</h3><p class="no-title">${esc(p.tema_no)}</p></div></div><p>${esc(p.forklaring)}</p>
-        <ul class="phrases">${ph}</ul>${src}</article>`;
-    }).join("");
+    const cards = (is.prat || []).map(p => `<article class="prat-card"><div class="prat-head">${pratAd(p)}<div>
+        <h2>${esc(p.tema_tr)}</h2><p class="no-title" lang="nb">${esc(p.tema_no)}</p></div></div>${pratIc(p)}</article>`).join("");
+    const gunler = eski ? [] : idx.issues.map(i => i.dato).filter(g => g < idx.latest);
+    // Bu iki bölüm inmezse günün konuları yine görünsün
+    const [herZaman, onceki] = eski ? [[], ""] : await Promise.all([
+      getJSON("data/prat-her-zaman.json").catch(() => []), pratGunleri(gunler.slice(0, PRAT_GUN)).catch(() => "")]);
     app.innerHTML = (eski ? `<div class="banner">📅 ${esc(trDate(is.dato))} gününün konularına bakıyorsun. <a href="#/sohbet">Bugüne dön</a></div>` : "") + `<div class="sechead sec-prat"><div class="issue-date">${esc(trDate(is.dato))}</div>
-      <h1>💬 Bugün Norveçlilerle bunu konuşabilirsin</h1><p class="muted">Kahve molasında, markette ya da aile sofrasında açabileceğin konular ve hazır cümleler.</p></div>
-      ${cards || `<p class="muted">Bugün için Småprat konusu yok.</p>`}`;
+      <h1>💬 ${eski ? "O gün Norveçlilerle bunlar konuşuldu" : "Bugün Norveçlilerle bunu konuşabilirsin"}</h1><p class="muted">Kahve molasında, markette ya da aile sofrasında açabileceğin konular ve hazır cümleler.</p></div>
+      ${herZaman.length || onceki ? `<div class="prat-git">${herZaman.length ? `<button class="chip" data-git="prat-hep">Her zaman işe yarar</button>` : ""}${onceki ? `<button class="chip" data-git="prat-eski">Önceki günler</button>` : ""}</div>` : ""}
+      ${cards || `<p class="muted">Bugün için Småprat konusu yok.</p>`}
+      ${herZaman.length ? `<section class="prat-bolum"><h2 id="prat-hep" tabindex="-1">Her zaman işe yarar</h2><p class="muted">Hiç eskimeyen konular. Birine dokun, hazır cümleler açılsın.</p>${herZaman.map(pratSatir).join("")}</section>` : ""}
+      ${onceki ? `<section class="prat-bolum" data-gun="${esc(idx.latest)}"><h2 id="prat-eski" tabindex="-1">Önceki günler</h2><div class="prat-gunler">${onceki}</div>
+        <div class="cta center"><button class="btn alt" id="more"${gunler.length > PRAT_GUN ? "" : " hidden"}>Daha fazla göster</button></div></section>` : ""}`;
+    app.querySelectorAll("[data-git]").forEach(b => b.onclick = () => {
+      const h = document.getElementById(b.dataset.git);
+      h.focus({ preventScroll: true });
+      h.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth" });
+    });
+    const more = app.querySelector("#more"), liste = app.querySelector(".prat-gunler");
+    let n = PRAT_GUN;
+    if (more) more.onclick = async () => {
+      more.disabled = true;
+      try {
+        liste.insertAdjacentHTML("beforeend", await pratGunleri(gunler.slice(n, n + PRAT_GUN)));
+        n += PRAT_GUN; more.hidden = n >= gunler.length;
+      } catch (e) { toast("Yüklenemedi, biraz sonra yeniden dene"); }
+      more.disabled = false;
+    };
   }
 
   async function renderOgren() {
@@ -1084,7 +1116,7 @@
     app.innerHTML = back + `<div class="prose"><div class="sechead"><h1>ℹ️ Hakkında</h1></div>
       <p><b>Dagens Gündem</b>, Norveç'te yaşayan Türkçe konuşanlar için yarı Türkçe yarı Norveççe bir haber sitesidir. Amaç: Norveç, Agder (Arendal, Grimstad, Lillesand, Kristiansand, Tvedestrand, Risør ve çevresi) ve dünya gündemini takip etmek, Norveçlilerle bu konularda sohbet edebilmek ve bu arada Norveççeyi geliştirmek.</p>
       <h2>Nasıl kullanılır?</h2>
-      <ul><li><b>Haberler</b>: bütün haberler tek akışta. Son güncellemede eklenenler en üstte, önceki güncellemeler altında. Haberin üstündeki saat, orijinal haberin yayınlandığı saattir. Üstteki düğmelerle Norveç, Agder ya da Dünya haberlerini süzebilirsin.</li><li><b>Habere dokununca</b>: Türkçe özet, arka plan (Bakgrunn), basit Norveççe metin, önemli kelimeler ve orijinal haberin linki açılır. En altta ilgili ya da sıradaki haberler durur. Geri dönünce kaldığın yerden devam edersin.</li><li><b>Günün dosyası</b>: her gün bir haberi uzun ve ayrıntılı anlatırız. Haberlerin arasında ve Öğren sayfasında bulursun.</li><li><b>Bu beni nasıl etkiler?</b>: hak, para ve iş haberlerinde kısa soru ve cevaplar; kimler için geçerli, ne zaman başlıyor, nereye başvurulur. Bilgiler resmi kaynaklardan alınır.</li><li><b>Günün köşe yazısı</b>: her sabah Norveç basınındaki görüş yazılarından birini seçer, Türkçe ve basit Norveççe özetleriz. Yazarın adı ve yazının aslı her zaman verilir. Görüşler yazara aittir, sitenin görüşü değildir. Eskileri Öğren sayfasında, «Köşe yazıları» altında.</li><li><b>Småprat</b> (Norveççede «havadan sudan sohbet»): Norveçlilerle bugün konuşabileceğin konular ve hazır cümleler.</li><li><b>Öğren</b>: haftalık quiz, günün kelimesi, kelime arşivi ve kendi kelime listen.</li><li><b>Keşfet</b>: Haberler sayfasının üstündeki 🔍 düğmesi. Eski yeni bütün haberlerde kelime, konu, yer ya da kişi adıyla ararsın; istersen gün de seçersin.</li><li><b>Paylaş</b>: haberin üstündeki ya da altındaki düğmeyle haberi arkadaşlarına gönderirsin.</li></ul>
+      <ul><li><b>Haberler</b>: bütün haberler tek akışta. Son güncellemede eklenenler en üstte, önceki güncellemeler altında. Haberin üstündeki saat, orijinal haberin yayınlandığı saattir. Üstteki düğmelerle Norveç, Agder ya da Dünya haberlerini süzebilirsin.</li><li><b>Habere dokununca</b>: Türkçe özet, arka plan (Bakgrunn), basit Norveççe metin, önemli kelimeler ve orijinal haberin linki açılır. En altta ilgili ya da sıradaki haberler durur. Geri dönünce kaldığın yerden devam edersin.</li><li><b>Günün dosyası</b>: her gün bir haberi uzun ve ayrıntılı anlatırız. Haberlerin arasında ve Öğren sayfasında bulursun.</li><li><b>Bu beni nasıl etkiler?</b>: hak, para ve iş haberlerinde kısa soru ve cevaplar; kimler için geçerli, ne zaman başlıyor, nereye başvurulur. Bilgiler resmi kaynaklardan alınır.</li><li><b>Günün köşe yazısı</b>: her sabah Norveç basınındaki görüş yazılarından birini seçer, Türkçe ve basit Norveççe özetleriz. Yazarın adı ve yazının aslı her zaman verilir. Görüşler yazara aittir, sitenin görüşü değildir. Eskileri Öğren sayfasında, «Köşe yazıları» altında.</li><li><b>Småprat</b> (Norveççede «havadan sudan sohbet»): Norveçlilerle bugün konuşabileceğin konular ve hazır cümleler. Altında hiç eskimeyen konular («Her zaman işe yarar») ve önceki günlerin konuları durur; başlığa dokununca cümleler açılır.</li><li><b>Öğren</b>: haftalık quiz, günün kelimesi, kelime arşivi ve kendi kelime listen.</li><li><b>Keşfet</b>: Haberler sayfasının üstündeki 🔍 düğmesi. Eski yeni bütün haberlerde kelime, konu, yer ya da kişi adıyla ararsın; istersen gün de seçersin.</li><li><b>Paylaş</b>: haberin üstündeki ya da altındaki düğmeyle haberi arkadaşlarına gönderirsin.</li></ul>
       <h2>Kelimeler</h2>
       <p>İsimlerin artikeli parantez içinde (ör. <i>sluttpakke (en)</i>), fiiller «å» ile yazılır ve arşivde ayrı bölümde durur. Kelimeye dokununca Türkçesi açılır. Kelimenin haberde geçtiği cümlede kelime kalın yazılır.</p>
       <h2>Ne zaman yenilenir?</h2>
@@ -1224,7 +1256,7 @@
     const kart = [...app.querySelectorAll("a.fcard")].find(x => x.getBoundingClientRect().bottom > 120);
     if (kart) { k.kart = kart.getAttribute("href"); k.ust = kart.getBoundingClientRect().top; }
     // Yarım kalan quiz, açılmış kelimeler, arama gibi şeyler olduğu gibi saklanır
-    if (app.querySelector(".story, .quiz-box, .search, .flash, .fson")) { k.dom = document.createDocumentFragment(); k.dom.append(...app.childNodes); }
+    if (app.querySelector(".story, .quiz-box, .search, .flash, .fson, .prat-sat")) { k.dom = document.createDocumentFragment(); k.dom.append(...app.childNodes); }
     depo[acik] = k;
     const tut = Object.values(sekmeler).flatMap(x => [x.son, x.ana]);
     Object.keys(depo).forEach(h => { if (!tut.includes(h)) delete depo[h]; });
@@ -1325,7 +1357,12 @@
     calisiyor = true;
     const hash = norm(location.hash), [r, arg] = parca(hash);
     sakla();
-    const yer = donulecek === hash ? depo[hash] : null;
+    let yer = donulecek === hash ? depo[hash] : null;
+    // Saklanan Småprat sayfası dünden kaldıysa yeniden çizilsin
+    if (yer && yer.dom && r === "sohbet" && !arg) {
+      const gun = yer.dom.querySelector("[data-gun]"), son = cache["data/index.json"];
+      if (!gun || !son || gun.dataset.gun !== son.latest) yer = null;
+    }
     donulecek = null;
     if (nereden && !history.state) history.replaceState({ nereden }, "");
     nereden = null;
