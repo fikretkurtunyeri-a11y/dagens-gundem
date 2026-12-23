@@ -107,12 +107,13 @@
     return w.no;
   }
   function sortKey(w) { return w.no.replace(/^(å|en|ei|et)\s+/i, "").toLowerCase(); }
-  function highlight(sentence, form) {
+  // bosluk: kelimenin yerine boşluk konur (kartlarda Türkçeden Norveççeye sorarken)
+  function highlight(sentence, form, bosluk) {
     const s = String(sentence || "");
     if (!form) return esc(s);
     const i = s.toLowerCase().indexOf(String(form).toLowerCase());
     if (i < 0) return esc(s);
-    return esc(s.slice(0, i)) + "<b>" + esc(s.slice(i, i + form.length)) + "</b>" + esc(s.slice(i + form.length));
+    return esc(s.slice(0, i)) + (bosluk ? `<b class="bosluk" aria-label="boşluk"></b>` : "<b>" + esc(s.slice(i, i + form.length)) + "</b>") + esc(s.slice(i + form.length));
   }
   // Cümleye dokununca Türkçe çevirisi açılır
   function sentence(w) {
@@ -146,10 +147,44 @@
       const a = this.all(), k = this.key(w), i = a.findIndex(x => this.key(x) === k);
       if (i >= 0) a.splice(i, 1); else a.unshift(Object.assign({ eklendi: new Date().toISOString().slice(0, 10) }, w));
       this.save(a); return i < 0;
+    },
+    tekrarYaz(w, t) { // t yoksa kelime hiç sorulmamış hâline döner
+      const a = this.all(), k = this.key(w), x = a.find(y => this.key(y) === k);
+      if (!x) return;
+      if (t) x.tekrar = t; else delete x.tekrar;
+      this.save(a);
     }
   };
-  function updateBadge() {
-    const n = listem.all().length;
+
+  // ---------- akıllı tekrar ----------
+  // Listedeki kelimenin «tekrar» alanı: { gun: yeniden sorulacağı gün, ara: gün sayısı, son: son cevabın zamanı (ms), bitti: bir daha sorma }.
+  // Alan yoksa kelime henüz hiç sorulmamıştır ve bugün sorulur.
+  const bugunku = () => oslo(new Date()).gun;
+  const gunEkle = (gun, n) => new Date(Date.parse(gun + "T12:00:00Z") + n * 864e5).toISOString().slice(0, 10);
+  const vakti = w => !w.tekrar || (!w.tekrar.bitti && w.tekrar.gun <= bugunku()); // bugün sorulacak mı
+  const bugunSorulacak = () => listem.all().filter(vakti);
+  const gunFarki = gun => Math.round((Date.parse(gun) - Date.parse(bugunku())) / 864e5);
+  const kacGun = n => n <= 0 ? "bugün" : n === 1 ? "yarın" : `${n} gün sonra`;
+  // Kolay: 3, 7, 15, 33… gün; en çok yarım yıl. Vakti gelmeden çalışılan kelimede ara uzamaz.
+  const kolayAra = w => { const ara = (w.tekrar || {}).ara || 0; return ara < 3 ? 3 : vakti(w) ? Math.min(180, Math.round(ara * 2.2)) : ara; };
+  const CEVAP = {
+    tekrar: () => ({ ara: 0 }),
+    zor: () => ({ ara: 1 }),
+    kolay: w => ({ ara: kolayAra(w) }),
+    bitti: w => ({ ara: (w.tekrar || {}).ara || 0, bitti: true })
+  };
+  function yeniTekrar(w, cevap) {
+    const t = CEVAP[cevap](w);
+    return { gun: gunEkle(bugunku(), t.ara), son: Date.now(), ...t };
+  }
+  // «Listemi taşı» satırındaki kısa biçim
+  const tekrarYazi = t => t ? `${t.gun},${t.ara},${t.son}${t.bitti ? ",x" : ""}` : "";
+  function tekrarOku(y) {
+    const m = /^(20\d\d-\d\d-\d\d),(\d{1,3}),(\d{13})(,x)?$/.exec(y || "");
+    return m ? { gun: m[1], ara: Number(m[2]), son: Number(m[3]), ...(m[4] ? { bitti: true } : {}) } : null;
+  }
+  function updateBadge() { // Öğren sekmesindeki sayı: bugün sorulacak kelimeler
+    const n = bugunSorulacak().length;
     document.querySelectorAll(".js-listem-n").forEach(b => { b.textContent = n || ""; b.hidden = !n; });
   }
   const wordStore = {}; let wid = 0;
@@ -445,7 +480,7 @@
     const arts = is.artikler || [], prat = is.prat || [], gun = gunSayisi(is.dato);
     const sorular = arts.filter(a => a.quiz).map(a => a.quiz.q);
     const kelimeler = arts.flatMap(a => a.ord || []).filter(w => w.klasse === "subst" || w.klasse === "verb");
-    const n = listem.all().length;
+    const n = bugunSorulacak().length;
     const turler = [];
     if (prat.length) turler.push(t => { const p = prat[t % prat.length]; return ["sohbet", p.ikon || "💬", "Småprat", p.tema_tr, "sohbet"]; });
     if (sorular.length) turler.push(t => ["quiz", "🎯", "Haftalık quiz", sorular[(gun + t) % sorular.length], "quiz"]);
@@ -454,7 +489,7 @@
       const soru = `«${w.klasse === "verb" ? "å" : w.kjonn} ${yalin}» ne demek?`;
       return ["kelime", "📚", "Kelime arşivi", soru, "kelimeler/" + encodeURIComponent(yalin)];
     });
-    if (n) turler.push(() => ["listem", "⭐", "Kelime listem", `Listende ${n} kelime var, kartlarla tekrar et`, "listem"]);
+    if (n) turler.push(() => ["listem", "⭐", "Kelime listem", `Bugün ${n} kelimen var, kartlarla tekrar et`, "listem"]);
     return k => {
       if (!turler.length) return "";
       const [tur, ikon, ad, metin, yol] = turler[k % turler.length](Math.floor(k / turler.length));
@@ -545,7 +580,7 @@
   }
 
   async function renderOgren() {
-    const n = listem.all().length;
+    const n = listem.all().length, bugunN = bugunSorulacak().length;
     const idx = await getIndex(), is = await getIssue(idx.latest);
     const words = (is.artikler || []).flatMap(a => a.ord || []);
     const pick = words.length ? words[parseDate(is.dato).getDate() % words.length] : null; // günün kelimesi
@@ -558,7 +593,7 @@
       <div class="hub">
         <a href="#/quiz"><span class="ti">🎯</span><b>Haftalık quiz</b><span>Bu haftanın haberleri ve kelimeleri</span></a>
         <a href="#/kelimeler"><span class="ti">📚</span><b>Kelime arşivi</b><span>Bütün kelimeler, orijinal cümleleriyle</span></a>
-        <a href="#/listem"><span class="ti">⭐</span><b>Kelime listem</b><span>${n ? n + " kelime · kartlarla çalış" : "+ ile eklediğin kelimeler"}</span></a>
+        <a href="#/listem"><span class="ti">⭐</span><b>Kelime listem</b><span>${bugunN ? `<strong>Bugün ${bugunN} kelimen var</strong>` : n ? n + " kelime · bugünlük tamam ✓" : "+ ile eklediğin kelimeler"}</span></a>
         ${koseler.length ? `<a href="#/koseler"><span class="ti">✍️</span><b>Köşe yazıları</b><span>Bütün köşe yazıları, Türkçe ve basit Norveççe</span></a>` : ""}
       </div>
       ${eskiler.length ? `<section class="kose-eski"><h2>Önceki dosyalar</h2><ul>${eskiler.slice(0, 7).map(a => `<li><a href="#/haber/${esc(a.id)}">${esc(a.tittel_tr)}</a> <span class="muted">${esc(trShort(a.dato))}, ${a.dosya} dakika</span></li>`).join("")}</ul></section>` : ""}`;
@@ -685,10 +720,18 @@
       <h2>En çok okunanlar (son 7 gün)</h2>${okunan.length ? `<ol class="encok">${okunan.slice(0, 15).map(([a, k]) => `<li><a href="#/haber/${esc(a.id)}">${esc(a.tittel_tr)}</a> <span class="muted">${k}</span></li>`).join("")}</ol>` : `<p class="muted">Henüz veri yok.</p>`}`;
   }
 
+  // Kelime listem: kelime ne zaman sorulacak
+  function tekrarSatiri(w) {
+    const t = w.tekrar;
+    if (!t) return `<p class="tk-sat">Henüz çalışmadın</p>`;
+    if (!t.bitti) return `<p class="tk-sat">Sıradaki soru: <b>${kacGun(gunFarki(t.gun))}</b></p>`;
+    const id = "w" + (++wid); wordStore[id] = w;
+    return `<p class="tk-sat">Öğrendin, kartlarda sorulmuyor. <button class="tk-geri" data-yeniden="${id}">Yeniden sor</button></p>`;
+  }
   function wordCard(w, mode) { // grup başlığında yazan (haber adı, gün) kartta tekrarlanmaz
     return `<div class="wcard"><div class="wtop">${wordFace(w)}${addBtn(w)}</div>
       ${sentence(w)}
-      <div class="meta">${w.dato && mode !== "haber" && mode !== "gun" ? esc(trShort(w.dato)) + " · " : ""}${w.dato && mode !== "haber" ? `<a href="#/haber/${esc(w.artikkel)}">${esc(w.tittel_tr || "haber")}</a> · ` : ""}<a href="${esc(safeUrl(w.url))}" target="_blank" rel="noopener">orijinal ↗</a></div></div>`;
+      ${mode === "listem" ? tekrarSatiri(w) : ""}<div class="meta">${w.dato && mode !== "haber" && mode !== "gun" ? esc(trShort(w.dato)) + " · " : ""}${w.dato && mode !== "haber" ? `<a href="#/haber/${esc(w.artikkel)}">${esc(w.tittel_tr || "haber")}</a> · ` : ""}<a href="${esc(safeUrl(w.url))}" target="_blank" rel="noopener">orijinal ↗</a></div></div>`;
   }
 
   function groupedWords(list, mode) {
@@ -743,7 +786,7 @@
   }
 
   // ---------- listemi taşı (hesapsız: bir cihaz kod verir, öteki cihaz kodu yazar) ----------
-  // Firestore'a yalnızca kelimelerin kimliği gider (haber|kelime|eklendiği gün); öteki cihaz kelimeleri sitenin arşivinden
+  // Firestore'a yalnızca kelimelerin kimliği ve tekrar bilgisi gider (haber|kelime|eklendiği gün|tekrar); öteki cihaz kelimeleri sitenin arşivinden
   // tamamlar. Kod 1 saat geçerlidir (firebase/firestore.rules, aktarim). Süresi biten kodu, kodu alan cihaz sonraki açılışta siler.
   const TASI = "dg-tasi", KOD_HARF = "23456789ABCDEFGHJKMNPQRSTUVWXYZ", KOD_BOY = 8; // 0/O, 1/I/L karışmasın
   const tasiKey = w => (w.artikkel || "") + "|" + sortKey(w);
@@ -760,7 +803,7 @@
   }
   setTimeout(kodTemizle, 8000);
   async function listeGonder() { // kodu döndürür
-    const liste = listem.all().map(w => `${tasiKey(w)}|${w.eklendi || ""}`).join("\n");
+    const liste = listem.all().map(w => `${tasiKey(w)}|${w.eklendi || ""}|${tekrarYazi(w.tekrar)}`).join("\n");
     if (liste.length > 1e5) throw new Error("uzun");
     await kodTemizle(true);
     const kod = yeniKod();
@@ -771,22 +814,27 @@
     try { localStorage.setItem(TASI, JSON.stringify({ kod, zaman: Date.now() })); } catch (e) { /* yer yok: kod yine çalışır */ }
     return kod;
   }
-  async function listeGetir(kod) { // { yeni, eksik }; kod geçersizse null. Var olan kelimeler yerinde kalır.
+  async function listeGetir(kod) { // { yeni, eksik, guncel }; kod geçersizse null. Var olan kelimeler yerinde kalır; tekrar bilgisinde son cevap geçerlidir.
     const r = await fetch(`${FS}/aktarim/${kod}`, { cache: "no-store" });
     if (r.status === 404 || r.status === 403) return null; // yok ya da süresi dolmuş
     if (!r.ok) throw new Error("alinamadi");
     const satirlar = (await r.json()).fields.liste.stringValue.split("\n");
     const arsiv = new Map((await getJSON("data/words.json")).map(w => [tasiKey(w), w]));
-    const a = listem.all(), var_ = new Set(a.map(w => listem.key(w))), gelen = [];
-    let eksik = 0;
+    const a = listem.all(), var_ = new Map(a.map(w => [listem.key(w), w])), gelen = [];
+    let eksik = 0, guncel = 0;
     for (const x of satirlar) {
-      const [haber, no, gun] = x.split("|"), w = arsiv.get(haber + "|" + no);
+      const [haber, no, gun, tk] = x.split("|"), t = tekrarOku(tk), w = arsiv.get(haber + "|" + no);
       if (!w) { eksik++; continue; }
-      if (var_.has(listem.key(w))) continue;
-      var_.add(listem.key(w)); gelen.push(Object.assign({ eklendi: gun }, w));
+      const benim = var_.get(listem.key(w));
+      if (benim) {
+        if (t && t.son > ((benim.tekrar || {}).son || 0)) { benim.tekrar = t; guncel++; }
+        continue;
+      }
+      const y = Object.assign({ eklendi: gun }, w, t ? { tekrar: t } : {});
+      var_.set(listem.key(w), y); gelen.push(y);
     }
-    if (gelen.length) listem.save([...gelen, ...a]);
-    return { yeni: gelen.length, eksik };
+    if (gelen.length || guncel) listem.save([...gelen, ...a]);
+    return { yeni: gelen.length, eksik, guncel };
   }
   function tasiPenceresi() {
     const n = listem.all().length, d = document.createElement("dialog");
@@ -831,7 +879,7 @@
         else {
           d.close();
           if (location.hash.startsWith("#/listem")) renderListem();
-          toast((s.yeni ? `${s.yeni} kelime listene eklendi` : "Bu kelimeler zaten listende") + (s.eksik ? `. ${s.eksik} kelime arşivde bulunamadı` : ""));
+          toast((s.yeni ? `${s.yeni} kelime listene eklendi` : s.guncel ? "Tekrar bilgilerin güncellendi" : "Bu kelimeler zaten listende") + (s.eksik ? `. ${s.eksik} kelime arşivde bulunamadı` : ""));
         }
       } catch (x) { hata(form, "Liste alınamadı. İnternetini kontrol edip tekrar dene."); }
       b.disabled = false;
@@ -848,30 +896,99 @@
         <div class="ek-alt"><a class="btn" href="#/kelimeler">Kelime arşivine git</a><button class="btn alt" data-tasi>Başka cihazdan getir</button></div>`;
       return;
     }
+    const biten = a.filter(w => (w.tekrar || {}).bitti), soran = a.filter(w => !(w.tekrar || {}).bitti);
     app.innerHTML = back + `<div class="sechead"><h1>⭐ Kelime listem</h1><p class="muted">${a.length} kelime. Liste bu cihazda saklanır; istersen başka cihaza taşıyabilirsin.</p></div>
-      <div class="ek-alt" style="margin:0 0 14px"><button class="btn" id="cards">🃏 Kartlarla çalış</button><button class="btn alt" data-tasi>Listemi taşı</button></div>
-      ${groupedWords(a, "az")}`;
-    app.querySelector("#cards").onclick = () => flashcards(a);
+      ${calisKutusu(soran)}
+      <div class="ek-alt"><button class="btn alt" data-tasi>Listemi taşı</button></div>
+      ${groupedWords(soran, "listem")}
+      ${biten.length ? `<h2 class="wsec">Öğrendiklerim <span class="muted">(${biten.length})</span></h2><div class="wlist">${biten.map(w => wordCard(w, "listem")).join("")}</div>` : ""}`;
+    app.querySelectorAll("[data-yon]").forEach(b => { b.onclick = () => {
+      try { localStorage.setItem(YON, b.dataset.yon); } catch (e) { /* gizli sekme */ }
+      yonGoster();
+    }; });
+    yonGoster();
+    app.querySelectorAll("[data-yeniden]").forEach(b => { b.onclick = () => {
+      const w = wordStore[b.dataset.yeniden], y = scrollY;
+      listem.tekrarYaz(w, yeniTekrar(w, "tekrar"));
+      renderListem(); window.scrollTo({ top: y, behavior: "instant" });
+      toast(`«${label(w)}» yeniden sorulacak`);
+    }; });
   }
 
-  function flashcards(words) {
-    const deck = shuffle(words); let i = 0, shown = false;
-    function draw() {
-      const w = deck[i];
-      app.innerHTML = `<a class="backlink" href="#/listem">← Listem</a><div class="sechead"><h1>🃏 Kartlarla çalış</h1><p class="muted">Kelimeyi gör, anlamını hatırlamaya çalış, sonra karta dokun.</p></div>
-        <div class="flash ${shown ? "flip" : ""}" tabindex="0" role="button" aria-label="Kartı çevir">
-          <div class="fno">${esc(label(w))}</div>
-          ${shown ? `<div class="ftr">${esc(w.tr)}</div><blockquote>«${highlight(w.setning, w.form)}»${w.setning_tr ? `<span class="str" style="display:block">${esc(w.setning_tr)}</span>` : ""}</blockquote>` : `<div class="fhint">Anlamını görmek için dokun</div>`}
-        </div>
-        <p class="muted center">${i + 1} / ${deck.length}</p>
-        <div class="cta center"><button class="btn alt" id="prev" ${i ? "" : "disabled"}>← Önceki</button> <button class="btn" id="next">${i + 1 < deck.length ? "Sonraki →" : "Bitir"}</button></div>`;
-      const card = app.querySelector(".flash");
-      const flip = () => { shown = !shown; draw(); };
-      card.onclick = flip; card.onkeydown = e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); flip(); } };
-      app.querySelector("#prev").onclick = () => { if (i) { i--; shown = false; draw(); } };
-      app.querySelector("#next").onclick = () => { if (i + 1 < deck.length) { i++; shown = false; draw(); } else renderListem(); };
+  // ---------- kartlarla çalış ----------
+  const YON = "dg-yon", TUR = 15; // bir turda en çok bu kadar kelime
+  const trdenNoya = () => localStorage.getItem(YON) === "tr";
+  function yonGoster() {
+    const yon = trdenNoya() ? "tr" : "no";
+    app.querySelectorAll("[data-yon]").forEach(b => { const on = b.dataset.yon === yon; b.classList.toggle("on", on); b.setAttribute("aria-pressed", on); });
+  }
+  // Bugün bir şey kalmadıysa: sıradaki gün ve o günün kelime sayısı
+  function siradakiGun() {
+    const l = listem.all().filter(w => w.tekrar && !w.tekrar.bitti && !vakti(w)).map(w => w.tekrar.gun).sort();
+    return l.length ? `Sıradaki: ${kacGun(gunFarki(l[0]))}, ${l.filter(g => g === l[0]).length} kelime.` : "";
+  }
+  function calisKutusu(soran) {
+    if (!soran.length) return `<section class="calis"><h2>Hepsini öğrendin 🎉</h2><p>Yeni kelime ekle ya da aşağıdan birini yeniden sordur.</p></section>`;
+    const n = soran.filter(vakti).length;
+    return `<section class="calis"><h2>${n ? `Bugün ${n} kelimen var` : "Bugünlük tamam 🎉"}</h2>
+      <p>${n ? "Karta bak, ne kadar bildiğini seç. Zor kelimeler yarın, kolaylar birkaç gün sonra yeniden sorulur." : siradakiGun()}</p>
+      <div class="seg" role="group" aria-label="Kartların yönü"><button data-yon="no">Norveççe → Türkçe</button><button data-yon="tr">Türkçe → Norveççe</button></div>
+      <a class="btn${n ? "" : " alt"}" href="#/listem/kart">${n ? "Kartlarla çalış" : "Yine de çalış"}</a></section>`;
+  }
+
+  function renderKart() {
+    const soran = listem.all().filter(w => !(w.tekrar || {}).bitti);
+    if (!soran.length) { renderListem(); return; }
+    // Önce vakti gelenler (en eskisi başta), sonra yeni kelimeler. Bugün bir şey yoksa vakti en yakın olanlar.
+    const gunu = w => w.tekrar ? w.tekrar.gun : "9999", hazir = soran.filter(vakti);
+    let sira = shuffle((hazir.length ? hazir : soran).sort((a, b) => gunu(a).localeCompare(gunu(b))).slice(0, TUR));
+    let sayi = { zor: 0, kolay: 0, bitti: 0 }, acik_ = false;
+    const toplam_ = sira.length, onceki = [], ters = trdenNoya();
+
+    function cevapla(cevap) {
+      const w = sira[0];
+      onceki.push({ sira: sira.slice(), sayi: { ...sayi }, w });
+      const t = yeniTekrar(w, cevap), y = { ...w, tekrar: t };
+      listem.tekrarYaz(w, t);
+      sira = sira.slice(1);
+      if (cevap === "tekrar") sira.splice(3, 0, y); // üç kart sonra yeniden
+      else sayi[cevap]++;
+      acik_ = false; ciz();
     }
-    draw();
+    function geriAl() {
+      const o = onceki.pop(); if (!o) return;
+      listem.tekrarYaz(o.w, o.w.tekrar);
+      sira = o.sira; sayi = o.sayi; acik_ = true; ciz();
+    }
+    function ciz() {
+      const ust = `<div class="fust"><a class="backlink" href="#/listem">← Listem</a>${onceki.length ? `<button class="fgeri">↶ Geri al</button>` : ""}</div>`;
+      if (!sira.length) {
+        const kalan = bugunSorulacak().length;
+        const ozet = [["kolay", "kolay"], ["zor", "zor"], ["bitti", "öğrenildi"]].filter(([k]) => sayi[k]).map(([k, ad]) => `<div><b>${sayi[k]}</b>${ad}</div>`).join("");
+        app.innerHTML = `${ust}<div class="fson"><h1>${kalan ? "Bu tur bitti 👏" : "Bugünlük tamam 🎉"}</h1><div class="ist-ust">${ozet}</div>
+          <p>${kalan ? `Bugün ${kalan} kelimen daha var.` : siradakiGun()}</p>
+          <div class="ek-alt">${kalan ? `<button class="btn" data-devam>Devam et</button>` : ""}<a class="btn${kalan ? " alt" : ""}" href="#/listem">Listeme dön</a></div></div>`;
+        if (kalan) app.querySelector("[data-devam]").onclick = () => { renderKart(); window.scrollTo({ top: 0, behavior: "instant" }); };
+      } else {
+        const w = sira[0], no = `<div class="fno" lang="nb">${esc(label(w))}</div>`, tr = `<div class="ftr">${esc(w.tr)}</div>`;
+        const cumle = w.setning ? `<blockquote><span lang="nb">«${highlight(w.setning, w.form, ters && !acik_)}»</span>${acik_ && w.setning_tr ? `<span class="fceviri">${esc(w.setning_tr)}</span>` : ""}</blockquote>` : "";
+        const biten = toplam_ - sira.length;
+        app.innerHTML = `${ust}<div class="fsayfa"><div class="fyol"><div class="progress"><i style="width:${biten / toplam_ * 100}%"></i></div><span>${sira.length} kart kaldı</span></div>
+          <div class="flash${acik_ ? " flip" : ""}${ters ? " ters" : ""}" tabindex="-1">${ters ? tr : no}${acik_ ? (ters ? no : tr) : ""}${cumle}</div>
+          <div class="fbar">${acik_ ? `<div class="fsec">
+              <button class="f-tekrar" data-c="tekrar"><b>Tekrar</b><small>az sonra</small></button>
+              <button class="f-zor" data-c="zor"><b>Zor</b><small>yarın</small></button>
+              <button class="f-kolay" data-c="kolay"><b>Kolay</b><small>${kacGun(kolayAra(w))}</small></button></div>
+            <button class="fbitti" data-c="bitti">Öğrendim, bir daha sorma</button>` : `<button class="btn fac">${ters ? "Norveççesini göster" : "Anlamını göster"}</button>`}</div></div>`;
+        const kart = app.querySelector(".flash"), goster = () => { if (!acik_) { acik_ = true; ciz(); } };
+        kart.onclick = goster;
+        if (!acik_) app.querySelector(".fac").onclick = goster;
+        app.querySelectorAll("[data-c]").forEach(b => { b.onclick = () => cevapla(b.dataset.c); });
+        kart.focus({ preventScroll: true }); // ekran okuyucu ve klavye karttan devam etsin
+      }
+      const g = app.querySelector(".fgeri"); if (g) g.onclick = geriAl;
+    }
+    ciz();
   }
 
   // ---------- weekly quiz ----------
@@ -951,7 +1068,8 @@
       <h2>Ne zaman yenilenir?</h2>
       <p>Haberler gün içinde eklenir; son güncelleme saati Haberler sayfasının başında yazar. Småprat konuları her sabah yenilenir. Önemli bir gelişme olursa ilgili haber güncellenir ve «Güncellendi» etiketi alır.</p>
       <h2>Kelime listem</h2>
-      <p>Eklediğin kelimeler kendi telefonunda/tarayıcında saklanır. Tarayıcı verilerini silersen liste de silinir. Listeyi başka bir cihaza geçirmek için Kelime listem sayfasındaki <b>Listemi taşı</b> düğmesine bas: bir kod alırsın, öteki cihazda yazarsın. İki cihazın kelimeleri birleşir, hiçbiri silinmez. Kod alırsan yalnızca kelimelerin listesi internete konur, adın ya da başka bir bilgin değil. Kod 1 saat sonra çalışmaz.</p>
+      <p><b>Kartlarla çalış</b>: karta bakarsın, anlamını hatırlamaya çalışırsın, sonra ne kadar bildiğini seçersin. «Tekrar» az sonra, «Zor» yarın, «Kolay» birkaç gün sonra yeniden sorar; bildikçe ara uzar. «Öğrendim, bir daha sorma» dediğin kelime listende kalır, istersen oradan yeniden sordurursun. Öğren sekmesindeki sayı, bugün sorulacak kelimelerin sayısıdır.</p>
+      <p>Eklediğin kelimeler kendi telefonunda/tarayıcında saklanır. Tarayıcı verilerini silersen liste de silinir. Listeyi başka bir cihaza geçirmek için Kelime listem sayfasındaki <b>Listemi taşı</b> düğmesine bas: bir kod alırsın, öteki cihazda yazarsın. İki cihazın kelimeleri birleşir, hiçbiri silinmez. Kod alırsan yalnızca kelimelerin listesi ve ne zaman sorulacakları internete konur, adın ya da başka bir bilgin değil. Kod 1 saat sonra çalışmaz.</p>
       <h2>Bize yaz</h2>
       <p>Bir hata mı gördün, bir önerin mi var? <a href="${esc(yazUrl)}">${esc(POSTA)}</a></p>
       <h2>Sayılar ve gizlilik</h2>
@@ -1066,7 +1184,7 @@
     const kart = [...app.querySelectorAll("a.fcard")].find(x => x.getBoundingClientRect().bottom > 120);
     if (kart) { k.kart = kart.getAttribute("href"); k.ust = kart.getBoundingClientRect().top; }
     // Yarım kalan quiz, açılmış kelimeler, arama gibi şeyler olduğu gibi saklanır
-    if (app.querySelector(".story, .quiz-box, .search, .flash")) { k.dom = document.createDocumentFragment(); k.dom.append(...app.childNodes); }
+    if (app.querySelector(".story, .quiz-box, .search, .flash, .fson")) { k.dom = document.createDocumentFragment(); k.dom.append(...app.childNodes); }
     depo[acik] = k;
     const tut = Object.values(sekmeler).flatMap(x => [x.son, x.ana]);
     Object.keys(depo).forEach(h => { if (!tut.includes(h)) delete depo[h]; });
@@ -1154,7 +1272,7 @@
     if (donus && scrollY < 200) basaGetir();
     else if (yeniHaber) yeniDugmesi();
   }
-  const dondu = () => kontrol(true, 20e3);
+  const dondu = () => { updateBadge(); kontrol(true, 20e3); };
   document.addEventListener("visibilitychange", dondu);
   ["pageshow", "focus", "online"].forEach(o => addEventListener(o, dondu)); // iOS bazen yalnızca birini gönderir
   setInterval(() => kontrol(false, 3 * 60e3), 30e3);
@@ -1178,11 +1296,12 @@
       a.classList.toggle("on", on);
       if (on) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
     });
-    document.querySelector(".foot").hidden = r === "hakkinda";
+    document.querySelector(".foot").hidden = r === "hakkinda" || (r === "listem" && !!arg);
+    updateBadge(); // gün değişmiş olabilir
     document.querySelectorAll(".yeni").forEach(b => b.remove());
     delete app.dataset.shown;
     try {
-      if (yer && yer.dom && !(r === "listem" && !yer.dom.querySelector(".flash"))) {
+      if (yer && yer.dom && !(r === "listem" && !arg)) {
         app.replaceChildren(yer.dom);
         app.querySelectorAll("[data-add]").forEach(isaretle);
       }
@@ -1194,7 +1313,7 @@
       else if (r === "koseler") await renderKoseler();
       else if (r === "quiz") await renderQuiz();
       else if (r === "kelimeler") await renderWords(arg);
-      else if (r === "listem") renderListem();
+      else if (r === "listem") { if (arg === "kart") renderKart(); else renderListem(); }
       else if (r === "kesfet" || r === "arsiv") await renderKesfet(n); // #/arsiv: eski link
       else if (r === "sayilar") await renderSayilar();
       else if (r === "hakkinda") renderAbout();
@@ -1217,7 +1336,7 @@
       app.innerHTML = `<p>Bir sorun oldu, sayfayı yenilemeyi dene. <span class="muted">(${esc(e.message)})</span></p>`;
     }
     calisiyor = false;
-    ekleBak(bolge && arg ? "haber" : r);
+    ekleBak((bolge && arg) || (r === "listem" && arg) ? "haber" : r); // kart düğmelerinin üstünü kapatmasın
     if (tekrar) { tekrar = false; route(); }
   }
   window.addEventListener("hashchange", route);
