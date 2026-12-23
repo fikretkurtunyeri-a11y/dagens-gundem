@@ -1,5 +1,27 @@
 [
  {
+  "id": "energi-stromledning-01",
+  "tema": "energi",
+  "baslik": "Elektrik fiyatı, elektrik hattı",
+  "uygun": "elektrik fiyatı, norgespris, şebeke",
+  "etiketler": [
+   "elektrik",
+   "fiyat",
+   "norgespris"
+  ]
+ },
+ {
+  "id": "energi-vannkraft-01",
+  "tema": "energi",
+  "baslik": "Baraj, su gücü",
+  "uygun": "baraj, su seviyesi, hidroelektrik",
+  "etiketler": [
+   "baraj",
+   "su",
+   "hidroelektrik"
+  ]
+ },
+ {
   "id": "helse-legetime-01",
   "tema": "helse",
   "baslik": "Doktor randevusu",
@@ -23,6 +45,17 @@
   ]
  },
  {
+  "id": "krig-fredsdue-01",
+  "tema": "krig",
+  "baslik": "Ateşkes, barış görüşmesi",
+  "uygun": "ateşkes, barış görüşmesi, anlaşma",
+  "etiketler": [
+   "ateşkes",
+   "barış",
+   "anlaşma"
+  ]
+ },
+ {
   "id": "krig-konflikt-01",
   "tema": "krig",
   "baslik": "Savaş ve çatışma",
@@ -32,6 +65,17 @@
    "çatışma",
    "ateşkes",
    "siviller"
+  ]
+ },
+ {
+  "id": "krig-luftangrep-01",
+  "tema": "krig",
+  "baslik": "Hava saldırısı",
+  "uygun": "hava saldırısı, füze, drone",
+  "etiketler": [
+   "hava saldırısı",
+   "füze",
+   "drone"
   ]
  },
  {
@@ -46,6 +90,18 @@
    "fatura",
    "NAV",
    "bütçe"
+  ]
+ },
+ {
+  "id": "okonomi-husleie-nokler-01",
+  "tema": "okonomi",
+  "baslik": "Kira, ev anahtarı",
+  "uygun": "kira, depozito, kiracı hakları, belediye konutu, bostøtte",
+  "etiketler": [
+   "kira",
+   "konut",
+   "bostøtte",
+   "kiracı"
   ]
  },
  {
