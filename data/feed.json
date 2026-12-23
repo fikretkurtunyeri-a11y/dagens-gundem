@@ -74,7 +74,14 @@
    "eklendi": "2026-12-23T12:32:11+01:00",
    "dato": "2026-12-23",
    "abonnement": false,
-   "galeri": "rett-vekt-01",
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Grythengen-dill-dall_02.jpg/960px-Grythengen-dill-dall_02.jpg",
+    "kreditt": "Øyvind Holmstad",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Grythengen-dill-dall_02.jpg",
+    "alt": "Norveç bozuk paraları"
+   },
    "konular": [
     "is",
     "hak"
@@ -112,7 +119,14 @@
    "eklendi": "2026-12-23T12:32:11+01:00",
    "dato": "2026-12-23",
    "abonnement": true,
-   "galeri": "samfunn-matkasse-01",
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Grocery_store_T%C3%B8nsberg_Norway_cabbage_hodek%C3%A5l_i_trekasse_2017-09-20_03.jpg/960px-Grocery_store_T%C3%B8nsberg_Norway_cabbage_hodek%C3%A5l_i_trekasse_2017-09-20_03.jpg",
+    "kreditt": "Wolfmann",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Grocery_store_T%C3%B8nsberg_Norway_cabbage_hodek%C3%A5l_i_trekasse_2017-09-20_03.jpg",
+    "alt": "Norveç'te markette lahana kasası"
+   },
    "yer": [
     "agder"
    ],
@@ -151,7 +165,15 @@
    "publisert": "2026-12-22T22:45:00+01:00",
    "eklendi": "2026-12-23T12:32:11+01:00",
    "dato": "2026-12-23",
-   "abonnement": false
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Britannia_%286213608339%29.jpg/960px-Britannia_%286213608339%29.jpg",
+    "kreditt": "Nestor Correa Mayo from Madrid, Spain",
+    "lisens": "CC BY 2.0",
+    "lisens_url": "https://creativecommons.org/licenses/by/2.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Britannia_(6213608339).jpg",
+    "alt": "Eski bir telefon"
+   }
   },
   {
    "id": "2026-12-23-afghanistan-angrep",
@@ -163,7 +185,14 @@
    "eklendi": "2026-12-23T06:35:49+01:00",
    "dato": "2026-12-23",
    "abonnement": false,
-   "galeri": "krig-konflikt-01"
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Fran%C3%A7oise_Foliot_-_Afghanistan_115.jpg/960px-Fran%C3%A7oise_Foliot_-_Afghanistan_115.jpg",
+    "kreditt": "Françoise Foliot",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Fran%C3%A7oise_Foliot_-_Afghanistan_115.jpg",
+    "alt": "Afganistan'da dağlar (1975)"
+   }
   },
   {
    "id": "2026-12-23-eastwood",
@@ -196,7 +225,14 @@
    "eklendi": "2026-12-23T06:35:49+01:00",
    "dato": "2026-12-23",
    "abonnement": false,
-   "galeri": "politikk-talerstol-01",
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/President_Trump_Participates_in_a_Working_Visit_with_the_Prime_Minister_of_the_State_of_Israel.webm/960px-President_Trump_Participates_in_a_Working_Visit_with_the_Prime_Minister_of_the_State_of_Israel.webm.jpg",
+    "kreditt": "The White House",
+    "lisens": "Public domain",
+    "lisens_url": "https://commons.wikimedia.org/wiki/File:President_Trump_Participates_in_a_Working_Visit_with_the_Prime_Minister_of_the_State_of_Israel.webm",
+    "side": "https://commons.wikimedia.org/wiki/File:President_Trump_Participates_in_a_Working_Visit_with_the_Prime_Minister_of_the_State_of_Israel.webm",
+    "alt": "Gadi Eisenkot ve Donald Trump, Florida, 22 Aralık 2026"
+   },
    "ilgili": [
     "2026-12-22-israel-norge",
     "2026-12-22-iran-kuwait"
@@ -212,7 +248,14 @@
    "eklendi": "2026-12-23T06:35:49+01:00",
    "dato": "2026-12-23",
    "abonnement": false,
-   "galeri": "energi-stromledning-01",
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Diverse_fotografier_fra_Toten%C3%A5sen_og_Mj%C3%B8slandet_17.jpg/960px-Diverse_fotografier_fra_Toten%C3%A5sen_og_Mj%C3%B8slandet_17.jpg",
+    "kreditt": "Øyvind Holmstad",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Diverse_fotografier_fra_Toten%C3%A5sen_og_Mj%C3%B8slandet_17.jpg",
+    "alt": "Gjøvik yakınında elektrik hatları"
+   },
    "konular": [
     "hak"
    ],
@@ -341,7 +384,14 @@
    "eklendi": "2026-12-23T06:35:49+01:00",
    "dato": "2026-12-23",
    "abonnement": false,
-   "galeri": "okonomi-nav-brev-01",
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Sparepenger_p%C3%A5_Norgesglass.jpg/960px-Sparepenger_p%C3%A5_Norgesglass.jpg",
+    "kreditt": "Øyvind Holmstad",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Sparepenger_p%C3%A5_Norgesglass.jpg",
+    "alt": "Kavanozda Norveç kronu"
+   },
    "konular": [
     "hak"
    ],
@@ -360,7 +410,14 @@
    "eklendi": "2026-12-23T06:35:49+01:00",
    "dato": "2026-12-23",
    "abonnement": false,
-   "galeri": "okonomi-husholdning-01",
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/FV420_Grimstad.jpg/960px-FV420_Grimstad.jpg",
+    "kreditt": "Jan-Tore Egge",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:FV420_Grimstad.jpg",
+    "alt": "Grimstad merkezinde evler (2011)"
+   },
    "yer": [
     "grimstad"
    ],
@@ -379,7 +436,14 @@
    "eklendi": "2026-12-23T06:35:49+01:00",
    "dato": "2026-12-23",
    "abonnement": true,
-   "galeri": "valg-valgurne-01",
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Ris%C3%B8r_april_2019_%281%29.jpg/960px-Ris%C3%B8r_april_2019_%281%29.jpg",
+    "kreditt": "Peulle",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Ris%C3%B8r_april_2019_(1).jpg",
+    "alt": "Risør, tepeden"
+   },
    "yer": [
     "risor"
    ],
@@ -428,7 +492,14 @@
    "eklendi": "2026-12-23T06:35:49+01:00",
    "dato": "2026-12-23",
    "abonnement": false,
-   "galeri": "landbruk-drivhus-01",
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Picture_in_Trondheim_%2811%29.JPG/960px-Picture_in_Trondheim_%2811%29.JPG",
+    "kreditt": "ANBI",
+    "lisens": "CC BY-SA 3.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Picture_in_Trondheim_(11).JPG",
+    "alt": "Trondheim'de bir sera"
+   },
    "konular": [
     "hak",
     "is"
@@ -448,7 +519,14 @@
    "eklendi": "2026-12-23T06:35:49+01:00",
    "dato": "2026-12-23",
    "abonnement": false,
-   "galeri": "samfunn-tolk-samtale-01",
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Interpreting_booths_UGent_Vertalen%2C_Tolken_en_Communicatie%2C_Ghent_02.jpg/960px-Interpreting_booths_UGent_Vertalen%2C_Tolken_en_Communicatie%2C_Ghent_02.jpg",
+    "kreditt": "FrDr",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Interpreting_booths_UGent_Vertalen,_Tolken_en_Communicatie,_Ghent_02.jpg",
+    "alt": "Tercüman kabinleri olan toplantı salonu, Gent"
+   },
    "konular": [
     "hak"
    ],
@@ -467,7 +545,14 @@
    "eklendi": "2026-12-22T18:51:19+01:00",
    "dato": "2026-12-22",
    "abonnement": false,
-   "galeri": "helse-munnbind-01",
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Female_doctor_in_blue_uniform_holding_a_protective_medical_mask_closeup.jpg/960px-Female_doctor_in_blue_uniform_holding_a_protective_medical_mask_closeup.jpg",
+    "kreditt": "Shixart1985",
+    "lisens": "CC BY 2.0",
+    "lisens_url": "https://creativecommons.org/licenses/by/2.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Female_doctor_in_blue_uniform_holding_a_protective_medical_mask_closeup.jpg",
+    "alt": "Maske tutan bir sağlık çalışanı"
+   },
    "ilgili": [
     "2026-12-21-sykehus"
    ]
@@ -482,7 +567,14 @@
    "eklendi": "2026-12-22T18:51:19+01:00",
    "dato": "2026-12-22",
    "abonnement": false,
-   "galeri": "trafikk-tog-01",
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Go-Ahead_Norge_El_18_2260_Herefoss.jpg/960px-Go-Ahead_Norge_El_18_2260_Herefoss.jpg",
+    "kreditt": "Kabelleger / David Gubler",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Go-Ahead_Norge_El_18_2260_Herefoss.jpg",
+    "alt": "Sørlandsbanen hattında tren, Herefoss (2021)"
+   },
    "yer": [
     "agder",
     "arendal",
@@ -540,7 +632,14 @@
    "eklendi": "2026-12-22T18:51:19+01:00",
    "dato": "2026-12-22",
    "abonnement": true,
-   "galeri": "samfunn-ankomst-koffert-01",
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Darshanagrimstad.jpg/960px-Darshanagrimstad.jpg",
+    "kreditt": "DarshanaAbeyrathna91",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Darshanagrimstad.jpg",
+    "alt": "Grimstad limanı ve şehir, havadan"
+   },
    "yer": [
     "grimstad"
    ],
@@ -577,7 +676,14 @@
    "eklendi": "2026-12-22T17:01:26+01:00",
    "dato": "2026-12-22",
    "abonnement": false,
-   "galeri": "trafikk-ferge-01",
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/SuperSpeed%2C_Kristiansand_2008.jpg/960px-SuperSpeed%2C_Kristiansand_2008.jpg",
+    "kreditt": "Color Line from Oslo, Norway",
+    "lisens": "CC BY-SA 2.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "side": "https://commons.wikimedia.org/wiki/File:SuperSpeed,_Kristiansand_2008.jpg",
+    "alt": "Color Line'ın SuperSpeed feribotu, Kristiansand (2008)"
+   },
    "yer": [
     "kristiansand"
    ],
@@ -642,7 +748,14 @@
    "eklendi": "2026-12-22T17:01:26+01:00",
    "dato": "2026-12-22",
    "abonnement": false,
-   "galeri": "teknologi-mobil-barn-01"
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/2850_S._Delaware_Street.jpg/960px-2850_S._Delaware_Street.jpg",
+    "kreditt": "Coolcaesar",
+    "lisens": "CC BY 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:2850_S._Delaware_Street.jpg",
+    "alt": "Roblox'un merkezi, Kaliforniya"
+   }
   },
   {
    "id": "2026-12-22-idrettsgallaen",
@@ -654,7 +767,14 @@
    "eklendi": "2026-12-22T17:01:26+01:00",
    "dato": "2026-12-22",
    "abonnement": false,
-   "galeri": "sport-ski-01"
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/2018-01-13_FIS-Skiweltcup_Dresden_2018_%28Prolog_M%C3%A4nner%29_by_Sandro_Halank%E2%80%93027.jpg/960px-2018-01-13_FIS-Skiweltcup_Dresden_2018_%28Prolog_M%C3%A4nner%29_by_Sandro_Halank%E2%80%93027.jpg",
+    "kreditt": "Sandro Halank",
+    "lisens": "CC BY-SA 3.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "side": "https://commons.wikimedia.org/wiki/File:2018-01-13_FIS-Skiweltcup_Dresden_2018_(Prolog_M%C3%A4nner)_by_Sandro_Halank%E2%80%93027.jpg",
+    "alt": "Johannes Høsflot Klæbo, Dresden 2018"
+   }
   },
   {
    "id": "2026-12-22-julevaeret",
@@ -666,7 +786,14 @@
    "eklendi": "2026-12-22T17:01:26+01:00",
    "dato": "2026-12-22",
    "abonnement": false,
-   "galeri": "vaer-regn-storm-01"
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Bergen%2C_Entrance_to_FloiBanen_-_panoramio_%281%29.jpg/960px-Bergen%2C_Entrance_to_FloiBanen_-_panoramio_%281%29.jpg",
+    "kreditt": "Banja-Frans Mulder",
+    "lisens": "CC BY 3.0",
+    "lisens_url": "https://creativecommons.org/licenses/by/3.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Bergen,_Entrance_to_FloiBanen_-_panoramio_(1).jpg",
+    "alt": "Bergen'de yağmur"
+   }
   },
   {
    "id": "2026-12-22-barnetillegg-arendal",
@@ -703,7 +830,14 @@
    "eklendi": "2026-12-22T17:01:26+01:00",
    "dato": "2026-12-22",
    "abonnement": false,
-   "galeri": "kultur-kino-01",
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Louis_Theroux_and_Anne_Lindmo_at_Nordiske_Mediedager_2009.jpg/960px-Louis_Theroux_and_Anne_Lindmo_at_Nordiske_Mediedager_2009.jpg",
+    "kreditt": "Nordiske Mediedager",
+    "lisens": "CC BY-SA 2.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Louis_Theroux_and_Anne_Lindmo_at_Nordiske_Mediedager_2009.jpg",
+    "alt": "Louis Theroux (solda) Bergen'de bir etkinlikte, 2009"
+   },
    "yer": [
     "kristiansand"
    ]
@@ -718,7 +852,14 @@
    "eklendi": "2026-12-22T06:45:00+01:00",
    "dato": "2026-12-22",
    "abonnement": true,
-   "galeri": "sport-kampsport-01",
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Mitsubishi_Electric_MUZ-FD25VABH_room_air_conditioner.jpg/960px-Mitsubishi_Electric_MUZ-FD25VABH_room_air_conditioner.jpg",
+    "kreditt": "Santeri Viinamäki",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Mitsubishi_Electric_MUZ-FD25VABH_room_air_conditioner.jpg",
+    "alt": "Bir evin duvarında ısı pompası"
+   },
    "yer": [
     "lillesand"
    ]
@@ -758,7 +899,14 @@
    "eklendi": "2026-12-22T06:45:00+01:00",
    "dato": "2026-12-22",
    "abonnement": false,
-   "galeri": "krig-luftangrep-01"
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/US_Navy_030411-N-8921O-003_Aviation_Structural_Mechanic_Airman_Frank_Wendt_signals_a_right_turn_for_a_P-3C_Orion.jpg/960px-US_Navy_030411-N-8921O-003_Aviation_Structural_Mechanic_Airman_Frank_Wendt_signals_a_right_turn_for_a_P-3C_Orion.jpg",
+    "kreditt": "U.S. Navy photo by Photographer's Mate Airman Chris Otsen.",
+    "lisens": "Public domain",
+    "lisens_url": "https://commons.wikimedia.org/wiki/File:US_Navy_030411-N-8921O-003_Aviation_Structural_Mechanic_Airman_Frank_Wendt_signals_a_right_turn_for_a_P-3C_Orion.jpg",
+    "side": "https://commons.wikimedia.org/wiki/File:US_Navy_030411-N-8921O-003_Aviation_Structural_Mechanic_Airman_Frank_Wendt_signals_a_right_turn_for_a_P-3C_Orion.jpg",
+    "alt": "Ali Al Salem hava üssü, Kuveyt (2003)"
+   }
   },
   {
    "id": "2026-12-22-barneombud",
@@ -770,7 +918,14 @@
    "eklendi": "2026-12-22T06:45:00+01:00",
    "dato": "2026-12-22",
    "abonnement": false,
-   "galeri": "samfunn-barnevern-familie-01"
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Lekeapparat_-_lekeplass_-_playground_-_ved_CC_Hamar_9.JPG/960px-Lekeapparat_-_lekeplass_-_playground_-_ved_CC_Hamar_9.JPG",
+    "kreditt": "Øyvind Holmstad",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Lekeapparat_-_lekeplass_-_playground_-_ved_CC_Hamar_9.JPG",
+    "alt": "Hamar'da oyun parkı"
+   }
   },
   {
    "id": "2026-12-22-israel-norge",
@@ -801,7 +956,14 @@
    "eklendi": "2026-12-22T06:45:00+01:00",
    "dato": "2026-12-22",
    "abonnement": false,
-   "galeri": "teknologi-brikke-01"
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Dell_Latitude_E6400%2C_model_no._PP27L_-_motherboard_-_nvidia_G98-920-U2-7046.jpg/960px-Dell_Latitude_E6400%2C_model_no._PP27L_-_motherboard_-_nvidia_G98-920-U2-7046.jpg",
+    "kreditt": "Raimond Spekking",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Dell_Latitude_E6400,_model_no._PP27L_-_motherboard_-_nvidia_G98-920-U2-7046.jpg",
+    "alt": "Bir Nvidia grafik çipi"
+   }
   },
   {
    "id": "2026-12-22-fn-pollard",
@@ -813,7 +975,14 @@
    "eklendi": "2026-12-22T06:45:00+01:00",
    "dato": "2026-12-22",
    "abonnement": false,
-   "galeri": "politikk-diplomati-01"
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/UN_HQ.jpg/960px-UN_HQ.jpg",
+    "kreditt": "w:de:User:Majonaise",
+    "lisens": "CC BY-SA 3.0",
+    "lisens_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "side": "https://commons.wikimedia.org/wiki/File:UN_HQ.jpg",
+    "alt": "Birleşmiş Milletler merkezi, New York (2004)"
+   }
   },
   {
    "id": "2026-12-22-ran-grimstad",
@@ -910,7 +1079,14 @@
    "eklendi": "2026-12-21T18:30:00+01:00",
    "dato": "2026-12-21",
    "abonnement": false,
-   "galeri": "krig-konflikt-01"
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/%D0%9C%D1%96%D1%81%D1%82_%D1%87%D0%B5%D1%80%D0%B5%D0%B7_%D0%9A%D1%96%D0%BD%D1%81%D1%8C%D0%BA%D1%83.JPG/960px-%D0%9C%D1%96%D1%81%D1%82_%D1%87%D0%B5%D1%80%D0%B5%D0%B7_%D0%9A%D1%96%D0%BD%D1%81%D1%8C%D0%BA%D1%83.JPG",
+    "kreditt": "DmitrOst",
+    "lisens": "CC BY-SA 3.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "side": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D1%81%D1%82_%D1%87%D0%B5%D1%80%D0%B5%D0%B7_%D0%9A%D1%96%D0%BD%D1%81%D1%8C%D0%BA%D1%83.JPG",
+    "alt": "Zaporijya bölgesindeki Orihiv'de bir köprü (2012)"
+   }
   },
   {
    "id": "2026-12-21-stordalen",
@@ -941,7 +1117,14 @@
    "eklendi": "2026-12-21T18:30:00+01:00",
    "dato": "2026-12-21",
    "abonnement": false,
-   "galeri": "rett-domstol-01"
+   "bilde": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Winchester_Combined_Court_Centre.jpg",
+    "kreditt": "Chris Talbot",
+    "lisens": "CC BY-SA 2.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Winchester_Combined_Court_Centre.jpg",
+    "alt": "Winchester adliyesi, İngiltere"
+   }
   },
   {
    "id": "2026-12-21-sykehus",
@@ -953,7 +1136,14 @@
    "eklendi": "2026-12-21T18:30:00+01:00",
    "dato": "2026-12-21",
    "abonnement": false,
-   "galeri": "helse-sykehus-01",
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/S%C3%B8rlandet_Sykehus_Arendal_2.jpg/960px-S%C3%B8rlandet_Sykehus_Arendal_2.jpg",
+    "kreditt": "KEN",
+    "lisens": "CC BY 3.0",
+    "lisens_url": "https://creativecommons.org/licenses/by/3.0",
+    "side": "https://commons.wikimedia.org/wiki/File:S%C3%B8rlandet_Sykehus_Arendal_2.jpg",
+    "alt": "Arendal'daki Sørlandet hastanesi"
+   },
    "oppdatert": "06:35",
    "yer": [
     "agder",
@@ -990,7 +1180,14 @@
    "eklendi": "2026-12-21T18:30:00+01:00",
    "dato": "2026-12-21",
    "abonnement": false,
-   "galeri": "samfunn-kommune-raadhus-01",
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Grythengen-dill-dall_02.jpg/960px-Grythengen-dill-dall_02.jpg",
+    "kreditt": "Øyvind Holmstad",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Grythengen-dill-dall_02.jpg",
+    "alt": "Norveç bozuk paraları"
+   },
    "konular": [
     "is"
    ]
@@ -1027,7 +1224,14 @@
    "eklendi": "2026-12-21T18:30:00+01:00",
    "dato": "2026-12-21",
    "abonnement": false,
-   "galeri": "landbruk-gaard-01"
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Jomfruland_farm.jpg/960px-Jomfruland_farm.jpg",
+    "kreditt": "Sean Hayford O'Leary",
+    "lisens": "CC BY 2.0",
+    "lisens_url": "https://creativecommons.org/licenses/by/2.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Jomfruland_farm.jpg",
+    "alt": "Jomfruland'da traktörle ot biçimi"
+   }
   },
   {
    "id": "2026-12-21-matsentralen",
@@ -1039,7 +1243,14 @@
    "eklendi": "2026-12-21T18:30:00+01:00",
    "dato": "2026-12-21",
    "abonnement": false,
-   "galeri": "samfunn-matkasse-01",
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Nienburger_Tafeln_01.jpg/960px-Nienburger_Tafeln_01.jpg",
+    "kreditt": "Anastasiya Lvova",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Nienburger_Tafeln_01.jpg",
+    "alt": "Almanya'da bir gıda bankası"
+   },
    "yer": [
     "agder"
    ],
@@ -1098,7 +1309,14 @@
    "eklendi": "2026-12-21T18:30:00+01:00",
    "dato": "2026-12-21",
    "abonnement": false,
-   "galeri": "energi-vannkraft-01",
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Dam_Botsvatn%2C_2026.jpg/960px-Dam_Botsvatn%2C_2026.jpg",
+    "kreditt": "Krib",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Dam_Botsvatn,_2026.jpg",
+    "alt": "Botsvatn barajı, Agder"
+   },
    "yer": [
     "agder"
    ]

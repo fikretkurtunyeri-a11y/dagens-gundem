@@ -139,7 +139,14 @@
         "is"
       ],
       "eklendi": "2026-12-21T18:30:00+01:00",
-      "galeri": "samfunn-kommune-raadhus-01"
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Grythengen-dill-dall_02.jpg/960px-Grythengen-dill-dall_02.jpg",
+        "kreditt": "Øyvind Holmstad",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Grythengen-dill-dall_02.jpg",
+        "alt": "Norveç bozuk paraları"
+      }
     },
     {
       "id": "2026-12-21-barneekteskap",
@@ -265,7 +272,14 @@
       "tema": "landbruk",
       "publisert": "2026-12-21T11:26:05+01:00",
       "eklendi": "2026-12-21T18:30:00+01:00",
-      "galeri": "landbruk-gaard-01"
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Jomfruland_farm.jpg/960px-Jomfruland_farm.jpg",
+        "kreditt": "Sean Hayford O'Leary",
+        "lisens": "CC BY 2.0",
+        "lisens_url": "https://creativecommons.org/licenses/by/2.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Jomfruland_farm.jpg",
+        "alt": "Jomfruland'da traktörle ot biçimi"
+      }
     },
     {
       "id": "2026-12-21-magasin",
@@ -333,7 +347,14 @@
         "agder"
       ],
       "eklendi": "2026-12-21T18:30:00+01:00",
-      "galeri": "energi-vannkraft-01"
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Dam_Botsvatn%2C_2026.jpg/960px-Dam_Botsvatn%2C_2026.jpg",
+        "kreditt": "Krib",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Dam_Botsvatn,_2026.jpg",
+        "alt": "Botsvatn barajı, Agder"
+      }
     },
     {
       "id": "2026-12-21-sykehus",
@@ -413,7 +434,14 @@
       ],
       "oppdatert": "06:35",
       "eklendi": "2026-12-21T18:30:00+01:00",
-      "galeri": "helse-sykehus-01"
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/S%C3%B8rlandet_Sykehus_Arendal_2.jpg/960px-S%C3%B8rlandet_Sykehus_Arendal_2.jpg",
+        "kreditt": "KEN",
+        "lisens": "CC BY 3.0",
+        "lisens_url": "https://creativecommons.org/licenses/by/3.0",
+        "side": "https://commons.wikimedia.org/wiki/File:S%C3%B8rlandet_Sykehus_Arendal_2.jpg",
+        "alt": "Arendal'daki Sørlandet hastanesi"
+      }
     },
     {
       "id": "2026-12-21-maling-arendal",
@@ -548,7 +576,14 @@
         "is"
       ],
       "eklendi": "2026-12-21T18:30:00+01:00",
-      "galeri": "samfunn-matkasse-01"
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Nienburger_Tafeln_01.jpg/960px-Nienburger_Tafeln_01.jpg",
+        "kreditt": "Anastasiya Lvova",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Nienburger_Tafeln_01.jpg",
+        "alt": "Almanya'da bir gıda bankası"
+      }
     },
     {
       "id": "2026-12-21-ferje-arendal",
@@ -676,7 +711,14 @@
       "tema": "krig",
       "publisert": "2026-12-21T17:59:32+01:00",
       "eklendi": "2026-12-21T18:30:00+01:00",
-      "galeri": "krig-konflikt-01"
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/%D0%9C%D1%96%D1%81%D1%82_%D1%87%D0%B5%D1%80%D0%B5%D0%B7_%D0%9A%D1%96%D0%BD%D1%81%D1%8C%D0%BA%D1%83.JPG/960px-%D0%9C%D1%96%D1%81%D1%82_%D1%87%D0%B5%D1%80%D0%B5%D0%B7_%D0%9A%D1%96%D0%BD%D1%81%D1%8C%D0%BA%D1%83.JPG",
+        "kreditt": "DmitrOst",
+        "lisens": "CC BY-SA 3.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "side": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D1%81%D1%82_%D1%87%D0%B5%D1%80%D0%B5%D0%B7_%D0%9A%D1%96%D0%BD%D1%81%D1%8C%D0%BA%D1%83.JPG",
+        "alt": "Zaporijya bölgesindeki Orihiv'de bir köprü (2012)"
+      }
     },
     {
       "id": "2026-12-21-storbritannia",
@@ -740,7 +782,14 @@
       "tema": "rett",
       "publisert": "2026-12-21T15:53:22+01:00",
       "eklendi": "2026-12-21T18:30:00+01:00",
-      "galeri": "rett-domstol-01"
+      "bilde": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Winchester_Combined_Court_Centre.jpg",
+        "kreditt": "Chris Talbot",
+        "lisens": "CC BY-SA 2.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Winchester_Combined_Court_Centre.jpg",
+        "alt": "Winchester adliyesi, İngiltere"
+      }
     },
     {
       "id": "2026-12-21-ikea",

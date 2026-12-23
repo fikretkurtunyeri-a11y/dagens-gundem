@@ -154,7 +154,14 @@
       },
       "publisert": "2026-12-21T23:49:15+01:00",
       "eklendi": "2026-12-22T06:45:00+01:00",
-      "galeri": "samfunn-barnevern-familie-01"
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Lekeapparat_-_lekeplass_-_playground_-_ved_CC_Hamar_9.JPG/960px-Lekeapparat_-_lekeplass_-_playground_-_ved_CC_Hamar_9.JPG",
+        "kreditt": "Øyvind Holmstad",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Lekeapparat_-_lekeplass_-_playground_-_ved_CC_Hamar_9.JPG",
+        "alt": "Hamar'da oyun parkı"
+      }
     },
     {
       "id": "2026-12-22-sp-leder",
@@ -596,7 +603,14 @@
         "lillesand"
       ],
       "eklendi": "2026-12-22T06:45:00+01:00",
-      "galeri": "sport-kampsport-01"
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Mitsubishi_Electric_MUZ-FD25VABH_room_air_conditioner.jpg/960px-Mitsubishi_Electric_MUZ-FD25VABH_room_air_conditioner.jpg",
+        "kreditt": "Santeri Viinamäki",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Mitsubishi_Electric_MUZ-FD25VABH_room_air_conditioner.jpg",
+        "alt": "Bir evin duvarında ısı pompası"
+      }
     },
     {
       "id": "2026-12-22-iran-kuwait",
@@ -659,7 +673,14 @@
       },
       "publisert": "2026-12-22T00:14:02+01:00",
       "eklendi": "2026-12-22T06:45:00+01:00",
-      "galeri": "krig-luftangrep-01"
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/US_Navy_030411-N-8921O-003_Aviation_Structural_Mechanic_Airman_Frank_Wendt_signals_a_right_turn_for_a_P-3C_Orion.jpg/960px-US_Navy_030411-N-8921O-003_Aviation_Structural_Mechanic_Airman_Frank_Wendt_signals_a_right_turn_for_a_P-3C_Orion.jpg",
+        "kreditt": "U.S. Navy photo by Photographer's Mate Airman Chris Otsen.",
+        "lisens": "Public domain",
+        "lisens_url": "https://commons.wikimedia.org/wiki/File:US_Navy_030411-N-8921O-003_Aviation_Structural_Mechanic_Airman_Frank_Wendt_signals_a_right_turn_for_a_P-3C_Orion.jpg",
+        "side": "https://commons.wikimedia.org/wiki/File:US_Navy_030411-N-8921O-003_Aviation_Structural_Mechanic_Airman_Frank_Wendt_signals_a_right_turn_for_a_P-3C_Orion.jpg",
+        "alt": "Ali Al Salem hava üssü, Kuveyt (2003)"
+      }
     },
     {
       "id": "2026-12-22-databrikker",
@@ -731,7 +752,14 @@
       },
       "publisert": "2026-12-21T22:51:33+01:00",
       "eklendi": "2026-12-22T06:45:00+01:00",
-      "galeri": "teknologi-brikke-01"
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Dell_Latitude_E6400%2C_model_no._PP27L_-_motherboard_-_nvidia_G98-920-U2-7046.jpg/960px-Dell_Latitude_E6400%2C_model_no._PP27L_-_motherboard_-_nvidia_G98-920-U2-7046.jpg",
+        "kreditt": "Raimond Spekking",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Dell_Latitude_E6400,_model_no._PP27L_-_motherboard_-_nvidia_G98-920-U2-7046.jpg",
+        "alt": "Bir Nvidia grafik çipi"
+      }
     },
     {
       "id": "2026-12-22-fn-pollard",
@@ -792,7 +820,14 @@
       },
       "publisert": "2026-12-21T22:05:40+01:00",
       "eklendi": "2026-12-22T06:45:00+01:00",
-      "galeri": "politikk-diplomati-01"
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/UN_HQ.jpg/960px-UN_HQ.jpg",
+        "kreditt": "w:de:User:Majonaise",
+        "lisens": "CC BY-SA 3.0",
+        "lisens_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "side": "https://commons.wikimedia.org/wiki/File:UN_HQ.jpg",
+        "alt": "Birleşmiş Milletler merkezi, New York (2004)"
+      }
     },
     {
       "id": "2026-12-22-superspeed-kristiansand",
@@ -860,7 +895,14 @@
       "ilgili": [
         "2026-12-21-ferje-arendal"
       ],
-      "galeri": "trafikk-ferge-01"
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/SuperSpeed%2C_Kristiansand_2008.jpg/960px-SuperSpeed%2C_Kristiansand_2008.jpg",
+        "kreditt": "Color Line from Oslo, Norway",
+        "lisens": "CC BY-SA 2.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "side": "https://commons.wikimedia.org/wiki/File:SuperSpeed,_Kristiansand_2008.jpg",
+        "alt": "Color Line'ın SuperSpeed feribotu, Kristiansand (2008)"
+      }
     },
     {
       "id": "2026-12-22-barnetillegg-arendal",
@@ -1076,7 +1118,14 @@
       },
       "publisert": "2026-12-22T15:06:10+01:00",
       "eklendi": "2026-12-22T17:01:26+01:00",
-      "galeri": "teknologi-mobil-barn-01"
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/2850_S._Delaware_Street.jpg/960px-2850_S._Delaware_Street.jpg",
+        "kreditt": "Coolcaesar",
+        "lisens": "CC BY 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:2850_S._Delaware_Street.jpg",
+        "alt": "Roblox'un merkezi, Kaliforniya"
+      }
     },
     {
       "id": "2026-12-22-theroux-kristiansand",
@@ -1144,7 +1193,14 @@
         "kristiansand"
       ],
       "eklendi": "2026-12-22T17:01:26+01:00",
-      "galeri": "kultur-kino-01"
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Louis_Theroux_and_Anne_Lindmo_at_Nordiske_Mediedager_2009.jpg/960px-Louis_Theroux_and_Anne_Lindmo_at_Nordiske_Mediedager_2009.jpg",
+        "kreditt": "Nordiske Mediedager",
+        "lisens": "CC BY-SA 2.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Louis_Theroux_and_Anne_Lindmo_at_Nordiske_Mediedager_2009.jpg",
+        "alt": "Louis Theroux (solda) Bergen'de bir etkinlikte, 2009"
+      }
     },
     {
       "id": "2026-12-22-julevaeret",
@@ -1207,7 +1263,14 @@
       },
       "publisert": "2026-12-22T10:49:13+01:00",
       "eklendi": "2026-12-22T17:01:26+01:00",
-      "galeri": "vaer-regn-storm-01"
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Bergen%2C_Entrance_to_FloiBanen_-_panoramio_%281%29.jpg/960px-Bergen%2C_Entrance_to_FloiBanen_-_panoramio_%281%29.jpg",
+        "kreditt": "Banja-Frans Mulder",
+        "lisens": "CC BY 3.0",
+        "lisens_url": "https://creativecommons.org/licenses/by/3.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Bergen,_Entrance_to_FloiBanen_-_panoramio_(1).jpg",
+        "alt": "Bergen'de yağmur"
+      }
     },
     {
       "id": "2026-12-22-idrettsgallaen",
@@ -1271,7 +1334,14 @@
       },
       "publisert": "2026-12-22T13:40:22+01:00",
       "eklendi": "2026-12-22T17:01:26+01:00",
-      "galeri": "sport-ski-01"
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/2018-01-13_FIS-Skiweltcup_Dresden_2018_%28Prolog_M%C3%A4nner%29_by_Sandro_Halank%E2%80%93027.jpg/960px-2018-01-13_FIS-Skiweltcup_Dresden_2018_%28Prolog_M%C3%A4nner%29_by_Sandro_Halank%E2%80%93027.jpg",
+        "kreditt": "Sandro Halank",
+        "lisens": "CC BY-SA 3.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "side": "https://commons.wikimedia.org/wiki/File:2018-01-13_FIS-Skiweltcup_Dresden_2018_(Prolog_M%C3%A4nner)_by_Sandro_Halank%E2%80%93027.jpg",
+        "alt": "Johannes Høsflot Klæbo, Dresden 2018"
+      }
     },
     {
       "id": "2026-12-22-start-kvinner",
@@ -1394,7 +1464,14 @@
         "kristiansand"
       ],
       "eklendi": "2026-12-22T18:51:19+01:00",
-      "galeri": "trafikk-tog-01"
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Go-Ahead_Norge_El_18_2260_Herefoss.jpg/960px-Go-Ahead_Norge_El_18_2260_Herefoss.jpg",
+        "kreditt": "Kabelleger / David Gubler",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Go-Ahead_Norge_El_18_2260_Herefoss.jpg",
+        "alt": "Sørlandsbanen hattında tren, Herefoss (2021)"
+      }
     },
     {
       "id": "2026-12-22-flyktninger-grimstad",
@@ -1463,7 +1540,14 @@
         "hak"
       ],
       "eklendi": "2026-12-22T18:51:19+01:00",
-      "galeri": "samfunn-ankomst-koffert-01"
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Darshanagrimstad.jpg/960px-Darshanagrimstad.jpg",
+        "kreditt": "DarshanaAbeyrathna91",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Darshanagrimstad.jpg",
+        "alt": "Grimstad limanı ve şehir, havadan"
+      }
     },
     {
       "id": "2026-12-22-rorosbanen",
@@ -1611,7 +1695,14 @@
       "ilgili": [
         "2026-12-21-sykehus"
       ],
-      "galeri": "helse-munnbind-01"
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Female_doctor_in_blue_uniform_holding_a_protective_medical_mask_closeup.jpg/960px-Female_doctor_in_blue_uniform_holding_a_protective_medical_mask_closeup.jpg",
+        "kreditt": "Shixart1985",
+        "lisens": "CC BY 2.0",
+        "lisens_url": "https://creativecommons.org/licenses/by/2.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Female_doctor_in_blue_uniform_holding_a_protective_medical_mask_closeup.jpg",
+        "alt": "Maske tutan bir sağlık çalışanı"
+      }
     },
     {
       "id": "2026-12-22-maradona-lege",

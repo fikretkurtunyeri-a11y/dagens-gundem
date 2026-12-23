@@ -134,13 +134,26 @@ def validate_gallery(issues):
                 fail(f"{i['dato']}.json: {a['id']} galeri «{g}» finnes ikke (se python3 scripts/galeri.py)")
 
 
+def validate_photos(issues):
+    """Every photo needs its author and licence, both in the news and in the photo archive (data/foto.json)."""
+    arkiv = json.loads((ROOT / "data" / "foto.json").read_text(encoding="utf-8"))
+    if len({f["id"] for f in arkiv}) != len(arkiv):
+        fail("data/foto.json: samme id brukt to ganger")
+    bilder = [(f"foto.json: {f['id']}", f["bilde"]) for f in arkiv]
+    bilder += [(f"{i['dato']}.json: {a['id']}", a["bilde"]) for i in issues for a in with_kose(i) if a.get("bilde")]
+    for hvor, b in bilder:
+        mangler = [k for k in ("url", "kreditt", "lisens", "side", "alt") if not b.get(k)]
+        if mangler:
+            fail(f"{hvor}: 'bilde' mangler {', '.join(mangler)}")
+
+
 def warn_gallery_repeats(haberler):
-    """The same drawing twice within ten cards looks like a mistake in the stream."""
+    """The same picture twice within ten cards looks like a mistake in the stream."""
     sist = {}
     for n, a in enumerate(haberler):
-        g = None if a.get("bilde") else a.get("galeri")
+        g = (a.get("bilde") or {}).get("url") or a.get("galeri")
         if g and n - sist.get(g, -99) < 10:
-            print(f"UYARI: galeri resmi {g} akışta birbirine çok yakın iki haberde: {a['id']}")
+            print(f"UYARI: aynı resim akışta birbirine çok yakın iki haberde: {a['id']} ({g.rsplit('/', 1)[-1]})")
         if g:
             sist[g] = n
 
@@ -290,6 +303,7 @@ def main():
         validate_related(i, all_ids)
         validate_kose(i, brukt)
     validate_gallery(issues)
+    validate_photos(issues)
     issues.sort(key=lambda i: i["dato"], reverse=True)
     index = {
         "latest": issues[0]["dato"],
