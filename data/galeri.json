@@ -90,6 +90,17 @@
   ]
  },
  {
+  "id": "krig-nodhjelp-01",
+  "tema": "krig",
+  "baslik": "İnsani yardım",
+  "uygun": "yardım, gıda, abluka",
+  "etiketler": [
+   "yardım",
+   "insani",
+   "gıda"
+  ]
+ },
+ {
   "id": "krig-sivile-flukt-01",
   "tema": "krig",
   "baslik": "Kaçan siviller",
@@ -98,6 +109,27 @@
    "siviller",
    "göç",
    "insani yardım"
+  ]
+ },
+ {
+  "id": "krim-politi-01",
+  "tema": "krim",
+  "baslik": "Polis",
+  "uygun": "polis, soruşturma, olay",
+  "etiketler": [
+   "polis",
+   "soruşturma"
+  ]
+ },
+ {
+  "id": "kultur-kino-01",
+  "tema": "kultur",
+  "baslik": "Sinema, film",
+  "uygun": "film, dizi, sinema",
+  "etiketler": [
+   "film",
+   "sinema",
+   "dizi"
   ]
  },
  {
@@ -120,6 +152,17 @@
    "tarım",
    "çiftlik",
    "çiftçi"
+  ]
+ },
+ {
+  "id": "nyheter-avis-01",
+  "tema": "nyheter",
+  "baslik": "Gazete, genel haber",
+  "uygun": "genel haber, basın, medya",
+  "etiketler": [
+   "haber",
+   "basın",
+   "medya"
   ]
  },
  {
@@ -195,6 +238,17 @@
   ]
  },
  {
+  "id": "politikk-talerstol-01",
+  "tema": "politikk",
+  "baslik": "Açıklama, basın toplantısı",
+  "uygun": "bakan, açıklama, basın toplantısı",
+  "etiketler": [
+   "bakan",
+   "açıklama",
+   "basın"
+  ]
+ },
+ {
   "id": "rett-domstol-01",
   "tema": "rett",
   "baslik": "Mahkeme",
@@ -240,6 +294,17 @@
   ]
  },
  {
+  "id": "samfunn-kommune-raadhus-01",
+  "tema": "samfunn",
+  "baslik": "Belediye, yerel yönetim",
+  "uygun": "belediye kararı, hizmet, bütçe, yerel yönetim",
+  "etiketler": [
+   "belediye",
+   "hizmet",
+   "yerel"
+  ]
+ },
+ {
   "id": "samfunn-matkasse-01",
   "tema": "samfunn",
   "baslik": "Gıda yardımı",
@@ -272,6 +337,29 @@
    "tolk",
    "görüşme",
    "hak"
+  ]
+ },
+ {
+  "id": "sport-fotball-01",
+  "tema": "sport",
+  "baslik": "Futbol",
+  "uygun": "futbol, maç, transfer",
+  "etiketler": [
+   "futbol",
+   "maç"
+  ]
+ },
+ {
+  "id": "sport-kampsport-01",
+  "tema": "sport",
+  "baslik": "Dövüş sporları salonu",
+  "uygun": "taekwondo, judo, karate, yerel spor kulübü, spor salonu",
+  "etiketler": [
+   "taekwondo",
+   "judo",
+   "karate",
+   "kulüp",
+   "salon"
   ]
  },
  {
@@ -330,6 +418,17 @@
   ]
  },
  {
+  "id": "utdanning-barnehage-01",
+  "tema": "utdanning",
+  "baslik": "Kreş",
+  "uygun": "kreş, barnehage, küçük çocuklar",
+  "etiketler": [
+   "kreş",
+   "barnehage",
+   "çocuk"
+  ]
+ },
+ {
   "id": "utdanning-norskkurs-01",
   "tema": "utdanning",
   "baslik": "Norveççe kursu, yetişkin eğitimi",
@@ -350,6 +449,17 @@
    "yağmur",
    "fırtına",
    "sel"
+  ]
+ },
+ {
+  "id": "valg-valgurne-01",
+  "tema": "valg",
+  "baslik": "Sandık, oy verme",
+  "uygun": "seçim, oy verme, sandık",
+  "etiketler": [
+   "seçim",
+   "oy",
+   "sandık"
   ]
  }
 ]
