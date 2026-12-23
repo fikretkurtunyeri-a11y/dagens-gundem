@@ -1,6 +1,34 @@
 {
- "latest": "2026-12-22",
+ "latest": "2026-12-23",
  "issues": [
+  {
+   "dato": "2026-12-23",
+   "nummer": 3,
+   "leder_tr": "Yılbaşında çok şey değişiyor: Norgespris, NAV ödemeleri ve tercüman kuralları. Agder'de ise işsizlik rakamları ve Tvedestrand'ın kreş ve SFO kararları öne çıkıyor.",
+   "anket": {
+    "soru": "Halkın kendi havai fişeğini atması yasaklansın mı?",
+    "soru_no": "Bør privat fyrverkeri bli forbudt?",
+    "secenekler": [
+     {
+      "tr": "Evet, yasaklansın",
+      "no": "Ja, forby det"
+     },
+     {
+      "tr": "Yalnızca belirli yerlerde izin verilsin",
+      "no": "Bare tillatt noen steder"
+     },
+     {
+      "tr": "Hayır, serbest kalsın",
+      "no": "Nei, la det være lov"
+     },
+     {
+      "tr": "Emin değilim",
+      "no": "Vet ikke"
+     }
+    ],
+    "haber": "2026-12-23-fyrverkeri"
+   }
+  },
   {
    "dato": "2026-12-22",
    "nummer": 2,

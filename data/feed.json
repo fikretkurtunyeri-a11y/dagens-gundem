@@ -1,6 +1,59 @@
 {
- "oppdatert": "2026-12-22T18:51:19+01:00",
+ "oppdatert": "2026-12-23T06:35:49+01:00",
  "haberler": [
+  {
+   "id": "2026-12-23-afghanistan-angrep",
+   "seksjon": "verden",
+   "tema": "krig",
+   "tittel_tr": "Taliban: Pakistan'ın hava saldırısında 12 kişi öldü",
+   "tittel_no": "Minst tolv drept i Afghanistan",
+   "publisert": "2026-12-23T05:20:49+01:00",
+   "dato": "2026-12-23",
+   "abonnement": false
+  },
+  {
+   "id": "2026-12-23-eastwood",
+   "seksjon": "verden",
+   "tema": "kultur",
+   "tittel_tr": "Clint Eastwood 96 yaşında öldü",
+   "tittel_no": "Clint Eastwood er død",
+   "publisert": "2026-12-23T02:45:03+01:00",
+   "dato": "2026-12-23",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Clint_Eastwood_at_2010_New_York_Film_Festival.jpg",
+    "kreditt": "Raffi Asdourian",
+    "_original": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Clint_Eastwood_at_2010_New_York_Film_Festival.jpg",
+    "lisens": "CC BY 2.0",
+    "lisens_url": "https://creativecommons.org/licenses/by/2.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Clint_Eastwood_at_2010_New_York_Film_Festival.jpg",
+    "_tittel": "File:Clint Eastwood at 2010 New York Film Festival.jpg",
+    "alt": "Clint Eastwood, 2010 New York Film Festivali"
+   }
+  },
+  {
+   "id": "2026-12-23-trump-eisenkot",
+   "seksjon": "verden",
+   "tema": "krig",
+   "tittel_tr": "Trump: Hamas silah bırakmazsa yeni Gazze saldırısını desteklerim",
+   "tittel_no": "Trump møtte Israels nye statsminister",
+   "publisert": "2026-12-23T01:00:55+01:00",
+   "dato": "2026-12-23",
+   "abonnement": false
+  },
+  {
+   "id": "2026-12-23-norgespris",
+   "seksjon": "norge",
+   "tema": "energi",
+   "tittel_tr": "Norgespris zamlanıyor: Yeniden sipariş vermek gerekiyor",
+   "tittel_no": "Norgespris blir dyrere i 2027",
+   "publisert": "2026-12-22T22:23:28+01:00",
+   "dato": "2026-12-23",
+   "abonnement": false,
+   "konular": [
+    "hak"
+   ]
+  },
   {
    "id": "2026-12-22-syk-julereise",
    "seksjon": "norge",
@@ -77,6 +130,26 @@
    "konular": [
     "hak"
    ]
+  },
+  {
+   "id": "2026-12-23-fyrverkeri",
+   "seksjon": "norge",
+   "tema": "samfunn",
+   "tittel_tr": "117'den fazla belediyede öneri: Özel havai fişek yasaklansın",
+   "tittel_no": "Mange vil forby privat fyrverkeri",
+   "publisert": "2026-12-22T17:11:29+01:00",
+   "dato": "2026-12-23",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/New_year_in_Oslo_2005_1.JPG/960px-New_year_in_Oslo_2005_1.JPG",
+    "kreditt": "Bjørn Erik Pedersen",
+    "_original": "https://upload.wikimedia.org/wikipedia/commons/d/dc/New_year_in_Oslo_2005_1.JPG",
+    "lisens": "CC BY-SA 3.0",
+    "lisens_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "side": "https://commons.wikimedia.org/wiki/File:New_year_in_Oslo_2005_1.JPG",
+    "_tittel": "File:New year in Oslo 2005 1.JPG",
+    "alt": "Oslo'da yılbaşı havai fişekleri (2005)"
+   }
   },
   {
    "id": "2026-12-22-maradona-lege",
@@ -165,6 +238,29 @@
    "abonnement": false
   },
   {
+   "id": "2026-12-23-hjemmebesok-arendal",
+   "seksjon": "agder",
+   "tema": "helse",
+   "tittel_tr": "Arendal: Hastalık izinleri yüzünden evde bakım ziyaretleri ertelenebilir",
+   "tittel_no": "Mange ansatte er syke i Arendal",
+   "publisert": "2026-12-22T14:15:40+01:00",
+   "dato": "2026-12-23",
+   "abonnement": true,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Arendal_kulturr%C3%A5dhus_2015.jpg/960px-Arendal_kulturr%C3%A5dhus_2015.jpg",
+    "kreditt": "logopop",
+    "_original": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Arendal_kulturr%C3%A5dhus_2015.jpg",
+    "lisens": "CC BY-SA 3.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Arendal_kulturr%C3%A5dhus_2015.jpg",
+    "_tittel": "File:Arendal kulturrådhus 2015.jpg",
+    "alt": "Arendal belediye ve kültür binası"
+   },
+   "yer": [
+    "arendal"
+   ]
+  },
+  {
    "id": "2026-12-22-idrettsgallaen",
    "seksjon": "norge",
    "tema": "sport",
@@ -173,6 +269,62 @@
    "publisert": "2026-12-22T13:40:22+01:00",
    "dato": "2026-12-22",
    "abonnement": false
+  },
+  {
+   "id": "2026-12-23-ledighet",
+   "seksjon": "agder",
+   "tema": "okonomi",
+   "tittel_tr": "Tvedestrand'da işsizlik arttı, Agder'de oran yüzde 1,9",
+   "tittel_no": "Flere uten jobb i Tvedestrand",
+   "publisert": "2026-12-22T12:05:30+01:00",
+   "dato": "2026-12-23",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Tvedestrand_Brygga.jpg/960px-Tvedestrand_Brygga.jpg",
+    "kreditt": "OleKj",
+    "_original": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Tvedestrand_Brygga.jpg",
+    "lisens": "CC BY-SA 3.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Tvedestrand_Brygga.jpg",
+    "_tittel": "File:Tvedestrand Brygga.jpg",
+    "alt": "Tvedestrand rıhtımı"
+   },
+   "yer": [
+    "tvedestrand",
+    "vegarshei",
+    "amli",
+    "agder"
+   ],
+   "konular": [
+    "is",
+    "hak"
+   ]
+  },
+  {
+   "id": "2026-12-23-ja-forskning",
+   "seksjon": "agder",
+   "tema": "utdanning",
+   "tittel_tr": "«Ja»nın elli tonu: Agder Üniversitesi küçük kelimeleri araştırıyor",
+   "tittel_no": "Forsker på det lille ordet «ja»",
+   "publisert": "2026-12-22T11:15:06+01:00",
+   "dato": "2026-12-23",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Universitetet_i_Agder_080720086001.jpg/960px-Universitetet_i_Agder_080720086001.jpg",
+    "kreditt": "Bjoertvedt",
+    "_original": "https://upload.wikimedia.org/wikipedia/commons/2/26/Universitetet_i_Agder_080720086001.jpg",
+    "lisens": "CC BY-SA 3.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Universitetet_i_Agder_080720086001.jpg",
+    "_tittel": "File:Universitetet i Agder 080720086001.jpg",
+    "alt": "Agder Üniversitesi"
+   },
+   "yer": [
+    "kristiansand"
+   ],
+   "konular": [
+    "toplum"
+   ]
   },
   {
    "id": "2026-12-22-julevaeret",
@@ -204,6 +356,19 @@
    "yer": [
     "arendal"
    ],
+   "konular": [
+    "hak"
+   ]
+  },
+  {
+   "id": "2026-12-23-nav-satser",
+   "seksjon": "norge",
+   "tema": "okonomi",
+   "tittel_tr": "NAV ödemelerinde 1 Ocak'ta neler değişiyor?",
+   "tittel_no": "Nye satser hos Nav fra nyttår",
+   "publisert": "2026-12-22T09:00:00+01:00",
+   "dato": "2026-12-23",
+   "abonnement": false,
    "konular": [
     "hak"
    ]
@@ -404,6 +569,7 @@
    "publisert": "2026-12-21T14:11:38+01:00",
    "dato": "2026-12-21",
    "abonnement": false,
+   "oppdatert": "06:35",
    "yer": [
     "agder",
     "arendal",
@@ -502,6 +668,22 @@
    ]
   },
   {
+   "id": "2026-12-23-faktura-grimstad",
+   "seksjon": "agder",
+   "tema": "okonomi",
+   "tittel_tr": "Grimstad: Belediye konutlarının aralık kira faturaları hatalı",
+   "tittel_no": "Feil på husleiefaktura i Grimstad",
+   "publisert": "2026-12-21T10:18:00+01:00",
+   "dato": "2026-12-23",
+   "abonnement": false,
+   "yer": [
+    "grimstad"
+   ],
+   "konular": [
+    "hak"
+   ]
+  },
+  {
    "id": "2026-12-21-ikea",
    "seksjon": "verden",
    "tema": "teknologi",
@@ -562,6 +744,22 @@
    ]
   },
   {
+   "id": "2026-12-23-rostyslav-risor",
+   "seksjon": "agder",
+   "tema": "politikk",
+   "tittel_tr": "Ukraynalı Rostyslav (22) Risør'de siyasete giriyor",
+   "tittel_no": "Rostyslav fra Ukraina blir med i politikken i Risør",
+   "publisert": "2026-12-20T18:00:00+01:00",
+   "dato": "2026-12-23",
+   "abonnement": true,
+   "yer": [
+    "risor"
+   ],
+   "konular": [
+    "hak"
+   ]
+  },
+  {
    "id": "2026-12-21-magasin",
    "seksjon": "norge",
    "tema": "energi",
@@ -572,6 +770,56 @@
    "abonnement": false,
    "yer": [
     "agder"
+   ]
+  },
+  {
+   "id": "2026-12-23-sfo-tvedestrand",
+   "seksjon": "agder",
+   "tema": "utdanning",
+   "tittel_tr": "Tvedestrand: Kreş ve SFO'da yeni saatler ve fiyatlar",
+   "tittel_no": "Nye regler for barnehage og SFO i Tvedestrand",
+   "publisert": "2026-12-18T12:55:00+01:00",
+   "dato": "2026-12-23",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Tvedestrand_med_kirken_og_middelskolen.jpg/960px-Tvedestrand_med_kirken_og_middelskolen.jpg",
+    "kreditt": "Far min",
+    "_original": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Tvedestrand_med_kirken_og_middelskolen.jpg",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Tvedestrand_med_kirken_og_middelskolen.jpg",
+    "_tittel": "File:Tvedestrand med kirken og middelskolen.jpg",
+    "alt": "Tvedestrand'dan görünüm"
+   },
+   "yer": [
+    "tvedestrand"
+   ]
+  },
+  {
+   "id": "2026-12-23-minstelonn",
+   "seksjon": "norge",
+   "tema": "landbruk",
+   "tittel_tr": "Tarım ve seracılıkta asgari ücret arttı",
+   "tittel_no": "Høyere minstelønn i jordbruket",
+   "publisert": "2026-12-17T09:00:00+01:00",
+   "dato": "2026-12-23",
+   "abonnement": false,
+   "konular": [
+    "hak",
+    "is"
+   ]
+  },
+  {
+   "id": "2026-12-23-tolk",
+   "seksjon": "norge",
+   "tema": "samfunn",
+   "tittel_tr": "Kamu kurumlarında tercüman kuralı 1 Ocak'ta sıkılaşıyor",
+   "tittel_no": "Offentlige kontorer må bruke kvalifisert tolk",
+   "publisert": "2026-12-15T09:00:00+01:00",
+   "dato": "2026-12-23",
+   "abonnement": false,
+   "konular": [
+    "hak"
    ]
   }
  ]

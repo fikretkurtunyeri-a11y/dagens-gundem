@@ -332,7 +332,7 @@
       "seksjon": "agder",
       "tittel_tr": "Arendal'daki hastanede de ziyaret kısıtlaması",
       "tittel_no": "Sykehusene på Sørlandet innfører besøksregler",
-      "tr": "Sørlandet sykehus, çok sayıda grip ve covid-19 vakası ve personel arasındaki yüksek hastalık izni nedeniyle Kristiansand, Arendal ve Flekkefjord'daki hastanelerinde enfeksiyon önlemleri aldı. Ziyaretçilerden ziyaret saatlerine uymaları, solunum yolu belirtisi varsa hiç gelmemeleri ve ziyaret gerekliyse maske takmaları isteniyor.",
+      "tr": "Sørlandet sykehus, çok sayıda grip ve covid-19 vakası ve personel arasındaki yüksek hastalık izni nedeniyle Kristiansand, Arendal ve Flekkefjord'daki hastanelerinde enfeksiyon önlemleri aldı. Ziyaretçilerden ziyaret saatlerine uymaları, solunum yolu belirtisi varsa hiç gelmemeleri ve ziyaret gerekliyse maske takmaları isteniyor. 23 Aralık'taki bilgiye göre Kristiansand'da dahiliye bölümleri dolu, Arendal'da ise kapasitenin üstünde altı hasta yatıyor.",
       "bakgrunn": "Kış ve Noel dönemi, grip ve covid'in en hızlı yayıldığı zamandır. Tatil öncesi birçok kişi hastanedeki yaşlı akrabalarını ziyaret etmek ister. Hastaneler hem hastaları hem de zaten eksik olan personeli korumaya çalışıyor. Arendal'daki hastaneye ziyarete gidecek biri için doğrudan önemli bir haber.",
       "no": "Det er mye influensa og covid-19 på Sørlandet nå. Mange ansatte på sykehuset er også syke. Derfor ber Sørlandet sykehus i Kristiansand, Arendal og Flekkefjord besøkende følge besøkstidene. Hvis du hoster eller er forkjølet, bør du ikke komme på besøk. Hvis besøket er nødvendig, bør du bruke munnbind.",
       "ord": [
@@ -402,7 +402,8 @@
         "agder",
         "arendal",
         "kristiansand"
-      ]
+      ],
+      "oppdatert": "06:35"
     },
     {
       "id": "2026-12-21-maling-arendal",

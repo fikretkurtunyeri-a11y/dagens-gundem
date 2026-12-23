@@ -1,0 +1,1056 @@
+{
+  "dato": "2026-12-23",
+  "nummer": 3,
+  "oppdatert": "2026-12-23T06:35:49+01:00",
+  "leder_tr": "Yılbaşında çok şey değişiyor: Norgespris, NAV ödemeleri ve tercüman kuralları. Agder'de ise işsizlik rakamları ve Tvedestrand'ın kreş ve SFO kararları öne çıkıyor.",
+  "leder_no": "Mye blir nytt fra nyttår: Norgespris, satsene hos Nav og reglene for tolk.",
+  "artikler": [
+    {
+      "id": "2026-12-23-norgespris",
+      "seksjon": "norge",
+      "tema": "energi",
+      "tittel_tr": "Norgespris zamlanıyor: Yeniden sipariş vermek gerekiyor",
+      "tittel_no": "Norgespris blir dyrere i 2027",
+      "tr": "Elektrikte sabit fiyat anlaşması Norgespris, 1 Ocak'tan itibaren kilovatsaat başına 50 øre yerine 56,25 øre olacak (KDV dahil). Yılda 20.000 kWh kullanan bir ev için bu, yaklaşık 1.000 kron fazla demek. Anlaşma kendiliğinden uzamıyor: 2027 için sipariş 5 Ocak'ta elhub.no'da açılıyor. 20 Ocak'a kadar verilen siparişte fiyat 1 Ocak'tan itibaren geçerli.",
+      "bakgrunn": "Norgespris, devletin sunduğu ve isteyenin seçtiği sabit elektrik fiyatıdır; seçmeyenler piyasa fiyatına göre öder. Yeni anlaşma 31 Aralık 2027'ye kadar sürüyor. Son tarih daha önce 14 Ocak'tı, hükümet 15 Aralık'ta bunu 20 Ocak'a uzattı. Kendi durumunuz için Elhub'ın ya da elektrik şebekesi şirketinizin sayfasına bakmak gerekir.",
+      "no": "Norgespris er en fast pris på strøm. I 2026 er prisen 50 øre per kilowattime. Fra 1. januar blir prisen 56,25 øre. Avtalen fortsetter ikke automatisk, så du må bestille på nytt. Du kan bestille på elhub.no fra 5. januar, og fristen er 20. januar hvis prisen skal gjelde fra nyttår.",
+      "ord": [
+        {
+          "no": "forlenge",
+          "klasse": "verb",
+          "tr": "uzatmak",
+          "setning": "Dersom du har Norgespris nå, så må du på nyåret forlenge avtalen din.",
+          "form": "forlenge",
+          "setning_tr": "Şu anda Norgespris'in varsa yeni yılda anlaşmanı uzatman gerekiyor."
+        },
+        {
+          "no": "avtale",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "anlaşma, sözleşme",
+          "setning": "Dersom du har Norgespris nå, så må du på nyåret forlenge avtalen din.",
+          "form": "avtalen",
+          "setning_tr": "Şu anda Norgespris'in varsa yeni yılda anlaşmanı uzatman gerekiyor."
+        },
+        {
+          "no": "øke",
+          "klasse": "verb",
+          "tr": "artmak, yükselmek",
+          "setning": "Prisen på Norgespris øker neste år.",
+          "form": "øker",
+          "setning_tr": "Norgespris'in fiyatı gelecek yıl artıyor."
+        },
+        {
+          "no": "automatisk",
+          "klasse": "adv",
+          "tr": "otomatik olarak",
+          "setning": "Den videreføres ikke automatisk.",
+          "form": "automatisk",
+          "setning_tr": "Kendiliğinden devam etmiyor."
+        }
+      ],
+      "kilde": {
+        "navn": "Tvedestrandsposten",
+        "url": "https://www.tvedestrandsposten.no/na-er-det-bestemt-prisen-oker-til-neste-ar/s/80-52-18264",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "2027 Norgespris anlaşmasının 1 Ocak'tan geçerli olması için en geç ne zaman sipariş verilmeli?",
+        "svar": [
+          "5 Ocak",
+          "31 Ocak",
+          "20 Ocak"
+        ],
+        "riktig": 2
+      },
+      "konular": [
+        "hak"
+      ],
+      "publisert": "2026-12-22T22:23:28+01:00"
+    },
+    {
+      "id": "2026-12-23-nav-satser",
+      "seksjon": "norge",
+      "tema": "okonomi",
+      "tittel_tr": "NAV ödemelerinde 1 Ocak'ta neler değişiyor?",
+      "tittel_no": "Nye satser hos Nav fra nyttår",
+      "tr": "NAV'ın 2027 listesine göre 1 Ocak'tan itibaren dagpenger ve arbeidsavklaringspenger (AAP) alanların çocuk eki 38 krondan 39 krona çıkıyor. Tiltakspenger 327 kron, çocuk eki 58 kron oluyor. Çocuk bakımı desteğinin (stønad til barnetilsyn) yıllık üst sınırı bir çocuk için 60.324, iki çocuk için 78.684, üç ve daha fazla çocuk için 89.184 kron. Grunnstønad ve hjelpestønad tutarları değişmiyor.",
+      "bakgrunn": "İtiraz yolu da değişiyor: NAV'ın itiraz biriminin (klageinstans) 1 Ocak 2027 ve sonrası tarihli kararlarına karşı başvuru artık doğrudan Trygderetten'e gönderilecek. 31 Aralık 2026 ve öncesi tarihli kararlarda başvuru yine önce NAV'ın itiraz birimine yapılıyor. NAV, listenin değişebileceğini belirtiyor; kendi durumunuz için resmi sayfaya bakmak gerekir.",
+      "no": "Nav har laget en liste over nye regler og satser for 2027. Barnetillegget for dagpenger og arbeidsavklaringspenger øker fra 38 til 39 kroner. Støtten til barnepass øker også litt. Noen satser er like som før. Fra 1. januar skal du sende en anke direkte til Trygderetten hvis vedtaket er fra 2027.",
+      "ord": [
+        {
+          "no": "barnetillegg",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "çocuk eki (ödemeye eklenen tutar)",
+          "setning": "Fra 1. januar 2027 øker barnetillegget fra 38 til 39 kroner.",
+          "form": "barnetillegget",
+          "setning_tr": "1 Ocak 2027'den itibaren çocuk eki 38 krondan 39 krona çıkıyor."
+        },
+        {
+          "no": "endring",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "değişiklik",
+          "setning": "Her finner du en oversikt over de viktigste endringene i regelverk og satser fra 2027.",
+          "form": "endringene",
+          "setning_tr": "Burada 2027'den itibaren kurallardaki ve tutarlardaki en önemli değişikliklerin özetini bulabilirsin."
+        },
+        {
+          "no": "sats",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "belirlenmiş tutar, oran",
+          "setning": "Ny sats fra 1. januar er 327 kroner for tiltakspenger og 58 kroner for barnetillegget.",
+          "form": "sats",
+          "setning_tr": "1 Ocak'tan itibaren yeni tutar tiltakspenger için 327 kron, çocuk eki için 58 kron."
+        },
+        {
+          "no": "gjelde",
+          "klasse": "verb",
+          "tr": "geçerli olmak, kapsamak",
+          "setning": "Nytt arbeidsulykkebegrep gjelder fra og med 1. januar 2027.",
+          "form": "gjelder",
+          "setning_tr": "Yeni iş kazası tanımı 1 Ocak 2027'den itibaren geçerli."
+        }
+      ],
+      "kilde": {
+        "navn": "NAV",
+        "url": "https://www.nav.no/regelendringer-2027",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "1 Ocak 2027 ve sonrası tarihli NAV itiraz kararlarına karşı başvuru nereye gönderilecek?",
+        "svar": [
+          "Belediyeye",
+          "Doğrudan Trygderetten'e",
+          "Polise"
+        ],
+        "riktig": 1
+      },
+      "konular": [
+        "hak"
+      ],
+      "publisert": "2026-12-22T09:00:00+01:00"
+    },
+    {
+      "id": "2026-12-23-tolk",
+      "seksjon": "norge",
+      "tema": "samfunn",
+      "tittel_tr": "Kamu kurumlarında tercüman kuralı 1 Ocak'ta sıkılaşıyor",
+      "tittel_no": "Offentlige kontorer må bruke kvalifisert tolk",
+      "tr": "1 Ocak'tan itibaren kamu kurumlarının kullandığı tercüman kural olarak nitelikli olmak zorunda: En azından iki dilli sınavı geçmiş ve tercümanın sorumlulukları kursunu tamamlamış olmalı. Kural hastane, NAV, çocuk koruma, polis, okul ve kreş gibi yerleri kapsıyor. Entegrasyon kurumu IMDi'ye göre bugün her dört tercüme görevinden biri niteliksiz tercümanla yapılıyor.",
+      "bakgrunn": "Şimdiye kadar kurumların genel bir istisna hakkı vardı; bu yılbaşında bitiyor. Acil durumlarda ya da nitelikli tercümanı beklemek uygun değilse yine istisna yapılabiliyor. IMDi, günlük hayatta iyi Norveççe konuşan birinin bile karmaşık bilgileri ve uzmanlık terimlerini anlamakta zorlanabileceğini hatırlatıyor. Kendi durumunuz için IMDi'nin sayfasına bakabilirsiniz.",
+      "no": "Noen mennesker trenger tolk på sykehuset, hos Nav eller på skolen. Fra 1. januar må tolken vanligvis være kvalifisert. Det betyr at tolken har bestått en språktest og tatt et kurs. I dag er én av fire tolker i det offentlige ikke kvalifisert. I en nødsituasjon kan reglene være annerledes.",
+      "ord": [
+        {
+          "no": "tolk",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "tercüman",
+          "setning": "Hvert fjerde tolkeoppdrag i offentlig sektor blir i dag utført av en ukvalifisert tolk.",
+          "form": "tolk",
+          "setning_tr": "Bugün kamu sektöründe her dört tercüme görevinden biri niteliksiz bir tercüman tarafından yapılıyor."
+        },
+        {
+          "no": "misforståelse",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "yanlış anlama",
+          "setning": "– Når språket står i veien, kan viktig informasjon gå tapt og misforståelser oppstå.",
+          "form": "misforståelser",
+          "setning_tr": "– Dil engel olduğunda önemli bilgiler kaybolabilir ve yanlış anlamalar ortaya çıkabilir."
+        },
+        {
+          "no": "oppstå",
+          "klasse": "verb",
+          "tr": "ortaya çıkmak",
+          "setning": "– Når språket står i veien, kan viktig informasjon gå tapt og misforståelser oppstå.",
+          "form": "oppstå",
+          "setning_tr": "– Dil engel olduğunda önemli bilgiler kaybolabilir ve yanlış anlamalar ortaya çıkabilir."
+        },
+        {
+          "no": "kvalifisert",
+          "klasse": "adj",
+          "tr": "nitelikli",
+          "setning": "Fra 1. januar skal tolken som hovedregel være kvalifisert.",
+          "form": "kvalifisert",
+          "setning_tr": "1 Ocak'tan itibaren tercüman kural olarak nitelikli olmalı."
+        }
+      ],
+      "kilde": {
+        "navn": "IMDi",
+        "url": "https://www.imdi.no/aktuelt/nyheter/endrer-kravene-til-bruk-av-tolk/",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Yeni kurala göre tercüman en az ne yapmış olmalı?",
+        "svar": [
+          "Norveç'te üniversite bitirmiş olmalı",
+          "Beş yıl NAV'da çalışmış olmalı",
+          "İki dilli sınavı geçip kurs almış olmalı"
+        ],
+        "riktig": 2
+      },
+      "konular": [
+        "hak"
+      ],
+      "publisert": "2026-12-15T09:00:00+01:00"
+    },
+    {
+      "id": "2026-12-23-minstelonn",
+      "seksjon": "norge",
+      "tema": "landbruk",
+      "tittel_tr": "Tarım ve seracılıkta asgari ücret arttı",
+      "tittel_no": "Høyere minstelønn i jordbruket",
+      "tr": "İş Denetimi Kurumu'na (Arbeidstilsynet) göre 22 Aralık'tan itibaren tarım, bahçe ve sera işlerinde bütün asgari ücretler saatte 10,50 kron arttı. Örneğin vasıfsız, kadrolu çalışanın asgari saat ücreti 182,80 krondan 193,30 krona çıktı. Meslek belgeli çalışanlara verilen 14,50 kronluk ek değişmedi. Kurallar artık Svalbard'da da geçerli.",
+      "bakgrunn": "Norveç'te genel bir asgari ücret yok; yasal asgari ücret yalnızca on sektörde var. Diğer dokuz sektörün ücretleri 6 Kasım'da yükselmişti. Tarım ve seralarda birçok yabancı işçi çalışıyor. Yaşa ve sözleşme türüne göre ücretler değişebilir; kendi durumunuz için Arbeidstilsynet'in resmi sayfasındaki tabloya bakmak gerekir.",
+      "no": "Norge har ikke minstelønn i alle jobber, men ti bransjer har det. Nå øker lønnen i jordbruk og gartneri. Alle satser øker med 10,50 kroner i timen. En fast ansatt uten fagutdanning skal ha minst 193,30 kroner i timen. De nye reglene startet 22. desember.",
+      "ord": [
+        {
+          "no": "minstelønn",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "asgari ücret",
+          "setning": "For eksempel øker minstelønnen for ufaglærte fast ansatte fra 182,80 til 193,30 kroner i timen.",
+          "form": "minstelønnen",
+          "setning_tr": "Örneğin vasıfsız kadrolu çalışanların asgari ücreti saatte 182,80 krondan 193,30 krona çıkıyor."
+        },
+        {
+          "no": "ansatt",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "çalışan",
+          "setning": "For eksempel øker minstelønnen for ufaglærte fast ansatte fra 182,80 til 193,30 kroner i timen.",
+          "form": "ansatte",
+          "setning_tr": "Örneğin vasıfsız kadrolu çalışanların asgari ücreti saatte 182,80 krondan 193,30 krona çıkıyor."
+        },
+        {
+          "no": "ufaglært",
+          "klasse": "adj",
+          "tr": "vasıfsız, meslek belgesi olmayan",
+          "setning": "For eksempel øker minstelønnen for ufaglærte fast ansatte fra 182,80 til 193,30 kroner i timen.",
+          "form": "ufaglærte",
+          "setning_tr": "Örneğin vasıfsız kadrolu çalışanların asgari ücreti saatte 182,80 krondan 193,30 krona çıkıyor."
+        },
+        {
+          "no": "utvide",
+          "klasse": "verb",
+          "tr": "genişletmek",
+          "setning": "Samtidig blir reglene utvidet til å gjelde også på Svalbard.",
+          "form": "utvidet",
+          "setning_tr": "Aynı zamanda kurallar Svalbard'da da geçerli olacak şekilde genişletiliyor."
+        }
+      ],
+      "kilde": {
+        "navn": "Arbeidstilsynet",
+        "url": "https://www.arbeidstilsynet.no/nyheter/hoyere-minstelonn-i-jordbruk-og-gartneri-fra-22.-desember",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Tarım ve seracılıkta asgari ücretler saatte ne kadar arttı?",
+        "svar": [
+          "10,50 kron",
+          "14,50 kron",
+          "5 kron"
+        ],
+        "riktig": 0
+      },
+      "konular": [
+        "hak",
+        "is"
+      ],
+      "publisert": "2026-12-17T09:00:00+01:00"
+    },
+    {
+      "id": "2026-12-23-fyrverkeri",
+      "seksjon": "norge",
+      "tema": "samfunn",
+      "tittel_tr": "117'den fazla belediyede öneri: Özel havai fişek yasaklansın",
+      "tittel_no": "Mange vil forby privat fyrverkeri",
+      "tr": "Gönüllüler, devletin Minsak.no sitesinde 117'den fazla belediyede özel havai fişek kullanımına karşı halk önerisi başlattı. Birçok yerde, konunun belediye meclisine gelmesi için gereken imza birkaç günde toplandı. Hayvanları koruma derneği Dyrebeskyttelsen Norge, amacın hayvanlar ve insanlar için daha güvenli bir yılbaşı olduğunu söylüyor.",
+      "bakgrunn": "Meclis (Stortinget) bu yıl hükümetten, belediyelere özel havai fişeği sınırlama ya da yasaklama yetkisi vermesini istedi. Ulusal kural henüz çıkmadığı için öneriler tek başına yasak anlamına gelmiyor. Minsak.no üzerinden belediye sakinleri siyasetçilere öneri sunabiliyor. Havai fişek sesi, savaş yaşamış insanlar için de zor olabiliyor.",
+      "no": "Mange nordmenn skyter opp fyrverkeri på nyttårsaften. Nå vil noen forby privat fyrverkeri. De har laget innbyggerforslag i over 117 kommuner. Flere steder har de fått nok underskrifter, så politikerne kan diskutere saken. De ønsker en tryggere kveld for både dyr og mennesker.",
+      "ord": [
+        {
+          "no": "underskrift",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "imza",
+          "setning": "Flere steder har det på få dager kommet inn nok underskrifter til å kunne få løftet saken i kommunestyret.",
+          "form": "underskrifter",
+          "setning_tr": "Birçok yerde, konuyu belediye meclisine taşımaya yetecek kadar imza birkaç günde toplandı."
+        },
+        {
+          "no": "kommunestyre",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "belediye meclisi",
+          "setning": "Flere steder har det på få dager kommet inn nok underskrifter til å kunne få løftet saken i kommunestyret.",
+          "form": "kommunestyret",
+          "setning_tr": "Birçok yerde, konuyu belediye meclisine taşımaya yetecek kadar imza birkaç günde toplandı."
+        },
+        {
+          "no": "forby",
+          "klasse": "verb",
+          "tr": "yasaklamak",
+          "setning": "Stortinget har tidligere i år bedt regjeringen gi kommunene adgang til å regulere eller forby privat fyrverkeri.",
+          "form": "forby",
+          "setning_tr": "Meclis bu yıl hükümetten, belediyelere özel havai fişeği düzenleme ya da yasaklama yetkisi vermesini istedi."
+        },
+        {
+          "no": "fyrverkeri",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "havai fişek",
+          "setning": "Stortinget har tidligere i år bedt regjeringen gi kommunene adgang til å regulere eller forby privat fyrverkeri.",
+          "form": "fyrverkeri",
+          "setning_tr": "Meclis bu yıl hükümetten, belediyelere özel havai fişeği düzenleme ya da yasaklama yetkisi vermesini istedi."
+        }
+      ],
+      "kilde": {
+        "navn": "Agderposten (NTB)",
+        "url": "https://www.agderposten.no/nyheter/n/JnEwVP/innbyggerforslag-mot-privat-fyrverkeri-opprettet-i-over-117-kommuner",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Havai fişek önerileri hangi sitede başlatıldı?",
+        "svar": [
+          "Finn.no",
+          "Minsak.no",
+          "Yr.no"
+        ],
+        "riktig": 1
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/New_year_in_Oslo_2005_1.JPG/960px-New_year_in_Oslo_2005_1.JPG",
+        "kreditt": "Bjørn Erik Pedersen",
+        "_original": "https://upload.wikimedia.org/wikipedia/commons/d/dc/New_year_in_Oslo_2005_1.JPG",
+        "lisens": "CC BY-SA 3.0",
+        "lisens_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "side": "https://commons.wikimedia.org/wiki/File:New_year_in_Oslo_2005_1.JPG",
+        "_tittel": "File:New year in Oslo 2005 1.JPG",
+        "alt": "Oslo'da yılbaşı havai fişekleri (2005)"
+      },
+      "publisert": "2026-12-22T17:11:29+01:00"
+    },
+    {
+      "id": "2026-12-23-ledighet",
+      "seksjon": "agder",
+      "tema": "okonomi",
+      "tittel_tr": "Tvedestrand'da işsizlik arttı, Agder'de oran yüzde 1,9",
+      "tittel_no": "Flere uten jobb i Tvedestrand",
+      "tr": "NAV'ın aralık rakamlarına göre Tvedestrand'da 76 kişi tamamen işsiz; bu, geçen yıldan 10 kişi fazla. Oran yüzde 2,5 ile Agder ortalamasının (yüzde 1,9) ve ülke ortalamasının (yüzde 2,0) üstünde. Vegårshei'de oran yüzde 2,3'e çıktı, Åmli'de ise yüzde 1,1'e düştü.",
+      "bakgrunn": "Agder'de toplam 3.084 kişi tamamen işsiz; geçen yılın aralık ayına göre 135 kişi az. NAV'a göre ülkede en çok açık iş sağlık ve bakım alanında: aralıkta yaklaşık 6.600 ilan. Küçük belediyelerde birkaç kişilik değişim bile oranı hızla etkiler.",
+      "no": "Nav har nye tall om arbeidsledighet. I Tvedestrand er 76 personer helt uten jobb. Det er ti flere enn i fjor. Også i Vegårshei har tallet økt. I Åmli er det bare ni personer som er helt ledige. I hele Agder er 1,9 prosent uten jobb.",
+      "ord": [
+        {
+          "no": "arbeidsledighet",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "işsizlik",
+          "setning": "Ferske tall fra NAV viser arbeidsledigheten i Tvedestrand og Vegårshei ligger over fylkessnittet, mens Åmli er blant kommunene med lavest ledighetsprosenter.",
+          "form": "arbeidsledigheten",
+          "setning_tr": "NAV'ın yeni rakamları, Tvedestrand ve Vegårshei'de işsizliğin il ortalamasının üstünde olduğunu, Åmli'nin ise en düşük oranlı belediyeler arasında yer aldığını gösteriyor."
+        },
+        {
+          "no": "utgjøre",
+          "klasse": "verb",
+          "tr": "oluşturmak, etmek",
+          "setning": "På landsbasis utgjør ledigheten 2,0 prosent.",
+          "form": "utgjør",
+          "setning_tr": "Ülke genelinde işsizlik yüzde 2,0'yi buluyor."
+        },
+        {
+          "no": "ledig",
+          "klasse": "adj",
+          "tr": "boşta, işsiz",
+          "setning": "Ved utgangen av desember var 25 personer helt ledige.",
+          "form": "ledige",
+          "setning_tr": "Aralık sonunda 25 kişi tamamen işsizdi."
+        }
+      ],
+      "kilde": {
+        "navn": "Tvedestrandsposten",
+        "url": "https://www.tvedestrandsposten.no/nye-tall-om-arbeidsledigheten-her/s/80-52-17259",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Üç belediyeden hangisinde işsizlik oranı en düşük?",
+        "svar": [
+          "Tvedestrand",
+          "Vegårshei",
+          "Åmli"
+        ],
+        "riktig": 2
+      },
+      "yer": [
+        "tvedestrand",
+        "vegarshei",
+        "amli",
+        "agder"
+      ],
+      "konular": [
+        "is",
+        "hak"
+      ],
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Tvedestrand_Brygga.jpg/960px-Tvedestrand_Brygga.jpg",
+        "kreditt": "OleKj",
+        "_original": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Tvedestrand_Brygga.jpg",
+        "lisens": "CC BY-SA 3.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Tvedestrand_Brygga.jpg",
+        "_tittel": "File:Tvedestrand Brygga.jpg",
+        "alt": "Tvedestrand rıhtımı"
+      },
+      "publisert": "2026-12-22T12:05:30+01:00"
+    },
+    {
+      "id": "2026-12-23-sfo-tvedestrand",
+      "seksjon": "agder",
+      "tema": "utdanning",
+      "tittel_tr": "Tvedestrand: Kreş ve SFO'da yeni saatler ve fiyatlar",
+      "tittel_no": "Nye regler for barnehage og SFO i Tvedestrand",
+      "tr": "Tvedestrand belediye meclisi, 16 Aralık'taki bütçe kararıyla kreş ve SFO'da (okul sonrası bakım) değişiklik yaptı. Tvedestrand ilkokulundaki SFO, 1 Nisan 2027'den itibaren 07.30–16.00 arasında açık olacak ve paskalya tatilinde kapalı kalacak. Tatil SFO'sunun günlük ücreti 1 Nisan'da 300 krondan 400 krona çıkıyor.",
+      "bakgrunn": "Belediyenin üç kreşinde (Bronsbu, Holt ve Lyngbakken) planlama günü sayısı da yılda 5'ten 7'ye yükseliyor. Planlama günlerinde kreş çocuklara kapalıdır, yani çalışan ebeveynlerin başka çözüm bulması gerekir. Kreşler tarihleri en kısa sürede duyuracak. Ayrıntılar için belediyenin sayfasına bakılabilir.",
+      "no": "Kommunestyret i Tvedestrand har bestemt noe nytt om barnehage og SFO. De kommunale barnehagene får sju planleggingsdager, ikke fem. SFO skal være stengt i påsken. Fra 1. april er SFO åpen fra 07.30 til 16.00. En dag på ferie-SFO koster da 400 kroner, mot 300 kroner nå.",
+      "ord": [
+        {
+          "no": "foresatt",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "veli",
+          "setning": "Under følger en oversikt over punkter som er av betydning for foresatte med barn i kommunale barnehager og i SFO",
+          "form": "foresatte",
+          "setning_tr": "Aşağıda, belediye kreşlerinde ve SFO'da çocuğu olan veliler için önemli maddelerin özeti yer alıyor."
+        },
+        {
+          "no": "planleggingsdag",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "planlama günü (kreş kapalı)",
+          "setning": "Kommunestyret vedtok i desember å øke antall planleggingsdager fra 5 til 7 dager i Bronsbu barnehage, Holt barnehage og Lyngbakken barnehage.",
+          "form": "planleggingsdager",
+          "setning_tr": "Belediye meclisi aralıkta Bronsbu, Holt ve Lyngbakken kreşlerinde planlama günü sayısını 5'ten 7'ye çıkarmaya karar verdi."
+        },
+        {
+          "no": "vedta",
+          "klasse": "verb",
+          "tr": "karar almak, kabul etmek",
+          "setning": "Kommunestyret vedtok i desember å øke antall planleggingsdager fra 5 til 7 dager i Bronsbu barnehage, Holt barnehage og Lyngbakken barnehage.",
+          "form": "vedtok",
+          "setning_tr": "Belediye meclisi aralıkta Bronsbu, Holt ve Lyngbakken kreşlerinde planlama günü sayısını 5'ten 7'ye çıkarmaya karar verdi."
+        }
+      ],
+      "kilde": {
+        "navn": "Tvedestrand kommune",
+        "url": "https://www.tvedestrand.kommune.no/informasjon-og-kunngjoringer-fra-kommunen/kommunestyrets-budsjettvedtaks-betydning-for-barnehage-og-sfo.38828.aspx",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Tatil SFO'sunun günlük ücreti 1 Nisan'dan itibaren kaç kron olacak?",
+        "svar": [
+          "300",
+          "400",
+          "500"
+        ],
+        "riktig": 1
+      },
+      "yer": [
+        "tvedestrand"
+      ],
+      "publisert": "2026-12-18T12:55:00+01:00",
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Tvedestrand_med_kirken_og_middelskolen.jpg/960px-Tvedestrand_med_kirken_og_middelskolen.jpg",
+        "kreditt": "Far min",
+        "_original": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Tvedestrand_med_kirken_og_middelskolen.jpg",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Tvedestrand_med_kirken_og_middelskolen.jpg",
+        "_tittel": "File:Tvedestrand med kirken og middelskolen.jpg",
+        "alt": "Tvedestrand'dan görünüm"
+      }
+    },
+    {
+      "id": "2026-12-23-faktura-grimstad",
+      "seksjon": "agder",
+      "tema": "okonomi",
+      "tittel_tr": "Grimstad: Belediye konutlarının aralık kira faturaları hatalı",
+      "tittel_no": "Feil på husleiefaktura i Grimstad",
+      "tr": "Grimstad belediyesi, belediye konutları ve 24 saat bakımlı konutlar için gönderilen aralık kira faturalarında hata olduğunu açıkladı. Faturalardaki KID numarası yanlış; bu yüzden normal yoldan ödenemiyor ve AvtaleGiro (otomatik ödeme) çalışmıyor. Belediye, doğru KID numaralı yeni faturaların 21 Aralık'ta gönderileceğini duyurdu.",
+      "bakgrunn": "KID, ödemenin kime ve neye ait olduğunu gösteren numaradır; yanlışsa ödeme doğru yere ulaşmaz. Belediyeye göre hata ve gecikme, yeni bir bilgisayar sistemine geçişten kaynaklanıyor. Belediye konutunda oturanlar arasında mülteciler de olabiliyor. Sorusu olanlar belediyenin sayfasından iletişim bilgilerini bulabilir.",
+      "no": "Noen som bor i kommunal bolig i Grimstad, har fått feil faktura. KID-nummeret på fakturaen for desember er feil. Derfor kan de ikke betale på vanlig måte. AvtaleGiro virker heller ikke. Kommunen sender ut nye fakturaer med riktig nummer.",
+      "ord": [
+        {
+          "no": "faktura",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "fatura",
+          "setning": "Fakturaene er sendt ut med feil KID-nummer.",
+          "form": "Fakturaene",
+          "setning_tr": "Faturalar yanlış KID numarasıyla gönderildi."
+        },
+        {
+          "no": "betale",
+          "klasse": "verb",
+          "tr": "ödemek",
+          "setning": "Det betyr at det ikke er mulig å betale fakturaene som vanlig, og at eksisterende AvtaleGiro-avtaler ikke fungerer.",
+          "form": "betale",
+          "setning_tr": "Bu, faturaların normal şekilde ödenemeyeceği ve mevcut AvtaleGiro anlaşmalarının çalışmayacağı anlamına geliyor."
+        },
+        {
+          "no": "forsinkelse",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "gecikme",
+          "setning": "Feilen og forsinkelsen skyldes overgang til nytt fagsystem.",
+          "form": "forsinkelsen",
+          "setning_tr": "Hata ve gecikme, yeni sisteme geçişten kaynaklanıyor."
+        },
+        {
+          "no": "skyldes",
+          "klasse": "verb",
+          "tr": "-den kaynaklanmak",
+          "setning": "Feilen og forsinkelsen skyldes overgang til nytt fagsystem.",
+          "form": "skyldes",
+          "setning_tr": "Hata ve gecikme, yeni sisteme geçişten kaynaklanıyor."
+        }
+      ],
+      "kilde": {
+        "navn": "Grimstad kommune",
+        "url": "https://www.grimstad.kommune.no/nyheter/feil-pa-faktura-for-desember.51806.aspx",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Grimstad'daki faturalarda ne yanlıştı?",
+        "svar": [
+          "KID numarası",
+          "Kira tutarı",
+          "Kiracının adı"
+        ],
+        "riktig": 0
+      },
+      "yer": [
+        "grimstad"
+      ],
+      "konular": [
+        "hak"
+      ],
+      "publisert": "2026-12-21T10:18:00+01:00"
+    },
+    {
+      "id": "2026-12-23-ja-forskning",
+      "seksjon": "agder",
+      "tema": "utdanning",
+      "tittel_tr": "«Ja»nın elli tonu: Agder Üniversitesi küçük kelimeleri araştırıyor",
+      "tittel_no": "Forsker på det lille ordet «ja»",
+      "tr": "Agder Üniversitesi'nden Profesör Jan Svennevig, Norveççede «ja» demenin farklı yollarını araştırıyor. Ona göre bu kelimeler sohbetin trafik ışıkları gibi: «mhm» yeşil ışık, yani «devam et». «Å ja» şaşkınlık gösterir ve daha çok bilgi ister. «Jada» ise kırmızı ışık olabilir: «Bunu zaten biliyorum» ya da «Pek inanmadım».",
+      "bakgrunn": "Araştırma ayrıca «javel» kelimesinin gençler ve orta yaşlılar arasında neredeyse kaybolduğunu, yerine «okei» kullanıldığını gösteriyor. Dil öğrenenler için güzel bir ipucu: Karşınızdaki konuşurken «mhm» ya da «å ja» demek, dinlediğinizi gösterir. Svennevig, bu kelimelerden kaçınmaya gerek olmadığını, sohbeti akıcı yaptıklarını söylüyor.",
+      "no": "Det finnes mange måter å si ja på. Jan Svennevig er professor ved Universitetet i Agder, og han forsker på dette. «Mhm» betyr at den andre kan fortsette å snakke. «Å ja» viser at du er overrasket. «Jada» kan bety at du har hørt det før. Unge sier nesten aldri «javel», de sier «okei».",
+      "ord": [
+        {
+          "no": "samtale",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "sohbet, konuşma",
+          "setning": "Han jobber med et forskningsprosjekt om «ja» og de andre ordene vi bruker for å vise at vi følger med i en samtale.",
+          "form": "samtale",
+          "setning_tr": "«Ja» ve bir sohbeti takip ettiğimizi göstermek için kullandığımız diğer kelimeler üzerine bir araştırma projesinde çalışıyor."
+        },
+        {
+          "no": "følge med",
+          "klasse": "uttrykk",
+          "tr": "takip etmek, dikkatle dinlemek",
+          "setning": "Han jobber med et forskningsprosjekt om «ja» og de andre ordene vi bruker for å vise at vi følger med i en samtale.",
+          "form": "følger med",
+          "setning_tr": "«Ja» ve bir sohbeti takip ettiğimizi göstermek için kullandığımız diğer kelimeler üzerine bir araştırma projesinde çalışıyor."
+        },
+        {
+          "no": "bety",
+          "klasse": "verb",
+          "tr": "anlamına gelmek",
+          "setning": "Til slutt har man «jada», som avhengig av kontekst og tonefall, kan bety alt fra «jeg har hørt dette før» til et overbærende «jeg tror ikke helt på det du sier».",
+          "form": "bety",
+          "setning_tr": "Son olarak «jada» var; bağlama ve ses tonuna göre «bunu daha önce duydum»dan hoşgörülü bir «söylediğine pek inanmıyorum»a kadar her anlama gelebilir."
+        },
+        {
+          "no": "unngå",
+          "klasse": "verb",
+          "tr": "kaçınmak",
+          "setning": "– Man trenger ikke å unngå å bruke interjeksjoner.",
+          "form": "unngå",
+          "setning_tr": "– Ünlem kelimeleri kullanmaktan kaçınmak gerekmez."
+        }
+      ],
+      "kilde": {
+        "navn": "NRK Sørlandet",
+        "url": "https://www.nrk.no/50-shades-of-ja-1.18091955",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Svennevig'e göre «mhm» sohbette ne anlama geliyor?",
+        "svar": [
+          "«Sus artık»",
+          "«Devam et, dinliyorum»",
+          "«Sana inanmıyorum»"
+        ],
+        "riktig": 1
+      },
+      "yer": [
+        "kristiansand"
+      ],
+      "konular": [
+        "toplum"
+      ],
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Universitetet_i_Agder_080720086001.jpg/960px-Universitetet_i_Agder_080720086001.jpg",
+        "kreditt": "Bjoertvedt",
+        "_original": "https://upload.wikimedia.org/wikipedia/commons/2/26/Universitetet_i_Agder_080720086001.jpg",
+        "lisens": "CC BY-SA 3.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Universitetet_i_Agder_080720086001.jpg",
+        "_tittel": "File:Universitetet i Agder 080720086001.jpg",
+        "alt": "Agder Üniversitesi"
+      },
+      "publisert": "2026-12-22T11:15:06+01:00"
+    },
+    {
+      "id": "2026-12-23-hjemmebesok-arendal",
+      "seksjon": "agder",
+      "tema": "helse",
+      "tittel_tr": "Arendal: Hastalık izinleri yüzünden evde bakım ziyaretleri ertelenebilir",
+      "tittel_no": "Mange ansatte er syke i Arendal",
+      "tr": "Arendal belediyesinin sağlık ve bakım hizmetlerinde çok sayıda çalışan hasta. Agderposten'in haberine göre bu durum Noel öncesinde personel sıkıntısına yol açıyor ve evde bakım ziyaretlerini etkileyebilir; bazı ziyaretlerin ertelenmesi gerekebilir.",
+      "bakgrunn": "Evde bakım (hjemmetjeneste), yaşlı ve hasta kişilere evlerinde sağlık ve günlük yaşam yardımı sunar. Bölgede grip ve covid yaygın; Sørlandet sykehus da ziyaret kuralları getirdi. Haberin tamamı yalnızca Agderposten abonelerine açık, burada herkese açık girişteki bilgi var.",
+      "no": "Mange som jobber med helse og omsorg i Arendal, er syke nå. Det er snart jul, og kommunen har for få folk på jobb. Noen får hjelp hjemme hver dag eller hver uke. Kommunen må kanskje utsette noen av disse besøkene.",
+      "ord": [
+        {
+          "no": "sykdom",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "hastalık",
+          "setning": "Mye sykdom blant ansatte i helse- og omsorgstjenestene i Arendal fører til en krevende bemanningssituasjon inn mot jul.",
+          "form": "sykdom",
+          "setning_tr": "Arendal'daki sağlık ve bakım hizmetlerinde çalışanlar arasındaki yaygın hastalık, Noel öncesinde zorlu bir personel durumuna yol açıyor."
+        },
+        {
+          "no": "føre til",
+          "klasse": "uttrykk",
+          "tr": "-e yol açmak",
+          "setning": "Mye sykdom blant ansatte i helse- og omsorgstjenestene i Arendal fører til en krevende bemanningssituasjon inn mot jul.",
+          "form": "fører til",
+          "setning_tr": "Arendal'daki sağlık ve bakım hizmetlerinde çalışanlar arasındaki yaygın hastalık, Noel öncesinde zorlu bir personel durumuna yol açıyor."
+        },
+        {
+          "no": "krevende",
+          "klasse": "adj",
+          "tr": "zorlu",
+          "setning": "Mye sykdom blant ansatte i helse- og omsorgstjenestene i Arendal fører til en krevende bemanningssituasjon inn mot jul.",
+          "form": "krevende",
+          "setning_tr": "Arendal'daki sağlık ve bakım hizmetlerinde çalışanlar arasındaki yaygın hastalık, Noel öncesinde zorlu bir personel durumuna yol açıyor."
+        },
+        {
+          "no": "utsette",
+          "klasse": "verb",
+          "tr": "ertelemek",
+          "setning": "Høyt sykefravær - kan måtte utsette hjemmebesøk",
+          "form": "utsette",
+          "setning_tr": "Yüksek hastalık izni oranı: Ev ziyaretleri ertelenmek zorunda kalabilir."
+        }
+      ],
+      "kilde": {
+        "navn": "Agderposten",
+        "url": "https://www.agderposten.no/nyheter/n/nLwrVL/hoeyt-sykefravaer-i-kommunen-kan-maatte-utsette-hjemmebesoek",
+        "abonnement": true
+      },
+      "quiz": {
+        "q": "Arendal'da ev ziyaretleri neden ertelenebilir?",
+        "svar": [
+          "Yollar kapalı olduğu için",
+          "Çok sayıda çalışan hasta olduğu için",
+          "Çalışanlar grevde olduğu için"
+        ],
+        "riktig": 1
+      },
+      "yer": [
+        "arendal"
+      ],
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Arendal_kulturr%C3%A5dhus_2015.jpg/960px-Arendal_kulturr%C3%A5dhus_2015.jpg",
+        "kreditt": "logopop",
+        "_original": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Arendal_kulturr%C3%A5dhus_2015.jpg",
+        "lisens": "CC BY-SA 3.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Arendal_kulturr%C3%A5dhus_2015.jpg",
+        "_tittel": "File:Arendal kulturrådhus 2015.jpg",
+        "alt": "Arendal belediye ve kültür binası"
+      },
+      "publisert": "2026-12-22T14:15:40+01:00"
+    },
+    {
+      "id": "2026-12-23-rostyslav-risor",
+      "seksjon": "agder",
+      "tema": "politikk",
+      "tittel_tr": "Ukraynalı Rostyslav (22) Risør'de siyasete giriyor",
+      "tittel_no": "Rostyslav fra Ukraina blir med i politikken i Risør",
+      "tr": "Ukraynalı Rostyslav Platko (22), Risør'de İşçi Partisi'nin (Arbeiderpartiet) aday listesinde yer alıyor. Aust Agder Blad'a göre Platko, 15 yaşındayken hiç İngilizce bilmeden Avrupa Konseyi'nde konuşma yapmıştı. Siyaseti «biraz aşk gibi» diye anlatıyor.",
+      "bakgrunn": "Norveç'te gelecek sonbaharda yerel seçimler var. Yerel siyasette göçmen kökenli adaylar, yeni gelenlerin sesinin duyulmasına katkı sağlayabilir. Yerel seçimde oy ve adaylık koşulları için valg.no resmi kaynaktır. Haberin tamamı yalnızca abonelere açık, burada herkese açık girişteki bilgi var.",
+      "no": "Rostyslav Platko er 22 år og kommer fra Ukraina. Nå vil han være med i politikken i Risør. Han står på listen til Arbeiderpartiet. Da han var 15 år, holdt han en tale i Europarådet. Den gangen kunne han ikke engelsk.",
+      "ord": [
+        {
+          "no": "steg",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "adım",
+          "setning": "Nå tar Rostyslav Platko (22) steget inn i Risør-politikken med listeplass for Arbeiderpartiet",
+          "form": "steget",
+          "setning_tr": "Şimdi Rostyslav Platko (22), İşçi Partisi listesindeki yeriyle Risør siyasetine adım atıyor."
+        },
+        {
+          "no": "tale",
+          "klasse": "verb",
+          "tr": "konuşma yapmak",
+          "setning": "Som 15-åring talte han i Europarådet uten å kunne et ord engelsk.",
+          "form": "talte",
+          "setning_tr": "15 yaşındayken tek kelime İngilizce bilmeden Avrupa Konseyi'nde konuşma yaptı."
+        },
+        {
+          "no": "kjærlighet",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "aşk, sevgi",
+          "setning": "Ukrainske Rostyslav (22) går inn i risørpolitikken: – Politikk er litt som kjærlighet",
+          "form": "kjærlighet",
+          "setning_tr": "Ukraynalı Rostyslav (22) Risør siyasetine giriyor: – Siyaset biraz aşk gibi"
+        }
+      ],
+      "kilde": {
+        "navn": "Aust Agder Blad",
+        "url": "https://www.austagderblad.no/ukrainske-rostyslav-22-gar-inn-i-risorpolitikken-politikk-er-litt-som-kjarlighet/f/80-6-21637",
+        "abonnement": true
+      },
+      "quiz": {
+        "q": "Rostyslav Platko hangi partinin listesinde?",
+        "svar": [
+          "Arbeiderpartiet",
+          "Høyre",
+          "Senterpartiet"
+        ],
+        "riktig": 0
+      },
+      "yer": [
+        "risor"
+      ],
+      "konular": [
+        "hak"
+      ],
+      "publisert": "2026-12-20T18:00:00+01:00"
+    },
+    {
+      "id": "2026-12-23-eastwood",
+      "seksjon": "verden",
+      "tema": "kultur",
+      "tittel_tr": "Clint Eastwood 96 yaşında öldü",
+      "tittel_no": "Clint Eastwood er død",
+      "tr": "Amerikalı oyuncu ve yönetmen Clint Eastwood, Kaliforniya'nın Carmel kentindeki evinde 96 yaşında hayatını kaybetti. 1960'larda Sergio Leone'nin western filmleriyle ünlendi, 1970'lerde «Dirty Harry» ile dünya yıldızı oldu. «Unforgiven» ve «Million Dollar Baby» filmleriyle dört Oscar kazandı.",
+      "bakgrunn": "Dört ödülün hepsini en iyi film ve en iyi yönetmen dalında aldı; oyunculuk Oscar'ı hiç kazanmadı. 1986–1988 arasında Carmel'in belediye başkanıydı. 94 yaşına geldiği 2024'te bile bir film yönetmişti: «Juror No. 2». Uzun kariyerinin sırrını «İçeriye asla o yaşlı adamı almıyorum» sözüyle anlatmıştı.",
+      "no": "Den amerikanske skuespilleren Clint Eastwood er død. Han ble 96 år gammel og døde hjemme i California. Mange kjenner ham fra westernfilmer og fra «Dirty Harry». Han var også regissør og vant fire Oscar-priser. Han laget sin siste film i 2024.",
+      "ord": [
+        {
+          "no": "skuespiller",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "oyuncu",
+          "setning": "Den amerikanske skuespilleren Clint Eastwood er død, 96 år gammel.",
+          "form": "skuespilleren",
+          "setning_tr": "Amerikalı oyuncu Clint Eastwood 96 yaşında öldü."
+        },
+        {
+          "no": "regissør",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "yönetmen",
+          "setning": "Eastwood markerte seg både foran og bak kamera gjennom flere tiår, blant annet i westernfilmer, Dirty Harry-filmene og som regissør.",
+          "form": "regissør",
+          "setning_tr": "Eastwood onlarca yıl boyunca hem kamera önünde hem arkasında öne çıktı; western filmlerinde, Dirty Harry filmlerinde ve yönetmen olarak."
+        },
+        {
+          "no": "sørge",
+          "klasse": "verb",
+          "tr": "yas tutmak",
+          "setning": "Filmselskapet Warner Bros skriver i et innlegg på X at de sørger over Eastwood.",
+          "form": "sørger",
+          "setning_tr": "Film şirketi Warner Bros, X'teki paylaşımında Eastwood için yas tuttuklarını yazıyor."
+        },
+        {
+          "no": "etterlate seg",
+          "klasse": "uttrykk",
+          "tr": "geride bırakmak",
+          "setning": "Eastwood var gift to ganger og etterlater seg åtte barn, både fra ekteskapene og andre forhold han hadde.",
+          "form": "etterlater seg",
+          "setning_tr": "Eastwood iki kez evlendi ve hem evliliklerinden hem diğer ilişkilerinden sekiz çocuk bıraktı."
+        }
+      ],
+      "kilde": {
+        "navn": "NRK",
+        "url": "https://www.nrk.no/artikkel/clint-eastwood-96-er-dod-1536819",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Eastwood kaç Oscar ödülü kazandı?",
+        "svar": [
+          "Hiç",
+          "İki",
+          "Dört"
+        ],
+        "riktig": 2
+      },
+      "bilde": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Clint_Eastwood_at_2010_New_York_Film_Festival.jpg",
+        "kreditt": "Raffi Asdourian",
+        "_original": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Clint_Eastwood_at_2010_New_York_Film_Festival.jpg",
+        "lisens": "CC BY 2.0",
+        "lisens_url": "https://creativecommons.org/licenses/by/2.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Clint_Eastwood_at_2010_New_York_Film_Festival.jpg",
+        "_tittel": "File:Clint Eastwood at 2010 New York Film Festival.jpg",
+        "alt": "Clint Eastwood, 2010 New York Film Festivali"
+      },
+      "publisert": "2026-12-23T02:45:03+01:00"
+    },
+    {
+      "id": "2026-12-23-trump-eisenkot",
+      "seksjon": "verden",
+      "tema": "krig",
+      "tittel_tr": "Trump: Hamas silah bırakmazsa yeni Gazze saldırısını desteklerim",
+      "tittel_no": "Trump møtte Israels nye statsminister",
+      "tr": "ABD Başkanı Donald Trump, İsrail'in yeni başbakanı Gadi Eisenkot'la Florida'da ilk kez görüştü. Trump, Hamas silahlarını bırakmazsa İsrail'in yeni bir saldırısını destekleyeceğini söyledi. İran için ise «acil bir plan yok» dedi.",
+      "bakgrunn": "İsrail Savunma Bakanı Avigdor Lieberman, Hamas'a silah bırakması için üç ay süre vermişti. Gazze'deki sağlık yetkililerine göre Eisenkot göreve geldiğinden beri İsrail saldırılarında yaklaşık 50 Filistinli öldü; aralarında kadın ve çocuklar da var. BM'ye göre yaklaşık 1,4 milyon kişi çadırlarda ve geçici barınaklarda yaşıyor.",
+      "no": "USAs president Donald Trump har møtt Israels nye statsminister, Gadi Eisenkot. De snakket sammen i nesten to timer i Florida. Trump vil at Hamas skal gi fra seg våpnene. Hvis ikke, vil han støtte et nytt israelsk angrep i Gaza. Mange mennesker i Gaza bor fortsatt i telt.",
+      "ord": [
+        {
+          "no": "våpen",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "silah",
+          "setning": "Hvis Hamas ikke vil gi fra seg våpnene varsler Trump at han vil støtte en ny israelsk offensiv.",
+          "form": "våpnene",
+          "setning_tr": "Hamas silahlarını bırakmak istemezse Trump yeni bir İsrail saldırısını destekleyeceğini duyuruyor."
+        },
+        {
+          "no": "støtte",
+          "klasse": "verb",
+          "tr": "desteklemek",
+          "setning": "Hvis Hamas ikke vil gi fra seg våpnene varsler Trump at han vil støtte en ny israelsk offensiv.",
+          "form": "støtte",
+          "setning_tr": "Hamas silahlarını bırakmak istemezse Trump yeni bir İsrail saldırısını destekleyeceğini duyuruyor."
+        },
+        {
+          "no": "telt",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "çadır",
+          "setning": "Samtidig bor nesten 1,4 millioner mennesker i telt og midlertidige tilfluktsrom, ifølge FN.",
+          "form": "telt",
+          "setning_tr": "Aynı zamanda BM'ye göre yaklaşık 1,4 milyon insan çadırlarda ve geçici sığınaklarda yaşıyor."
+        },
+        {
+          "no": "midlertidig",
+          "klasse": "adj",
+          "tr": "geçici",
+          "setning": "Samtidig bor nesten 1,4 millioner mennesker i telt og midlertidige tilfluktsrom, ifølge FN.",
+          "form": "midlertidige",
+          "setning_tr": "Aynı zamanda BM'ye göre yaklaşık 1,4 milyon insan çadırlarda ve geçici sığınaklarda yaşıyor."
+        }
+      ],
+      "kilde": {
+        "navn": "NRK",
+        "url": "https://www.nrk.no/artikkel/trump-tok-imot-israels-nye-statsminister-opp-til-han-hva-som-skjer-med-hamas-1536818",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "İsrail'in yeni başbakanı kim?",
+        "svar": [
+          "Avigdor Lieberman",
+          "Gadi Eisenkot",
+          "Benjamin Netanyahu"
+        ],
+        "riktig": 1
+      },
+      "publisert": "2026-12-23T01:00:55+01:00"
+    },
+    {
+      "id": "2026-12-23-afghanistan-angrep",
+      "seksjon": "verden",
+      "tema": "krig",
+      "tittel_tr": "Taliban: Pakistan'ın hava saldırısında 12 kişi öldü",
+      "tittel_no": "Minst tolv drept i Afghanistan",
+      "tr": "Taliban hükümetine göre Pakistan'ın Afganistan'a düzenlediği hava saldırısında en az 12 kişi öldü, 20'ye yakın kişi yaralandı. Taliban sözcüsü Hamdullah Fitra, ölenlerin çoğunun kadın ve çocuk olduğunu ve üç sivil evin vurulduğunu söyledi. Pakistan gece saatlerinde henüz açıklama yapmamıştı.",
+      "bakgrunn": "Bilgiler Taliban hükümetinden geliyor; haberde bağımsız bir doğrulama yer almıyor. Pakistan ile Afganistan arasındaki sınır bölgesinde uzun süredir gerilim yaşanıyor.",
+      "no": "Taliban sier at Pakistan har angrepet Afghanistan fra luften. Minst tolv personer er drept. Rundt 20 andre er såret. Ifølge Taliban var de fleste drepte kvinner og barn. Pakistan hadde ikke kommentert saken i natt.",
+      "ord": [
+        {
+          "no": "såret",
+          "klasse": "adj",
+          "tr": "yaralı",
+          "setning": "Minst tolv personer er drept og 20 andre såret i et pakistansk luftangrep i Afghanistan, ifølge Taliban-regjeringen.",
+          "form": "såret",
+          "setning_tr": "Taliban hükümetine göre Afganistan'da Pakistan'ın hava saldırısında en az 12 kişi öldü, 20 kişi yaralandı."
+        },
+        {
+          "no": "luftangrep",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "hava saldırısı",
+          "setning": "Minst tolv personer er drept og 20 andre såret i et pakistansk luftangrep i Afghanistan, ifølge Taliban-regjeringen.",
+          "form": "luftangrep",
+          "setning_tr": "Taliban hükümetine göre Afganistan'da Pakistan'ın hava saldırısında en az 12 kişi öldü, 20 kişi yaralandı."
+        },
+        {
+          "no": "treffe",
+          "klasse": "verb",
+          "tr": "isabet etmek, vurmak",
+          "setning": "Ifølge Fitra ble tre sivile boliger truffet i angrepet.",
+          "form": "truffet",
+          "setning_tr": "Fitra'ya göre saldırıda üç sivil ev vuruldu."
+        }
+      ],
+      "kilde": {
+        "navn": "NRK (NTB)",
+        "url": "https://www.nrk.no/nyheter/taliban_-tolv-drept-i-pakistansk-luftangrep-1.18098139",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Bu haberdeki ölü sayısını kim açıkladı?",
+        "svar": [
+          "Taliban hükümeti",
+          "Birleşmiş Milletler",
+          "Pakistan ordusu"
+        ],
+        "riktig": 0
+      },
+      "publisert": "2026-12-23T05:20:49+01:00"
+    }
+  ],
+  "prat": [
+    {
+      "tema_tr": "Kral Haakon: «Onu kaybetmekten korktum»",
+      "tema_no": "Kongen om dronning Mette-Marit",
+      "forklaring": "Kral Haakon, NRK'ya Kraliçe Mette-Marit'in ağır hastalığını anlattı. Kraliçe haziranda akciğer nakli oldu ve hâlâ rehabilitasyonda. «Året med kongefamilien» programı 25 Aralık'ta NRK1'de yayınlanacak; birçok aile izleyip üzerine konuşur.",
+      "setninger": [
+        {
+          "no": "Hørte du intervjuet med kongen?",
+          "tr": "Kralla yapılan röportajı duydun mu?"
+        },
+        {
+          "no": "Det må ha vært en tøff tid for familien.",
+          "tr": "Aile için zor bir dönem olmuş olmalı."
+        },
+        {
+          "no": "Jeg håper dronningen blir frisk igjen.",
+          "tr": "Umarım kraliçe yeniden sağlığına kavuşur."
+        }
+      ],
+      "kilde": {
+        "navn": "NRK",
+        "url": "https://www.nrk.no/artikkel/kong-haakon-om-dronning-mette-marit-var-redd-for-a-miste-henne-1536009"
+      },
+      "ikon": "👑"
+    },
+    {
+      "tema_tr": "2027'de tatil günü az",
+      "tema_no": "Få fridager i 2027",
+      "forklaring": "VG'ye göre 2027, resmi tatiller açısından en kötü yıllardan biri: Mümkün olan 10 ekstra izin gününden yalnızca 6'sı hafta içine geliyor. 1 Mayıs cumartesi, Noel günleri hafta sonu, 17 Mayıs ise pinse tatiliyle aynı gün. İş yerinde herkes bundan yakınacak!",
+      "setninger": [
+        {
+          "no": "Har du sett kalenderen for 2027? Det blir få fridager.",
+          "tr": "2027 takvimini gördün mü? Tatil günü az olacak."
+        },
+        {
+          "no": "Så dumt at 1. mai er på en lørdag!",
+          "tr": "1 Mayıs'ın cumartesiye gelmesi ne kötü!"
+        },
+        {
+          "no": "Når skal du ta ferie neste år?",
+          "tr": "Gelecek yıl ne zaman izin alacaksın?"
+        }
+      ],
+      "kilde": {
+        "navn": "VG",
+        "url": "https://www.vg.no/nyheter/i/GPQXRQ/faa-fridager-i-2027"
+      },
+      "ikon": "📅"
+    },
+    {
+      "tema_tr": "Yılbaşında havai fişek: Evet mi, hayır mı?",
+      "tema_no": "Fyrverkeri på nyttårsaften",
+      "forklaring": "Yılbaşı yaklaşırken her yıl aynı tartışma: Bazıları havai fişeği çok sever, bazıları hayvanlar ve güvenlik için yasak ister. Komşunun köpeğini sormak iyi bir başlangıç olabilir.",
+      "setninger": [
+        {
+          "no": "Skal dere skyte opp fyrverkeri på nyttårsaften?",
+          "tr": "Yılbaşı gecesi havai fişek atacak mısınız?"
+        },
+        {
+          "no": "Hunden vår blir veldig redd for smellene.",
+          "tr": "Köpeğimiz patlamalardan çok korkuyor."
+        },
+        {
+          "no": "Jeg liker bedre å se på enn å skyte opp selv.",
+          "tr": "Kendim atmaktansa izlemeyi tercih ederim."
+        }
+      ],
+      "kilde": {
+        "navn": "Agderposten (NTB)",
+        "url": "https://www.agderposten.no/nyheter/n/JnEwVP/innbyggerforslag-mot-privat-fyrverkeri-opprettet-i-over-117-kommuner"
+      },
+      "ikon": "🎇"
+    },
+    {
+      "tema_tr": "Multe (kutup böğürtleni) altın değerinde",
+      "tema_no": "Dyre multer til jul",
+      "forklaring": "Noel tatlısı multekrem bu yıl pahalı: Multenin kilosu birçok markette 800 krona yaklaşıyor. Araştırmacı Inger Martinussen'e göre sıcak, kurak hava ve az böcek yüzünden meyve azaldı; ayrıca insanlar artık daha az topluyor. Norveçliler multe topladıkları yeri genelde kimseye söylemez, bu da iyi bir şaka konusu.",
+      "setninger": [
+        {
+          "no": "Multene er så dyre i år!",
+          "tr": "Multe bu yıl çok pahalı!"
+        },
+        {
+          "no": "Plukker du bær om høsten?",
+          "tr": "Sonbaharda yabani meyve topluyor musun?"
+        },
+        {
+          "no": "Hvor finner du multer? – Det er hemmelig!",
+          "tr": "Multeyi nerede buluyorsun? – O bir sır!"
+        }
+      ],
+      "kilde": {
+        "navn": "NRK",
+        "url": "https://www.nrk.no/artikkel/blodpris-pa-multer-klimaendringer-gir-farre-bar-1536687"
+      },
+      "ikon": "🫐"
+    }
+  ],
+  "anket": {
+    "soru": "Halkın kendi havai fişeğini atması yasaklansın mı?",
+    "soru_no": "Bør privat fyrverkeri bli forbudt?",
+    "secenekler": [
+      {
+        "tr": "Evet, yasaklansın",
+        "no": "Ja, forby det"
+      },
+      {
+        "tr": "Yalnızca belirli yerlerde izin verilsin",
+        "no": "Bare tillatt noen steder"
+      },
+      {
+        "tr": "Hayır, serbest kalsın",
+        "no": "Nei, la det være lov"
+      },
+      {
+        "tr": "Emin değilim",
+        "no": "Vet ikke"
+      }
+    ],
+    "haber": "2026-12-23-fyrverkeri"
+  }
+}
