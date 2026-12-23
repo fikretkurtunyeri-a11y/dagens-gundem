@@ -1,7 +1,7 @@
 {
   "hosting": {
     "site": "dagensgundem",
-    "public": "../_site",
+    "public": "_site",
     "ignore": ["**/.*"],
     "headers": [
       { "source": "**", "headers": [
