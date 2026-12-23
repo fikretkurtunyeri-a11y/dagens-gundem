@@ -1,0 +1,36 @@
+name: Yeni adrese yayınla (dagensgundem.web.app)
+
+# main'e her gönderimde siteyi Firebase Hosting'e de koyar. GitHub Pages ayrı ve kendiliğinden çalışmaya devam eder.
+# Anahtar yok: GitHub kimliğini Google'a kanıtlar (Workload Identity Federation), izin yalnızca bu deponun main dalına ait.
+on:
+  push:
+    branches: [main]
+    paths: [index.html, manifest.webmanifest, version.json, "assets/**", "data/**", "h/**", firebase/hosting.json, .github/workflows/web-app.yml]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  id-token: write
+
+concurrency:
+  group: web-app
+  cancel-in-progress: false
+
+jobs:
+  yayin:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Yalnızca sitenin dosyaları (büyük özgün logo hariç)
+        run: |
+          mkdir _site
+          cp -r index.html manifest.webmanifest version.json assets data h _site/
+          rm _site/assets/logo-original.png
+          du -sh _site
+      - uses: google-github-actions/auth@v2
+        with:
+          workload_identity_provider: projects/755544922556/locations/global/workloadIdentityPools/github/providers/dagens-gundem
+          service_account: web-yayin@dagens-gundem-fk.iam.gserviceaccount.com
+      - name: Firebase Hosting
+        run: npx --yes firebase-tools@16.0.1 deploy --only hosting --config firebase/hosting.json --project dagens-gundem-fk --non-interactive
