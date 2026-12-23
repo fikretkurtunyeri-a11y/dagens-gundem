@@ -35,7 +35,7 @@ def main():
     missing = 0
     for f in sorted(ISSUES.glob("*.json")):
         issue, changed = json.loads(f.read_text(encoding="utf-8")), False
-        for a in issue.get("artikler", []):
+        for a in issue.get("artikler", []) + ([issue["kose"]] if issue.get("kose") else []):
             if a.get("publisert"):
                 continue
             try:

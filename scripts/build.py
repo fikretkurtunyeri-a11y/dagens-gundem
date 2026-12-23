@@ -21,6 +21,8 @@ SITE = "https://fikretkurtunyeri-a11y.github.io/dagens-gundem/"
 KONULAR = {"hak", "is", "suc", "siyaset", "toplum", "saglik", "egitim", "sanat", "spor", "ulasim", "teknoloji", "savas"}
 YERLER = {"agder", "arendal", "grimstad", "lillesand", "kristiansand", "tvedestrand", "risor", "froland",
           "birkenes", "amli", "gjerstad", "vegarshei"}
+# Günün köşe yazısı ("kose", dosyanın en üst düzeyinde); id her zaman <dato>-kose
+KOSE_REQUIRED = ["tur", "yazar", "yazar_kim", "tema", "tittel_tr", "tittel_no", "tr", "alinti", "bakgrunn", "no", "ord", "kilde", "publisert"]
 KLASSER = {"subst", "verb", "adj", "adv", "uttrykk", "egennavn", "annet"}
 
 
@@ -72,6 +74,11 @@ def build_search(issues):
         (out / f"{m}.json").write_text(json.dumps(texts, ensure_ascii=False, indent=0), encoding="utf-8")
 
 
+def with_kose(issue):
+    """The day's articles plus the opinion piece, which has the same words, share page and reading page."""
+    return issue.get("artikler", []) + ([issue["kose"]] if issue.get("kose") else [])
+
+
 def build_share_pages(issues):
     """h/<id>.html: title and picture for WhatsApp/Facebook previews; people are sent on to the story."""
     out = ROOT / "h"
@@ -79,16 +86,17 @@ def build_share_pages(issues):
     keep = set()
     e = lambda s: htmllib.escape(str(s), quote=True)
     for i in issues:
-        for a in i.get("artikler", []):
+        for a in with_kose(i):
+            ozet = a["tr"].split("\n")[0]
             img = (a.get("bilde") or {}).get("url") or f"{SITE}assets/paylas/{a['tema']}.jpg"
             to = f"../#/haber/{a['id']}"
             (out / f"{a['id']}.html").write_text(f"""<!DOCTYPE html>
 <html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(a['tittel_tr'])} – Dagens Gündem</title>
-<meta name="description" content="{e(a['tr'])}">
+<meta name="description" content="{e(ozet)}">
 <meta property="og:type" content="article"><meta property="og:site_name" content="Dagens Gündem">
 <meta property="og:title" content="{e(a['tittel_tr'])}">
-<meta property="og:description" content="{e(a['tr'])}">
+<meta property="og:description" content="{e(ozet)}">
 <meta property="og:url" content="{SITE}h/{e(a['id'])}.html">
 <meta property="og:image" content="{e(img)}">
 <meta name="twitter:card" content="summary_large_image">
@@ -99,6 +107,51 @@ def build_share_pages(issues):
     for f in out.glob("*.html"):
         if f.name not in keep:
             f.unlink()
+
+
+def validate_time(a, navn):
+    try:
+        if parse_time(a["publisert"]).tzinfo is None:
+            raise ValueError
+    except ValueError:
+        fail(f"{navn}: {a['id']} publisert må være ISO-tid med tidssone (kjør scripts/publisert.py)")
+
+
+def validate_words(a, navn):
+    for w in a["ord"]:
+        for k in ("no", "tr", "setning", "setning_tr", "klasse", "form"):
+            if not w.get(k):
+                fail(f"{navn}: {a['id']} ord {w.get('no')} mangler '{k}'")
+        if w["klasse"] not in KLASSER:
+            fail(f"{navn}: {a['id']} ord {w['no']}: ukjent klasse {w['klasse']}")
+        if w["klasse"] == "subst" and w.get("kjonn") not in ("en", "ei", "et"):
+            fail(f"{navn}: {a['id']} substantiv {w['no']} mangler kjonn (en/ei/et)")
+        if w["form"].lower() not in w["setning"].lower():
+            fail(f"{navn}: {a['id']} ord {w['no']}: form «{w['form']}» finnes ikke i setningen")
+
+
+def validate_kose(issue, brukt):
+    k, navn = issue.get("kose"), f"{issue['dato']}.json"
+    if not k:
+        return
+    if k.get("id") != f"{issue['dato']}-kose":
+        fail(f"{navn}: kose.id må være {issue['dato']}-kose")
+    for felt in KOSE_REQUIRED:
+        if not k.get(felt):
+            fail(f"{navn}: kose mangler '{felt}'")
+    if not k["alinti"].get("no") or not k["alinti"].get("tr"):
+        fail(f"{navn}: kose.alinti må ha 'no' og 'tr'")
+    if len(k["alinti"]["no"].split()) > 40:
+        fail(f"{navn}: kose.alinti er for lang (maks 40 ord, opphavsrett)")
+    if not k["kilde"].get("navn") or not k["kilde"].get("url", "").startswith("https://"):
+        fail(f"{navn}: kose.kilde må ha navn og https-url")
+    if k["kilde"].get("abonnement"):
+        fail(f"{navn}: kose må være en åpen tekst, ikke abonnement")
+    if k["kilde"]["url"] in brukt:
+        fail(f"{navn}: kose er allerede brukt {brukt[k['kilde']['url']]}")
+    brukt[k["kilde"]["url"]] = issue["dato"]
+    validate_time(k, navn)
+    validate_words(k, navn)
 
 
 def validate(issue, path):
@@ -125,23 +178,10 @@ def validate(issue, path):
         ids.add(a["id"])
         if not a["id"].startswith(path.stem + "-"):
             fail(f"{path.name}: id {a['id']} må begynne med datoen {path.stem}-")
-        try:
-            if parse_time(a["publisert"]).tzinfo is None:
-                raise ValueError
-        except ValueError:
-            fail(f"{path.name}: {a['id']} publisert må være ISO-tid med tidssone (kjør scripts/publisert.py)")
+        validate_time(a, path.name)
         if not a["kilde"].get("url", "").startswith("https://"):
             fail(f"{path.name}: {a['id']} kilde.url må starte med https://")
-        for w in a["ord"]:
-            for k in ("no", "tr", "setning", "setning_tr", "klasse", "form"):
-                if not w.get(k):
-                    fail(f"{path.name}: {a['id']} ord {w.get('no')} mangler '{k}'")
-            if w["klasse"] not in KLASSER:
-                fail(f"{path.name}: {a['id']} ord {w['no']}: ukjent klasse {w['klasse']}")
-            if w["klasse"] == "subst" and w.get("kjonn") not in ("en", "ei", "et"):
-                fail(f"{path.name}: {a['id']} substantiv {w['no']} mangler kjonn (en/ei/et)")
-            if w["form"].lower() not in w["setning"].lower():
-                fail(f"{path.name}: {a['id']} ord {w['no']}: form «{w['form']}» finnes ikke i setningen")
+        validate_words(a, path.name)
         q = a.get("quiz")
         if q and not (0 <= q.get("riktig", -1) < len(q.get("svar", []))):
             fail(f"{path.name}: {a['id']} quiz.riktig utenfor svar")
@@ -175,20 +215,24 @@ def main():
         issues.append(issue)
 
     all_ids = {a["id"] for i in issues for a in i.get("artikler", [])}
+    brukt = {}
     for i in issues:
         validate_poll(i, all_ids)
+        validate_kose(i, brukt)
     issues.sort(key=lambda i: i["dato"], reverse=True)
     index = {
         "latest": issues[0]["dato"],
         "issues": [
             {"dato": i["dato"], "nummer": i.get("nummer"), "leder_tr": i.get("leder_tr", ""),
-             **({"anket": i["anket"]} if i.get("anket") else {})}
+             **({"anket": i["anket"]} if i.get("anket") else {}),
+             **({"kose": {**{k: i["kose"][k] for k in ("id", "tittel_tr", "tittel_no", "yazar")}, "gazete": i["kose"]["kilde"]["navn"]}}
+                if i.get("kose") else {})}
             for i in issues
         ],
     }
     words, seen = [], set()
     for i in issues:
-        for a in i.get("artikler", []):
+        for a in with_kose(i):
             for w in a.get("ord", []):
                 key = (w["no"].lower(), a["id"])
                 if key in seen:
@@ -196,7 +240,7 @@ def main():
                 seen.add(key)
                 words.append({
                     "no": w["no"], "klasse": w["klasse"], "kjonn": w.get("kjonn"), "form": w["form"],
-                    "tr": w["tr"], "setning": w["setning"], "setning_tr": w["setning_tr"], "seksjon": a["seksjon"],
+                    "tr": w["tr"], "setning": w["setning"], "setning_tr": w["setning_tr"], "seksjon": a.get("seksjon", "kose"),
                     "dato": i["dato"], "artikkel": a["id"], "tittel_tr": a["tittel_tr"],
                     "url": a["kilde"]["url"],
                 })
@@ -208,6 +252,8 @@ def main():
     print(f"OK: {len(issues)} utgave(r), {len(words)} ord, siste {index['latest']}")
     if not issues[0].get("anket"):
         print("NOT: günün anketi yok (sabah güncellemesinde eklenir)")
+    if not issues[0].get("kose"):
+        print("NOT: günün köşe yazısı yok (sabah güncellemesinde eklenir)")
     stamp_assets()
 
 

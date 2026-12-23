@@ -349,9 +349,33 @@
     catch (err) { prompt("Haberin linki:", url); }
   });
 
+  function kelimeKutusu(a, dato) {
+    const words = (a.ord || []).map(w => `<li>${wordFace(w)}${addBtn(wordObj(w, a, dato))}</li>`).join("");
+    return words ? `<div class="words-h">Önemli kelimeler <span class="muted">· kelimeye dokun: anlamı · + listene ekle</span></div><ul class="words">${words}</ul>` : "";
+  }
+  const paylasKutusu = (a, ne) => `<div class="paylas"><span>Bu ${ne} arkadaşına gönder</span><a class="btn wa" href="${esc(waUrl(a))}" target="_blank" rel="noopener">WhatsApp</a><button class="btn alt" data-paylas="${esc(a.id)}" data-baslik="${esc(a.tittel_tr)}">Paylaş</button></div>`;
+
+  // Günün köşe yazısı: gerçek bir yazarın görüşü, bizim özetimiz. Veri günün dosyasındaki "kose" alanında.
+  const koseKart = k => `<a class="kose-kart sec-kose" href="#/haber/${esc(k.id)}"><small>✍️ Günün köşe yazısı</small><b>${esc(k.tittel_tr)}</b><i lang="nb">${esc(k.tittel_no)}</i><span>${esc(k.yazar)} · ${esc(k.gazete)}</span></a>`;
+  function koseView(k, dato) {
+    return `<article class="card story kose sec-kose"><div class="card-body">
+        <div class="fmeta"><span class="bolge">✍️ Günün köşe yazısı</span>${timeTag(k.publisert)}<span lang="nb">${esc(k.tur)}</span></div>
+        <h1>${esc(k.tittel_tr)}</h1>
+        <p class="no-title" lang="nb">${esc(k.tittel_no)}</p>
+        <p class="kose-yazar"><b>${esc(k.yazar)}</b><span>${esc(k.yazar_kim)} · ${esc(k.kilde.navn)}</span></p>
+        <p class="kose-not">Görüşler yazara aittir, sitenin görüşü değildir. Aşağıdaki metinler yazının kendisi değil, bizim özetimizdir.</p>
+        ${k.tr.split(/\n+/).map(p => `<p class="tr-text">${esc(p)}</p>`).join("")}
+        <blockquote class="kose-alinti"><p lang="nb">«${esc(k.alinti.no)}»</p><p>${esc(k.alinti.tr)}</p><cite>Yazıdan alıntı: ${esc(k.yazar)}, ${esc(k.kilde.navn)}</cite></blockquote>
+        <div class="no-box"><span class="lbl">Lett norsk · A2–B1</span><p lang="nb">${esc(k.no)}</p></div>
+        <details class="bg"><summary>Bakgrunn – arka plan ve neden önemli</summary><p>${esc(k.bakgrunn)}</p></details>
+        ${kelimeKutusu(k, dato)}
+        <div class="src"><a href="${esc(safeUrl(k.kilde.url))}" target="_blank" rel="noopener">Yazının aslını oku: ${esc(k.kilde.navn)} ↗</a></div>
+        ${paylasKutusu(k, "yazıyı")}
+      </div></article>`;
+  }
+
   function articleView(a, dato) {
     const sec = secOf(a);
-    const words = (a.ord || []).map(w => `<li>${wordFace(w)}${addBtn(wordObj(w, a, dato))}</li>`).join("");
     const nyn = a.nynorsk ? `<span class="pill nyn">nynorsk</span>` : "";
     return `<article class="card story sec-${sec.key}">
       ${visual(a, true)}
@@ -362,10 +386,10 @@
         <p class="tr-text">${esc(a.tr)}</p>
         ${a.bakgrunn ? `<details class="bg"><summary>Bakgrunn – arka plan ve neden önemli</summary><p>${esc(a.bakgrunn)}</p></details>` : ""}
         ${a.no ? `<div class="no-box"><span class="lbl">Lett norsk · A2–B1</span><p lang="nb">${esc(a.no)}</p></div>` : ""}
-        ${words ? `<div class="words-h">Önemli kelimeler <span class="muted">· kelimeye dokun: anlamı · + listene ekle</span></div><ul class="words">${words}</ul>` : ""}
+        ${kelimeKutusu(a, dato)}
         <div class="src"><a href="${esc(safeUrl(a.kilde.url))}" target="_blank" rel="noopener">Orijinal haber: ${esc(a.kilde.navn)} ↗</a>${a.kilde.abonnement ? plusPill : ""}${nyn}</div>
         ${tepkiYeri(a.id)}
-        <div class="paylas"><span>Bu haberi arkadaşına gönder</span><a class="btn wa" href="${esc(waUrl(a))}" target="_blank" rel="noopener">WhatsApp</a><button class="btn alt" data-paylas="${esc(a.id)}" data-baslik="${esc(a.tittel_tr)}">Paylaş</button></div>
+        ${paylasKutusu(a, "haberi")}
       </div>
     </article>`;
   }
@@ -418,10 +442,11 @@
     const satir = key ? null : await satirlar();
     const gunun = key ? null : (await getIndex()).issues[0];
     const anket = gunun && gunun.anket ? anketKart(gunun.dato, gunun.anket) : "";
+    const kose = gunun && gunun.kose ? koseKart(gunun.kose) : ""; // ilk ince satırın yerine geçer
     const kartlar = (from, to) => list.slice(from, to).map((a, i) => {
       const sira = from + i + 1;
       const onceki = list[sira - 2]; // yeni güncelleme grubunun başı: ince ayraç
-      return (onceki && onceki.eklendi !== a.eklendi ? `<p class="ayrac">Önceki güncelleme: <b>${esc(when(a.eklendi))}</b></p>` : "") + feedCard(a) + (sira === Math.min(3, list.length) ? anket : "") + (satir && sira % ARA === 0 && sira < list.length ? satir(sira / ARA - 1) : "");
+      return (onceki && onceki.eklendi !== a.eklendi ? `<p class="ayrac">Önceki güncelleme: <b>${esc(when(a.eklendi))}</b></p>` : "") + feedCard(a) + (sira === Math.min(3, list.length) ? anket : "") + (kose && sira === Math.min(ARA, list.length) ? kose : satir && sira % ARA === 0 && sira < list.length ? satir(sira / ARA - (kose ? 2 : 1)) : "");
     }).join("");
     app.innerHTML = `<h1 class="sr">${key ? SECTIONS.find(s => s.key === key).tr + " haberleri" : "Haberler"}</h1>
       <p class="guncel">Son güncelleme: <b>${esc(when(feed.oppdatert))}</b></p>
@@ -446,11 +471,15 @@
   const geriBar = a => `<div class="geribar"><a class="geri" data-geri href="#/">← ${kesfetten() ? "Keşfet'e" : "Haberlere"} dön</a>${a ? `<button class="payb" data-paylas="${esc(a.id)}" data-baslik="${esc(a.tittel_tr)}">Paylaş</button>` : ""}</div>`;
   async function renderArticle(id) {
     const dato = String(id).slice(0, 10); // haber id'si her zaman günün tarihiyle başlar
-    const a = /^\d{4}-\d\d-\d\d$/.test(dato) ? ((await getIssue(dato)).artikler || []).find(x => x.id === id) : null;
-    app.innerHTML = geriBar(a) + (a ? articleView(a, dato) : `<p>Bu haber bulunamadı.</p>`);
+    const is = /^\d{4}-\d\d-\d\d$/.test(dato) ? await getIssue(dato) : {};
+    const kose = is.kose && is.kose.id === id ? is.kose : null; // köşe yazısı da haber gibi açılır, paylaşılır, sayılır
+    const a = kose || (is.artikler || []).find(x => x.id === id);
+    app.innerHTML = geriBar(a) + (kose ? koseView(kose, dato) : a ? articleView(a, dato) : `<p>Bu haber bulunamadı.</p>`);
     app.querySelector("[data-geri]").setAttribute("href", "#/" + suzgec);
     if (!a) return;
-    const g = (await getIndex()).issues.find(i => i.anket && i.anket.haber === id);
+    const gunler = (await getIndex()).issues, g = gunler.find(i => i.anket && i.anket.haber === id);
+    const eskiler = kose ? gunler.filter(i => i.kose && i.dato < dato).slice(0, 7) : [];
+    if (eskiler.length) app.insertAdjacentHTML("beforeend", `<section class="kose-eski"><h2>Önceki köşe yazıları</h2><ul>${eskiler.map(i => `<li><a href="#/haber/${esc(i.kose.id)}">${esc(i.kose.tittel_tr)}</a> <span class="muted">${esc(i.kose.yazar)}, ${esc(trShort(i.dato))}</span></li>`).join("")}</ul></section>`);
     if (g) app.insertAdjacentHTML("beforeend", anketKart(g.dato, g.anket, true));
     anketKur(); tepkiKur(id); okunduSay(id);
   }
@@ -459,7 +488,7 @@
     const feed = await getFeed(), is = await getIssue(d);
     const list = yayinSirasi(feed.haberler.filter(a => a.dato === d));
     app.innerHTML = `<a class="backlink" href="#/kesfet">← Keşfet</a><div class="sechead"><h1>${esc(trDate(d))}</h1><p class="muted">${esc(is.leder_tr || "")}</p></div>
-      <div class="feed">${list.map(feedCard).join("")}</div>
+      <div class="feed">${list.map(feedCard).join("")}${is.kose ? koseKart({ ...is.kose, gazete: is.kose.kilde.navn }).replace("Günün", "O günün") : ""}</div>
       ${is.prat && is.prat.length ? `<div class="cta"><a class="btn alt" href="#/sohbet/${esc(d)}">💬 O günün Småprat konuları</a></div>` : ""}`;
   }
 
@@ -626,7 +655,7 @@
       return [...m.values()];
     }
     const draw = gs => gs.map(g => (g.id
-      ? `<h3 class="ghead g-haber sec-${esc(g.sek || "norge")}"><a href="#/haber/${esc(g.id)}"><small>📰 Haber${g.sub ? " · " + esc(g.sub) : ""}</small>${esc(g.title)}</a></h3>`
+      ? `<h3 class="ghead g-haber sec-${esc(g.sek || "norge")}"><a href="#/haber/${esc(g.id)}"><small>${g.sek === "kose" ? "✍️ Köşe yazısı" : "📰 Haber"}${g.sub ? " · " + esc(g.sub) : ""}</small>${esc(g.title)}</a></h3>`
       : `<h3 class="ghead">${esc(g.title)}</h3>`) + `<div class="wlist">${g.items.map(w => wordCard(w, mode)).join("")}</div>`).join("");
     let html = rest.length ? `<h2 class="wsec">Kelimeler ve ifadeler <span class="muted">(${rest.length})</span></h2>` + draw(groups(rest)) : "";
     if (verbs.length) html += `<h2 class="wsec">Fiiller <span class="muted">(${verbs.length})</span></h2>` + draw(groups(verbs));
@@ -759,7 +788,7 @@
     app.innerHTML = back + `<div class="prose"><div class="sechead"><h1>ℹ️ Hakkında</h1></div>
       <p><b>Dagens Gündem</b>, Norveç'te yaşayan Türkçe konuşanlar için yarı Türkçe yarı Norveççe bir haber sitesidir. Amaç: Norveç, Agder (Arendal, Grimstad, Lillesand, Kristiansand, Tvedestrand, Risør ve çevresi) ve dünya gündemini takip etmek, Norveçlilerle bu konularda sohbet edebilmek ve bu arada Norveççeyi geliştirmek.</p>
       <h2>Nasıl kullanılır?</h2>
-      <ul><li><b>Haberler</b>: bütün haberler tek akışta. Son güncellemede eklenenler en üstte, önceki güncellemeler altında. Haberin üstündeki saat, orijinal haberin yayınlandığı saattir. Üstteki düğmelerle Norveç, Agder ya da Dünya haberlerini süzebilirsin.</li><li><b>Habere dokununca</b>: Türkçe özet, arka plan (Bakgrunn), basit Norveççe metin, önemli kelimeler ve orijinal haberin linki açılır. Geri dönünce kaldığın yerden devam edersin.</li><li><b>Småprat</b> (Norveççede «havadan sudan sohbet»): Norveçlilerle bugün konuşabileceğin konular ve hazır cümleler.</li><li><b>Öğren</b>: haftalık quiz, günün kelimesi, kelime arşivi ve kendi kelime listen.</li><li><b>Keşfet</b>: Haberler sayfasının üstündeki 🔍 düğmesi. Eski yeni bütün haberlerde kelime, tarih, yer ve konuya göre arama yaparsın.</li><li><b>Paylaş</b>: haberin üstündeki ya da altındaki düğmeyle haberi arkadaşlarına gönderirsin.</li></ul>
+      <ul><li><b>Haberler</b>: bütün haberler tek akışta. Son güncellemede eklenenler en üstte, önceki güncellemeler altında. Haberin üstündeki saat, orijinal haberin yayınlandığı saattir. Üstteki düğmelerle Norveç, Agder ya da Dünya haberlerini süzebilirsin.</li><li><b>Habere dokununca</b>: Türkçe özet, arka plan (Bakgrunn), basit Norveççe metin, önemli kelimeler ve orijinal haberin linki açılır. Geri dönünce kaldığın yerden devam edersin.</li><li><b>Günün köşe yazısı</b>: her sabah Norveç basınındaki görüş yazılarından birini seçer, Türkçe ve basit Norveççe özetleriz. Yazarın adı ve yazının aslı her zaman verilir. Görüşler yazara aittir, sitenin görüşü değildir.</li><li><b>Småprat</b> (Norveççede «havadan sudan sohbet»): Norveçlilerle bugün konuşabileceğin konular ve hazır cümleler.</li><li><b>Öğren</b>: haftalık quiz, günün kelimesi, kelime arşivi ve kendi kelime listen.</li><li><b>Keşfet</b>: Haberler sayfasının üstündeki 🔍 düğmesi. Eski yeni bütün haberlerde kelime, tarih, yer ve konuya göre arama yaparsın.</li><li><b>Paylaş</b>: haberin üstündeki ya da altındaki düğmeyle haberi arkadaşlarına gönderirsin.</li></ul>
       <h2>Kelimeler</h2>
       <p>İsimlerin artikeli parantez içinde (ör. <i>sluttpakke (en)</i>), fiiller «å» ile yazılır ve arşivde ayrı bölümde durur. Kelimeye dokununca Türkçesi açılır. Kelimenin haberde geçtiği cümlede kelime kalın yazılır.</p>
       <h2>Ne zaman yenilenir?</h2>
@@ -771,7 +800,7 @@
       <h2>Sayılar ve gizlilik</h2>
       <p>Site yalnızca toplamları sayar: kaç ziyaret oldu, hangi haber kaç kez okundu, hangi anket şıkkı kaç kez seçildi. Ülke, cihazın saat diliminden kabaca tahmin edilir. İsim, kayıt ve çerez yoktur; kimin ne okuduğu ya da ne seçtiği saklanmaz. Kendi oyun yalnızca bu cihazda hatırlanır. Sayaçlar Google'ın Firebase hizmetinde durur; her internet bağlantısında olduğu gibi Google bağlantı sırasında IP adresini görür, biz görmeyiz. Tarayıcında «Beni izleme» açıksa ziyaretin sayılmaz. <a href="#/sayilar">Site istatistikleri</a></p>
       <h2>Telif ve görseller</h2>
-      <p>Haber metinleri kopyalanmaz. Özetler kendi sözlerimizle yazılır ve her zaman orijinal habere link verilir. Kelime arşivindeki örnek cümleler tek cümlelik kısa alıntılardır. Abonelik gerektiren haberler sadece kısa bilgi ve link olarak verilir. Haber sitelerinin fotoğrafları kullanılmaz; görseller sitenin kendi konu illüstrasyonları ya da serbest lisanslı Wikimedia Commons fotoğraflarıdır.</p>
+      <p>Haber metinleri kopyalanmaz. Özetler kendi sözlerimizle yazılır ve her zaman orijinal habere link verilir. Kelime arşivindeki örnek cümleler ve köşe yazılarındaki alıntılar kısadır, kaynağı yanında yazar. Abonelik gerektiren haberler sadece kısa bilgi ve link olarak verilir. Haber sitelerinin fotoğrafları kullanılmaz; görseller sitenin kendi konu illüstrasyonları ya da serbest lisanslı Wikimedia Commons fotoğraflarıdır.</p>
       <h2>Kaynaklar</h2>
       <p>NRK (Agder dahil), VG, Agderposten, Grimstad Adressetidende, Lillesands-Posten, Fædrelandsvennen, Tvedestrandsposten, Aust Agder Blad ve diğer açık haber siteleri; ayrıca UDI, NAV, IMDi ve belediyeler gibi resmi kurumlar. Kural ve haklarla ilgili haberler genel bilgidir; kendi durumun için resmi sayfaya bak. Her haberin altında orijinaline link vardır.</p>
       <h2>İpucu</h2>

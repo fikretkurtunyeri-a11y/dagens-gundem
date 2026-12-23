@@ -1066,5 +1066,64 @@
       }
     ],
     "haber": "2026-12-23-fyrverkeri"
+  },
+  "kose": {
+    "id": "2026-12-23-kose",
+    "tur": "Kronikk",
+    "tema": "jul",
+    "yazar": "Øivind Augland ve 8 kişi",
+    "yazar_kim": "Beveg Kristiansand yönetim kurulu (kiliseler ve kuruluşlar arası iş birliği)",
+    "tittel_tr": "Noel yalnızlığın da bayramı: Bu yıl kim tek başına oturuyor?",
+    "tittel_no": "Julen er ensomhetens høytid – hvem sitter alene i år?",
+    "tr": "Yazarlara göre Noel, var olanı büyüten bir zaman. Hayat iyiyse daha sıcak geçiyor. Yanında kimse olmayan için ise yılın en ağır günlerine dönüşebiliyor. Eksik olan da çoğu zaman hediye ya da yemek değil, birlikte olacak insan.\n\nYalnızlık deyince akla yaşlılar geliyor. Yazarlar bunun çok daha geniş olduğunu söylüyor: bir yere ait hissetmeyen gençler, çocuğunu tek başına büyütenler, hastalık ya da ayrılık yaşayanlar. Dili öğrenen, iş bulan, topluma katılan ama hâlâ yakın arkadaşı olmayan mülteci ve göçmenleri de özellikle anıyorlar. İnsan işe gidip kalabalığın içinde yaşarken de yalnız olabilir, diyorlar.\n\nÇözümü yalnızca belediyeden beklemiyorlar. Kamu hizmeti destek verebilir, ama telefon açacak bir dostun yerini tutamaz. Önerileri küçük: yaşlı komşuyu kahveye çağırmak, Noel sofrasına bir sandalye daha koymak, çevresi dar olan iş arkadaşını ya da mülteciyi aramak. Kendi kiliselerine ve derneklerine de soruyorlar: Bize henüz ait olmayanlara gerçekten ne kadar açığız?",
+    "alinti": {
+      "no": "Et måltid. En invitasjon. En telefon. En plass ved bordet.",
+      "tr": "Bir yemek. Bir davet. Bir telefon. Sofrada bir yer."
+    },
+    "bakgrunn": "Yazı bir «kronikk», yani gazeteye dışarıdan gönderilen uzunca bir görüş yazısı. Yazarlar Kristiansand'daki Hristiyan toplulukları ve kuruluşları bir araya getiren Beveg Kristiansand'ın yönetiminde; bu yüzden kiliselerin rolünü öne çıkarıyorlar. Norveç'te Noel çoğunlukla aile içinde kutlanır, bu nedenle yeni gelenler bu günlerde kendini dışarıda hissedebilir.",
+    "no": "Mange gleder seg til jul, men noen sitter alene. Forfatterne skriver at ensomhet ikke bare gjelder eldre. Også unge, aleneforeldre, flyktninger og innvandrere kan mangle nære venner. Kommunen kan hjelpe, men den kan ikke gi folk vennskap. Derfor ber forfatterne oss om å gjøre noe lite: Inviter en nabo på kaffe, eller ring til en du kjenner.",
+    "ord": [
+      {
+        "no": "ensomhet",
+        "klasse": "subst",
+        "kjonn": "en",
+        "tr": "yalnızlık",
+        "setning": "Men ensomhet rammer langt bredere enn som så.",
+        "form": "ensomhet",
+        "setning_tr": "Ama yalnızlık bundan çok daha geniş bir kesimi etkiliyor."
+      },
+      {
+        "no": "invitere",
+        "klasse": "verb",
+        "tr": "davet etmek",
+        "setning": "Kanskje er det hvem vi kan invitere.",
+        "form": "invitere",
+        "setning_tr": "Belki de soru, kimi davet edebileceğimizdir."
+      },
+      {
+        "no": "tilhørighet",
+        "klasse": "subst",
+        "kjonn": "en",
+        "tr": "aidiyet, bir yere ait olma",
+        "setning": "Felles for mange er ikke nødvendigvis mangel på tilbud eller tjenester, men mangel på tilhørighet.",
+        "form": "tilhørighet",
+        "setning_tr": "Birçoğunun ortak noktası mutlaka imkân ya da hizmet eksikliği değil, aidiyet eksikliğidir."
+      },
+      {
+        "no": "nettverk",
+        "klasse": "subst",
+        "kjonn": "et",
+        "tr": "çevre, tanıdık ağı",
+        "setning": "Mennesker som har flyttet hit fra andre steder i landet eller fra andre land, og som ennå ikke har funnet et nettverk.",
+        "form": "nettverk",
+        "setning_tr": "Ülkenin başka yerlerinden ya da başka ülkelerden buraya taşınmış ve henüz bir çevre edinememiş insanlar."
+      }
+    ],
+    "kilde": {
+      "navn": "Fædrelandsvennen",
+      "url": "https://www.fvn.no/mening/kronikk/o/vkOxkL/julen-er-ensomhetens-hoeytid-hvem-sitter-alene-i-aar",
+      "abonnement": false
+    },
+    "publisert": "2026-12-20T13:15:00+01:00"
   }
 }
