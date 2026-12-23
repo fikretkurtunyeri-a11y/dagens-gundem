@@ -595,7 +595,8 @@
       "yer": [
         "lillesand"
       ],
-      "eklendi": "2026-12-22T06:45:00+01:00"
+      "eklendi": "2026-12-22T06:45:00+01:00",
+      "galeri": "sport-kampsport-01"
     },
     {
       "id": "2026-12-22-iran-kuwait",
@@ -1142,7 +1143,8 @@
       "yer": [
         "kristiansand"
       ],
-      "eklendi": "2026-12-22T17:01:26+01:00"
+      "eklendi": "2026-12-22T17:01:26+01:00",
+      "galeri": "kultur-kino-01"
     },
     {
       "id": "2026-12-22-julevaeret",
