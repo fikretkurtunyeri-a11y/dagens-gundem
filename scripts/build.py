@@ -33,19 +33,28 @@ def parse_time(s):
     return datetime.datetime.fromisoformat(s.replace("Z", "+00:00"))
 
 
+def stamp_added(issue, path):
+    """Set "eklendi" (the update an article came in with) on new articles; existing values are never changed."""
+    new = [a for a in issue.get("artikler", []) if not a.get("eklendi")]
+    for a in new:
+        a["eklendi"] = issue["oppdatert"]
+    if new:
+        path.write_text(json.dumps(issue, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+
 def build_feed(issues):
-    """One stream across all days, newest original publication time first."""
+    """One stream across all days: latest site update first, then original publication time within each update."""
     items = []
     for i in issues:
         for a in i.get("artikler", []):
-            item = {k: a[k] for k in ("id", "seksjon", "tema", "tittel_tr", "tittel_no", "publisert")}
+            item = {k: a[k] for k in ("id", "seksjon", "tema", "tittel_tr", "tittel_no", "publisert", "eklendi")}
             item["dato"] = i["dato"]
             item["abonnement"] = bool(a["kilde"].get("abonnement"))
             for k in ("bilde", "oppdatert", "yer", "konular"):
                 if a.get(k):
                     item[k] = a[k]
             items.append(item)
-    items.sort(key=lambda a: parse_time(a["publisert"]), reverse=True)
+    items.sort(key=lambda a: (parse_time(a["eklendi"]), parse_time(a["publisert"])), reverse=True)
     updated = max((i["oppdatert"] for i in issues if i.get("oppdatert")), key=parse_time)
     return {"oppdatert": updated, "haberler": items}
 
@@ -162,6 +171,7 @@ def main():
         except json.JSONDecodeError as e:
             fail(f"{f.name}: ugyldig JSON: {e}")
         validate(issue, f)
+        stamp_added(issue, f)
         issues.append(issue)
 
     all_ids = {a["id"] for i in issues for a in i.get("artikler", [])}

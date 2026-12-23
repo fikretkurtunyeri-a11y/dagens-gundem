@@ -405,6 +405,9 @@
     };
   }
 
+  // Akış güncelleme gruplarına göre sıralı gelir; arama ve gün sayfası düz yayın saatine göre.
+  const yayinSirasi = l => l.slice().sort((a, b) => new Date(b.publisert) - new Date(a.publisert));
+
   async function renderFeed(key, shown) {
     const feed = await getFeed();
     const list = key ? feed.haberler.filter(a => a.seksjon === key) : feed.haberler;
@@ -417,7 +420,8 @@
     const anket = gunun && gunun.anket ? anketKart(gunun.dato, gunun.anket) : "";
     const kartlar = (from, to) => list.slice(from, to).map((a, i) => {
       const sira = from + i + 1;
-      return feedCard(a) + (sira === Math.min(3, list.length) ? anket : "") + (satir && sira % ARA === 0 && sira < list.length ? satir(sira / ARA - 1) : "");
+      const onceki = list[sira - 2]; // yeni güncelleme grubunun başı: ince ayraç
+      return (onceki && onceki.eklendi !== a.eklendi ? `<p class="ayrac">Önceki güncelleme: <b>${esc(when(a.eklendi))}</b></p>` : "") + feedCard(a) + (sira === Math.min(3, list.length) ? anket : "") + (satir && sira % ARA === 0 && sira < list.length ? satir(sira / ARA - 1) : "");
     }).join("");
     app.innerHTML = `<h1 class="sr">${key ? SECTIONS.find(s => s.key === key).tr + " haberleri" : "Haberler"}</h1>
       <p class="guncel">Son güncelleme: <b>${esc(when(feed.oppdatert))}</b></p>
@@ -453,7 +457,7 @@
 
   async function renderDay(d) {
     const feed = await getFeed(), is = await getIssue(d);
-    const list = feed.haberler.filter(a => a.dato === d);
+    const list = yayinSirasi(feed.haberler.filter(a => a.dato === d));
     app.innerHTML = `<a class="backlink" href="#/kesfet">← Keşfet</a><div class="sechead"><h1>${esc(trDate(d))}</h1><p class="muted">${esc(is.leder_tr || "")}</p></div>
       <div class="feed">${list.map(feedCard).join("")}</div>
       ${is.prat && is.prat.length ? `<div class="cta"><a class="btn alt" href="#/sohbet/${esc(d)}">💬 O günün Småprat konuları</a></div>` : ""}`;
@@ -541,7 +545,7 @@
       return { tam: kucuk(ham), buyuk: kucuk(ham.toLocaleLowerCase("tr")), sade: sade(ham) };
     }
     function ciz() {
-      const list = feed.haberler.filter(uyar), suzuk = kes.q.trim() || kes.tarih || kes.yer || kes.konu;
+      const list = yayinSirasi(feed.haberler.filter(uyar)), suzuk = kes.q.trim() || kes.tarih || kes.yer || kes.konu;
       gun.hidden = kes.tarih !== "gun";
       sayi.textContent = list.length ? `${list.length} haber` : kes.q.trim() && !hazir ? "Aranıyor…"
         : kes.yer && !feed.haberler.some(a => yerVar(a, kes.yer)) ? "Buradan henüz haber yok. İlk haber eklenince burada görünecek." : "Buna uyan haber yok. Daha kısa bir kelime dene ya da süzgeci kaldır.";
@@ -755,7 +759,7 @@
     app.innerHTML = back + `<div class="prose"><div class="sechead"><h1>ℹ️ Hakkında</h1></div>
       <p><b>Dagens Gündem</b>, Norveç'te yaşayan Türkçe konuşanlar için yarı Türkçe yarı Norveççe bir haber sitesidir. Amaç: Norveç, Agder (Arendal, Grimstad, Lillesand, Kristiansand, Tvedestrand, Risør ve çevresi) ve dünya gündemini takip etmek, Norveçlilerle bu konularda sohbet edebilmek ve bu arada Norveççeyi geliştirmek.</p>
       <h2>Nasıl kullanılır?</h2>
-      <ul><li><b>Haberler</b>: bütün haberler tek akışta, en yenisi en üstte. Saat, orijinal haberin yayınlandığı saattir. Üstteki düğmelerle Norveç, Agder ya da Dünya haberlerini süzebilirsin.</li><li><b>Habere dokununca</b>: Türkçe özet, arka plan (Bakgrunn), basit Norveççe metin, önemli kelimeler ve orijinal haberin linki açılır. Geri dönünce kaldığın yerden devam edersin.</li><li><b>Småprat</b> (Norveççede «havadan sudan sohbet»): Norveçlilerle bugün konuşabileceğin konular ve hazır cümleler.</li><li><b>Öğren</b>: haftalık quiz, günün kelimesi, kelime arşivi ve kendi kelime listen.</li><li><b>Keşfet</b>: Haberler sayfasının üstündeki 🔍 düğmesi. Eski yeni bütün haberlerde kelime, tarih, yer ve konuya göre arama yaparsın.</li><li><b>Paylaş</b>: haberin üstündeki ya da altındaki düğmeyle haberi arkadaşlarına gönderirsin.</li></ul>
+      <ul><li><b>Haberler</b>: bütün haberler tek akışta. Son güncellemede eklenenler en üstte, önceki güncellemeler altında. Haberin üstündeki saat, orijinal haberin yayınlandığı saattir. Üstteki düğmelerle Norveç, Agder ya da Dünya haberlerini süzebilirsin.</li><li><b>Habere dokununca</b>: Türkçe özet, arka plan (Bakgrunn), basit Norveççe metin, önemli kelimeler ve orijinal haberin linki açılır. Geri dönünce kaldığın yerden devam edersin.</li><li><b>Småprat</b> (Norveççede «havadan sudan sohbet»): Norveçlilerle bugün konuşabileceğin konular ve hazır cümleler.</li><li><b>Öğren</b>: haftalık quiz, günün kelimesi, kelime arşivi ve kendi kelime listen.</li><li><b>Keşfet</b>: Haberler sayfasının üstündeki 🔍 düğmesi. Eski yeni bütün haberlerde kelime, tarih, yer ve konuya göre arama yaparsın.</li><li><b>Paylaş</b>: haberin üstündeki ya da altındaki düğmeyle haberi arkadaşlarına gönderirsin.</li></ul>
       <h2>Kelimeler</h2>
       <p>İsimlerin artikeli parantez içinde (ör. <i>sluttpakke (en)</i>), fiiller «å» ile yazılır ve arşivde ayrı bölümde durur. Kelimeye dokununca Türkçesi açılır. Kelimenin haberde geçtiği cümlede kelime kalın yazılır.</p>
       <h2>Ne zaman yenilenir?</h2>

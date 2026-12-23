@@ -8,6 +8,7 @@
    "tittel_tr": "Taliban: Pakistan'ın hava saldırısında 12 kişi öldü",
    "tittel_no": "Minst tolv drept i Afghanistan",
    "publisert": "2026-12-23T05:20:49+01:00",
+   "eklendi": "2026-12-23T06:35:49+01:00",
    "dato": "2026-12-23",
    "abonnement": false
   },
@@ -18,6 +19,7 @@
    "tittel_tr": "Clint Eastwood 96 yaşında öldü",
    "tittel_no": "Clint Eastwood er død",
    "publisert": "2026-12-23T02:45:03+01:00",
+   "eklendi": "2026-12-23T06:35:49+01:00",
    "dato": "2026-12-23",
    "abonnement": false,
    "bilde": {
@@ -38,6 +40,7 @@
    "tittel_tr": "Trump: Hamas silah bırakmazsa yeni Gazze saldırısını desteklerim",
    "tittel_no": "Trump møtte Israels nye statsminister",
    "publisert": "2026-12-23T01:00:55+01:00",
+   "eklendi": "2026-12-23T06:35:49+01:00",
    "dato": "2026-12-23",
    "abonnement": false
   },
@@ -48,85 +51,9 @@
    "tittel_tr": "Norgespris zamlanıyor: Yeniden sipariş vermek gerekiyor",
    "tittel_no": "Norgespris blir dyrere i 2027",
    "publisert": "2026-12-22T22:23:28+01:00",
+   "eklendi": "2026-12-23T06:35:49+01:00",
    "dato": "2026-12-23",
    "abonnement": false,
-   "konular": [
-    "hak"
-   ]
-  },
-  {
-   "id": "2026-12-22-syk-julereise",
-   "seksjon": "norge",
-   "tema": "helse",
-   "tittel_tr": "Nakstad'dan Noel yolcularına: Hastaysanız maske takın",
-   "tittel_no": "Er du syk på julereisen? Bruk munnbind",
-   "publisert": "2026-12-22T18:04:21+01:00",
-   "dato": "2026-12-22",
-   "abonnement": false
-  },
-  {
-   "id": "2026-12-22-vy-sorlandsbanen",
-   "seksjon": "agder",
-   "tema": "trafikk",
-   "tittel_tr": "Sørlandsbanen trenlerini Vy devralıyor: Sözleşme imzalandı",
-   "tittel_no": "Vy skal kjøre togene på Sørlandsbanen",
-   "publisert": "2026-12-22T17:53:22+01:00",
-   "dato": "2026-12-22",
-   "abonnement": false,
-   "yer": [
-    "agder",
-    "arendal",
-    "kristiansand"
-   ]
-  },
-  {
-   "id": "2026-12-22-rorosbanen",
-   "seksjon": "norge",
-   "tema": "trafikk",
-   "tittel_tr": "Noel yolunda tren arızası: Rørosbanen'de seferler durdu",
-   "tittel_no": "Et ødelagt tog stopper trafikken på Rørosbanen",
-   "publisert": "2026-12-22T17:51:33+01:00",
-   "dato": "2026-12-22",
-   "abonnement": false,
-   "bilde": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Hanestad_stasjon.jpg/960px-Hanestad_stasjon.jpg",
-    "kreditt": "Vidaandr",
-    "lisens": "Public domain",
-    "lisens_url": "https://commons.wikimedia.org/wiki/File:Hanestad_stasjon.jpg",
-    "side": "https://commons.wikimedia.org/wiki/File:Hanestad_stasjon.jpg",
-    "alt": "Rørosbanen üzerindeki Hanestad istasyonu (arşiv)"
-   }
-  },
-  {
-   "id": "2026-12-22-trump-rode-kors",
-   "seksjon": "verden",
-   "tema": "politikk",
-   "tittel_tr": "Trump'ın vakfı Kızılhaç'ın tarihi merkezini alıyor",
-   "tittel_no": "Trump vil kjøpe bygningen til Røde Kors",
-   "publisert": "2026-12-22T17:50:39+01:00",
-   "dato": "2026-12-22",
-   "abonnement": false,
-   "bilde": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/American_Red_Cross_National_Headquarters_02.jpg/960px-American_Red_Cross_National_Headquarters_02.jpg",
-    "kreditt": "Blanche Higgins Schroer",
-    "lisens": "Public domain",
-    "lisens_url": "https://commons.wikimedia.org/wiki/File:American_Red_Cross_National_Headquarters_02.jpg",
-    "side": "https://commons.wikimedia.org/wiki/File:American_Red_Cross_National_Headquarters_02.jpg",
-    "alt": "Amerikan Kızılhaçı genel merkezi, Washington (arşiv)"
-   }
-  },
-  {
-   "id": "2026-12-22-flyktninger-grimstad",
-   "seksjon": "agder",
-   "tema": "samfunn",
-   "tittel_tr": "Grimstad 2027'de 50 mülteci kabul edecek",
-   "tittel_no": "Grimstad sier ja til 50 flyktninger",
-   "publisert": "2026-12-22T17:45:00+01:00",
-   "dato": "2026-12-22",
-   "abonnement": true,
-   "yer": [
-    "grimstad"
-   ],
    "konular": [
     "hak"
    ]
@@ -138,6 +65,7 @@
    "tittel_tr": "117'den fazla belediyede öneri: Özel havai fişek yasaklansın",
    "tittel_no": "Mange vil forby privat fyrverkeri",
    "publisert": "2026-12-22T17:11:29+01:00",
+   "eklendi": "2026-12-23T06:35:49+01:00",
    "dato": "2026-12-23",
    "abonnement": false,
    "bilde": {
@@ -152,98 +80,13 @@
    }
   },
   {
-   "id": "2026-12-22-maradona-lege",
-   "seksjon": "verden",
-   "tema": "rett",
-   "tittel_tr": "Maradona'nın doktoruna 10 yıl hapis",
-   "tittel_no": "Legen til Maradona må i fengsel",
-   "publisert": "2026-12-22T16:40:33+01:00",
-   "dato": "2026-12-22",
-   "abonnement": false,
-   "bilde": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Mural_maradona_en_munro.jpg/960px-Mural_maradona_en_munro.jpg",
-    "kreditt": "Fernando Martello",
-    "lisens": "CC BY-SA 4.0",
-    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "side": "https://commons.wikimedia.org/wiki/File:Mural_maradona_en_munro.jpg",
-    "alt": "Arjantin'de Maradona duvar resmi"
-   }
-  },
-  {
-   "id": "2026-12-22-superspeed-kristiansand",
-   "seksjon": "agder",
-   "tema": "trafikk",
-   "tittel_tr": "Kristiansand limanında 14 kişi feribot geçidinde mahsur kaldı",
-   "tittel_no": "14 personer ble sperret inne ved Superspeed",
-   "publisert": "2026-12-22T16:18:59+01:00",
-   "dato": "2026-12-22",
-   "abonnement": false,
-   "yer": [
-    "kristiansand"
-   ]
-  },
-  {
-   "id": "2026-12-22-barnehagestreik",
-   "seksjon": "norge",
-   "tema": "utdanning",
-   "tittel_tr": "Kreş grevi: Taraflar 29 Aralık'ta yeniden masaya çağrıldı",
-   "tittel_no": "Nytt møte i barnehagestreiken",
-   "publisert": "2026-12-22T16:00:00+01:00",
-   "dato": "2026-12-22",
-   "abonnement": false,
-   "bilde": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Ein_leikeplass.JPG/960px-Ein_leikeplass.JPG",
-    "kreditt": "Øyvind Holmstad",
-    "lisens": "CC BY-SA 3.0",
-    "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "side": "https://commons.wikimedia.org/wiki/File:Ein_leikeplass.JPG",
-    "alt": "Norveç'te bir çocuk parkı"
-   },
-   "yer": [
-    "kristiansand"
-   ],
-   "konular": [
-    "is"
-   ]
-  },
-  {
-   "id": "2026-12-22-start-kvinner",
-   "seksjon": "agder",
-   "tema": "sport",
-   "tittel_tr": "Start Kvinner ilk Toppserien maçında 5000 seyirci istiyor",
-   "tittel_no": "Start Kvinner håper på 5000 tilskuere",
-   "publisert": "2026-12-22T15:18:11+01:00",
-   "dato": "2026-12-22",
-   "abonnement": true,
-   "bilde": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Sparebanken_Norge_Arena_Kristiansand_%2C_building.jpg/960px-Sparebanken_Norge_Arena_Kristiansand_%2C_building.jpg",
-    "kreditt": "Aginarikar",
-    "lisens": "CC0",
-    "lisens_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "side": "https://commons.wikimedia.org/wiki/File:Sparebanken_Norge_Arena_Kristiansand_,_building.jpg",
-    "alt": "Start'ın stadı, Kristiansand"
-   },
-   "yer": [
-    "kristiansand"
-   ]
-  },
-  {
-   "id": "2026-12-22-roblox",
-   "seksjon": "verden",
-   "tema": "teknologi",
-   "tittel_tr": "ABD'de Roblox'a dava: «Çocukları korumuyor»",
-   "tittel_no": "USA går til sak mot Roblox",
-   "publisert": "2026-12-22T15:06:10+01:00",
-   "dato": "2026-12-22",
-   "abonnement": false
-  },
-  {
    "id": "2026-12-23-hjemmebesok-arendal",
    "seksjon": "agder",
    "tema": "helse",
    "tittel_tr": "Arendal: Hastalık izinleri yüzünden evde bakım ziyaretleri ertelenebilir",
    "tittel_no": "Mange ansatte er syke i Arendal",
    "publisert": "2026-12-22T14:15:40+01:00",
+   "eklendi": "2026-12-23T06:35:49+01:00",
    "dato": "2026-12-23",
    "abonnement": true,
    "bilde": {
@@ -261,22 +104,13 @@
    ]
   },
   {
-   "id": "2026-12-22-idrettsgallaen",
-   "seksjon": "norge",
-   "tema": "sport",
-   "tittel_tr": "Yılın sporcuları: Haaland ve Klæbo adaylar arasında",
-   "tittel_no": "De er nominert til Idrettsgallaen",
-   "publisert": "2026-12-22T13:40:22+01:00",
-   "dato": "2026-12-22",
-   "abonnement": false
-  },
-  {
    "id": "2026-12-23-ledighet",
    "seksjon": "agder",
    "tema": "okonomi",
    "tittel_tr": "Tvedestrand'da işsizlik arttı, Agder'de oran yüzde 1,9",
    "tittel_no": "Flere uten jobb i Tvedestrand",
    "publisert": "2026-12-22T12:05:30+01:00",
+   "eklendi": "2026-12-23T06:35:49+01:00",
    "dato": "2026-12-23",
    "abonnement": false,
    "bilde": {
@@ -307,6 +141,7 @@
    "tittel_tr": "«Ja»nın elli tonu: Agder Üniversitesi küçük kelimeleri araştırıyor",
    "tittel_no": "Forsker på det lille ordet «ja»",
    "publisert": "2026-12-22T11:15:06+01:00",
+   "eklendi": "2026-12-23T06:35:49+01:00",
    "dato": "2026-12-23",
    "abonnement": false,
    "bilde": {
@@ -327,344 +162,17 @@
    ]
   },
   {
-   "id": "2026-12-22-julevaeret",
-   "seksjon": "norge",
-   "tema": "vaer",
-   "tittel_tr": "Beyaz Noel hayali suya düşüyor: Batıda bol yağmur",
-   "tittel_no": "Det blir regn mange steder i julen",
-   "publisert": "2026-12-22T10:49:13+01:00",
-   "dato": "2026-12-22",
-   "abonnement": false
-  },
-  {
-   "id": "2026-12-22-barnetillegg-arendal",
-   "seksjon": "agder",
-   "tema": "okonomi",
-   "tittel_tr": "Arendal'da beş çocuklu aile evini kaybetmekten korkuyor",
-   "tittel_no": "Familie i Arendal er redd for å miste huset",
-   "publisert": "2026-12-22T09:49:39+01:00",
-   "dato": "2026-12-22",
-   "abonnement": false,
-   "bilde": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/%C3%98vreTyholmsveiKRG2013_%281%29.jpg/960px-%C3%98vreTyholmsveiKRG2013_%281%29.jpg",
-    "kreditt": "Krg",
-    "lisens": "CC BY-SA 4.0",
-    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "side": "https://commons.wikimedia.org/wiki/File:%C3%98vreTyholmsveiKRG2013_(1).jpg",
-    "alt": "Tyholmen'de bir sokak, Arendal"
-   },
-   "yer": [
-    "arendal"
-   ],
-   "konular": [
-    "hak"
-   ]
-  },
-  {
    "id": "2026-12-23-nav-satser",
    "seksjon": "norge",
    "tema": "okonomi",
    "tittel_tr": "NAV ödemelerinde 1 Ocak'ta neler değişiyor?",
    "tittel_no": "Nye satser hos Nav fra nyttår",
    "publisert": "2026-12-22T09:00:00+01:00",
+   "eklendi": "2026-12-23T06:35:49+01:00",
    "dato": "2026-12-23",
    "abonnement": false,
    "konular": [
     "hak"
-   ]
-  },
-  {
-   "id": "2026-12-22-taekwondo-lillesand",
-   "seksjon": "agder",
-   "tema": "sport",
-   "tittel_tr": "Lillesand Taekwondo'ya ısı pompası için 38.000 kron",
-   "tittel_no": "Lillesand Taekwondo får penger til varmepumper",
-   "publisert": "2026-12-22T05:00:00+01:00",
-   "dato": "2026-12-22",
-   "abonnement": true,
-   "yer": [
-    "lillesand"
-   ]
-  },
-  {
-   "id": "2026-12-22-arendal-refs",
-   "seksjon": "agder",
-   "tema": "helse",
-   "tittel_tr": "Arendal belediyesine sağlık hizmeti eleştirisi",
-   "tittel_no": "Arendal kommune får kritikk etter en nattevakt",
-   "publisert": "2026-12-22T04:00:00+01:00",
-   "dato": "2026-12-22",
-   "abonnement": true,
-   "bilde": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Tyholmen_Arendal.jpg/960px-Tyholmen_Arendal.jpg",
-    "kreditt": "KEN",
-    "lisens": "CC BY 3.0",
-    "lisens_url": "https://creativecommons.org/licenses/by/3.0",
-    "side": "https://commons.wikimedia.org/wiki/File:Tyholmen_Arendal.jpg",
-    "alt": "Tyholmen, Arendal"
-   },
-   "yer": [
-    "arendal"
-   ]
-  },
-  {
-   "id": "2026-12-22-iran-kuwait",
-   "seksjon": "verden",
-   "tema": "krig",
-   "tittel_tr": "İran, Kuveyt'teki hava üssüne saldırdığını açıkladı",
-   "tittel_no": "Iran sier at de har angrepet Kuwait",
-   "publisert": "2026-12-22T00:14:02+01:00",
-   "dato": "2026-12-22",
-   "abonnement": false
-  },
-  {
-   "id": "2026-12-22-barneombud",
-   "seksjon": "norge",
-   "tema": "samfunn",
-   "tittel_tr": "Çocuk koruma masrafları hızla artıyor",
-   "tittel_no": "Kommunene bruker mer penger på barnevern",
-   "publisert": "2026-12-21T23:49:15+01:00",
-   "dato": "2026-12-22",
-   "abonnement": false
-  },
-  {
-   "id": "2026-12-22-israel-norge",
-   "seksjon": "norge",
-   "tema": "politikk",
-   "tittel_tr": "İsrail'in Norveç'teki temsilcisi: «İlişkiyi düzeltmek Norveç'in sorumluluğu»",
-   "tittel_no": "Israel vil ha et bedre forhold til Norge",
-   "publisert": "2026-12-21T23:04:08+01:00",
-   "dato": "2026-12-22",
-   "abonnement": false,
-   "bilde": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/UD_Oslo.jpg/960px-UD_Oslo.jpg",
-    "kreditt": "Ssu",
-    "lisens": "CC BY-SA 4.0",
-    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "side": "https://commons.wikimedia.org/wiki/File:UD_Oslo.jpg",
-    "alt": "Norveç Dışişleri Bakanlığı binası, Oslo"
-   }
-  },
-  {
-   "id": "2026-12-22-databrikker",
-   "seksjon": "verden",
-   "tema": "teknologi",
-   "tittel_tr": "ABD Kongresi Çin'e çip satışını sınırlıyor",
-   "tittel_no": "USA vil selge færre databrikker til Kina",
-   "publisert": "2026-12-21T22:51:33+01:00",
-   "dato": "2026-12-22",
-   "abonnement": false
-  },
-  {
-   "id": "2026-12-22-fn-pollard",
-   "seksjon": "verden",
-   "tema": "politikk",
-   "tittel_tr": "BM'ye geçici genel sekreter: Catherine Pollard",
-   "tittel_no": "FN får en midlertidig leder",
-   "publisert": "2026-12-21T22:05:40+01:00",
-   "dato": "2026-12-22",
-   "abonnement": false
-  },
-  {
-   "id": "2026-12-22-ran-grimstad",
-   "seksjon": "agder",
-   "tema": "krim",
-   "tittel_tr": "Grimstad'da soygun ihbarı: üç kişi yakalandı",
-   "tittel_no": "Tre pågrepet etter ran i Grimstad",
-   "publisert": "2026-12-21T20:46:00+01:00",
-   "dato": "2026-12-22",
-   "abonnement": false,
-   "bilde": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Grimstad_05.jpg/960px-Grimstad_05.jpg",
-    "kreditt": "Colliekar",
-    "lisens": "CC BY-SA 4.0",
-    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "side": "https://commons.wikimedia.org/wiki/File:Grimstad_05.jpg",
-    "alt": "Grimstad kıyısı ve deniz fenerleri"
-   },
-   "yer": [
-    "grimstad"
-   ]
-  },
-  {
-   "id": "2026-12-22-sp-leder",
-   "seksjon": "norge",
-   "tema": "politikk",
-   "tittel_tr": "Senterpartiet'te liderlik yarışı: Mehl mi, Gram mı?",
-   "tittel_no": "Hvem blir ny leder i Senterpartiet?",
-   "publisert": "2026-12-21T18:33:56+01:00",
-   "dato": "2026-12-22",
-   "abonnement": false,
-   "bilde": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/L%C3%B8ve_p%C3%A5_l%C3%B8vebakken_ved_norske_storting.jpg/960px-L%C3%B8ve_p%C3%A5_l%C3%B8vebakken_ved_norske_storting.jpg",
-    "kreditt": "Øyvind Holmstad",
-    "lisens": "CC BY-SA 4.0",
-    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "side": "https://commons.wikimedia.org/wiki/File:L%C3%B8ve_p%C3%A5_l%C3%B8vebakken_ved_norske_storting.jpg",
-    "alt": "Stortinget önündeki aslan heykeli"
-   }
-  },
-  {
-   "id": "2026-12-21-ukraina",
-   "seksjon": "verden",
-   "tema": "krig",
-   "tittel_tr": "Ukrayna cephesinde: «Gökyüzünü izle»",
-   "tittel_no": "Livet nær fronten i Ukraina",
-   "publisert": "2026-12-21T17:59:32+01:00",
-   "dato": "2026-12-21",
-   "abonnement": false
-  },
-  {
-   "id": "2026-12-21-stordalen",
-   "seksjon": "norge",
-   "tema": "rett",
-   "tittel_tr": "Stordalen vergi davasını Yüksek Mahkeme'de kazandı",
-   "tittel_no": "Stordalen vant over Skatteetaten",
-   "publisert": "2026-12-21T16:09:00+01:00",
-   "dato": "2026-12-21",
-   "abonnement": false,
-   "bilde": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Norges_H%C3%B8yesterett.jpg/960px-Norges_H%C3%B8yesterett.jpg",
-    "kreditt": "Andreas Haldorsen",
-    "lisens": "CC BY-SA 4.0",
-    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "side": "https://commons.wikimedia.org/wiki/File:Norges_H%C3%B8yesterett.jpg",
-    "alt": "Høyesterett binası, Oslo"
-   }
-  },
-  {
-   "id": "2026-12-21-storbritannia",
-   "seksjon": "verden",
-   "tema": "rett",
-   "tittel_tr": "İngiltere'nin «Pelicot davası»nda ömür boyu hapis",
-   "tittel_no": "Britisk mann dømt til livstid",
-   "publisert": "2026-12-21T15:53:22+01:00",
-   "dato": "2026-12-21",
-   "abonnement": false
-  },
-  {
-   "id": "2026-12-22-nsm-angrep",
-   "seksjon": "norge",
-   "tema": "teknologi",
-   "tittel_tr": "Noel tatilinde siber saldırı uyarısı",
-   "tittel_no": "NSM advarer mot dataangrep i julen",
-   "publisert": "2026-12-21T15:29:04+01:00",
-   "dato": "2026-12-22",
-   "abonnement": false,
-   "bilde": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/CERN_Computer_Center_02.jpg/960px-CERN_Computer_Center_02.jpg",
-    "kreditt": "SimonWaldherr",
-    "lisens": "CC BY-SA 4.0",
-    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "side": "https://commons.wikimedia.org/wiki/File:CERN_Computer_Center_02.jpg",
-    "alt": "Bir sunucu odası"
-   }
-  },
-  {
-   "id": "2026-12-21-sykehus",
-   "seksjon": "agder",
-   "tema": "helse",
-   "tittel_tr": "Arendal'daki hastanede de ziyaret kısıtlaması",
-   "tittel_no": "Sykehusene på Sørlandet innfører besøksregler",
-   "publisert": "2026-12-21T14:11:38+01:00",
-   "dato": "2026-12-21",
-   "abonnement": false,
-   "oppdatert": "06:35",
-   "yer": [
-    "agder",
-    "arendal",
-    "kristiansand"
-   ]
-  },
-  {
-   "id": "2026-12-21-barneekteskap",
-   "seksjon": "norge",
-   "tema": "politikk",
-   "tittel_tr": "Çocuk evliliği: Adalet Bakanı meclise çağrıldı",
-   "tittel_no": "Justisministeren må svare om barneekteskap",
-   "publisert": "2026-12-21T14:00:25+01:00",
-   "dato": "2026-12-21",
-   "abonnement": false,
-   "bilde": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/2025-09-28-Stortingsbygningen-Stortingsgata-Oslo.jpg/960px-2025-09-28-Stortingsbygningen-Stortingsgata-Oslo.jpg",
-    "kreditt": "Gunnar Klack",
-    "lisens": "CC BY-SA 4.0",
-    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "side": "https://commons.wikimedia.org/wiki/File:2025-09-28-Stortingsbygningen-Stortingsgata-Oslo.jpg",
-    "alt": "Oslo'daki Stortinget binası"
-   }
-  },
-  {
-   "id": "2026-12-22-theroux-kristiansand",
-   "seksjon": "agder",
-   "tema": "kultur",
-   "tittel_tr": "Ünlü belgeselci Louis Theroux Kristiansand'a geliyor",
-   "tittel_no": "Louis Theroux kommer til Kristiansand",
-   "publisert": "2026-12-21T13:35:24+01:00",
-   "dato": "2026-12-22",
-   "abonnement": false,
-   "yer": [
-    "kristiansand"
-   ]
-  },
-  {
-   "id": "2026-12-21-etterlonn",
-   "seksjon": "norge",
-   "tema": "okonomi",
-   "tittel_tr": "Belediyeler, ayrılan yöneticilere milyonlar ödüyor",
-   "tittel_no": "Kommuner betaler millioner til sjefer som slutter",
-   "publisert": "2026-12-21T12:43:56+01:00",
-   "dato": "2026-12-21",
-   "abonnement": false,
-   "konular": [
-    "is"
-   ]
-  },
-  {
-   "id": "2026-12-21-ferje-arendal",
-   "seksjon": "agder",
-   "tema": "trafikk",
-   "tittel_tr": "Arendal'dan Hollanda'ya feribot 2029'a ertelendi",
-   "tittel_no": "Ferja fra Arendal til Nederland kommer senere",
-   "publisert": "2026-12-21T12:40:09+01:00",
-   "dato": "2026-12-21",
-   "abonnement": true,
-   "bilde": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/ArendalPollen.jpg/960px-ArendalPollen.jpg",
-    "kreditt": "Krg",
-    "lisens": "CC BY-SA 4.0",
-    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "side": "https://commons.wikimedia.org/wiki/File:ArendalPollen.jpg",
-    "alt": "Arendal, Pollen"
-   },
-   "yer": [
-    "arendal"
-   ]
-  },
-  {
-   "id": "2026-12-21-landbruksminister",
-   "seksjon": "norge",
-   "tema": "landbruk",
-   "tittel_tr": "Yeni Tarım Bakanı: Rune Støstad",
-   "tittel_no": "Rune Støstad blir ny landbruksminister",
-   "publisert": "2026-12-21T11:26:05+01:00",
-   "dato": "2026-12-21",
-   "abonnement": false
-  },
-  {
-   "id": "2026-12-21-matsentralen",
-   "seksjon": "agder",
-   "tema": "mat",
-   "tittel_tr": "Rekor sayıda insan gıda yardımı istiyor",
-   "tittel_no": "Rekordmange trenger mathjelp på Sørlandet",
-   "publisert": "2026-12-21T11:01:46+01:00",
-   "dato": "2026-12-21",
-   "abonnement": false,
-   "yer": [
-    "agder"
-   ],
-   "konular": [
-    "is"
    ]
   },
   {
@@ -674,6 +182,7 @@
    "tittel_tr": "Grimstad: Belediye konutlarının aralık kira faturaları hatalı",
    "tittel_no": "Feil på husleiefaktura i Grimstad",
    "publisert": "2026-12-21T10:18:00+01:00",
+   "eklendi": "2026-12-23T06:35:49+01:00",
    "dato": "2026-12-23",
    "abonnement": false,
    "yer": [
@@ -684,72 +193,13 @@
    ]
   },
   {
-   "id": "2026-12-21-ikea",
-   "seksjon": "verden",
-   "tema": "teknologi",
-   "tittel_tr": "Küresel veri sızıntısı: Norveçli IKEA müşterileri de etkilendi",
-   "tittel_no": "Ikea-kunder rammet av datalekkasje",
-   "publisert": "2026-12-21T06:46:13+01:00",
-   "dato": "2026-12-21",
-   "abonnement": false,
-   "bilde": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/IKEA_Furuset_2010_3_30.JPG/960px-IKEA_Furuset_2010_3_30.JPG",
-    "kreditt": "C. Hill",
-    "lisens": "CC BY 2.5",
-    "lisens_url": "https://creativecommons.org/licenses/by/2.5",
-    "side": "https://commons.wikimedia.org/wiki/File:IKEA_Furuset_2010_3_30.JPG",
-    "alt": "IKEA mağazası, Furuset"
-   }
-  },
-  {
-   "id": "2026-12-22-hovagveien",
-   "seksjon": "agder",
-   "tema": "trafikk",
-   "tittel_tr": "Lillesand: Høvågveien'de hız sınırı 60'a düşebilir",
-   "tittel_no": "Vil ha lavere fart på Høvågveien",
-   "publisert": "2026-12-21T05:15:00+01:00",
-   "dato": "2026-12-22",
-   "abonnement": true,
-   "bilde": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/FV401P_x_FV226_H%C3%B8v%C3%A5g.jpg/960px-FV401P_x_FV226_H%C3%B8v%C3%A5g.jpg",
-    "kreditt": "Jan-Tore Egge",
-    "lisens": "CC BY-SA 4.0",
-    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "side": "https://commons.wikimedia.org/wiki/File:FV401P_x_FV226_H%C3%B8v%C3%A5g.jpg",
-    "alt": "Høvåg'da bir yol kavşağı"
-   },
-   "yer": [
-    "lillesand"
-   ]
-  },
-  {
-   "id": "2026-12-21-maling-arendal",
-   "seksjon": "agder",
-   "tema": "valg",
-   "tittel_tr": "Anket: Arendal'da en büyük parti Frp",
-   "tittel_no": "Måling: Frp er størst i Arendal",
-   "publisert": "2026-12-21T04:00:00+01:00",
-   "dato": "2026-12-21",
-   "abonnement": true,
-   "bilde": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Arendal_Utsikt_02.JPG/960px-Arendal_Utsikt_02.JPG",
-    "kreditt": "Karl Ragnar Gjertsen / User:krg",
-    "lisens": "CC BY 2.5",
-    "lisens_url": "https://creativecommons.org/licenses/by/2.5",
-    "side": "https://commons.wikimedia.org/wiki/File:Arendal_Utsikt_02.JPG",
-    "alt": "Arendal'ın tepeden görünüşü"
-   },
-   "yer": [
-    "arendal"
-   ]
-  },
-  {
    "id": "2026-12-23-rostyslav-risor",
    "seksjon": "agder",
    "tema": "politikk",
    "tittel_tr": "Ukraynalı Rostyslav (22) Risør'de siyasete giriyor",
    "tittel_no": "Rostyslav fra Ukraina blir med i politikken i Risør",
    "publisert": "2026-12-20T18:00:00+01:00",
+   "eklendi": "2026-12-23T06:35:49+01:00",
    "dato": "2026-12-23",
    "abonnement": true,
    "yer": [
@@ -760,25 +210,13 @@
    ]
   },
   {
-   "id": "2026-12-21-magasin",
-   "seksjon": "norge",
-   "tema": "energi",
-   "tittel_tr": "Barajlarda su tarihi düşük seviyede",
-   "tittel_no": "Historisk lite vann i kraftmagasinene",
-   "publisert": "2026-12-19T15:03:28+01:00",
-   "dato": "2026-12-21",
-   "abonnement": false,
-   "yer": [
-    "agder"
-   ]
-  },
-  {
    "id": "2026-12-23-sfo-tvedestrand",
    "seksjon": "agder",
    "tema": "utdanning",
    "tittel_tr": "Tvedestrand: Kreş ve SFO'da yeni saatler ve fiyatlar",
    "tittel_no": "Nye regler for barnehage og SFO i Tvedestrand",
    "publisert": "2026-12-18T12:55:00+01:00",
+   "eklendi": "2026-12-23T06:35:49+01:00",
    "dato": "2026-12-23",
    "abonnement": false,
    "bilde": {
@@ -802,6 +240,7 @@
    "tittel_tr": "Tarım ve seracılıkta asgari ücret arttı",
    "tittel_no": "Høyere minstelønn i jordbruket",
    "publisert": "2026-12-17T09:00:00+01:00",
+   "eklendi": "2026-12-23T06:35:49+01:00",
    "dato": "2026-12-23",
    "abonnement": false,
    "konular": [
@@ -816,10 +255,622 @@
    "tittel_tr": "Kamu kurumlarında tercüman kuralı 1 Ocak'ta sıkılaşıyor",
    "tittel_no": "Offentlige kontorer må bruke kvalifisert tolk",
    "publisert": "2026-12-15T09:00:00+01:00",
+   "eklendi": "2026-12-23T06:35:49+01:00",
    "dato": "2026-12-23",
    "abonnement": false,
    "konular": [
     "hak"
+   ]
+  },
+  {
+   "id": "2026-12-22-syk-julereise",
+   "seksjon": "norge",
+   "tema": "helse",
+   "tittel_tr": "Nakstad'dan Noel yolcularına: Hastaysanız maske takın",
+   "tittel_no": "Er du syk på julereisen? Bruk munnbind",
+   "publisert": "2026-12-22T18:04:21+01:00",
+   "eklendi": "2026-12-22T18:51:19+01:00",
+   "dato": "2026-12-22",
+   "abonnement": false
+  },
+  {
+   "id": "2026-12-22-vy-sorlandsbanen",
+   "seksjon": "agder",
+   "tema": "trafikk",
+   "tittel_tr": "Sørlandsbanen trenlerini Vy devralıyor: Sözleşme imzalandı",
+   "tittel_no": "Vy skal kjøre togene på Sørlandsbanen",
+   "publisert": "2026-12-22T17:53:22+01:00",
+   "eklendi": "2026-12-22T18:51:19+01:00",
+   "dato": "2026-12-22",
+   "abonnement": false,
+   "yer": [
+    "agder",
+    "arendal",
+    "kristiansand"
+   ]
+  },
+  {
+   "id": "2026-12-22-rorosbanen",
+   "seksjon": "norge",
+   "tema": "trafikk",
+   "tittel_tr": "Noel yolunda tren arızası: Rørosbanen'de seferler durdu",
+   "tittel_no": "Et ødelagt tog stopper trafikken på Rørosbanen",
+   "publisert": "2026-12-22T17:51:33+01:00",
+   "eklendi": "2026-12-22T18:51:19+01:00",
+   "dato": "2026-12-22",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Hanestad_stasjon.jpg/960px-Hanestad_stasjon.jpg",
+    "kreditt": "Vidaandr",
+    "lisens": "Public domain",
+    "lisens_url": "https://commons.wikimedia.org/wiki/File:Hanestad_stasjon.jpg",
+    "side": "https://commons.wikimedia.org/wiki/File:Hanestad_stasjon.jpg",
+    "alt": "Rørosbanen üzerindeki Hanestad istasyonu (arşiv)"
+   }
+  },
+  {
+   "id": "2026-12-22-trump-rode-kors",
+   "seksjon": "verden",
+   "tema": "politikk",
+   "tittel_tr": "Trump'ın vakfı Kızılhaç'ın tarihi merkezini alıyor",
+   "tittel_no": "Trump vil kjøpe bygningen til Røde Kors",
+   "publisert": "2026-12-22T17:50:39+01:00",
+   "eklendi": "2026-12-22T18:51:19+01:00",
+   "dato": "2026-12-22",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/American_Red_Cross_National_Headquarters_02.jpg/960px-American_Red_Cross_National_Headquarters_02.jpg",
+    "kreditt": "Blanche Higgins Schroer",
+    "lisens": "Public domain",
+    "lisens_url": "https://commons.wikimedia.org/wiki/File:American_Red_Cross_National_Headquarters_02.jpg",
+    "side": "https://commons.wikimedia.org/wiki/File:American_Red_Cross_National_Headquarters_02.jpg",
+    "alt": "Amerikan Kızılhaçı genel merkezi, Washington (arşiv)"
+   }
+  },
+  {
+   "id": "2026-12-22-flyktninger-grimstad",
+   "seksjon": "agder",
+   "tema": "samfunn",
+   "tittel_tr": "Grimstad 2027'de 50 mülteci kabul edecek",
+   "tittel_no": "Grimstad sier ja til 50 flyktninger",
+   "publisert": "2026-12-22T17:45:00+01:00",
+   "eklendi": "2026-12-22T18:51:19+01:00",
+   "dato": "2026-12-22",
+   "abonnement": true,
+   "yer": [
+    "grimstad"
+   ],
+   "konular": [
+    "hak"
+   ]
+  },
+  {
+   "id": "2026-12-22-maradona-lege",
+   "seksjon": "verden",
+   "tema": "rett",
+   "tittel_tr": "Maradona'nın doktoruna 10 yıl hapis",
+   "tittel_no": "Legen til Maradona må i fengsel",
+   "publisert": "2026-12-22T16:40:33+01:00",
+   "eklendi": "2026-12-22T18:51:19+01:00",
+   "dato": "2026-12-22",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Mural_maradona_en_munro.jpg/960px-Mural_maradona_en_munro.jpg",
+    "kreditt": "Fernando Martello",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Mural_maradona_en_munro.jpg",
+    "alt": "Arjantin'de Maradona duvar resmi"
+   }
+  },
+  {
+   "id": "2026-12-22-superspeed-kristiansand",
+   "seksjon": "agder",
+   "tema": "trafikk",
+   "tittel_tr": "Kristiansand limanında 14 kişi feribot geçidinde mahsur kaldı",
+   "tittel_no": "14 personer ble sperret inne ved Superspeed",
+   "publisert": "2026-12-22T16:18:59+01:00",
+   "eklendi": "2026-12-22T17:01:26+01:00",
+   "dato": "2026-12-22",
+   "abonnement": false,
+   "yer": [
+    "kristiansand"
+   ]
+  },
+  {
+   "id": "2026-12-22-barnehagestreik",
+   "seksjon": "norge",
+   "tema": "utdanning",
+   "tittel_tr": "Kreş grevi: Taraflar 29 Aralık'ta yeniden masaya çağrıldı",
+   "tittel_no": "Nytt møte i barnehagestreiken",
+   "publisert": "2026-12-22T16:00:00+01:00",
+   "eklendi": "2026-12-22T17:01:26+01:00",
+   "dato": "2026-12-22",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Ein_leikeplass.JPG/960px-Ein_leikeplass.JPG",
+    "kreditt": "Øyvind Holmstad",
+    "lisens": "CC BY-SA 3.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Ein_leikeplass.JPG",
+    "alt": "Norveç'te bir çocuk parkı"
+   },
+   "yer": [
+    "kristiansand"
+   ],
+   "konular": [
+    "is"
+   ]
+  },
+  {
+   "id": "2026-12-22-start-kvinner",
+   "seksjon": "agder",
+   "tema": "sport",
+   "tittel_tr": "Start Kvinner ilk Toppserien maçında 5000 seyirci istiyor",
+   "tittel_no": "Start Kvinner håper på 5000 tilskuere",
+   "publisert": "2026-12-22T15:18:11+01:00",
+   "eklendi": "2026-12-22T17:01:26+01:00",
+   "dato": "2026-12-22",
+   "abonnement": true,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Sparebanken_Norge_Arena_Kristiansand_%2C_building.jpg/960px-Sparebanken_Norge_Arena_Kristiansand_%2C_building.jpg",
+    "kreditt": "Aginarikar",
+    "lisens": "CC0",
+    "lisens_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "side": "https://commons.wikimedia.org/wiki/File:Sparebanken_Norge_Arena_Kristiansand_,_building.jpg",
+    "alt": "Start'ın stadı, Kristiansand"
+   },
+   "yer": [
+    "kristiansand"
+   ]
+  },
+  {
+   "id": "2026-12-22-roblox",
+   "seksjon": "verden",
+   "tema": "teknologi",
+   "tittel_tr": "ABD'de Roblox'a dava: «Çocukları korumuyor»",
+   "tittel_no": "USA går til sak mot Roblox",
+   "publisert": "2026-12-22T15:06:10+01:00",
+   "eklendi": "2026-12-22T17:01:26+01:00",
+   "dato": "2026-12-22",
+   "abonnement": false
+  },
+  {
+   "id": "2026-12-22-idrettsgallaen",
+   "seksjon": "norge",
+   "tema": "sport",
+   "tittel_tr": "Yılın sporcuları: Haaland ve Klæbo adaylar arasında",
+   "tittel_no": "De er nominert til Idrettsgallaen",
+   "publisert": "2026-12-22T13:40:22+01:00",
+   "eklendi": "2026-12-22T17:01:26+01:00",
+   "dato": "2026-12-22",
+   "abonnement": false
+  },
+  {
+   "id": "2026-12-22-julevaeret",
+   "seksjon": "norge",
+   "tema": "vaer",
+   "tittel_tr": "Beyaz Noel hayali suya düşüyor: Batıda bol yağmur",
+   "tittel_no": "Det blir regn mange steder i julen",
+   "publisert": "2026-12-22T10:49:13+01:00",
+   "eklendi": "2026-12-22T17:01:26+01:00",
+   "dato": "2026-12-22",
+   "abonnement": false
+  },
+  {
+   "id": "2026-12-22-barnetillegg-arendal",
+   "seksjon": "agder",
+   "tema": "okonomi",
+   "tittel_tr": "Arendal'da beş çocuklu aile evini kaybetmekten korkuyor",
+   "tittel_no": "Familie i Arendal er redd for å miste huset",
+   "publisert": "2026-12-22T09:49:39+01:00",
+   "eklendi": "2026-12-22T17:01:26+01:00",
+   "dato": "2026-12-22",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/%C3%98vreTyholmsveiKRG2013_%281%29.jpg/960px-%C3%98vreTyholmsveiKRG2013_%281%29.jpg",
+    "kreditt": "Krg",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:%C3%98vreTyholmsveiKRG2013_(1).jpg",
+    "alt": "Tyholmen'de bir sokak, Arendal"
+   },
+   "yer": [
+    "arendal"
+   ],
+   "konular": [
+    "hak"
+   ]
+  },
+  {
+   "id": "2026-12-22-theroux-kristiansand",
+   "seksjon": "agder",
+   "tema": "kultur",
+   "tittel_tr": "Ünlü belgeselci Louis Theroux Kristiansand'a geliyor",
+   "tittel_no": "Louis Theroux kommer til Kristiansand",
+   "publisert": "2026-12-21T13:35:24+01:00",
+   "eklendi": "2026-12-22T17:01:26+01:00",
+   "dato": "2026-12-22",
+   "abonnement": false,
+   "yer": [
+    "kristiansand"
+   ]
+  },
+  {
+   "id": "2026-12-22-taekwondo-lillesand",
+   "seksjon": "agder",
+   "tema": "sport",
+   "tittel_tr": "Lillesand Taekwondo'ya ısı pompası için 38.000 kron",
+   "tittel_no": "Lillesand Taekwondo får penger til varmepumper",
+   "publisert": "2026-12-22T05:00:00+01:00",
+   "eklendi": "2026-12-22T06:45:00+01:00",
+   "dato": "2026-12-22",
+   "abonnement": true,
+   "yer": [
+    "lillesand"
+   ]
+  },
+  {
+   "id": "2026-12-22-arendal-refs",
+   "seksjon": "agder",
+   "tema": "helse",
+   "tittel_tr": "Arendal belediyesine sağlık hizmeti eleştirisi",
+   "tittel_no": "Arendal kommune får kritikk etter en nattevakt",
+   "publisert": "2026-12-22T04:00:00+01:00",
+   "eklendi": "2026-12-22T06:45:00+01:00",
+   "dato": "2026-12-22",
+   "abonnement": true,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Tyholmen_Arendal.jpg/960px-Tyholmen_Arendal.jpg",
+    "kreditt": "KEN",
+    "lisens": "CC BY 3.0",
+    "lisens_url": "https://creativecommons.org/licenses/by/3.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Tyholmen_Arendal.jpg",
+    "alt": "Tyholmen, Arendal"
+   },
+   "yer": [
+    "arendal"
+   ]
+  },
+  {
+   "id": "2026-12-22-iran-kuwait",
+   "seksjon": "verden",
+   "tema": "krig",
+   "tittel_tr": "İran, Kuveyt'teki hava üssüne saldırdığını açıkladı",
+   "tittel_no": "Iran sier at de har angrepet Kuwait",
+   "publisert": "2026-12-22T00:14:02+01:00",
+   "eklendi": "2026-12-22T06:45:00+01:00",
+   "dato": "2026-12-22",
+   "abonnement": false
+  },
+  {
+   "id": "2026-12-22-barneombud",
+   "seksjon": "norge",
+   "tema": "samfunn",
+   "tittel_tr": "Çocuk koruma masrafları hızla artıyor",
+   "tittel_no": "Kommunene bruker mer penger på barnevern",
+   "publisert": "2026-12-21T23:49:15+01:00",
+   "eklendi": "2026-12-22T06:45:00+01:00",
+   "dato": "2026-12-22",
+   "abonnement": false
+  },
+  {
+   "id": "2026-12-22-israel-norge",
+   "seksjon": "norge",
+   "tema": "politikk",
+   "tittel_tr": "İsrail'in Norveç'teki temsilcisi: «İlişkiyi düzeltmek Norveç'in sorumluluğu»",
+   "tittel_no": "Israel vil ha et bedre forhold til Norge",
+   "publisert": "2026-12-21T23:04:08+01:00",
+   "eklendi": "2026-12-22T06:45:00+01:00",
+   "dato": "2026-12-22",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/UD_Oslo.jpg/960px-UD_Oslo.jpg",
+    "kreditt": "Ssu",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:UD_Oslo.jpg",
+    "alt": "Norveç Dışişleri Bakanlığı binası, Oslo"
+   }
+  },
+  {
+   "id": "2026-12-22-databrikker",
+   "seksjon": "verden",
+   "tema": "teknologi",
+   "tittel_tr": "ABD Kongresi Çin'e çip satışını sınırlıyor",
+   "tittel_no": "USA vil selge færre databrikker til Kina",
+   "publisert": "2026-12-21T22:51:33+01:00",
+   "eklendi": "2026-12-22T06:45:00+01:00",
+   "dato": "2026-12-22",
+   "abonnement": false
+  },
+  {
+   "id": "2026-12-22-fn-pollard",
+   "seksjon": "verden",
+   "tema": "politikk",
+   "tittel_tr": "BM'ye geçici genel sekreter: Catherine Pollard",
+   "tittel_no": "FN får en midlertidig leder",
+   "publisert": "2026-12-21T22:05:40+01:00",
+   "eklendi": "2026-12-22T06:45:00+01:00",
+   "dato": "2026-12-22",
+   "abonnement": false
+  },
+  {
+   "id": "2026-12-22-ran-grimstad",
+   "seksjon": "agder",
+   "tema": "krim",
+   "tittel_tr": "Grimstad'da soygun ihbarı: üç kişi yakalandı",
+   "tittel_no": "Tre pågrepet etter ran i Grimstad",
+   "publisert": "2026-12-21T20:46:00+01:00",
+   "eklendi": "2026-12-22T06:45:00+01:00",
+   "dato": "2026-12-22",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Grimstad_05.jpg/960px-Grimstad_05.jpg",
+    "kreditt": "Colliekar",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Grimstad_05.jpg",
+    "alt": "Grimstad kıyısı ve deniz fenerleri"
+   },
+   "yer": [
+    "grimstad"
+   ]
+  },
+  {
+   "id": "2026-12-22-sp-leder",
+   "seksjon": "norge",
+   "tema": "politikk",
+   "tittel_tr": "Senterpartiet'te liderlik yarışı: Mehl mi, Gram mı?",
+   "tittel_no": "Hvem blir ny leder i Senterpartiet?",
+   "publisert": "2026-12-21T18:33:56+01:00",
+   "eklendi": "2026-12-22T06:45:00+01:00",
+   "dato": "2026-12-22",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/L%C3%B8ve_p%C3%A5_l%C3%B8vebakken_ved_norske_storting.jpg/960px-L%C3%B8ve_p%C3%A5_l%C3%B8vebakken_ved_norske_storting.jpg",
+    "kreditt": "Øyvind Holmstad",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:L%C3%B8ve_p%C3%A5_l%C3%B8vebakken_ved_norske_storting.jpg",
+    "alt": "Stortinget önündeki aslan heykeli"
+   }
+  },
+  {
+   "id": "2026-12-22-nsm-angrep",
+   "seksjon": "norge",
+   "tema": "teknologi",
+   "tittel_tr": "Noel tatilinde siber saldırı uyarısı",
+   "tittel_no": "NSM advarer mot dataangrep i julen",
+   "publisert": "2026-12-21T15:29:04+01:00",
+   "eklendi": "2026-12-22T06:45:00+01:00",
+   "dato": "2026-12-22",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/CERN_Computer_Center_02.jpg/960px-CERN_Computer_Center_02.jpg",
+    "kreditt": "SimonWaldherr",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:CERN_Computer_Center_02.jpg",
+    "alt": "Bir sunucu odası"
+   }
+  },
+  {
+   "id": "2026-12-22-hovagveien",
+   "seksjon": "agder",
+   "tema": "trafikk",
+   "tittel_tr": "Lillesand: Høvågveien'de hız sınırı 60'a düşebilir",
+   "tittel_no": "Vil ha lavere fart på Høvågveien",
+   "publisert": "2026-12-21T05:15:00+01:00",
+   "eklendi": "2026-12-22T06:45:00+01:00",
+   "dato": "2026-12-22",
+   "abonnement": true,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/FV401P_x_FV226_H%C3%B8v%C3%A5g.jpg/960px-FV401P_x_FV226_H%C3%B8v%C3%A5g.jpg",
+    "kreditt": "Jan-Tore Egge",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:FV401P_x_FV226_H%C3%B8v%C3%A5g.jpg",
+    "alt": "Høvåg'da bir yol kavşağı"
+   },
+   "yer": [
+    "lillesand"
+   ]
+  },
+  {
+   "id": "2026-12-21-ukraina",
+   "seksjon": "verden",
+   "tema": "krig",
+   "tittel_tr": "Ukrayna cephesinde: «Gökyüzünü izle»",
+   "tittel_no": "Livet nær fronten i Ukraina",
+   "publisert": "2026-12-21T17:59:32+01:00",
+   "eklendi": "2026-12-21T18:30:00+01:00",
+   "dato": "2026-12-21",
+   "abonnement": false
+  },
+  {
+   "id": "2026-12-21-stordalen",
+   "seksjon": "norge",
+   "tema": "rett",
+   "tittel_tr": "Stordalen vergi davasını Yüksek Mahkeme'de kazandı",
+   "tittel_no": "Stordalen vant over Skatteetaten",
+   "publisert": "2026-12-21T16:09:00+01:00",
+   "eklendi": "2026-12-21T18:30:00+01:00",
+   "dato": "2026-12-21",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Norges_H%C3%B8yesterett.jpg/960px-Norges_H%C3%B8yesterett.jpg",
+    "kreditt": "Andreas Haldorsen",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Norges_H%C3%B8yesterett.jpg",
+    "alt": "Høyesterett binası, Oslo"
+   }
+  },
+  {
+   "id": "2026-12-21-storbritannia",
+   "seksjon": "verden",
+   "tema": "rett",
+   "tittel_tr": "İngiltere'nin «Pelicot davası»nda ömür boyu hapis",
+   "tittel_no": "Britisk mann dømt til livstid",
+   "publisert": "2026-12-21T15:53:22+01:00",
+   "eklendi": "2026-12-21T18:30:00+01:00",
+   "dato": "2026-12-21",
+   "abonnement": false
+  },
+  {
+   "id": "2026-12-21-sykehus",
+   "seksjon": "agder",
+   "tema": "helse",
+   "tittel_tr": "Arendal'daki hastanede de ziyaret kısıtlaması",
+   "tittel_no": "Sykehusene på Sørlandet innfører besøksregler",
+   "publisert": "2026-12-21T14:11:38+01:00",
+   "eklendi": "2026-12-21T18:30:00+01:00",
+   "dato": "2026-12-21",
+   "abonnement": false,
+   "oppdatert": "06:35",
+   "yer": [
+    "agder",
+    "arendal",
+    "kristiansand"
+   ]
+  },
+  {
+   "id": "2026-12-21-barneekteskap",
+   "seksjon": "norge",
+   "tema": "politikk",
+   "tittel_tr": "Çocuk evliliği: Adalet Bakanı meclise çağrıldı",
+   "tittel_no": "Justisministeren må svare om barneekteskap",
+   "publisert": "2026-12-21T14:00:25+01:00",
+   "eklendi": "2026-12-21T18:30:00+01:00",
+   "dato": "2026-12-21",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/2025-09-28-Stortingsbygningen-Stortingsgata-Oslo.jpg/960px-2025-09-28-Stortingsbygningen-Stortingsgata-Oslo.jpg",
+    "kreditt": "Gunnar Klack",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:2025-09-28-Stortingsbygningen-Stortingsgata-Oslo.jpg",
+    "alt": "Oslo'daki Stortinget binası"
+   }
+  },
+  {
+   "id": "2026-12-21-etterlonn",
+   "seksjon": "norge",
+   "tema": "okonomi",
+   "tittel_tr": "Belediyeler, ayrılan yöneticilere milyonlar ödüyor",
+   "tittel_no": "Kommuner betaler millioner til sjefer som slutter",
+   "publisert": "2026-12-21T12:43:56+01:00",
+   "eklendi": "2026-12-21T18:30:00+01:00",
+   "dato": "2026-12-21",
+   "abonnement": false,
+   "konular": [
+    "is"
+   ]
+  },
+  {
+   "id": "2026-12-21-ferje-arendal",
+   "seksjon": "agder",
+   "tema": "trafikk",
+   "tittel_tr": "Arendal'dan Hollanda'ya feribot 2029'a ertelendi",
+   "tittel_no": "Ferja fra Arendal til Nederland kommer senere",
+   "publisert": "2026-12-21T12:40:09+01:00",
+   "eklendi": "2026-12-21T18:30:00+01:00",
+   "dato": "2026-12-21",
+   "abonnement": true,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/ArendalPollen.jpg/960px-ArendalPollen.jpg",
+    "kreditt": "Krg",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:ArendalPollen.jpg",
+    "alt": "Arendal, Pollen"
+   },
+   "yer": [
+    "arendal"
+   ]
+  },
+  {
+   "id": "2026-12-21-landbruksminister",
+   "seksjon": "norge",
+   "tema": "landbruk",
+   "tittel_tr": "Yeni Tarım Bakanı: Rune Støstad",
+   "tittel_no": "Rune Støstad blir ny landbruksminister",
+   "publisert": "2026-12-21T11:26:05+01:00",
+   "eklendi": "2026-12-21T18:30:00+01:00",
+   "dato": "2026-12-21",
+   "abonnement": false
+  },
+  {
+   "id": "2026-12-21-matsentralen",
+   "seksjon": "agder",
+   "tema": "mat",
+   "tittel_tr": "Rekor sayıda insan gıda yardımı istiyor",
+   "tittel_no": "Rekordmange trenger mathjelp på Sørlandet",
+   "publisert": "2026-12-21T11:01:46+01:00",
+   "eklendi": "2026-12-21T18:30:00+01:00",
+   "dato": "2026-12-21",
+   "abonnement": false,
+   "yer": [
+    "agder"
+   ],
+   "konular": [
+    "is"
+   ]
+  },
+  {
+   "id": "2026-12-21-ikea",
+   "seksjon": "verden",
+   "tema": "teknologi",
+   "tittel_tr": "Küresel veri sızıntısı: Norveçli IKEA müşterileri de etkilendi",
+   "tittel_no": "Ikea-kunder rammet av datalekkasje",
+   "publisert": "2026-12-21T06:46:13+01:00",
+   "eklendi": "2026-12-21T18:30:00+01:00",
+   "dato": "2026-12-21",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/IKEA_Furuset_2010_3_30.JPG/960px-IKEA_Furuset_2010_3_30.JPG",
+    "kreditt": "C. Hill",
+    "lisens": "CC BY 2.5",
+    "lisens_url": "https://creativecommons.org/licenses/by/2.5",
+    "side": "https://commons.wikimedia.org/wiki/File:IKEA_Furuset_2010_3_30.JPG",
+    "alt": "IKEA mağazası, Furuset"
+   }
+  },
+  {
+   "id": "2026-12-21-maling-arendal",
+   "seksjon": "agder",
+   "tema": "valg",
+   "tittel_tr": "Anket: Arendal'da en büyük parti Frp",
+   "tittel_no": "Måling: Frp er størst i Arendal",
+   "publisert": "2026-12-21T04:00:00+01:00",
+   "eklendi": "2026-12-21T18:30:00+01:00",
+   "dato": "2026-12-21",
+   "abonnement": true,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Arendal_Utsikt_02.JPG/960px-Arendal_Utsikt_02.JPG",
+    "kreditt": "Karl Ragnar Gjertsen / User:krg",
+    "lisens": "CC BY 2.5",
+    "lisens_url": "https://creativecommons.org/licenses/by/2.5",
+    "side": "https://commons.wikimedia.org/wiki/File:Arendal_Utsikt_02.JPG",
+    "alt": "Arendal'ın tepeden görünüşü"
+   },
+   "yer": [
+    "arendal"
+   ]
+  },
+  {
+   "id": "2026-12-21-magasin",
+   "seksjon": "norge",
+   "tema": "energi",
+   "tittel_tr": "Barajlarda su tarihi düşük seviyede",
+   "tittel_no": "Historisk lite vann i kraftmagasinene",
+   "publisert": "2026-12-19T15:03:28+01:00",
+   "eklendi": "2026-12-21T18:30:00+01:00",
+   "dato": "2026-12-21",
+   "abonnement": false,
+   "yer": [
+    "agder"
    ]
   }
  ]

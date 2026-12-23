@@ -389,3 +389,8 @@ details.bg{padding-bottom:1px}
 .es-an summary{cursor:pointer;padding:8px 0;font-weight:650}
 .ist-ust{display:flex;gap:28px}
 .ist-ust b{display:block;font:700 38px/1.1 var(--serif);color:var(--navy)}
+
+/* akışta güncellemeleri ayıran ince satır */
+.ayrac{grid-column:1 / -1;display:flex;align-items:center;gap:12px;margin:8px 0 0;font-size:14px;color:var(--muted)}
+.ayrac b{color:var(--ink);margin-left:-8px}
+.ayrac::after{content:"";flex:1;border-top:1px solid #d5cdbb}
