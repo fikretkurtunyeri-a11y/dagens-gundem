@@ -196,7 +196,7 @@
     if (a.bilde && a.bilde.url) return safeUrl(a.bilde.url);
     return /^[a-z0-9-]+$/.test(a.galeri || "") ? `assets/galeri/${a.galeri}.jpg` : "";
   }
-  // Küçük kartlardaki görsel, künyesiz.
+  // Künyesiz görsel: küçük kartlar ve galerideki çizimler (açıklaması Hakkında sayfasında).
   function kucukGorsel(a) {
     const url = gorselUrl(a);
     return url ? `<span class="photo" data-tema="${esc(a.tema)}"><img src="${esc(url)}" alt="" loading="lazy" decoding="async"></span>` : cizim(a.tema);
@@ -208,9 +208,7 @@
       return `<span class="photo" data-tema="${esc(a.tema)}"><img src="${esc(safeUrl(a.bilde.url))}" alt="${esc(a.bilde.alt || "")}" loading="lazy" decoding="async">
         <span class="cap">Foto: ${esc(a.bilde.kreditt || "")} · ${link ? `<a href="${esc(safeUrl(a.bilde.side))}" target="_blank" rel="noopener">${lis}</a>` : lis}</span></span>`;
     }
-    const url = gorselUrl(a);
-    if (url) return `<span class="photo" data-tema="${esc(a.tema)}"><img src="${esc(url)}" alt="" loading="lazy" decoding="async"><span class="cap">Çizim: yapay zekâ</span></span>`;
-    return cizim(a.tema);
+    return kucukGorsel(a);
   }
   function wordObj(w, a, dato) {
     return { no: w.no, klasse: w.klasse, kjonn: w.kjonn, form: w.form, tr: w.tr, setning: w.setning, setning_tr: w.setning_tr, artikkel: a.id, tittel_tr: a.tittel_tr, url: a.kilde && a.kilde.url, dato };
@@ -859,7 +857,7 @@
       <h2>Sayılar ve gizlilik</h2>
       <p>Site yalnızca toplamları sayar: kaç ziyaret oldu, hangi haber kaç kez okundu, hangi anket şıkkı kaç kez seçildi. Ülke, cihazın saat diliminden kabaca tahmin edilir. İsim, kayıt ve çerez yoktur; kimin ne okuduğu ya da ne seçtiği saklanmaz. Kendi oyun yalnızca bu cihazda hatırlanır. Sayaçlar Google'ın Firebase hizmetinde durur; her internet bağlantısında olduğu gibi Google bağlantı sırasında IP adresini görür, biz görmeyiz. Tarayıcında «Beni izleme» açıksa ziyaretin sayılmaz. <a href="#/sayilar">Site istatistikleri</a></p>
       <h2>Telif ve görseller</h2>
-      <p>Haber metinleri kopyalanmaz. Özetler kendi sözlerimizle yazılır ve her zaman orijinal habere link verilir. Kelime arşivindeki örnek cümleler ve köşe yazılarındaki alıntılar kısadır, kaynağı yanında yazar. Abonelik gerektiren haberler sadece kısa bilgi ve link olarak verilir. Haber sitelerinin fotoğrafları kullanılmaz; görseller sitenin kendi konu illüstrasyonları, yapay zekâ ile yapılmış çizimler ya da serbest lisanslı Wikimedia Commons fotoğraflarıdır. Çizimler konuyu anlatır, haberdeki olayı ya da kişileri göstermez.</p>
+      <p>Haber metinleri kopyalanmaz. Özetler kendi sözlerimizle yazılır ve her zaman orijinal habere link verilir. Kelime arşivindeki örnek cümleler ve köşe yazılarındaki alıntılar kısadır, kaynağı yanında yazar. Abonelik gerektiren haberler sadece kısa bilgi ve link olarak verilir. Haber sitelerinin fotoğrafları kullanılmaz; görseller sitenin kendi çizimleri ya da serbest lisanslı Wikimedia Commons fotoğraflarıdır. Fotoğraf olmayan haberlerdeki çizimler yapay zekâ ile hazırlanmıştır; konuyu anlatır, haberdeki olayı ya da kişileri göstermez.</p>
       <h2>Kaynaklar</h2>
       <p>NRK (Agder dahil), VG, Agderposten, Grimstad Adressetidende, Lillesands-Posten, Fædrelandsvennen, Tvedestrandsposten, Aust Agder Blad ve diğer açık haber siteleri; ayrıca UDI, NAV, IMDi ve belediyeler gibi resmi kurumlar. Kural ve haklarla ilgili haberler genel bilgidir; kendi durumun için resmi sayfaya bak. Her haberin altında orijinaline link vardır.</p>
       <h2>İpucu</h2>
