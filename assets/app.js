@@ -262,6 +262,7 @@
   }
   const nav0 = performance.getEntriesByType && performance.getEntriesByType("navigation")[0];
   if (nav0 && nav0.type === "reload") sonZiyaret = Date.now(); // yenileme yeni ziyaret değildir
+  try { if (sessionStorage.getItem("dg-sayma")) { sessionStorage.removeItem("dg-sayma"); sonZiyaret = Date.now(); } } catch (e) { /* gizli sekme */ }
   setTimeout(ziyaret, 4000);
   document.addEventListener("visibilitychange", () => setTimeout(ziyaret, 1000));
   const okundu = new Set();
@@ -909,6 +910,7 @@
     if (sekmeOf(simdi) !== t) return don(k.son || kok);
     if (!anaSayfaMi(simdi)) return don(k.ana || kok);
     basa.onclick();
+    if (t === "") kontrol(true, 5e3); // en baştayken Haberler'e basmak yeniler
   }
   document.addEventListener("click", e => {
     const a = e.target.closest('a[href^="#/"]');
@@ -928,26 +930,66 @@
     nereden = simdi;
   });
 
-  // ---------- açık kalan sayfada yeni haber var mı ----------
-  let sonKontrol = Date.now();
-  document.addEventListener("visibilitychange", async () => {
-    if (document.hidden || Date.now() - sonKontrol < 5 * 60e3) return;
-    sonKontrol = Date.now();
+  // ---------- açık kalan sayfada yeni haber ya da yeni sürüm var mı ----------
+  // iPhone ana ekran uygulaması kapanmaz, uykuya geçer; yenile düğmesi de yoktur. Bu yüzden uygulamaya
+  // her dönüşte ve ekranda açıkken birkaç dakikada bir bakılır. Dönüşte ağ geç gelebilir: yeniden denenir.
+  let sonKontrol = Date.now(), kontrolde = false;
+  let yeniHaber = false; // yeni liste indi ama okur henüz akışın başını görmedi
+  let yeniSurum = "";    // sitenin yeni sürümü yayında, sayfa henüz eski
+  async function tazeJSON(yol) {
+    const dur = new AbortController(), t = setTimeout(() => dur.abort(), 10e3); // uykuda kopan istek asılı kalmasın
     try {
-      const eski = await getFeed();
-      const r = await fetch("data/feed.json", { cache: "no-cache" });
-      const yeni = r.ok ? await r.json() : eski;
-      if (yeni.oppdatert === eski.oppdatert) return;
-      Object.keys(cache).forEach(k => delete cache[k]);
-      if (!app.querySelector(".chips")) return; // başka sayfadaysa bir sonraki açılışta yenisi gelir
-      if (scrollY < 200) { route(); return; }
-      if (document.querySelector(".yeni")) return;
-      const b = document.createElement("button");
-      b.className = "yeni"; b.textContent = "↑ Yeni haberler var";
-      b.onclick = () => { b.remove(); route(); };
-      document.body.appendChild(b);
+      const r = await fetch(`${yol}?t=${Date.now()}`, { cache: "no-store", signal: dur.signal });
+      if (!r.ok) throw new Error(yol + " " + r.status);
+      return await r.json();
+    } finally { clearTimeout(t); }
+  }
+  function surumuYukle() {
+    try {
+      if (sessionStorage.getItem("dg-reload") === yeniSurum) return false; // bir kez denendi; döngüye girme
+      sessionStorage.setItem("dg-reload", yeniSurum);
+      sessionStorage.setItem("dg-sayma", "1"); // kendiliğinden yenileme yeni ziyaret değildir
+    } catch (e) { return false; }
+    location.replace(`${location.pathname}?v=${yeniSurum}${location.hash}`);
+    return true;
+  }
+  const akista = () => acik !== null && !!app.querySelector(".chips");
+  function basaGetir() { if (!(yeniSurum && surumuYukle())) { yeniHaber = false; route(); } }
+  function yeniDugmesi() {
+    if (document.querySelector(".yeni")) return;
+    const b = document.createElement("button");
+    b.className = "yeni"; b.textContent = "↑ Yeni haberler var";
+    b.onclick = () => { b.remove(); basaGetir(); };
+    document.body.appendChild(b);
+  }
+  // donus: okur uygulamaya yeni döndü (akışın başındaysa liste kendiliğinden yenilenir);
+  // değilse ekrana bakıyor olabilir, kartlar elinin altından kaymasın diye düğme çıkar.
+  async function kontrol(donus, enAz, deneme = 0) {
+    if (kontrolde || document.hidden || Date.now() - sonKontrol < enAz) return;
+    kontrolde = true;
+    let oldu = false;
+    try {
+      const [yeni, surum] = await Promise.all([tazeJSON("data/feed.json"), tazeJSON("version.json").catch(() => null)]);
+      oldu = true; sonKontrol = Date.now();
+      if (surum && surum.v && surum.v !== window.DG_V) yeniSurum = surum.v;
+      const eski = cache["data/feed.json"];
+      if (!eski || yeni.oppdatert !== eski.oppdatert) {
+        Object.keys(cache).forEach(k => delete cache[k]);
+        cache["data/feed.json"] = yeni;
+        yeniHaber = true;
+      }
     } catch (e) { /* çevrimdışı: eski liste kalsın */ }
-  });
+    kontrolde = false;
+    if (!oldu) { if (deneme < 3) setTimeout(() => kontrol(donus, 0, deneme + 1), [2e3, 5e3, 15e3][deneme]); return; }
+    if (acik === null && !calisiyor) { route(); return; } // sayfa çevrimdışı açılamamıştı
+    if (!akista() || !(yeniHaber || yeniSurum)) return;   // başka sayfadaysa akışa dönünce (route) bakılır
+    if (donus && scrollY < 200) basaGetir();
+    else if (yeniHaber) yeniDugmesi();
+  }
+  const dondu = () => kontrol(true, 20e3);
+  document.addEventListener("visibilitychange", dondu);
+  ["pageshow", "focus", "online"].forEach(o => addEventListener(o, dondu)); // iOS bazen yalnızca birini gönderir
+  setInterval(() => kontrol(false, 3 * 60e3), 30e3);
 
   // ---------- router ----------
   let calisiyor = false, tekrar = false;
@@ -997,6 +1039,7 @@
         const el = bul(yer.kart);
         if (el) window.scrollBy({ top: el.getBoundingClientRect().top - yer.ust, behavior: "instant" });
       }
+      if (yeniHaber && akista()) { if (scrollY < 200) yeniHaber = false; else yeniDugmesi(); } // eski yerine döndü: yeniler yukarıda
       if (st.y != null) {
         history.replaceState(st.nereden ? { nereden: st.nereden } : null, "");
         const el = !yer && bul(st.href);
