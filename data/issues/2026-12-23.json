@@ -1,7 +1,7 @@
 {
   "dato": "2026-12-23",
   "nummer": 3,
-  "oppdatert": "2026-12-23T17:52:55+01:00",
+  "oppdatert": "2026-12-23T18:55:03+01:00",
   "leder_tr": "Yılbaşında çok şey değişiyor: Norgespris, NAV ödemeleri ve tercüman kuralları. Agder'de ise işsizlik rakamları ve Tvedestrand'ın kreş ve SFO kararları öne çıkıyor.",
   "leder_no": "Mye blir nytt fra nyttår: Norgespris, satsene hos Nav og reglene for tolk.",
   "artikler": [
@@ -2042,6 +2042,586 @@
         "alt": "Oslo'da dolu bir otopark (arşiv, 2018)"
       },
       "eklendi": "2026-12-23T17:52:55+01:00"
+    },
+    {
+      "id": "2026-12-23-lonnstyveri",
+      "seksjon": "norge",
+      "tema": "rett",
+      "tittel_tr": "Çalışanlarının maaşına el koyan restoran sahiplerine 9 ay hapis",
+      "tittel_no": "Restauranteiere må i fengsel for lønnstyveri",
+      "tr": "Oslo'da iki restoranı olan bir çift, çalışanlarından toplam 800.000 kron aldığı için dokuzar ay hapis cezasına çarptırıldı. İlk mahkeme mayısta 208 saatlik kamu hizmeti cezası vermişti; istinaf mahkemesi (Borgarting lagmannsrett) cezayı ağırlaştırdı. Çalışanlar yurt dışından getirilmişti ve az Norveççe biliyordu. Karara göre çift, onların BankID'sini, banka kartlarını ve hesaplarını kontrol ediyordu.",
+      "bakgrunn": "Çalışanlar, masraflar düşüldükten sonra maaşlarının tamamının yurt dışındaki hesaplarına gittiğini sanıyordu; oysa yalnızca bir kısmı gönderiliyordu. Olay 2017–2022 arasını kapsıyor. Mahkemeye göre çift, çalışanların Norveç'teki koşulları bilmemesinden ve duydukları güvenden yararlandı. Çifte ayrıca beş yıl kendi işini kurma yasağı verildi. Karar kesin olmayabilir: iki hafta içinde Yüksek Mahkeme'ye götürülebiliyor ve kadının avukatı bunu değerlendirdiklerini söylüyor.",
+      "no": "Et ektepar i Oslo må ni måneder i fengsel. De eide to restauranter og tok 800.000 kroner fra de ansatte. De ansatte kom fra utlandet og kunne lite norsk. Ekteparet hadde kontroll over BankID og bankkontoene deres. Dommen kan ankes til Høyesterett.",
+      "ord": [
+        {
+          "no": "ansatt",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "çalışan",
+          "setning": "Lagmannsretten skjerper straffen for ekteparet som tok 800.000 kroner fra ansatte.",
+          "form": "ansatte",
+          "setning_tr": "İstinaf mahkemesi, çalışanlardan 800.000 kron alan çiftin cezasını ağırlaştırıyor."
+        },
+        {
+          "no": "utnytte",
+          "klasse": "verb",
+          "tr": "yararlanmak, sömürmek",
+          "setning": "Lagmannsretten mener de utnyttet de ansattes sårbarhet.",
+          "form": "utnyttet",
+          "setning_tr": "İstinaf mahkemesi, çalışanların savunmasız durumundan yararlandıkları görüşünde."
+        },
+        {
+          "no": "anke",
+          "klasse": "verb",
+          "tr": "(kararı) üst mahkemeye götürmek",
+          "setning": "Lagmannsrettens dom kan ankes til Høyesterett innen to uker.",
+          "form": "ankes",
+          "setning_tr": "İstinaf mahkemesinin kararı iki hafta içinde Yüksek Mahkeme'ye götürülebilir."
+        },
+        {
+          "no": "lønn",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "maaş, ücret",
+          "setning": "I virkeligheten ble bare deler av lønnen overført.",
+          "form": "lønnen",
+          "setning_tr": "Gerçekte maaşın yalnızca bir kısmı aktarıldı."
+        }
+      ],
+      "kilde": {
+        "navn": "VG",
+        "url": "https://www.vg.no/nyheter/i/z0rylK/restauranteiere-doemt-til-fengsel-etter-loennstyveri",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Restoran sahibi çift çalışanların nesini kontrol ediyordu?",
+        "svar": [
+          "Telefonlarını",
+          "BankID ve banka hesaplarını",
+          "Evlerinin anahtarını"
+        ],
+        "riktig": 1
+      },
+      "konular": [
+        "is",
+        "hak"
+      ],
+      "ilgili": [
+        "2026-12-23-minstelonn",
+        "2026-12-23-humana"
+      ],
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Oslo_tinghus.jpg/960px-Oslo_tinghus.jpg",
+        "kreditt": "Mahlum",
+        "lisens": "Public domain",
+        "lisens_url": "https://commons.wikimedia.org/wiki/File:Oslo_tinghus.jpg",
+        "side": "https://commons.wikimedia.org/wiki/File:Oslo_tinghus.jpg",
+        "alt": "Oslo Adliyesi"
+      },
+      "publisert": "2026-12-23T16:33:54+01:00",
+      "eklendi": "2026-12-23T18:55:03+01:00"
+    },
+    {
+      "id": "2026-12-23-innvandrerkvinner-jobb",
+      "seksjon": "norge",
+      "tema": "samfunn",
+      "tittel_tr": "Introduksjonsprogram sonrası işe ya da eğitime geçen kadınların oranı yüzde 65'e çıktı",
+      "tittel_no": "Flere kvinner går fra introduksjonsprogrammet til jobb eller utdanning",
+      "tr": "Uyum programını (introduksjonsprogram) bitirip işe ya da eğitime geçen kadınların oranı 2020'de yüzde 46 iken 2025'te yüzde 65'e yükseldi. Erkeklerde oran daha yüksek ama artış küçük: yüzde 69'dan 71'e. Rakamları uyum müdürlüğü IMDi, 2026 raporunda açıkladı.",
+      "bakgrunn": "Rapora göre Norveç'teki bütün göçmen kadınların yüzde 65'i çalışıyor; bu, erkeklerden beş puan düşük. Göçmen kadınlarda yarı zamanlı çalışanların oranı 2015'te yüzde 45'ti, 2025'te yüzde 36'ya indi. IMDi düşük istihdamın olası nedenleri arasında resmi belge eksikliğini, zayıf Norveççeyi, geçici işleri, evdeki bakım yükünü ve ayrımcılığı sayıyor. Norveç'te geçirilen yıllar arttıkça kadın-erkek farkı belirgin biçimde azalıyor.",
+      "no": "Flere kvinner får jobb eller begynner på utdanning etter introduksjonsprogrammet. I 2020 var det 46 prosent, og i 2025 var det 65 prosent. For menn er tallet 71 prosent. Mange innvandrerkvinner jobber deltid, men det er færre enn før. Tallene kommer fra IMDi.",
+      "ord": [
+        {
+          "no": "andel",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "oran, pay",
+          "setning": "På seks år har andelen økt med 19 prosentpoeng.",
+          "form": "andelen",
+          "setning_tr": "Altı yılda oran 19 puan arttı."
+        },
+        {
+          "no": "forberede",
+          "klasse": "verb",
+          "tr": "hazırlamak",
+          "setning": "Introduksjonsprogrammet er et opplæringsprogram som skal forberede flyktninger til deltakelse i norsk arbeids- og samfunnsliv.",
+          "form": "forberede",
+          "setning_tr": "Uyum programı, mültecileri Norveç'te iş hayatına ve topluma katılmaya hazırlayan bir eğitim programıdır."
+        },
+        {
+          "no": "forskjell",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "fark",
+          "setning": "Etter hvert som tiden går, reduseres forskjellene betydelig.",
+          "form": "forskjellene",
+          "setning_tr": "Zaman geçtikçe farklar önemli ölçüde azalıyor."
+        },
+        {
+          "no": "utbredt",
+          "klasse": "adj",
+          "tr": "yaygın",
+          "setning": "Innvandrere fra Afrika og Asia er overrepresentert i yrker som renhold, salg og service, der deltid er utbredt.",
+          "form": "utbredt",
+          "setning_tr": "Afrika ve Asya'dan gelen göçmenler; temizlik, satış ve hizmet gibi yarı zamanlı çalışmanın yaygın olduğu mesleklerde daha çok yer alıyor."
+        }
+      ],
+      "kilde": {
+        "navn": "IMDi",
+        "url": "https://www.imdi.no/aktuelt/nyheter/flere-innvandrerkvinner-jobber-men-mange-pa-deltid/",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "2025'te programdan işe ya da eğitime geçen kadınların oranı kaçtı?",
+        "svar": [
+          "Yüzde 46",
+          "Yüzde 65",
+          "Yüzde 85"
+        ],
+        "riktig": 1
+      },
+      "konular": [
+        "hak",
+        "is"
+      ],
+      "publisert": "2026-12-17T09:00:00+01:00",
+      "galeri": "utdanning-norskkurs-01",
+      "eklendi": "2026-12-23T18:55:03+01:00"
+    },
+    {
+      "id": "2026-12-23-berg-russland",
+      "seksjon": "norge",
+      "tema": "krim",
+      "tittel_tr": "Rusya'da arabasında 12 fişek bulunan Norveçliye 4 yıl hapis",
+      "tittel_no": "Nordmann fikk fire års fengsel i Russland",
+      "tr": "Kirkenesli iş insanı Odd Rune Berg (66), bir Rus mahkemesinde dört yıl hapis cezası aldı. Rus gümrükçüler geçen yıl kasımda arabasında 12 fişek bulmuştu; avukatına göre fişekler arabada unutulmuştu. Avukatı Brynjulf Risnes karara itiraz edeceklerini söylüyor.",
+      "bakgrunn": "Risnes'e göre böyle bir olayın normal cezası para cezası olurdu; sert kararı Norveç ile Rusya arasındaki gergin ilişkiye bağlıyor. Savcı beş yıl istemişti. Berg'in sağlığının kötüleştiği belirtiliyor ve avukatı, Norveç Dışişleri Bakanlığı'ndan daha çok yardım istiyor. Kirkenes Rusya sınırına çok yakın; orada pek çok kişinin sınırın öte yanıyla uzun yıllara dayanan bağları var.",
+      "no": "Odd Rune Berg (66) fra Kirkenes må fire år i fengsel i Russland. Tollere fant tolv patroner i bilen hans. Forsvareren sier at Berg hadde glemt dem. Han mener at en bot er normal straff. Berg er syk, og han vil hjem til Norge.",
+      "ord": [
+        {
+          "no": "patron",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "fişek",
+          "setning": "Det samsvarer ikke med noe å få fire år for noen patroner.",
+          "form": "patroner",
+          "setning_tr": "Birkaç fişek için dört yıl almak hiçbir şeyle bağdaşmıyor."
+        },
+        {
+          "no": "bot",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "para cezası",
+          "setning": "– Det normale i denne saken ville ha vært en bot, sier Risnes til NRK.",
+          "form": "bot",
+          "setning_tr": "«Bu davada normali para cezası olurdu» diyor Risnes, NRK'ye."
+        },
+        {
+          "no": "varsle",
+          "klasse": "verb",
+          "tr": "haber vermek, önceden bildirmek",
+          "setning": "Risnes er overrasket over dommen, og varsler en anke.",
+          "form": "varsler",
+          "setning_tr": "Risnes karara şaşırdı ve itiraz edeceğini bildiriyor."
+        },
+        {
+          "no": "sliten",
+          "klasse": "adj",
+          "tr": "yorgun",
+          "setning": "Jeg er veldig sliten, jeg vil veldig gjerne hjem.",
+          "form": "sliten",
+          "setning_tr": "Çok yorgunum, eve dönmeyi çok istiyorum."
+        }
+      ],
+      "kilde": {
+        "navn": "NRK",
+        "url": "https://www.nrk.no/artikkel/odd-rune-berg-domt-til-fire-ars-fengsel-i-russland-1536835",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Odd Rune Berg'in arabasında ne bulunmuştu?",
+        "svar": [
+          "12 fişek",
+          "Kaçak sigara",
+          "Sahte pasaport"
+        ],
+        "riktig": 0
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Storskog_2015_21702.jpg/960px-Storskog_2015_21702.jpg",
+        "kreditt": "juergend2 from Berlin, Deutschland",
+        "lisens": "CC BY-SA 2.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Storskog_2015_21702.jpg",
+        "alt": "Norveç-Rusya sınırındaki Storskog sınır kapısı (2015)"
+      },
+      "publisert": "2026-12-23T13:54:47+01:00",
+      "eklendi": "2026-12-23T18:55:03+01:00"
+    },
+    {
+      "id": "2026-12-23-haaland-bryne",
+      "seksjon": "norge",
+      "tema": "sport",
+      "tittel_tr": "Haaland Çin lokantasına yemeğe gitti, Noel Baba gibi hediye bıraktı",
+      "tittel_no": "Haaland kom med julegaver til kinarestauranten",
+      "tr": "Erling Braut Haaland tatil için memleketi Bryne'ye döndü ve salı günü, on yaşından beri gittiği Çin lokantası Wen Hua House'da masa ayırttı. Bu kez eli boş gelmedi: imzalı sarı kramponlar, imzalı Manchester City forması ve çerçeveli bir fotoğrafını getirdi. İşletmeci Jia Ling Yang için bu «tam bir şok» oldu. Hediyeler duvara asılacak.",
+      "bakgrunn": "Formanın üstünde iyi bir «keçi yılı» dileği var: Çin takvimine göre 2027 keçi yılı. İngilizcede keçi demek olan «GOAT», sporda «tüm zamanların en iyisi» anlamına da geliyor; yani dilek iki kaleye birden gol. Peki Haaland gelince mutfak telaşlanıyor mu? Yang'a göre hayır: «Bu Erling, buraya defalarca geldi.» Gelme nedeni için de bir tahmini var: Belki tavuğumuzu özlemiştir. Golcü, Noel'in ikinci günü Newcastle deplasmanında yine sahada.",
+      "no": "Erling Braut Haaland er hjemme på Bryne i jula. Han spiste på kinarestauranten der han har spist siden han var ti år. Denne gangen hadde han med julegaver. Restauranten fikk fotballsko, en drakt og et bilde. Nå skal gavene henge på veggen.",
+      "ord": [
+        {
+          "no": "savne",
+          "klasse": "verb",
+          "tr": "özlemek",
+          "setning": "– Kanskje han savnet kyllingen vår, sier daglig leder Jia Ling Yang (41) til VG.",
+          "form": "savnet",
+          "setning_tr": "«Belki tavuğumuzu özlemiştir» diyor işletmeci Jia Ling Yang (41), VG'ye."
+        },
+        {
+          "no": "drakt",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "forma",
+          "setning": "På drakten har Haaland skrevet en personlig hilsen til restauranten med ønske om et godt «Year of the goat».",
+          "form": "drakten",
+          "setning_tr": "Haaland formanın üstüne restoran için kişisel bir not yazmış ve iyi bir «keçi yılı» dilemiş."
+        },
+        {
+          "no": "vegg",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "duvar",
+          "setning": "Gavene skal opp på veggen, forteller den overraskede restaurantsjefen.",
+          "form": "veggen",
+          "setning_tr": "Hediyeler duvara asılacak, diye anlatıyor şaşkın restoran müdürü."
+        },
+        {
+          "no": "overrasket",
+          "klasse": "adj",
+          "tr": "şaşırmış, şaşkın",
+          "setning": "Gavene skal opp på veggen, forteller den overraskede restaurantsjefen.",
+          "form": "overraskede",
+          "setning_tr": "Hediyeler duvara asılacak, diye anlatıyor şaşkın restoran müdürü."
+        }
+      ],
+      "kilde": {
+        "navn": "VG",
+        "url": "https://www.vg.no/sport/i/0v47r2/haaland-overrasket-bryne-restaurant-med-julegaver",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Haaland Bryne'de nereye hediye götürdü?",
+        "svar": [
+          "Eski okuluna",
+          "Bir Çin lokantasına",
+          "Belediye binasına"
+        ],
+        "riktig": 1
+      },
+      "konular": [
+        "eglence"
+      ],
+      "ilgili": [
+        "2026-12-22-idrettsgallaen"
+      ],
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Erling_Haaland_June_2025.jpg/960px-Erling_Haaland_June_2025.jpg",
+        "kreditt": "MichaelEmilio",
+        "lisens": "CC BY 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Erling_Haaland_June_2025.jpg",
+        "alt": "Erling Braut Haaland millî takım formasıyla (arşiv, Haziran 2025)"
+      },
+      "publisert": "2026-12-23T17:48:38+01:00",
+      "eklendi": "2026-12-23T18:55:03+01:00"
+    },
+    {
+      "id": "2026-12-23-julehandel-arendal",
+      "seksjon": "agder",
+      "tema": "jul",
+      "tittel_tr": "Arendal: Noel arifesinde dükkânlar kaça kadar açık?",
+      "tittel_no": "Så lenge er butikkene åpne på julaften",
+      "tr": "24 Aralık'ta Arendal'da mağazalar erken kapanıyor. Alti Arendal, Alti Harebakken ve merkezdeki dükkânlar saat 13'e kadar açık. Agderposten'in listesine göre Kiwi mağazaları, Rema 1000 Krøgenes, Extra Stoa ve Coop Mega 15'te, Meny Krøgenes 14'te, Meny Stoa, Meny Harebakken ve Spar 13'te kapanıyor.",
+      "bakgrunn": "Bu yıl Noel'in birinci ve ikinci günü cuma ve cumartesiye denk geliyor, ardından pazar var. Yani birçok market üç gün üst üste kapalı ve 28 Aralık Pazartesi açılıyor. Vinmonopolet de 28 Aralık'a kadar kapalı. Stoa'daki büyük mağazalardan Obs 14'te; Biltema, Jula, Elkjøp ve Europris 13'te kapanıyor. Gazete, saatlerin değişebileceğini belirtiyor.",
+      "no": "Torsdag er det julaften, og butikkene i Arendal stenger tidlig. Kjøpesentrene er åpne til klokka 13. Mange matbutikker er åpne til klokka 15. Etterpå er mange butikker stengt i tre dager. De åpner igjen mandag 28. desember.",
+      "ord": [
+        {
+          "no": "på rad",
+          "klasse": "uttrykk",
+          "tr": "üst üste, arka arkaya",
+          "setning": "Det betyr at mange av dagligvarebutikkene holder stengt tre dager på rad, før de åpner igjen mandag 28. desember.",
+          "form": "på rad",
+          "setning_tr": "Bu, birçok marketin üç gün üst üste kapalı kalıp 28 Aralık Pazartesi yeniden açılacağı anlamına geliyor."
+        },
+        {
+          "no": "mangle",
+          "klasse": "verb",
+          "tr": "eksik olmak",
+          "setning": "Akkurat idet julefreden skal senke seg, oppdager man at fløten mangler, at det er for lite poteter, eller at noen har spist opp julegodteriet før julen i det hele tatt har begynt.",
+          "form": "mangler",
+          "setning_tr": "Tam Noel huzuru çökerken kremanın eksik, patatesin az olduğu ya da birinin Noel şekerlerini daha Noel başlamadan bitirdiği fark ediliyor."
+        },
+        {
+          "no": "åpningstid",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "açılış saati, çalışma saati",
+          "setning": "Søndagsåpne butikker kan ha avvikende åpningstider.",
+          "form": "åpningstider",
+          "setning_tr": "Pazar günü açık olan dükkânların çalışma saatleri farklı olabilir."
+        },
+        {
+          "no": "i siste liten",
+          "klasse": "uttrykk",
+          "tr": "son anda",
+          "setning": "Heldigvis er det flere muligheter for dem som er ute i siste liten.",
+          "form": "i siste liten",
+          "setning_tr": "Neyse ki son ana kalanlar için birkaç seçenek var."
+        }
+      ],
+      "kilde": {
+        "navn": "Agderposten",
+        "url": "https://www.agderposten.no/nyheter/n/1v7GXq/ute-i-siste-liten-her-rekker-du-julehandelen",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Arendal'da birçok market Noel'den sonra ne zaman yeniden açılıyor?",
+        "svar": [
+          "25 Aralık Cuma",
+          "27 Aralık Pazar",
+          "28 Aralık Pazartesi"
+        ],
+        "riktig": 2
+      },
+      "yer": [
+        "arendal"
+      ],
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Arendal%2C_Pollen%2C_wintertime%2C_Norway.jpg/960px-Arendal%2C_Pollen%2C_wintertime%2C_Norway.jpg",
+        "kreditt": "Sivbenteu",
+        "lisens": "CC0",
+        "lisens_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "side": "https://commons.wikimedia.org/wiki/File:Arendal,_Pollen,_wintertime,_Norway.jpg",
+        "alt": "Arendal, Pollen (kışın, karda)"
+      },
+      "publisert": "2026-12-23T18:28:52+01:00",
+      "eklendi": "2026-12-23T18:55:03+01:00"
+    },
+    {
+      "id": "2026-12-23-kniv-lillesand",
+      "seksjon": "agder",
+      "tema": "krim",
+      "tittel_tr": "Lillesand merkezinde tehditkâr davranan bir adam aranıyor",
+      "tittel_no": "Politiet leter etter en truende mann i Lillesand",
+      "tr": "Polise 23 Aralık akşamı saat 17.48'de, Lillesand merkezinde bir adamın tehditkâr davrandığı bildirildi. İhbara göre bir eğlence mekânının içine bir eşya attı ve yanında bıçak var. Polisin 18.33'teki mesajına göre yaralanan bildirilmedi ve ekipler adamı arıyordu.",
+      "bakgrunn": "Bilgiler polisin herkese açık günlüğünden (politiloggen) ve ihbara dayanıyor; ayrıntılar değişebilir. Polis, adamın koyu renk giysili olduğunu yazıyor ve onu görenlerin polisi aramasını istiyor. Norveç'te acil durumda polisin numarası 112, acil olmayan durumda 02800.",
+      "no": "Politiet leter etter en mann i Lillesand sentrum. Noen ringte klokka 17.48 og sa at han var truende. Han skal ha kastet en ting inn på et utested. Han skal også ha en kniv. Ingen er meldt skadet. Har du sett mannen? Da kan du ringe politiet.",
+      "ord": [
+        {
+          "no": "oppføre seg",
+          "klasse": "verb",
+          "tr": "davranmak",
+          "setning": "Melding om at en mann har oppført seg truende i sentrum av Lillesand.",
+          "form": "oppført seg",
+          "setning_tr": "Lillesand merkezinde bir adamın tehditkâr davrandığına dair ihbar."
+        },
+        {
+          "no": "lete etter",
+          "klasse": "verb",
+          "tr": "aramak",
+          "setning": "Politiet er i området og leter etter mannen.",
+          "form": "leter etter",
+          "setning_tr": "Polis bölgede ve adamı arıyor."
+        },
+        {
+          "no": "skadet",
+          "klasse": "adj",
+          "tr": "yaralı",
+          "setning": "Ikke meldt at noen er skadet.",
+          "form": "skadet",
+          "setning_tr": "Yaralanan olduğu bildirilmedi."
+        },
+        {
+          "no": "utested",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "eğlence mekânı, bar",
+          "setning": "Han skal ha vært ved et utested og kastet en gjenstand inn.",
+          "form": "utested",
+          "setning_tr": "İddiaya göre bir eğlence mekânının yanındaydı ve içeri bir eşya attı."
+        }
+      ],
+      "kilde": {
+        "navn": "Politiet",
+        "url": "https://www.politiet.no/politiloggen/hendelse/26fsln/agder-politidistrikt-andre-hendelser-lillesand-sentrum",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Norveç'te acil olmayan durumda polisin numarası kaç?",
+        "svar": [
+          "02800",
+          "113",
+          "110"
+        ],
+        "riktig": 0
+      },
+      "yer": [
+        "lillesand"
+      ],
+      "publisert": "2026-12-23T18:33:00+01:00",
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Lillesand_1_-_panoramio.jpg/960px-Lillesand_1_-_panoramio.jpg",
+        "kreditt": "logopop",
+        "lisens": "CC BY-SA 3.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Lillesand_1_-_panoramio.jpg",
+        "alt": "Lillesand merkezi"
+      },
+      "eklendi": "2026-12-23T18:55:03+01:00"
+    },
+    {
+      "id": "2026-12-23-julestjernen-kristiansand",
+      "seksjon": "agder",
+      "tema": "kultur",
+      "tittel_tr": "Kristiansand: Futbolda gol saymak yok, şarkıda birinci seçmek var mı?",
+      "tittel_no": "Er det greit å kåre en vinner når barn synger?",
+      "tr": "Norveç'te küçük çocukların futbol maçlarında skor tutulmaz. Ama Kristiansand'daki «Jakten på julestjernen» şarkı yarışmasında bir birinci seçiliyor. Futbol dünyasından tanınan antrenör Jesper Mathisen bunu tuhaf buluyor: Yarışma futbolda ayıp, sahnede alkışlık. Yarışmayı düzenleyen Kvadraturforeningen'in başkanı Heidi Sørvig ise «Bu yarışma değil, şarkı gösterisiydi» diyor.",
+      "bakgrunn": "Seçmelere yaklaşık 60 çocuk katıldı, on çocuk yarı finale, beşi geçen pazar şehir merkezindeki finale çıktı. Birinci olan, Kilden tiyatro ve konser salonunda şarkı söyleyecek. Mathisen'in çocukların yarışmasına itirazı yok; ona göre çocuklar okul bahçesinde de golleri zaten sayıyor ve finalden beş dakika sonra yakalamaca oynuyor. Jüri başkanı ise en önemlisinin çocukların kendini güvende hissetmesi olduğunu söylüyor.",
+      "no": "I Norge skal små barn ikke telle mål i fotball. Men i en sangkonkurranse i Kristiansand får én av dem førsteplassen. Fotballtrener Jesper Mathisen synes det er rart. Arrangøren sier at det var et sangshow og ikke en konkurranse. Rundt 60 barn var med på audition.",
+      "ord": [
+        {
+          "no": "telle",
+          "klasse": "verb",
+          "tr": "saymak",
+          "setning": "Barn får ikke telle mål i fotball, men i sangkonkurransen «Jakten på julestjernen» kåres det en vinner.",
+          "form": "telle",
+          "setning_tr": "Çocuklar futbolda gol sayamıyor ama «Jakten på julestjernen» şarkı yarışmasında bir birinci seçiliyor."
+        },
+        {
+          "no": "vinner",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "kazanan, birinci",
+          "setning": "– Men man kårer jo en vinner?",
+          "form": "vinner",
+          "setning_tr": "– Ama bir birinci seçiliyor, değil mi?"
+        },
+        {
+          "no": "ufarlig",
+          "klasse": "adj",
+          "tr": "zararsız, tehlikesiz",
+          "setning": "Det er ganske ufarlig, sier han.",
+          "form": "ufarlig",
+          "setning_tr": "«Oldukça zararsız bir şey» diyor."
+        },
+        {
+          "no": "trygg",
+          "klasse": "adj",
+          "tr": "güvenli, güvende",
+          "setning": "Juryformann Audun Rensel er klar på at det viktigste har vært at barna skal føle seg trygge.",
+          "form": "trygge",
+          "setning_tr": "Jüri başkanı Audun Rensel, en önemlisinin çocukların kendini güvende hissetmesi olduğunu açıkça söylüyor."
+        }
+      ],
+      "kilde": {
+        "navn": "NRK Sørlandet",
+        "url": "https://www.nrk.no/artikkel/sangkonkurranse-for-barn-hadde-tatt-seg-ut-i-fotballen-1536752",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Jesper Mathisen neyi tuhaf buluyor?",
+        "svar": [
+          "Çocukların Noel'de şarkı söylemesini",
+          "Futbolda skor yasakken şarkıda birinci seçilmesini",
+          "Finalin kışın yapılmasını"
+        ],
+        "riktig": 1
+      },
+      "yer": [
+        "kristiansand"
+      ],
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Kilden_Performing_Arts_Centre_4.jpg/960px-Kilden_Performing_Arts_Centre_4.jpg",
+        "kreditt": "kallerna",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Kilden_Performing_Arts_Centre_4.jpg",
+        "alt": "Kristiansand, Kilden tiyatro ve konser salonu (arşiv)"
+      },
+      "publisert": "2026-12-23T11:11:01+01:00",
+      "eklendi": "2026-12-23T18:55:03+01:00"
+    },
+    {
+      "id": "2026-12-23-finland-drone",
+      "seksjon": "verden",
+      "tema": "krig",
+      "tittel_tr": "Finlandiya, Rusya yönünden gelen bir hedefi düşürdü",
+      "tittel_no": "Finland skjøt ned et flygende mål",
+      "tr": "Finlandiya savaş uçakları çarşamba günü doğu sınırından giren uçan bir hedefi düşürdü. Hava kuvvetleri bunun büyük olasılıkla insansız bir hava aracı ya da füze olduğunu söylüyor; kime ait olduğu henüz belli değil. Hedef, Finlandiya hava sahasında 35 dakika uçtuktan sonra yerel saatle 11.53'te vuruldu. Finlandiya'nın kendi topraklarında düşman bir hedefe II. Dünya Savaşı'ndan beri ilk kez ateş açtığı sanılıyor.",
+      "bakgrunn": "Yetkililere göre hedef Rusya'nın güneydoğu yönünden düz bir çizgide geldi, yerleşim yerlerinin üstünden geçmedi ve düştüğü yerde çok az zarar verdi. Parlamentonun savunma komisyonu başkanı durumu «ciddi ve olağanüstü» diye niteledi ve Rusya'nın savaşına bağladı. Mart ayında Rusya üzerinden gelen birkaç Ukrayna insansız hava aracı da Finlandiya'ya ve Baltık ülkelerine düşmüştü. Finlandiya, Norveç gibi NATO üyesi ve Rusya'ya komşu. İnceleme birkaç gün sürecek.",
+      "no": "Finland har skutt ned et flygende mål. Det kom over grensen fra øst onsdag. Det var trolig en drone eller en missil. Ingen vet sikkert hvem som sendte den. Målet fløy ikke over steder der folk bor. Finland undersøker nå saken.",
+      "ord": [
+        {
+          "no": "skyte ned",
+          "klasse": "verb",
+          "tr": "(havadakini) vurup düşürmek",
+          "setning": "Fartøyet fikk fly i 35 minutter etter at det passerte grensen fra øst, og ble skutt ned klokken 11.53 lokal tid.",
+          "form": "skutt ned",
+          "setning_tr": "Araç, doğudan sınırı geçtikten sonra 35 dakika uçtu ve yerel saatle 11.53'te düşürüldü."
+        },
+        {
+          "no": "grense",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "sınır",
+          "setning": "Fartøyet fikk fly i 35 minutter etter at det passerte grensen fra øst, og ble skutt ned klokken 11.53 lokal tid.",
+          "form": "grensen",
+          "setning_tr": "Araç, doğudan sınırı geçtikten sonra 35 dakika uçtu ve yerel saatle 11.53'te düşürüldü."
+        },
+        {
+          "no": "alvorlig",
+          "klasse": "adj",
+          "tr": "ciddi",
+          "setning": "– Dette er en virkelig alvorlig og eksepsjonell situasjon, sier Heikki Autto, leder av den finske forsvarskomiteen og parlamentsmedlem for Nasjonal Samlingsparti.",
+          "form": "alvorlig",
+          "setning_tr": "«Bu gerçekten ciddi ve olağanüstü bir durum» diyor Finlandiya savunma komisyonu başkanı ve Ulusal Koalisyon Partisi milletvekili Heikki Autto."
+        },
+        {
+          "no": "smell",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "patlama sesi, gümbürtü",
+          "setning": "– Det var to utrolig høye smell.",
+          "form": "smell",
+          "setning_tr": "– İnanılmaz yüksek iki patlama sesi duyuldu."
+        }
+      ],
+      "kilde": {
+        "navn": "NRK",
+        "url": "https://www.nrk.no/artikkel/drone-eller-missil-skutt-ned-over-finland-1536858",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Finlandiya'nın düşürdüğü hedef hangi yönden geldi?",
+        "svar": [
+          "Batıdan, İsveç'ten",
+          "Doğudan, Rusya yönünden",
+          "Güneyden, Estonya'dan"
+        ],
+        "riktig": 1
+      },
+      "ilgili": [
+        "2026-12-23-ukraina-vapenhvile"
+      ],
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Finnish_Air_Force_F-A-18_Hornet_at_Atlantic_Trident_25_%289124238%29.jpg/960px-Finnish_Air_Force_F-A-18_Hornet_at_Atlantic_Trident_25_%289124238%29.jpg",
+        "kreditt": "U.S. Air National Guard / Bridget Rossignol",
+        "lisens": "Public domain",
+        "lisens_url": "https://commons.wikimedia.org/wiki/File:Finnish_Air_Force_F-A-18_Hornet_at_Atlantic_Trident_25_(9124238).jpg",
+        "side": "https://commons.wikimedia.org/wiki/File:Finnish_Air_Force_F-A-18_Hornet_at_Atlantic_Trident_25_(9124238).jpg",
+        "alt": "Finlandiya Hava Kuvvetleri'ne ait bir F/A-18 Hornet (arşiv, 2025 tatbikatı)"
+      },
+      "publisert": "2026-12-23T18:24:47+01:00",
+      "eklendi": "2026-12-23T18:55:03+01:00"
     }
   ],
   "prat": [

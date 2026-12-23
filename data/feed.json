@@ -1,6 +1,181 @@
 {
- "oppdatert": "2026-12-23T17:52:55+01:00",
+ "oppdatert": "2026-12-23T18:55:03+01:00",
  "haberler": [
+  {
+   "id": "2026-12-23-kniv-lillesand",
+   "seksjon": "agder",
+   "tema": "krim",
+   "tittel_tr": "Lillesand merkezinde tehditkâr davranan bir adam aranıyor",
+   "tittel_no": "Politiet leter etter en truende mann i Lillesand",
+   "publisert": "2026-12-23T18:33:00+01:00",
+   "eklendi": "2026-12-23T18:55:03+01:00",
+   "dato": "2026-12-23",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Lillesand_1_-_panoramio.jpg/960px-Lillesand_1_-_panoramio.jpg",
+    "kreditt": "logopop",
+    "lisens": "CC BY-SA 3.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Lillesand_1_-_panoramio.jpg",
+    "alt": "Lillesand merkezi"
+   },
+   "yer": [
+    "lillesand"
+   ]
+  },
+  {
+   "id": "2026-12-23-julehandel-arendal",
+   "seksjon": "agder",
+   "tema": "jul",
+   "tittel_tr": "Arendal: Noel arifesinde dükkânlar kaça kadar açık?",
+   "tittel_no": "Så lenge er butikkene åpne på julaften",
+   "publisert": "2026-12-23T18:28:52+01:00",
+   "eklendi": "2026-12-23T18:55:03+01:00",
+   "dato": "2026-12-23",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Arendal%2C_Pollen%2C_wintertime%2C_Norway.jpg/960px-Arendal%2C_Pollen%2C_wintertime%2C_Norway.jpg",
+    "kreditt": "Sivbenteu",
+    "lisens": "CC0",
+    "lisens_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "side": "https://commons.wikimedia.org/wiki/File:Arendal,_Pollen,_wintertime,_Norway.jpg",
+    "alt": "Arendal, Pollen (kışın, karda)"
+   },
+   "yer": [
+    "arendal"
+   ]
+  },
+  {
+   "id": "2026-12-23-finland-drone",
+   "seksjon": "verden",
+   "tema": "krig",
+   "tittel_tr": "Finlandiya, Rusya yönünden gelen bir hedefi düşürdü",
+   "tittel_no": "Finland skjøt ned et flygende mål",
+   "publisert": "2026-12-23T18:24:47+01:00",
+   "eklendi": "2026-12-23T18:55:03+01:00",
+   "dato": "2026-12-23",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Finnish_Air_Force_F-A-18_Hornet_at_Atlantic_Trident_25_%289124238%29.jpg/960px-Finnish_Air_Force_F-A-18_Hornet_at_Atlantic_Trident_25_%289124238%29.jpg",
+    "kreditt": "U.S. Air National Guard / Bridget Rossignol",
+    "lisens": "Public domain",
+    "lisens_url": "https://commons.wikimedia.org/wiki/File:Finnish_Air_Force_F-A-18_Hornet_at_Atlantic_Trident_25_(9124238).jpg",
+    "side": "https://commons.wikimedia.org/wiki/File:Finnish_Air_Force_F-A-18_Hornet_at_Atlantic_Trident_25_(9124238).jpg",
+    "alt": "Finlandiya Hava Kuvvetleri'ne ait bir F/A-18 Hornet (arşiv, 2025 tatbikatı)"
+   },
+   "ilgili": [
+    "2026-12-23-ukraina-vapenhvile"
+   ]
+  },
+  {
+   "id": "2026-12-23-haaland-bryne",
+   "seksjon": "norge",
+   "tema": "sport",
+   "tittel_tr": "Haaland Çin lokantasına yemeğe gitti, Noel Baba gibi hediye bıraktı",
+   "tittel_no": "Haaland kom med julegaver til kinarestauranten",
+   "publisert": "2026-12-23T17:48:38+01:00",
+   "eklendi": "2026-12-23T18:55:03+01:00",
+   "dato": "2026-12-23",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Erling_Haaland_June_2025.jpg/960px-Erling_Haaland_June_2025.jpg",
+    "kreditt": "MichaelEmilio",
+    "lisens": "CC BY 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Erling_Haaland_June_2025.jpg",
+    "alt": "Erling Braut Haaland millî takım formasıyla (arşiv, Haziran 2025)"
+   },
+   "konular": [
+    "eglence"
+   ],
+   "ilgili": [
+    "2026-12-22-idrettsgallaen"
+   ]
+  },
+  {
+   "id": "2026-12-23-lonnstyveri",
+   "seksjon": "norge",
+   "tema": "rett",
+   "tittel_tr": "Çalışanlarının maaşına el koyan restoran sahiplerine 9 ay hapis",
+   "tittel_no": "Restauranteiere må i fengsel for lønnstyveri",
+   "publisert": "2026-12-23T16:33:54+01:00",
+   "eklendi": "2026-12-23T18:55:03+01:00",
+   "dato": "2026-12-23",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Oslo_tinghus.jpg/960px-Oslo_tinghus.jpg",
+    "kreditt": "Mahlum",
+    "lisens": "Public domain",
+    "lisens_url": "https://commons.wikimedia.org/wiki/File:Oslo_tinghus.jpg",
+    "side": "https://commons.wikimedia.org/wiki/File:Oslo_tinghus.jpg",
+    "alt": "Oslo Adliyesi"
+   },
+   "konular": [
+    "is",
+    "hak"
+   ],
+   "ilgili": [
+    "2026-12-23-minstelonn",
+    "2026-12-23-humana"
+   ]
+  },
+  {
+   "id": "2026-12-23-berg-russland",
+   "seksjon": "norge",
+   "tema": "krim",
+   "tittel_tr": "Rusya'da arabasında 12 fişek bulunan Norveçliye 4 yıl hapis",
+   "tittel_no": "Nordmann fikk fire års fengsel i Russland",
+   "publisert": "2026-12-23T13:54:47+01:00",
+   "eklendi": "2026-12-23T18:55:03+01:00",
+   "dato": "2026-12-23",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Storskog_2015_21702.jpg/960px-Storskog_2015_21702.jpg",
+    "kreditt": "juergend2 from Berlin, Deutschland",
+    "lisens": "CC BY-SA 2.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Storskog_2015_21702.jpg",
+    "alt": "Norveç-Rusya sınırındaki Storskog sınır kapısı (2015)"
+   }
+  },
+  {
+   "id": "2026-12-23-julestjernen-kristiansand",
+   "seksjon": "agder",
+   "tema": "kultur",
+   "tittel_tr": "Kristiansand: Futbolda gol saymak yok, şarkıda birinci seçmek var mı?",
+   "tittel_no": "Er det greit å kåre en vinner når barn synger?",
+   "publisert": "2026-12-23T11:11:01+01:00",
+   "eklendi": "2026-12-23T18:55:03+01:00",
+   "dato": "2026-12-23",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Kilden_Performing_Arts_Centre_4.jpg/960px-Kilden_Performing_Arts_Centre_4.jpg",
+    "kreditt": "kallerna",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Kilden_Performing_Arts_Centre_4.jpg",
+    "alt": "Kristiansand, Kilden tiyatro ve konser salonu (arşiv)"
+   },
+   "yer": [
+    "kristiansand"
+   ]
+  },
+  {
+   "id": "2026-12-23-innvandrerkvinner-jobb",
+   "seksjon": "norge",
+   "tema": "samfunn",
+   "tittel_tr": "Introduksjonsprogram sonrası işe ya da eğitime geçen kadınların oranı yüzde 65'e çıktı",
+   "tittel_no": "Flere kvinner går fra introduksjonsprogrammet til jobb eller utdanning",
+   "publisert": "2026-12-17T09:00:00+01:00",
+   "eklendi": "2026-12-23T18:55:03+01:00",
+   "dato": "2026-12-23",
+   "abonnement": false,
+   "galeri": "utdanning-norskkurs-01",
+   "konular": [
+    "hak",
+    "is"
+   ]
+  },
   {
    "id": "2026-12-23-carlsen-mrbeast",
    "seksjon": "norge",
@@ -756,6 +931,7 @@
     "side": "https://commons.wikimedia.org/wiki/File:SuperSpeed,_Kristiansand_2008.jpg",
     "alt": "Color Line'ın SuperSpeed feribotu, Kristiansand (2008)"
    },
+   "oppdatert": "18:55",
    "yer": [
     "kristiansand"
    ],

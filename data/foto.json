@@ -1622,5 +1622,46 @@
    "side": "https://commons.wikimedia.org/wiki/File:2018-01-13_FIS-Skiweltcup_Dresden_2018_(Prolog_M%C3%A4nner)_by_Sandro_Halank%E2%80%93027.jpg",
    "alt": "Johannes Høsflot Klæbo, Dresden 2018"
   }
+ },
+ {
+  "id": "kristiansand-kilden",
+  "yer": [
+   "kristiansand"
+  ],
+  "uygun": "konser, kültür, tiyatro, merkez",
+  "bilde": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Kilden_Performing_Arts_Centre_4.jpg/960px-Kilden_Performing_Arts_Centre_4.jpg",
+   "kreditt": "kallerna",
+   "lisens": "CC BY-SA 4.0",
+   "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "side": "https://commons.wikimedia.org/wiki/File:Kilden_Performing_Arts_Centre_4.jpg",
+   "alt": "Kristiansand, Kilden tiyatro ve konser salonu (arşiv)"
+  }
+ },
+ {
+  "id": "storskog-sinir",
+  "yer": [],
+  "uygun": "sınır, Rusya, göç",
+  "bilde": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Storskog_2015_21702.jpg/960px-Storskog_2015_21702.jpg",
+   "kreditt": "juergend2 from Berlin, Deutschland",
+   "lisens": "CC BY-SA 2.0",
+   "lisens_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "side": "https://commons.wikimedia.org/wiki/File:Storskog_2015_21702.jpg",
+   "alt": "Norveç-Rusya sınırındaki Storskog sınır kapısı (2015)"
+  }
+ },
+ {
+  "id": "finlandiya-f18",
+  "yer": [],
+  "uygun": "savunma, savaş uçağı, Finlandiya, NATO",
+  "bilde": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Finnish_Air_Force_F-A-18_Hornet_at_Atlantic_Trident_25_%289124238%29.jpg/960px-Finnish_Air_Force_F-A-18_Hornet_at_Atlantic_Trident_25_%289124238%29.jpg",
+   "kreditt": "U.S. Air National Guard / Bridget Rossignol",
+   "lisens": "Public domain",
+   "lisens_url": "https://commons.wikimedia.org/wiki/File:Finnish_Air_Force_F-A-18_Hornet_at_Atlantic_Trident_25_(9124238).jpg",
+   "side": "https://commons.wikimedia.org/wiki/File:Finnish_Air_Force_F-A-18_Hornet_at_Atlantic_Trident_25_(9124238).jpg",
+   "alt": "Finlandiya Hava Kuvvetleri'ne ait bir F/A-18 Hornet (arşiv, 2025 tatbikatı)"
+  }
  }
 ]

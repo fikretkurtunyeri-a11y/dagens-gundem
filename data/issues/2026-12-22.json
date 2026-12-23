@@ -835,9 +835,9 @@
       "tema": "trafikk",
       "tittel_tr": "Kristiansand limanında 14 kişi feribot geçidinde mahsur kaldı",
       "tittel_no": "14 personer ble sperret inne ved Superspeed",
-      "tr": "Kristiansand'da Color Line'ın Superspeed feribotuna giden kapalı geçitte 14 kişinin içeride kilitli kaldığı bildirildi. Polis bunun bilerek yapılmış olabileceğini söylüyor. Bir kişi gözaltına alındı. Ciddi yaralanma bildirilmedi.",
+      "tr": "Kristiansand'da Color Line'ın Superspeed feribotuna giden kapalı geçitte 14 kişinin içeride kilitli kaldığı bildirildi. Polis bunun bilerek yapılmış olabileceğini söylüyor. Bir kişi gözaltına alındı. Ciddi yaralanma bildirilmedi. 23 Aralık'ta yerel gazeteler, olayla ilgili bir erkeğin şüpheli olarak suçlandığını (siktet) yazdı.",
       "bakgrunn": "Superspeed, Kristiansand ile Danimarka'daki Hirtshals arasında çalışan feribottur ve Noel öncesi çok kullanılır. Yolcular gemiye rıhtımdaki tüp şeklindeki kapalı geçitten biner. Bazı yolcular şiddete uğradığını söyledi; polis soruşturma başlatıyor. Olayla ilgili bilgiler henüz sınırlı.",
-      "no": "Fjorten personer ble trolig sperret inne ved Superspeed i Kristiansand. De var i tuben som går til båten. Politiet tror at noen kan ha gjort det med vilje. Én person er i arresten. Ingen er meldt alvorlig skadet.",
+      "no": "Fjorten personer ble trolig sperret inne ved Superspeed i Kristiansand. De var i tuben som går til båten. Politiet tror at noen kan ha gjort det med vilje. Én person er i arresten. Ingen er meldt alvorlig skadet. 23. desember ble en mann siktet i saken.",
       "ord": [
         {
           "no": "sperre inne",
@@ -902,7 +902,8 @@
         "lisens_url": "https://creativecommons.org/licenses/by-sa/2.0",
         "side": "https://commons.wikimedia.org/wiki/File:SuperSpeed,_Kristiansand_2008.jpg",
         "alt": "Color Line'ın SuperSpeed feribotu, Kristiansand (2008)"
-      }
+      },
+      "oppdatert": "18:55"
     },
     {
       "id": "2026-12-22-barnetillegg-arendal",
