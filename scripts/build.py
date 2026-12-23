@@ -59,7 +59,7 @@ def build_feed(issues):
             item = {k: a[k] for k in ("id", "seksjon", "tema", "tittel_tr", "tittel_no", "publisert", "eklendi")}
             item["dato"] = i["dato"]
             item["abonnement"] = bool(a["kilde"].get("abonnement"))
-            for k in ("bilde", "oppdatert", "yer", "konular", "ilgili"):
+            for k in ("bilde", "galeri", "oppdatert", "yer", "konular", "ilgili"):
                 if a.get(k):
                     item[k] = a[k]
             if a.get("dosya"):
@@ -102,7 +102,8 @@ def build_share_pages(issues):
     for i in issues:
         for a in with_kose(i):
             ozet = a["tr"].split("\n")[0]
-            img = (a.get("bilde") or {}).get("url") or f"{SITE}assets/paylas/{a['tema']}.jpg"
+            img = (a.get("bilde") or {}).get("url") or (
+                f"{SITE}assets/galeri/{a['galeri']}.jpg" if a.get("galeri") else f"{SITE}assets/paylas/{a['tema']}.jpg")
             to = f"../#/haber/{a['id']}"
             (out / f"{a['id']}.html").write_text(f"""<!DOCTYPE html>
 <html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
@@ -121,6 +122,27 @@ def build_share_pages(issues):
     for f in out.glob("*.html"):
         if f.name not in keep:
             f.unlink()
+
+
+def validate_gallery(issues):
+    """'galeri' must name a drawing in data/galeri.json that also has its picture file."""
+    katalog = {g["id"] for g in json.loads((ROOT / "data" / "galeri.json").read_text(encoding="utf-8"))}
+    for i in issues:
+        for a in with_kose(i):
+            g = a.get("galeri")
+            if g and (g not in katalog or not (ROOT / "assets" / "galeri" / f"{g}.jpg").exists()):
+                fail(f"{i['dato']}.json: {a['id']} galeri «{g}» finnes ikke (se python3 scripts/galeri.py)")
+
+
+def warn_gallery_repeats(haberler):
+    """The same drawing twice within ten cards looks like a mistake in the stream."""
+    sist = {}
+    for n, a in enumerate(haberler):
+        g = None if a.get("bilde") else a.get("galeri")
+        if g and n - sist.get(g, -99) < 10:
+            print(f"UYARI: galeri resmi {g} akışta birbirine çok yakın iki haberde: {a['id']}")
+        if g:
+            sist[g] = n
 
 
 def validate_sources(kilder, hvor):
@@ -267,6 +289,7 @@ def main():
         validate_poll(i, all_ids)
         validate_related(i, all_ids)
         validate_kose(i, brukt)
+    validate_gallery(issues)
     issues.sort(key=lambda i: i["dato"], reverse=True)
     index = {
         "latest": issues[0]["dato"],
@@ -292,8 +315,10 @@ def main():
                     "dato": i["dato"], "artikkel": a["id"], "tittel_tr": a["tittel_tr"],
                     "url": a["kilde"]["url"],
                 })
+    feed = build_feed(issues)
+    warn_gallery_repeats(feed["haberler"])
     (ROOT / "data" / "index.json").write_text(json.dumps(index, ensure_ascii=False, indent=1), encoding="utf-8")
-    (ROOT / "data" / "feed.json").write_text(json.dumps(build_feed(issues), ensure_ascii=False, indent=1), encoding="utf-8")
+    (ROOT / "data" / "feed.json").write_text(json.dumps(feed, ensure_ascii=False, indent=1), encoding="utf-8")
     (ROOT / "data" / "words.json").write_text(json.dumps(words, ensure_ascii=False, indent=1), encoding="utf-8")
     build_search(issues)
     build_share_pages(issues)

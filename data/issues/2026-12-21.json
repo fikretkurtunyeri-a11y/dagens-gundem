@@ -409,7 +409,8 @@
         "kristiansand"
       ],
       "oppdatert": "06:35",
-      "eklendi": "2026-12-21T18:30:00+01:00"
+      "eklendi": "2026-12-21T18:30:00+01:00",
+      "galeri": "helse-sykehus-01"
     },
     {
       "id": "2026-12-21-maling-arendal",
@@ -670,7 +671,8 @@
       },
       "tema": "krig",
       "publisert": "2026-12-21T17:59:32+01:00",
-      "eklendi": "2026-12-21T18:30:00+01:00"
+      "eklendi": "2026-12-21T18:30:00+01:00",
+      "galeri": "krig-konflikt-01"
     },
     {
       "id": "2026-12-21-storbritannia",
@@ -733,7 +735,8 @@
       },
       "tema": "rett",
       "publisert": "2026-12-21T15:53:22+01:00",
-      "eklendi": "2026-12-21T18:30:00+01:00"
+      "eklendi": "2026-12-21T18:30:00+01:00",
+      "galeri": "rett-domstol-01"
     },
     {
       "id": "2026-12-21-ikea",

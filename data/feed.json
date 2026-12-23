@@ -10,7 +10,8 @@
    "publisert": "2026-12-23T05:20:49+01:00",
    "eklendi": "2026-12-23T06:35:49+01:00",
    "dato": "2026-12-23",
-   "abonnement": false
+   "abonnement": false,
+   "galeri": "krig-konflikt-01"
   },
   {
    "id": "2026-12-23-eastwood",
@@ -186,6 +187,7 @@
    "eklendi": "2026-12-23T06:35:49+01:00",
    "dato": "2026-12-23",
    "abonnement": false,
+   "galeri": "okonomi-nav-brev-01",
    "konular": [
     "hak"
    ],
@@ -204,6 +206,7 @@
    "eklendi": "2026-12-23T06:35:49+01:00",
    "dato": "2026-12-23",
    "abonnement": false,
+   "galeri": "okonomi-husholdning-01",
    "yer": [
     "grimstad"
    ],
@@ -321,6 +324,7 @@
    "eklendi": "2026-12-22T18:51:19+01:00",
    "dato": "2026-12-22",
    "abonnement": false,
+   "galeri": "trafikk-tog-01",
    "yer": [
     "agder",
     "arendal",
@@ -378,6 +382,7 @@
    "eklendi": "2026-12-22T18:51:19+01:00",
    "dato": "2026-12-22",
    "abonnement": true,
+   "galeri": "samfunn-fellesskap-02",
    "yer": [
     "grimstad"
    ],
@@ -736,7 +741,8 @@
    "publisert": "2026-12-21T17:59:32+01:00",
    "eklendi": "2026-12-21T18:30:00+01:00",
    "dato": "2026-12-21",
-   "abonnement": false
+   "abonnement": false,
+   "galeri": "krig-konflikt-01"
   },
   {
    "id": "2026-12-21-stordalen",
@@ -766,7 +772,8 @@
    "publisert": "2026-12-21T15:53:22+01:00",
    "eklendi": "2026-12-21T18:30:00+01:00",
    "dato": "2026-12-21",
-   "abonnement": false
+   "abonnement": false,
+   "galeri": "rett-domstol-01"
   },
   {
    "id": "2026-12-21-sykehus",
@@ -778,6 +785,7 @@
    "eklendi": "2026-12-21T18:30:00+01:00",
    "dato": "2026-12-21",
    "abonnement": false,
+   "galeri": "helse-sykehus-01",
    "oppdatert": "06:35",
    "yer": [
     "agder",

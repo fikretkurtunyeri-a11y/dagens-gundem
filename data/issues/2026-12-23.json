@@ -203,7 +203,8 @@
       },
       "ilgili": [
         "2026-12-22-barnetillegg-arendal"
-      ]
+      ],
+      "galeri": "okonomi-nav-brev-01"
     },
     {
       "id": "2026-12-23-tolk",
@@ -772,7 +773,8 @@
             "url": "https://www.grimstad.kommune.no/nyheter/feil-pa-faktura-for-desember.51806.aspx"
           }
         ]
-      }
+      },
+      "galeri": "okonomi-husholdning-01"
     },
     {
       "id": "2026-12-23-ja-forskning",
@@ -1181,7 +1183,8 @@
         "riktig": 0
       },
       "publisert": "2026-12-23T05:20:49+01:00",
-      "eklendi": "2026-12-23T06:35:49+01:00"
+      "eklendi": "2026-12-23T06:35:49+01:00",
+      "galeri": "krig-konflikt-01"
     }
   ],
   "prat": [
