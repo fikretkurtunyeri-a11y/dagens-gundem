@@ -1,6 +1,6 @@
 rules_version = '2';
-// Dagens Gündem: yalnızca toplam sayaçlar. Kişisel veri yok.
-// Herkes sayıları okuyabilir; yazan yalnızca tek bir sayacı 1 artırabilir. Silme ve başka her şey kapalı.
+// Dagens Gündem: toplam sayaçlar ve kısa ömürlü kelime listesi kodları (aktarim). Kişisel veri yok.
+// Herkes sayıları okuyabilir; yazan yalnızca tek bir sayacı 1 artırabilir. Başka her şey kapalı.
 service cloud.firestore {
   match /databases/{db}/documents {
     function eski() { return resource == null ? {} : resource.data; }
@@ -50,6 +50,15 @@ service cloud.firestore {
     match /anket/{id} {
       allow get: if true;
       allow create, update: if id.size() == 10 && yakin(id, 14) && birArtar('^s[0-3]$', 5);
+    }
+    // «Listemi taşı»: belge adı rastgele koddur; kodu bilen 1 saat okuyabilir. Listeleme ve değiştirme yok.
+    match /aktarim/{kod} {
+      allow get: if resource == null || request.time < resource.data.zaman + duration.value(1, 'h');
+      allow create: if kod.matches('^[2-9A-HJKMNP-Z]{8}$')
+        && yeni().keys().hasOnly(['liste', 'zaman'])
+        && yeni().liste is string && yeni().liste.size() > 0 && yeni().liste.size() <= 100000
+        && yeni().zaman == request.time;
+      allow delete: if true;
     }
   }
 }
