@@ -50,6 +50,12 @@ def main():
         by_theme[feed[i]["tema"]] += n
     print("Haber başına okunma:", ", ".join(
         f"{t} {n / published[t]:.1f}" for t, n in by_theme.most_common() if published[t]))
+    fun = [a["id"] for a in feed.values() if a["dato"] in days and "eglence" in a.get("konular", [])]
+    if fun:
+        rest = sum(published.values()) - len(fun)
+        fun_reads = sum(reads[i] for i in fun)
+        print(f"Eğlenceli haber başına okunma: {fun_reads / len(fun):.1f} ({len(fun)} haber), "
+              f"diğerleri: {(total - fun_reads) / max(rest, 1):.1f}")
     if total < 100:
         print("UYARI: 100'den az okuma var; bu sayılara göre seçim yapma.")
     print("Köşe yazıları:", ", ".join(f"{columns[k]['tittel_tr']} {n}" for k, n in column_reads.most_common()) or "henüz okuma yok")
