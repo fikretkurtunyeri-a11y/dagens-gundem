@@ -788,7 +788,8 @@
         "riktig": 0
       },
       "publisert": "2026-12-21T22:05:40+01:00",
-      "eklendi": "2026-12-22T06:45:00+01:00"
+      "eklendi": "2026-12-22T06:45:00+01:00",
+      "galeri": "politikk-diplomati-01"
     },
     {
       "id": "2026-12-22-superspeed-kristiansand",
@@ -1454,7 +1455,7 @@
         "hak"
       ],
       "eklendi": "2026-12-22T18:51:19+01:00",
-      "galeri": "samfunn-fellesskap-02"
+      "galeri": "samfunn-ankomst-koffert-01"
     },
     {
       "id": "2026-12-22-rorosbanen",
@@ -1601,7 +1602,8 @@
       "eklendi": "2026-12-22T18:51:19+01:00",
       "ilgili": [
         "2026-12-21-sykehus"
-      ]
+      ],
+      "galeri": "helse-munnbind-01"
     },
     {
       "id": "2026-12-22-maradona-lege",
