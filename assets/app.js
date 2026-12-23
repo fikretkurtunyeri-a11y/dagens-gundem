@@ -517,7 +517,7 @@
     const kartlar = (from, to) => list.slice(from, to).map((a, i) => {
       const sira = from + i + 1;
       const onceki = list[sira - 2]; // yeni güncelleme grubunun başı: ince ayraç
-      return (onceki && onceki.eklendi !== a.eklendi ? `<p class="ayrac">Önceki güncelleme: <b>${esc(when(a.eklendi))}</b></p>` : "") + feedCard(a) + (sira === Math.min(3, list.length) ? anket : "") + (dosya && sira === Math.min(9, list.length) ? dosyaKart(dosya) : "") + (kose && sira === Math.min(ARA, list.length) ? kose : satir && sira % ARA === 0 && sira < list.length ? satir(sira / ARA - (kose ? 2 : 1)) : "");
+      return (onceki && onceki.eklendi !== a.eklendi ? `<p class="ayrac">Önceki güncelleme: <b>${esc(when(a.eklendi))}</b></p>` : "") + feedCard(a) + (sira === Math.min(3, list.length) ? anket : "") + (!key && sira === Math.min(4, list.length) ? ekleKarti() : "") + (dosya && sira === Math.min(9, list.length) ? dosyaKart(dosya) : "") + (kose && sira === Math.min(ARA, list.length) ? kose : satir && sira % ARA === 0 && sira < list.length ? satir(sira / ARA - (kose ? 2 : 1)) : "");
     }).join("");
     app.innerHTML = `<h1 class="sr">${key ? SECTIONS.find(s => s.key === key).tr + " haberleri" : "Haberler"}</h1>
       <p class="guncel">Son güncelleme: <b>${esc(when(feed.oppdatert))}</b></p>
@@ -554,7 +554,7 @@
     if (eskiler.length) app.insertAdjacentHTML("beforeend", `<section class="kose-eski"><h2>Önceki köşe yazıları</h2><ul>${eskiler.map(i => `<li><a href="#/haber/${esc(i.kose.id)}">${esc(i.kose.tittel_tr)}</a> <span class="muted">${esc(i.kose.yazar)}, ${esc(trShort(i.dato))}</span></li>`).join("")}</ul></section>`);
     if (g) app.insertAdjacentHTML("beforeend", anketKart(g.dato, g.anket, true));
     app.insertAdjacentHTML("beforeend", devamView(a, (await getFeed()).haberler));
-    anketKur(); tepkiKur(id); okunduSay(id); ekleOkundu(id);
+    anketKur(); tepkiKur(id); okunduSay(id);
   }
 
   async function renderDay(d) {
@@ -1085,8 +1085,9 @@
   }
 
   // ---------- telefona uygulama gibi ekleme ----------
-  // Telefonda, en az 3 farklı haber açan okura haber dışındaki sayfalarda bir kart çıkar. Kapatan 60 gün görmez;
+  // Telefondan giren herkes akışta («Hepsi») 4. haberden sonra bir kart görür. × ile kapatan 60 gün görmez;
   // ekleyen ve ana ekrandan açan hiç görmez. Hakkında sayfasındaki düğme her zaman aynı adımları açar.
+  // Alttaki sabit kutu yalnızca eski adreste «Ekle»ye basıp gelene çıkar; o açılışta akıştaki kart çıkmaz.
   const EKLE = "dg-ekle", ua = navigator.userAgent;
   const uygulamada = navigator.standalone === true || matchMedia("(display-mode: standalone)").matches;
   const ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1); // iPad kendini Mac diye tanıtır
@@ -1095,13 +1096,16 @@
   let yukle = null; // Android: tarayıcının hazır ekleme penceresi
   addEventListener("beforeinstallprompt", e => { if (telefon) { e.preventDefault(); yukle = e; } });
   addEventListener("appinstalled", () => { yukle = null; eklendi(); });
-  function ekleKapat() { document.querySelectorAll(".ekle").forEach(x => x.remove()); document.body.classList.remove("ekle-var"); }
+  const ekleGerek = () => { const b = bellek.al(EKLE); return telefon && !uygulamada && !b.eklendi && Date.now() - (b.kapandi || 0) >= 60 * 864e5; };
+  function ekleKarti() {
+    return ekleIstendi || !ekleGerek() ? "" : `<section class="ekle-kart" aria-label="Telefonuna ekle"><img src="assets/icon-180.png" alt="" width="60" height="60">
+      <div><b>Dagens Gündem’i telefonuna ekle</b><span>Uygulama gibi açılır, haberler tek dokunuşta. Ücretsiz, mağazadan indirmek yok.</span><button class="btn" data-ekle>Telefonuma ekle</button></div>
+      <button class="ek-x" data-ekle-kapat aria-label="Kapat">×</button></section>`;
+  }
+  function kutuKapat() { document.querySelectorAll(".ekle").forEach(x => x.remove()); document.body.classList.remove("ekle-var"); }
+  function ekleKapat() { ekleIstendi = false; kutuKapat(); document.querySelectorAll(".ekle-kart").forEach(x => x.remove()); }
   function eklendi() { bellek.yaz(EKLE, "eklendi", 1); ekleKapat(); }
   function ekleErtele() { bellek.yaz(EKLE, "kapandi", Date.now()); ekleKapat(); }
-  function ekleOkundu(id) {
-    const o = bellek.al(EKLE).okunan || [];
-    if (telefon && !uygulamada && o.length < 3 && !o.includes(id)) bellek.yaz(EKLE, "okunan", [...o, id]);
-  }
   const paylasIkon = `<svg class="ek-pay" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3m0 0L8 7m4-4 4 4M8 10H5v11h14V10h-3"/></svg>`;
   function ekleAdimlari() {
     const no = t => `<small>Norveççe telefonda: <span lang="nb">«${t}»</span></small>`;
@@ -1124,7 +1128,7 @@
       if ((await e.userChoice).outcome === "accepted") eklendi(); else ekleErtele();
       return;
     }
-    ekleErtele(); // adımları gören okura kart yakında yeniden çıkmasın
+    ekleIstendi = false; kutuKapat(); // akıştaki kart durur: adımlara dönüp yeniden bakabilsin
     const d = document.createElement("dialog");
     d.className = "ekle-adim"; d.setAttribute("aria-labelledby", "ekle-b");
     d.innerHTML = `<h2 id="ekle-b">Telefonuna ekle</h2><ol>${ekleAdimlari().map(x => `<li><div>${x}</div></li>`).join("")}</ol>
@@ -1138,23 +1142,20 @@
     document.body.appendChild(d); d.showModal();
   }
   let ekleT;
-  const ekleIstendi = new URLSearchParams(location.search).has("ekle"); // eski adresteki «Ekle» düğmesinden geldi
+  let ekleIstendi = new URLSearchParams(location.search).has("ekle"); // eski adresteki «Ekle» düğmesinden geldi
   function ekleBak(r) { // her sayfa değişiminde
-    clearTimeout(ekleT); ekleKapat();
+    clearTimeout(ekleT); kutuKapat();
     document.querySelectorAll(".ekle-adim").forEach(d => d.close());
-    const b = bellek.al(EKLE);
-    if (!telefon || uygulamada || r === "haber" || r === "hakkinda" || b.eklendi || document.querySelector(".adres")) return;
-    if (!ekleIstendi && ((b.okunan || []).length < 3 || Date.now() - (b.kapandi || 0) < 60 * 864e5)) return;
+    if (!ekleIstendi || !telefon || uygulamada || r === "haber" || r === "hakkinda" || bellek.al(EKLE).eklendi) return;
     ekleT = setTimeout(() => {
       const k = document.createElement("section");
       k.className = "ekle"; k.setAttribute("aria-label", "Telefonuna ekle");
       k.innerHTML = `<img src="assets/icon-180.png" alt="" width="48" height="48"><div><b>Uygulama gibi aç</b><span>Dagens Gündem ana ekranında dursun.</span></div>
-        <button class="btn" data-ekle>Ekle</button><button class="ek-x" aria-label="Kapat">×</button>`;
-      k.querySelector(".ek-x").onclick = ekleErtele;
+        <button class="btn" data-ekle>Ekle</button><button class="ek-x" data-ekle-kapat aria-label="Kapat">×</button>`;
       document.body.appendChild(k); document.body.classList.add("ekle-var");
     }, 1500);
   }
-  document.addEventListener("click", e => { if (e.target.closest("[data-ekle]")) ekleBaslat(); });
+  document.addEventListener("click", e => { if (e.target.closest("[data-ekle]")) ekleBaslat(); else if (e.target.closest("[data-ekle-kapat]")) ekleErtele(); });
 
   // ---------- eski adreste küçük «yeni adresimiz» notu ----------
   // Kimse zorla yönlendirilmez. Ana ekrandan açan görmez: orada her şey aynen çalışır.
