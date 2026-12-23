@@ -517,7 +517,7 @@
     if (eskiler.length) app.insertAdjacentHTML("beforeend", `<section class="kose-eski"><h2>Önceki köşe yazıları</h2><ul>${eskiler.map(i => `<li><a href="#/haber/${esc(i.kose.id)}">${esc(i.kose.tittel_tr)}</a> <span class="muted">${esc(i.kose.yazar)}, ${esc(trShort(i.dato))}</span></li>`).join("")}</ul></section>`);
     if (g) app.insertAdjacentHTML("beforeend", anketKart(g.dato, g.anket, true));
     app.insertAdjacentHTML("beforeend", devamView(a, (await getFeed()).haberler));
-    anketKur(); tepkiKur(id); okunduSay(id);
+    anketKur(); tepkiKur(id); okunduSay(id); ekleOkundu(id);
   }
 
   async function renderDay(d) {
@@ -862,8 +862,77 @@
       <h2>Kaynaklar</h2>
       <p>NRK (Agder dahil), VG, Agderposten, Grimstad Adressetidende, Lillesands-Posten, Fædrelandsvennen, Tvedestrandsposten, Aust Agder Blad ve diğer açık haber siteleri; ayrıca UDI, NAV, IMDi ve belediyeler gibi resmi kurumlar. Kural ve haklarla ilgili haberler genel bilgidir; kendi durumun için resmi sayfaya bak. Her haberin altında orijinaline link vardır.</p>
       <h2>İpucu</h2>
-      <p>Telefonda tarayıcı menüsünden «Ana ekrana ekle»yi seçersen site bir uygulama gibi açılır.</p></div>`;
+      <p>Siteyi telefonunun ana ekranına ekleyebilirsin; uygulama gibi açılır. Mağazadan bir şey indirmen gerekmez.</p>${telefon && !uygulamada ? `<button class="btn" data-ekle>Telefonuma ekle</button>` : ""}</div>`;
   }
+
+  // ---------- telefona uygulama gibi ekleme ----------
+  // Telefonda, en az 3 farklı haber açan okura haber dışındaki sayfalarda bir kart çıkar. Kapatan 60 gün görmez;
+  // ekleyen ve ana ekrandan açan hiç görmez. Hakkında sayfasındaki düğme her zaman aynı adımları açar.
+  const EKLE = "dg-ekle", ua = navigator.userAgent;
+  const uygulamada = navigator.standalone === true || matchMedia("(display-mode: standalone)").matches;
+  const ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1); // iPad kendini Mac diye tanıtır
+  const telefon = ios || /Android/.test(ua);
+  const icTarayici = /FBAN|FBAV|FB_IAB|Instagram|; wv\)/.test(ua); // Facebook, Instagram gibi uygulamaların içi: buradan eklenemez
+  let yukle = null; // Android: tarayıcının hazır ekleme penceresi
+  addEventListener("beforeinstallprompt", e => { if (telefon) { e.preventDefault(); yukle = e; } });
+  addEventListener("appinstalled", () => { yukle = null; eklendi(); });
+  function ekleKapat() { document.querySelectorAll(".ekle").forEach(x => x.remove()); document.body.classList.remove("ekle-var"); }
+  function eklendi() { bellek.yaz(EKLE, "eklendi", 1); ekleKapat(); }
+  function ekleErtele() { bellek.yaz(EKLE, "kapandi", Date.now()); ekleKapat(); }
+  function ekleOkundu(id) {
+    const o = bellek.al(EKLE).okunan || [];
+    if (telefon && !uygulamada && o.length < 3 && !o.includes(id)) bellek.yaz(EKLE, "okunan", [...o, id]);
+  }
+  const paylasIkon = `<svg class="ek-pay" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3m0 0L8 7m4-4 4 4M8 10H5v11h14V10h-3"/></svg>`;
+  function ekleAdimlari() {
+    const no = t => `<small>Norveççe telefonda: <span lang="nb">«${t}»</span></small>`;
+    if (icTarayici) return [`Ekranın köşesindeki <b>•••</b> ya da <b>⋮</b> düğmesine dokun.`,
+      `<b>Tarayıcıda aç</b>’ı seç. Sayfa ${ios ? "Safari’de" : "Chrome’da"} açılır.${no("Åpne i nettleser")}`,
+      `Orada <b>Telefonuma ekle</b> düğmesine bas.<small>Sayfanın en altında: «Hakkında ve kaynaklar», sonra «Telefonuma ekle»</small>`];
+    if (ios) return [/CriOS/.test(ua) ? `Adres çubuğunun yanındaki paylaş düğmesine ${paylasIkon} dokun.`
+        : `Paylaş düğmesine ${paylasIkon} dokun. Göremiyorsan önce <b>•••</b> düğmesine, sonra <b>Paylaş</b>’a dokun.${no("Del")}`,
+      `Listeyi aşağı kaydır, <b>Ana Ekrana Ekle</b>’yi seç.${no("Legg til på Hjem-skjerm")}`,
+      `Sağ üstteki <b>Ekle</b>’ye dokun.${no("Legg til")}`];
+    return [`Tarayıcının menü düğmesine dokun: <b>⋮</b> ya da <b>☰</b>.`,
+      `<b>Ana ekrana ekle</b>’yi ya da <b>Uygulamayı yükle</b>’yi seç.${no("Legg til på start…")}`,
+      `Çıkan pencerede onayla.`];
+  }
+  async function ekleBaslat() {
+    if (yukle) {
+      const e = yukle; yukle = null; // tarayıcı bu pencereyi yalnızca bir kez açtırır
+      e.prompt();
+      if ((await e.userChoice).outcome === "accepted") eklendi(); else ekleErtele();
+      return;
+    }
+    ekleErtele(); // adımları gören okura kart yakında yeniden çıkmasın
+    const d = document.createElement("dialog");
+    d.className = "ekle-adim"; d.setAttribute("aria-labelledby", "ekle-b");
+    d.innerHTML = `<h2 id="ekle-b">Telefonuna ekle</h2><ol>${ekleAdimlari().map(x => `<li><div>${x}</div></li>`).join("")}</ol>
+      ${ios && listem.all().length ? `<p class="muted">Kelime listen bu tarayıcıda kalır, uygulamaya taşınmaz.</p>` : ""}
+      <div class="ek-alt">${icTarayici ? "" : `<button class="btn" data-ekledim>Ekledim</button>`}<button class="btn alt" data-kapat>Kapat</button></div>`;
+    d.onclick = x => {
+      if (x.target.closest("[data-ekledim]")) eklendi();
+      if (x.target === d || x.target.closest("button")) d.close();
+    };
+    d.onclose = () => d.remove();
+    document.body.appendChild(d); d.showModal();
+  }
+  let ekleT;
+  function ekleBak(r) { // her sayfa değişiminde
+    clearTimeout(ekleT); ekleKapat();
+    document.querySelectorAll(".ekle-adim").forEach(d => d.close());
+    const b = bellek.al(EKLE);
+    if (!telefon || uygulamada || r === "haber" || r === "hakkinda" || b.eklendi || (b.okunan || []).length < 3 || Date.now() - (b.kapandi || 0) < 60 * 864e5) return;
+    ekleT = setTimeout(() => {
+      const k = document.createElement("section");
+      k.className = "ekle"; k.setAttribute("aria-label", "Telefonuna ekle");
+      k.innerHTML = `<img src="assets/icon-180.png" alt="" width="48" height="48"><div><b>Uygulama gibi aç</b><span>Dagens Gündem ana ekranında dursun.</span></div>
+        <button class="btn" data-ekle>Ekle</button><button class="ek-x" aria-label="Kapat">×</button>`;
+      k.querySelector(".ek-x").onclick = ekleErtele;
+      document.body.appendChild(k); document.body.classList.add("ekle-var");
+    }, 1500);
+  }
+  document.addEventListener("click", e => { if (e.target.closest("[data-ekle]")) ekleBaslat(); });
 
   // ---------- başa dön ----------
   const basa = document.createElement("button");
@@ -1049,6 +1118,7 @@
       app.innerHTML = `<p>Bir sorun oldu, sayfayı yenilemeyi dene. <span class="muted">(${esc(e.message)})</span></p>`;
     }
     calisiyor = false;
+    ekleBak(bolge && arg ? "haber" : r);
     if (tekrar) { tekrar = false; route(); }
   }
   window.addEventListener("hashchange", route);
