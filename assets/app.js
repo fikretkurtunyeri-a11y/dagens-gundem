@@ -555,8 +555,9 @@
   }
 
   const kesfetten = () => parca((history.state || {}).nereden)[0] === "kesfet";
+  const quizden = () => parca((history.state || {}).nereden)[0] === "quiz";
   const ogrenden = () => sekmeOf((history.state || {}).nereden) === "ogren";
-  const geriBar = a => `<div class="geribar"><a class="geri" data-geri href="#/">← ${kesfetten() ? "Keşfet'e" : parca((history.state || {}).nereden)[0] === "koseler" ? "Köşe yazılarına" : ogrenden() ? "Öğren'e" : "Haberlere"} dön</a>${a ? `<button class="payb" data-paylas="${esc(a.id)}" data-baslik="${esc(a.tittel_tr)}">Paylaş</button>` : ""}</div>`;
+  const geriBar = a => `<div class="geribar"><a class="geri" data-geri href="#/">← ${kesfetten() ? "Keşfet'e" : parca((history.state || {}).nereden)[0] === "koseler" ? "Köşe yazılarına" : quizden() ? "Quize" : ogrenden() ? "Öğren'e" : "Haberlere"} dön</a>${a ? `<button class="payb" data-paylas="${esc(a.id)}" data-baslik="${esc(a.tittel_tr)}">Paylaş</button>` : ""}</div>`;
   async function renderArticle(id) {
     const dato = String(id).slice(0, 10); // haber id'si her zaman günün tarihiyle başlar
     const is = /^\d{4}-\d\d-\d\d$/.test(dato) ? await getIssue(dato) : {};
@@ -1059,15 +1060,15 @@
     const allWords = await getJSON("data/words.json");
     const qs = [], weekWords = [];
     for (const is of issues) for (const a of is.artikler || []) {
-      if (a.quiz) qs.push({ q: a.quiz.q, svar: a.quiz.svar, riktig: a.quiz.riktig, kind: "haber", ref: esc(a.tittel_tr) });
-      for (const w of a.ord || []) weekWords.push(w);
+      if (a.quiz) qs.push({ q: a.quiz.q, svar: a.quiz.svar, riktig: a.quiz.riktig, kind: "haber", haber: a });
+      for (const w of a.ord || []) weekWords.push({ ...w, haber: a });
     }
     const pool = [...new Set(allWords.map(w => w.tr))];
     for (const w of shuffle(weekWords).slice(0, 8)) {
       const wrong = shuffle(pool.filter(t => t !== w.tr)).slice(0, 2);
       if (wrong.length < 2) continue;
       const opts = shuffle([w.tr, ...wrong]);
-      qs.push({ q: `«${label(w)}» ne demek?`, svar: opts, riktig: opts.indexOf(w.tr), kind: "kelime", ref: "«" + highlight(w.setning, w.form) + "»" });
+      qs.push({ q: `«${label(w)}» ne demek?`, svar: opts, riktig: opts.indexOf(w.tr), kind: "kelime", ref: "«" + highlight(w.setning, w.form) + "»", haber: w.haber });
     }
     const seen = new Set();
     const uniq = shuffle(qs).filter(x => !seen.has(x.q) && seen.add(x.q)).slice(0, 15);
@@ -1100,8 +1101,9 @@
         app.querySelectorAll(".opt").forEach(x => { x.disabled = true; if (Number(x.dataset.k) === q.riktig) x.classList.add("right"); });
         if (!ok) b.classList.add("wrong");
         const fb = app.querySelector(".feedback");
-        fb.innerHTML = `${ok ? "✅ Doğru!" : "❌ Yanlış."} <span class="muted">${q.kind === "kelime" ? "Cümle: " : "Haber: "}${q.ref}</span><br>
-          <button class="btn" id="next">${i + 1 < questions.length ? "Sonraki →" : "Sonucu gör"}</button>`;
+        fb.innerHTML = `${ok ? "✅ Doğru!" : "❌ Yanlış."} ${q.ref ? `<span class="muted">Cümle: ${q.ref}</span>` : ""}<br>
+          <button class="btn" id="next">${i + 1 < questions.length ? "Sonraki →" : "Sonucu gör"}</button>
+          <a class="satir s-quiz" href="#/haber/${esc(q.haber.id)}"><span class="s-ikon" aria-hidden="true">📰</span><span class="s-metin"><small>İlgili haber</small><b>${esc(q.haber.tittel_tr)}</b></span><span class="s-ok" aria-hidden="true">›</span></a>`;
         fb.querySelector("#next").onclick = () => { i++; i < questions.length ? ask() : done(); };
       });
     }
@@ -1363,6 +1365,8 @@
     const hash = norm(location.hash), [r, arg] = parca(hash);
     sakla();
     let yer = donulecek === hash ? depo[hash] : null;
+    // Quizden habere gidip geri gelen, aynı soruda devam etsin (st.y yalnızca geri dönüşte doludur)
+    if (!yer && r === "quiz" && (history.state || {}).y != null) yer = depo[hash] || null;
     // Saklanan Småprat sayfası dünden kaldıysa yeniden çizilsin
     if (yer && yer.dom && r === "sohbet") {
       const gun = yer.dom.querySelector("[data-gun]"), son = cache["data/index.json"];
