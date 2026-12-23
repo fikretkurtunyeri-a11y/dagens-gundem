@@ -146,11 +146,10 @@ details.bg p{margin:0 0 12px}
 .wcard blockquote,.flash blockquote{margin:9px 0 6px;padding:7px 11px;border-left:3px solid var(--red);background:#f7f4ee;font-style:italic;color:#333;border-radius:0 8px 8px 0}
 .wcard .meta{font-size:13px;color:var(--muted)}
 .count{font-size:14px;color:var(--muted)}
-.flash{max-width:560px;min-height:240px;margin:10px auto 0;background:linear-gradient(160deg,#fff,#f3efe6);border:1px solid var(--line);border-radius:22px;box-shadow:var(--shadow);display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:26px;cursor:pointer;user-select:none}
+.flash{max-width:560px;min-height:240px;margin:10px auto 0;background:linear-gradient(160deg,#fff,#f3efe6);border:1px solid var(--line);border-radius:22px;box-shadow:var(--shadow);display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:26px;user-select:none;-webkit-user-select:none}
 .flash.flip{background:linear-gradient(160deg,#eef4fb,#fff)}
 .fno{font:700 34px var(--serif);color:var(--navy)}
 .ftr{font-size:20px;margin-top:10px;font-weight:600}
-.fhint{color:var(--muted);margin-top:10px;font-size:14px}
 
 .arch{display:grid;gap:8px;max-width:720px}
 .arch a{display:block;background:var(--paper);border:1px solid var(--line);border-radius:13px;padding:13px 15px;text-decoration:none;color:var(--ink)}
@@ -496,3 +495,46 @@ details.bg{padding-bottom:1px}
 .tasi-kod{margin:8px 0 2px;padding:14px 8px;border-radius:13px;background:var(--no);text-align:center;font:800 32px/1.2 ui-monospace,Menlo,Consolas,monospace;letter-spacing:.06em;user-select:all;-webkit-user-select:all}
 .ekle-adim .tasi-hata{color:var(--bad);font-weight:700}
 .tasi-hata:empty{display:none}
+
+/* kartlarla çalış: düğmeler telefonda hep aynı yerde, başparmağın altında */
+.calis{max-width:640px;margin:0 0 6px;padding:18px;border-radius:var(--radius);background:var(--no);border:1px solid #cfdeef}
+.calis h2{font-size:25px;color:var(--navy)}
+.calis p{margin:6px 0 12px}
+.calis .seg{display:flex;max-width:380px;background:#d9e5f2}
+.calis .seg button{flex:1;min-height:44px;padding:7px 6px;color:#46525f}
+.calis .seg button.on{color:var(--navy)}
+.calis .btn{min-width:180px;text-align:center}
+.tk-sat{margin:8px 0 4px;font-size:14px;color:var(--muted)}
+.tk-sat b{color:var(--ink)}
+.tk-geri{min-height:44px;padding:0 6px;border:0;background:none;font:700 14px/1 system-ui,sans-serif;color:var(--navy-2);text-decoration:underline;cursor:pointer}
+.hub span strong{color:var(--red)}
+.fust{display:flex;align-items:center;justify-content:space-between;max-width:560px;min-height:44px;margin:-8px auto 0}
+.fust .backlink{margin:0}
+.fgeri{min-height:44px;padding:0 4px 0 14px;border:0;background:none;font:700 15px/1 system-ui,sans-serif;color:var(--navy-2);cursor:pointer}
+.fsayfa{display:flex;flex-direction:column;max-width:560px;margin:0 auto}
+.fyol{display:flex;align-items:center;gap:12px;font-size:14px;color:var(--muted);white-space:nowrap}
+.fyol .progress{flex:1;margin:0}
+.fsayfa .flash{width:100%;margin:10px 0 0;padding:20px;outline:0;overflow-wrap:anywhere}
+.fsayfa .flash:not(.flip){cursor:pointer}
+.flash.ters .ftr{font:700 28px/1.25 var(--serif);margin:0;color:var(--ink)}
+.flash.ters .fno{margin-top:10px}
+.fsayfa .flash blockquote{margin-top:18px;font-size:16.5px;line-height:1.5}
+.fceviri{display:block;margin-top:7px;padding-top:7px;border-top:1px dashed #d5cdbb;font-style:normal;font-size:15px}
+.bosluk{display:inline-block;width:4.2em;height:1.05em;vertical-align:-.15em;border-bottom:2px solid var(--navy)}
+.fbar{position:sticky;bottom:0;display:flex;flex-direction:column;justify-content:flex-start;min-height:122px;padding:10px 0 4px;background:var(--bg)}
+.fbar button{touch-action:manipulation}
+.fac{width:100%;min-height:66px;margin:0;font-size:18px}
+.fsec{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.fsec button{min-height:66px;padding:6px 2px;border:0;border-radius:15px;color:#fff;cursor:pointer;font:inherit;line-height:1.25}
+.fsec b{display:block;font-size:18px}
+.fsec small{display:block;font-size:13.5px}
+.f-tekrar{background:var(--bad)}.f-zor{background:#8a5200}.f-kolay{background:var(--ok)}
+.fbitti{min-height:46px;border:0;background:none;font:700 15px/1 system-ui,sans-serif;color:var(--navy-2);cursor:pointer}
+.fbar button:focus-visible,.fgeri:focus-visible,.tk-geri:focus-visible{outline:3px solid var(--navy-2);outline-offset:2px}
+.fson{max-width:560px;margin:14px auto 0}
+.fson h1{font-size:30px;margin-bottom:14px}
+@media (max-width:759px){
+  .fsayfa{min-height:calc(100dvh - 216px - var(--ust) - var(--alt))}
+  .fsayfa .flash{flex:1;min-height:200px}
+  .fbar{bottom:calc(60px + var(--alt))}
+}
