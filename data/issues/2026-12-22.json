@@ -153,7 +153,8 @@
         "riktig": 1
       },
       "publisert": "2026-12-21T23:49:15+01:00",
-      "eklendi": "2026-12-22T06:45:00+01:00"
+      "eklendi": "2026-12-22T06:45:00+01:00",
+      "galeri": "samfunn-barnevern-familie-01"
     },
     {
       "id": "2026-12-22-sp-leder",
@@ -728,7 +729,8 @@
         "riktig": 1
       },
       "publisert": "2026-12-21T22:51:33+01:00",
-      "eklendi": "2026-12-22T06:45:00+01:00"
+      "eklendi": "2026-12-22T06:45:00+01:00",
+      "galeri": "teknologi-brikke-01"
     },
     {
       "id": "2026-12-22-fn-pollard",
@@ -856,7 +858,8 @@
       "eklendi": "2026-12-22T17:01:26+01:00",
       "ilgili": [
         "2026-12-21-ferje-arendal"
-      ]
+      ],
+      "galeri": "trafikk-ferge-01"
     },
     {
       "id": "2026-12-22-barnetillegg-arendal",
@@ -1071,7 +1074,8 @@
         "riktig": 1
       },
       "publisert": "2026-12-22T15:06:10+01:00",
-      "eklendi": "2026-12-22T17:01:26+01:00"
+      "eklendi": "2026-12-22T17:01:26+01:00",
+      "galeri": "teknologi-mobil-barn-01"
     },
     {
       "id": "2026-12-22-theroux-kristiansand",
@@ -1200,7 +1204,8 @@
         "riktig": 0
       },
       "publisert": "2026-12-22T10:49:13+01:00",
-      "eklendi": "2026-12-22T17:01:26+01:00"
+      "eklendi": "2026-12-22T17:01:26+01:00",
+      "galeri": "vaer-regn-storm-01"
     },
     {
       "id": "2026-12-22-idrettsgallaen",
@@ -1263,7 +1268,8 @@
         "riktig": 1
       },
       "publisert": "2026-12-22T13:40:22+01:00",
-      "eklendi": "2026-12-22T17:01:26+01:00"
+      "eklendi": "2026-12-22T17:01:26+01:00",
+      "galeri": "sport-ski-01"
     },
     {
       "id": "2026-12-22-start-kvinner",
