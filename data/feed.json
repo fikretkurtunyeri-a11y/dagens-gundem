@@ -1,6 +1,78 @@
 {
- "oppdatert": "2026-12-23T12:32:11+01:00",
+ "oppdatert": "2026-12-23T17:52:55+01:00",
  "haberler": [
+  {
+   "id": "2026-12-23-carlsen-mrbeast",
+   "seksjon": "norge",
+   "tema": "sport",
+   "tittel_tr": "Dünyanın en iyi satranççısı, gözleri bağlıyken bir YouTuber'a yenildi",
+   "tittel_no": "Magnus Carlsen tapte mot Mr. Beast",
+   "publisert": "2026-12-23T16:31:15+01:00",
+   "eklendi": "2026-12-23T17:52:55+01:00",
+   "dato": "2026-12-23",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/FIDE_World_FR_Chess_Championship_2019_-_Magnus_Carlsen.jpg/960px-FIDE_World_FR_Chess_Championship_2019_-_Magnus_Carlsen.jpg",
+    "kreditt": "Lennart Ootes",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:FIDE_World_FR_Chess_Championship_2019_-_Magnus_Carlsen.jpg",
+    "alt": "Magnus Carlsen satranç tahtasının başında, gözleri açık (arşiv, 2019)"
+   },
+   "konular": [
+    "eglence"
+   ]
+  },
+  {
+   "id": "2026-12-23-emu-sid",
+   "seksjon": "agder",
+   "tema": "natur",
+   "tittel_tr": "Aranıyor: Yalnız kalan emu Sid için uzun boylu bir arkadaş",
+   "tittel_no": "Emuen Sid trenger en ny venn",
+   "publisert": "2026-12-22T20:32:22+01:00",
+   "eklendi": "2026-12-23T17:52:55+01:00",
+   "dato": "2026-12-23",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Cute_and_curious_%2817957181160%29.jpg/960px-Cute_and_curious_%2817957181160%29.jpg",
+    "kreditt": "Jim Bendon from Karratha, Australia",
+    "lisens": "CC BY-SA 2.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Cute_and_curious_(17957181160).jpg",
+    "alt": "Avustralya'da kameraya bakan bir emu (arşiv; haberdeki Sid değil)"
+   },
+   "yer": [
+    "kristiansand"
+   ],
+   "konular": [
+    "eglence"
+   ],
+   "ilgili": [
+    "2026-12-23-ollie"
+   ]
+  },
+  {
+   "id": "2026-12-23-bulkedagen",
+   "seksjon": "norge",
+   "tema": "trafikk",
+   "tittel_tr": "Norveç'in «büyük göçük günü»: 22 Aralık'ta otoparkta herkes birbirine sürtüyor",
+   "tittel_no": "Den store bulkedagen",
+   "publisert": "2026-12-22T17:23:51+01:00",
+   "eklendi": "2026-12-23T17:52:55+01:00",
+   "dato": "2026-12-23",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/EV_parking_lot_Oslo_10_2018_3763.jpg/960px-EV_parking_lot_Oslo_10_2018_3763.jpg",
+    "kreditt": "Mariordo (Mario Roberto Durán Ortiz)",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:EV_parking_lot_Oslo_10_2018_3763.jpg",
+    "alt": "Oslo'da dolu bir otopark (arşiv, 2018)"
+   },
+   "konular": [
+    "eglence"
+   ]
+  },
   {
    "id": "2026-12-23-spania-eurovision",
    "seksjon": "verden",

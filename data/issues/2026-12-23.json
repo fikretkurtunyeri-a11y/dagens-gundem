@@ -1,7 +1,7 @@
 {
   "dato": "2026-12-23",
   "nummer": 3,
-  "oppdatert": "2026-12-23T12:32:11+01:00",
+  "oppdatert": "2026-12-23T17:52:55+01:00",
   "leder_tr": "Yılbaşında çok şey değişiyor: Norgespris, NAV ödemeleri ve tercüman kuralları. Agder'de ise işsizlik rakamları ve Tvedestrand'ın kreş ve SFO kararları öne çıkıyor.",
   "leder_no": "Mye blir nytt fra nyttår: Norgespris, satsene hos Nav og reglene for tolk.",
   "artikler": [
@@ -1818,6 +1818,230 @@
         "alt": "Eurovision 2026 açılış gösterisi, Viyana"
       },
       "eklendi": "2026-12-23T12:32:11+01:00"
+    },
+    {
+      "id": "2026-12-23-emu-sid",
+      "seksjon": "agder",
+      "tema": "natur",
+      "tittel_tr": "Aranıyor: Yalnız kalan emu Sid için uzun boylu bir arkadaş",
+      "tittel_no": "Emuen Sid trenger en ny venn",
+      "tr": "Kristiansand yakınındaki Songdalen'de yaşayan emu Sid bu Noel'de tek bir hediye istiyor: başka bir emu. Can dostu Ellie bu ay hastalanıp ölünce Sid etrafta öterek onu aramaya başladı. Sahibi Michelle Leggett, Facebook'taki «Norveç'te emusu olanlar» grubuna ilan verdi; evet, böyle bir grup gerçekten var. Bu arada Leggett ve kızları her gün sırayla Sid'le bahçede koşuyor, o da sevinçten havada takla atıyor.",
+      "bakgrunn": "Emu, devekuşundan sonra dünyanın en uzun ikinci kuşu: 1,7 metreye kadar uzuyor, 50 kilo kadar geliyor. Uçamıyor ama çok hızlı koşuyor. Norveç'te kurallar emuların grup hâlinde yaşamasını istiyor, yani Sid'in arkadaş araması kapris değil. İşin zor yanı nakliye: Leggett, 1,6 metrelik bir emuyu taşıyabilecek biriyle görüşüyor. Bölgeye yakın bir kuş gribi izleme alanı olduğu için taşınma hâlinde Mattilsynet'ten (gıda ve hayvan sağlığı kurumu) izin de gerekiyor. Ellie'nin testleri temiz çıktı.",
+      "no": "Sid er en emu. Han bor på et småbruk i Songdalen ved Kristiansand. Bestevennen Ellie døde i desember, og nå er Sid ensom. Eieren leter etter en ny emuvenn til ham. Hver dag løper familien rundt i hagen med Sid. Da blir han så glad at han tar salto!",
+      "ord": [
+        {
+          "no": "ensom (nyn. einsam)",
+          "klasse": "adj",
+          "tr": "yalnız",
+          "setning": "Leggett seier han ser både einsam og ulykkeleg ut.",
+          "form": "einsam",
+          "setning_tr": "Leggett, onun hem yalnız hem mutsuz göründüğünü söylüyor."
+        },
+        {
+          "no": "springe",
+          "klasse": "verb",
+          "tr": "koşmak",
+          "setning": "Den kan ikkje fly, men kan springe fort.",
+          "form": "springe",
+          "setning_tr": "Uçamaz ama hızlı koşabilir."
+        },
+        {
+          "no": "julemirakel",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "Noel mucizesi",
+          "setning": "Det hadde vore eit lite julemirakel om han fekk ein ny emuvenn.",
+          "form": "julemirakel",
+          "setning_tr": "Yeni bir emu arkadaşı olsa küçük bir Noel mucizesi olurdu."
+        },
+        {
+          "no": "ta salto (nyn. take salto)",
+          "klasse": "uttrykk",
+          "tr": "takla atmak",
+          "setning": "Han krøllar seg i lufta og tek salto.",
+          "form": "tek salto",
+          "setning_tr": "Havada kıvrılıp takla atıyor."
+        }
+      ],
+      "kilde": {
+        "navn": "NRK Sørlandet",
+        "url": "https://www.nrk.no/artikkel/emuen-sid-mista-bestevennen-onskjer-ny-emuvenn-til-jul-1536733",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Emu Sid sevinince ne yapıyor?",
+        "svar": [
+          "Uçuyor",
+          "Havada takla atıyor",
+          "Şarkı söylüyor"
+        ],
+        "riktig": 1
+      },
+      "nynorsk": true,
+      "yer": [
+        "kristiansand"
+      ],
+      "konular": [
+        "eglence"
+      ],
+      "ilgili": [
+        "2026-12-23-ollie"
+      ],
+      "publisert": "2026-12-22T20:32:22+01:00",
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Cute_and_curious_%2817957181160%29.jpg/960px-Cute_and_curious_%2817957181160%29.jpg",
+        "kreditt": "Jim Bendon from Karratha, Australia",
+        "lisens": "CC BY-SA 2.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Cute_and_curious_(17957181160).jpg",
+        "alt": "Avustralya'da kameraya bakan bir emu (arşiv; haberdeki Sid değil)"
+      },
+      "eklendi": "2026-12-23T17:52:55+01:00"
+    },
+    {
+      "id": "2026-12-23-carlsen-mrbeast",
+      "seksjon": "norge",
+      "tema": "sport",
+      "tittel_tr": "Dünyanın en iyi satranççısı, gözleri bağlıyken bir YouTuber'a yenildi",
+      "tittel_no": "Magnus Carlsen tapte mot Mr. Beast",
+      "tr": "Satrançta dünya bir numarası Norveçli Magnus Carlsen, 529 milyon abonesi olan YouTuber Mr. Beast'e yenildi. Küçük bir ayrıntı var: Carlsen'in gözleri bağlıydı, taşları eliyle yoklayarak kendisi oynatmak zorundaydı ve süresi rakibinin yarısı kadardı. Sonunda hangi taşın nerede olduğunu karıştırdı. Mr. Beast hemen «Seni yendiğim için bir milyon dolar alıyor muyum?» diye sordu; Carlsen'in menajerine göre bu yalnızca bir şakaydı.",
+      "bakgrunn": "Carlsen gözü bağlı yüzlerce kez oynadı, ama o maçlarda taşları onun yerine başkası oynatıyordu. Bu kez hem ezberlemek hem de hiçbir şeyi devirmemek zorundaydı. Kendisi «Kazanmayı bekliyordum, rövanş istiyorum» diyor. Gözleri açık hâlini izlemek isteyenler için: hızlı ve yıldırım satrançta dünya şampiyonası 26–30 Aralık'ta NRK'da. Carlsen iki dalda da son şampiyon.",
+      "no": "Magnus Carlsen er verdens beste sjakkspiller. Nå har han tapt mot youtuberen Mr. Beast. Men Magnus hadde bind for øynene, og han måtte flytte brikkene selv. Det var veldig vanskelig. Til slutt visste han ikke hvor brikkene sto. Nå vil han ha revansj!",
+      "ord": [
+        {
+          "no": "bind for øynene",
+          "klasse": "uttrykk",
+          "tr": "gözleri bağlı (gözde bağ)",
+          "setning": "– Magnus har spilt med bind for øynene hundrevis av ganger.",
+          "form": "bind for øynene",
+          "setning_tr": "Magnus gözleri bağlı yüzlerce kez oynadı."
+        },
+        {
+          "no": "flytte",
+          "klasse": "verb",
+          "tr": "oynatmak, yerini değiştirmek; taşınmak",
+          "setning": "Mot Mr. Beast skulle han flytte brikkene selv.",
+          "form": "flytte",
+          "setning_tr": "Mr. Beast'e karşı taşları kendisi oynatacaktı."
+        },
+        {
+          "no": "brikke",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "(oyunda) taş",
+          "setning": "– Jeg mistet kontrollen over brikkene, sier Carlsen selv på videoen.",
+          "form": "brikkene",
+          "setning_tr": "Carlsen videoda «Taşların kontrolünü kaybettim» diyor."
+        },
+        {
+          "no": "spøk",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "şaka",
+          "setning": "– Det var en spøk!",
+          "form": "spøk",
+          "setning_tr": "O bir şakaydı!"
+        }
+      ],
+      "kilde": {
+        "navn": "NRK",
+        "url": "https://www.nrk.no/artikkel/youtube-stjerna-fikk-carlsen-til-a-gjore-noe-han-aldri-har-gjort-for-1536667",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Magnus Carlsen, Mr. Beast'e karşı neden zorlandı?",
+        "svar": [
+          "Gözleri bağlıydı ve taşları kendisi oynatıyordu",
+          "Satranç yerine dama oynadılar",
+          "Yarım takım taşla oynadı"
+        ],
+        "riktig": 0
+      },
+      "konular": [
+        "eglence"
+      ],
+      "publisert": "2026-12-23T16:31:15+01:00",
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/FIDE_World_FR_Chess_Championship_2019_-_Magnus_Carlsen.jpg/960px-FIDE_World_FR_Chess_Championship_2019_-_Magnus_Carlsen.jpg",
+        "kreditt": "Lennart Ootes",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:FIDE_World_FR_Chess_Championship_2019_-_Magnus_Carlsen.jpg",
+        "alt": "Magnus Carlsen satranç tahtasının başında, gözleri açık (arşiv, 2019)"
+      },
+      "eklendi": "2026-12-23T17:52:55+01:00"
+    },
+    {
+      "id": "2026-12-23-bulkedagen",
+      "seksjon": "norge",
+      "tema": "trafikk",
+      "tittel_tr": "Norveç'in «büyük göçük günü»: 22 Aralık'ta otoparkta herkes birbirine sürtüyor",
+      "tittel_no": "Den store bulkedagen",
+      "tr": "Norveç'te 22 Aralık'ın sigortacılar arasında özel bir adı var: «den store bulkedagen», yani büyük göçük günü. Herkes son Noel alışverişine koşuyor, otoparkta yer kalmıyor, tamponlar tanışıyor. Tryg, geçen yıl o gün sıradan bir güne göre yüzde 55 daha çok hasar kaydetti. Finans Norge'ye göre günün sigortacılara faturası 50 milyon kronun üstünde.",
+      "bakgrunn": "Peki kameralar, sensörler, bip sesleri ne işe yarıyor? Sigorta şirketi If'e göre yardımcı oluyorlar ama körü körüne güvenmemek, kendi gözlerini de kullanmak gerek. Trygg Trafikk'in önerisi daha da basit: gülümse. Park hâlindeki bir arabaya çarptıysan If'in tavsiyesi, camına adını, telefonunu ve plakanı yazdığın bir not bırakmak. İki kelimelik bir özür de yakışır. Hasarın fotoğrafını çekip sigortana da bildirmen gerekiyor.",
+      "no": "22. desember er «den store bulkedagen» i Norge. Mange handler julegaver, og det er fullt på parkeringsplassen. Da bulker folk bilene sine. Bilene har kamera, men du må bruke øynene også. Har du bulket en annen bil? Legg en lapp med navn og telefonnummer på ruta.",
+      "ord": [
+        {
+          "no": "bulke",
+          "klasse": "verb",
+          "tr": "(arabayı) çarpıp göçertmek",
+          "setning": "22. desember er dagen vi bulker mest.",
+          "form": "bulker",
+          "setning_tr": "22 Aralık, arabayı en çok çarptığımız gün."
+        },
+        {
+          "no": "bulk",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "göçük",
+          "setning": "Har du fått en bulk i dag?",
+          "form": "bulk",
+          "setning_tr": "Bugün arabanda göçük oldu mu?"
+        },
+        {
+          "no": "stresse ned",
+          "klasse": "uttrykk",
+          "tr": "sakinleşmek, stresi azaltmak",
+          "setning": "Mitt beste tips er å kjøre sakte og stresse ned, sier han.",
+          "form": "stresse ned",
+          "setning_tr": "«En iyi tavsiyem yavaş sürmek ve sakinleşmek» diyor."
+        },
+        {
+          "no": "blid",
+          "klasse": "adj",
+          "tr": "güler yüzlü",
+          "setning": "– Vær blid og smil til de andre i trafikken",
+          "form": "blid",
+          "setning_tr": "Güler yüzlü ol ve trafikte ötekilere gülümse."
+        }
+      ],
+      "kilde": {
+        "navn": "NRK",
+        "url": "https://www.nrk.no/artikkel/i-dag-bulker-vi-dobbelt-sa-mye-som-vanlig-1536789",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Norveç'te 22 Aralık'a sigortacılar ne ad veriyor?",
+        "svar": [
+          "Büyük indirim günü",
+          "Büyük göçük günü",
+          "Büyük kar günü"
+        ],
+        "riktig": 1
+      },
+      "konular": [
+        "eglence"
+      ],
+      "publisert": "2026-12-22T17:23:51+01:00",
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/EV_parking_lot_Oslo_10_2018_3763.jpg/960px-EV_parking_lot_Oslo_10_2018_3763.jpg",
+        "kreditt": "Mariordo (Mario Roberto Durán Ortiz)",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:EV_parking_lot_Oslo_10_2018_3763.jpg",
+        "alt": "Oslo'da dolu bir otopark (arşiv, 2018)"
+      },
+      "eklendi": "2026-12-23T17:52:55+01:00"
     }
   ],
   "prat": [

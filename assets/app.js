@@ -44,7 +44,8 @@
     { key: "spor",      ara: "spor",                      tema: ["sport"] },
     { key: "ulasim",    ara: "ulaşım trafik",             tema: ["trafikk"] },
     { key: "teknoloji", ara: "teknoloji",                 tema: ["teknologi"] },
-    { key: "savas",     ara: "savaş",                     tema: ["krig"] }
+    { key: "savas",     ara: "savaş",                     tema: ["krig"] },
+    { key: "eglence",   ara: "eğlence eğlenceli komik",   tema: [] }
   ];
   const YER = [["arendal", "Arendal"], ["grimstad", "Grimstad"], ["lillesand", "Lillesand"], ["kristiansand", "Kristiansand"], ["tvedestrand", "Tvedestrand"], ["risor", "Risør"], ["froland", "Froland"], ["birkenes", "Birkenes"], ["amli", "Åmli"], ["gjerstad", "Gjerstad"], ["vegarshei", "Vegårshei"]];
   const AYLAR = ["Ocak","Şubat","Mart","Nisan","Mayıs","Haziran","Temmuz","Ağustos","Eylül","Ekim","Kasım","Aralık"];
