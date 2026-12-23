@@ -446,3 +446,6 @@ details.bg{padding-bottom:1px}
 .kose-kart.sec-dosya{background:#e9f0f8;border-color:#c3d4e8}
 .kose-kart.sec-dosya:active{background:#dde8f4}
 .kose-kart + .hub,.tile + .kose-kart{margin-top:12px}
+.kose-liste{display:grid;gap:12px;max-width:720px}
+.kose-kart + .kose-kart{margin-top:12px}
+.feed .kose-kart,.kose-liste .kose-kart{margin-top:0}
