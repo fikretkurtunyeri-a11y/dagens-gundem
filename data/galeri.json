@@ -33,6 +33,17 @@
   ]
  },
  {
+  "id": "helse-munnbind-01",
+  "tema": "helse",
+  "baslik": "Maske, bulaşıcı hastalık",
+  "uygun": "maske, bulaşma, ziyaret kısıtlaması",
+  "etiketler": [
+   "maske",
+   "salgın",
+   "bulaşma"
+  ]
+ },
+ {
   "id": "helse-sykehus-01",
   "tema": "helse",
   "baslik": "Hastane, sağlık hizmeti",
@@ -79,6 +90,17 @@
   ]
  },
  {
+  "id": "landbruk-drivhus-01",
+  "tema": "landbruk",
+  "baslik": "Sera, mevsimlik iş",
+  "uygun": "sera, mevsimlik işçi, sebze",
+  "etiketler": [
+   "sera",
+   "mevsimlik iş",
+   "sebze"
+  ]
+ },
+ {
   "id": "okonomi-husholdning-01",
   "tema": "okonomi",
   "baslik": "Ev bütçesi, ödemeler",
@@ -117,6 +139,17 @@
   ]
  },
  {
+  "id": "politikk-diplomati-01",
+  "tema": "politikk",
+  "baslik": "Uluslararası ilişkiler",
+  "uygun": "BM, zirve, diplomasi",
+  "etiketler": [
+   "BM",
+   "diplomasi",
+   "zirve"
+  ]
+ },
+ {
   "id": "politikk-storting-01",
   "tema": "politikk",
   "baslik": "Meclis, siyaset",
@@ -139,6 +172,17 @@
   ]
  },
  {
+  "id": "samfunn-ankomst-koffert-01",
+  "tema": "samfunn",
+  "baslik": "Yeni bir ülkeye varış",
+  "uygun": "mülteci kabulü, yerleştirme, yeni gelenler",
+  "etiketler": [
+   "mülteci",
+   "yerleştirme",
+   "varış"
+  ]
+ },
+ {
   "id": "samfunn-fellesskap-02",
   "tema": "samfunn",
   "baslik": "Birlikte yaşam, komşuluk",
@@ -148,6 +192,29 @@
    "göçmen",
    "mülteci",
    "komşuluk"
+  ]
+ },
+ {
+  "id": "samfunn-matkasse-01",
+  "tema": "samfunn",
+  "baslik": "Gıda yardımı",
+  "uygun": "gıda yardımı, yoksulluk, dayanışma",
+  "etiketler": [
+   "yardım",
+   "gıda",
+   "dayanışma"
+  ]
+ },
+ {
+  "id": "samfunn-tolk-samtale-01",
+  "tema": "samfunn",
+  "baslik": "Tercüman, resmi görüşme",
+  "uygun": "tercüman, resmi görüşme, danışma, haklar",
+  "etiketler": [
+   "tercüman",
+   "tolk",
+   "görüşme",
+   "hak"
   ]
  },
  {
