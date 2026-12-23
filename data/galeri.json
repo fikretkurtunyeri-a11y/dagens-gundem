@@ -90,6 +90,17 @@
   ]
  },
  {
+  "id": "krig-sivile-flukt-01",
+  "tema": "krig",
+  "baslik": "Kaçan siviller",
+  "uygun": "siviller, yerinden edilme, insani yardım",
+  "etiketler": [
+   "siviller",
+   "göç",
+   "insani yardım"
+  ]
+ },
+ {
   "id": "landbruk-drivhus-01",
   "tema": "landbruk",
   "baslik": "Sera, mevsimlik iş",
@@ -98,6 +109,29 @@
    "sera",
    "mevsimlik iş",
    "sebze"
+  ]
+ },
+ {
+  "id": "landbruk-gaard-01",
+  "tema": "landbruk",
+  "baslik": "Çiftlik",
+  "uygun": "tarım, çiftçi, destek",
+  "etiketler": [
+   "tarım",
+   "çiftlik",
+   "çiftçi"
+  ]
+ },
+ {
+  "id": "okonomi-arbeid-bygg-01",
+  "tema": "okonomi",
+  "baslik": "İnşaat işi, çalışma hayatı",
+  "uygun": "iş, asgari ücret, iş güvenliği, işçi hakları",
+  "etiketler": [
+   "iş",
+   "asgari ücret",
+   "inşaat",
+   "işçi"
   ]
  },
  {
@@ -183,6 +217,17 @@
   ]
  },
  {
+  "id": "samfunn-barnevern-familie-01",
+  "tema": "samfunn",
+  "baslik": "Aile ve çocuk koruma",
+  "uygun": "çocuk koruma, aile desteği, ebeveynlik",
+  "etiketler": [
+   "aile",
+   "çocuk",
+   "barnevern"
+  ]
+ },
+ {
   "id": "samfunn-fellesskap-02",
   "tema": "samfunn",
   "baslik": "Birlikte yaşam, komşuluk",
@@ -206,6 +251,18 @@
   ]
  },
  {
+  "id": "samfunn-opphold-dokument-01",
+  "tema": "samfunn",
+  "baslik": "Oturum izni, başvuru",
+  "uygun": "UDI, oturum izni, başvuru, vatandaşlık",
+  "etiketler": [
+   "UDI",
+   "oturum",
+   "başvuru",
+   "vatandaşlık"
+  ]
+ },
+ {
   "id": "samfunn-tolk-samtale-01",
   "tema": "samfunn",
   "baslik": "Tercüman, resmi görüşme",
@@ -215,6 +272,49 @@
    "tolk",
    "görüşme",
    "hak"
+  ]
+ },
+ {
+  "id": "sport-ski-01",
+  "tema": "sport",
+  "baslik": "Kayak, kış sporları",
+  "uygun": "kayak, kış sporları, Dünya Kupası",
+  "etiketler": [
+   "kayak",
+   "kış"
+  ]
+ },
+ {
+  "id": "teknologi-brikke-01",
+  "tema": "teknologi",
+  "baslik": "Çip, sanayi",
+  "uygun": "çip, sanayi, ihracat",
+  "etiketler": [
+   "çip",
+   "sanayi",
+   "ihracat"
+  ]
+ },
+ {
+  "id": "teknologi-mobil-barn-01",
+  "tema": "teknologi",
+  "baslik": "Çocuklar ve ekran",
+  "uygun": "sosyal medya, yaş sınırı, oyun, çocuk güvenliği",
+  "etiketler": [
+   "sosyal medya",
+   "çocuk",
+   "ekran"
+  ]
+ },
+ {
+  "id": "trafikk-ferge-01",
+  "tema": "trafikk",
+  "baslik": "Feribot",
+  "uygun": "feribot, liman, deniz yolculuğu",
+  "etiketler": [
+   "feribot",
+   "liman",
+   "gemi"
   ]
  },
  {
@@ -239,6 +339,17 @@
    "Norveççe",
    "kurs",
    "sınav"
+  ]
+ },
+ {
+  "id": "vaer-regn-storm-01",
+  "tema": "vaer",
+  "baslik": "Yağmur, fırtına",
+  "uygun": "yağmur, fırtına, sel",
+  "etiketler": [
+   "yağmur",
+   "fırtına",
+   "sel"
   ]
  }
 ]
