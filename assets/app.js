@@ -726,7 +726,7 @@
   // Site istatistikleri: yalnızca toplam sayılar
   async function renderSayilar() {
     app.innerHTML = `<div class="sechead"><h1>📈 Site istatistikleri</h1><p class="muted">Yalnızca toplam sayılar. Kimin girdiği bilinmez ve saklanmaz.</p></div><div id="ist"><p class="loading">Yükleniyor…</p></div>`;
-    const kutu = app.querySelector("#ist"), gunler = Array.from({ length: 14 }, (_, i) => gunOnce(i));
+    const kutu = app.querySelector("#ist"), gunler = Array.from({ length: 14 }, (_, i) => gunOnce(i)).filter(g => g >= "2026-12-21"); // site o gün açıldı
     const [z, okunan] = await Promise.all([Promise.all(gunler.map(g => sayilar("ziyaret/" + g))), enCok(7)]);
     if (z.every(x => x === null)) { kutu.innerHTML = `<p>Sayılara şu an ulaşılamıyor, biraz sonra tekrar dene.</p>`; return; }
     const no = z.map(o => toplam(o) && ((o["NO-tel"] || 0) + (o["NO-pc"] || 0))), dis = z.map((o, i) => toplam(o) - no[i]);
@@ -735,7 +735,6 @@
     const t7 = ilk7(n), yuzde = k => t7 ? `%${Math.round((hafta[k] || 0) / t7 * 100)}` : "–";
     const kart = (baslik, i7, bugun) => `<div><small>${baslik}</small><b>${bugun}</b>bugün<br>son 7 gün: ${i7}</div>`;
     kutu.innerHTML = `<div class="ist-ust ist-yer">${kart("Norveç’ten", ilk7(no), no[0])}${kart("Yurt dışından", ilk7(dis), dis[0])}</div>
-      <p class="muted">Bir ziyaret bir kişi demek değildir; aynı kişi gün içinde yeniden girince yeniden sayılabilir. Tanınan botlar 23 Aralık 2026 akşamından beri sayılmıyor; daha önceki sayılara botlar ve kendi denemelerimiz de karışmış olabilir.</p>
       <h2>Günlük ziyaret</h2><p class="ist-renk"><i></i>Norveç <i class="dis"></i>Yurt dışı</p>
       <div class="an-son">${gunler.map((g, i) => `<div class="an-sat ist-gun"><i style="width:${no[i] / enb * 100}%"></i><i class="dis" style="left:${no[i] / enb * 100}%;width:${dis[i] / enb * 100}%"></i><span>${esc(trShort(g))}</span><b>${no[i]}<em> + ${dis[i]}</em></b></div>`).join("")}</div>
       <h2>Nereden (son 7 gün)</h2><p>Norveç ${yuzde("NO")} · Türkiye ${yuzde("TR")} · Diğer ${yuzde("XX")}<br>Telefon ${yuzde("tel")} · Bilgisayar ${yuzde("pc")}</p>
