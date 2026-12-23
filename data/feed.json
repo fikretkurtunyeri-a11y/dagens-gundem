@@ -1,6 +1,158 @@
 {
- "oppdatert": "2026-12-23T06:35:49+01:00",
+ "oppdatert": "2026-12-23T12:32:11+01:00",
  "haberler": [
+  {
+   "id": "2026-12-23-spania-eurovision",
+   "seksjon": "verden",
+   "tema": "kultur",
+   "tittel_tr": "İspanya, İsrail nedeniyle 2027 Eurovision'una da katılmıyor",
+   "tittel_no": "Spania blir ikke med i Eurovision",
+   "publisert": "2026-12-23T11:54:50+01:00",
+   "eklendi": "2026-12-23T12:32:11+01:00",
+   "dato": "2026-12-23",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Celebrate%21_Eurovision_at_70_and_Opening_show_-_Eurovision_Song_Contest_2026_by_TheTokl_-_10.jpg/960px-Celebrate%21_Eurovision_at_70_and_Opening_show_-_Eurovision_Song_Contest_2026_by_TheTokl_-_10.jpg",
+    "kreditt": "Tobias Kleinlercher / Wikipedia",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Celebrate%21_Eurovision_at_70_and_Opening_show_-_Eurovision_Song_Contest_2026_by_TheTokl_-_10.jpg",
+    "alt": "Eurovision 2026 açılış gösterisi, Viyana"
+   }
+  },
+  {
+   "id": "2026-12-23-supermane",
+   "seksjon": "agder",
+   "tema": "natur",
+   "tittel_tr": "Noel arifesinde gökyüzünde 2018'den bu yana en büyük dolunay",
+   "tittel_no": "Stor supermåne på julaften",
+   "publisert": "2026-12-23T10:31:32+01:00",
+   "eklendi": "2026-12-23T12:32:11+01:00",
+   "dato": "2026-12-23",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Dent_Blanche%2C_Supermoon_and_Matterhorn.jpg/960px-Dent_Blanche%2C_Supermoon_and_Matterhorn.jpg",
+    "kreditt": "Christian David",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Dent_Blanche%2C_Supermoon_and_Matterhorn.jpg",
+    "alt": "İsviçre Alpleri üzerinde süper ay (arşiv)"
+   },
+   "yer": [
+    "tvedestrand"
+   ]
+  },
+  {
+   "id": "2026-12-23-ollie",
+   "seksjon": "agder",
+   "tema": "samfunn",
+   "tittel_tr": "Kristiansand: Bütün mahalle kayıp köpek Ollie'yi aradı, sonunda bulundu",
+   "tittel_no": "Hunden Ollie er funnet",
+   "publisert": "2026-12-23T09:48:09+01:00",
+   "eklendi": "2026-12-23T12:32:11+01:00",
+   "dato": "2026-12-23",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Dalane%2C_Kristiansand_-_December_2021.jpg/960px-Dalane%2C_Kristiansand_-_December_2021.jpg",
+    "kreditt": "Geir Pålsson",
+    "lisens": "CC BY 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Dalane%2C_Kristiansand_-_December_2021.jpg",
+    "alt": "Kristiansand'da kışın bir mahalle, Dalane (arşiv, 2021)"
+   },
+   "yer": [
+    "kristiansand"
+   ]
+  },
+  {
+   "id": "2026-12-23-humana",
+   "seksjon": "norge",
+   "tema": "okonomi",
+   "tittel_tr": "280 çalışan davayı kazandı: Toplam 51 milyon kron alacaklar",
+   "tittel_no": "280 ansatte vant i Arbeidsretten",
+   "publisert": "2026-12-23T08:35:42+01:00",
+   "eklendi": "2026-12-23T12:32:11+01:00",
+   "dato": "2026-12-23",
+   "abonnement": false,
+   "galeri": "rett-vekt-01",
+   "konular": [
+    "is",
+    "hak"
+   ]
+  },
+  {
+   "id": "2026-12-23-ukraina-vapenhvile",
+   "seksjon": "verden",
+   "tema": "krig",
+   "tittel_tr": "Ukrayna: Noel ateşkesi 23 Aralık akşamı başlıyor, öncesinde en az 10 kişi öldü",
+   "tittel_no": "Angrep i Ukraina før våpenhvilen",
+   "publisert": "2026-12-23T08:02:05+01:00",
+   "eklendi": "2026-12-23T12:32:11+01:00",
+   "dato": "2026-12-23",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/2017-05-13_Maidan_Nezalezhnosti.jpg/960px-2017-05-13_Maidan_Nezalezhnosti.jpg",
+    "kreditt": "Maksym Kozlenko",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:2017-05-13_Maidan_Nezalezhnosti.jpg",
+    "alt": "Kiev'de Bağımsızlık Meydanı (arşiv, 2017)"
+   },
+   "ilgili": [
+    "2026-12-21-ukraina"
+   ]
+  },
+  {
+   "id": "2026-12-23-matkasser",
+   "seksjon": "agder",
+   "tema": "samfunn",
+   "tittel_tr": "Sørlandet'te 500 ailenin kapısına Noel yemeği kolisi bırakıldı",
+   "tittel_no": "500 familier fikk mat til jul",
+   "publisert": "2026-12-23T07:30:00+01:00",
+   "eklendi": "2026-12-23T12:32:11+01:00",
+   "dato": "2026-12-23",
+   "abonnement": true,
+   "galeri": "samfunn-matkasse-01",
+   "yer": [
+    "agder"
+   ],
+   "ilgili": [
+    "2026-12-21-matsentralen"
+   ]
+  },
+  {
+   "id": "2026-12-23-viddefjell-risor",
+   "seksjon": "agder",
+   "tema": "samfunn",
+   "tittel_tr": "Risør: Spor salonunun yanına 60 konut planı onaylandı",
+   "tittel_no": "Plan for 60 nye boliger i Risør",
+   "publisert": "2026-12-23T07:01:00+01:00",
+   "eklendi": "2026-12-23T12:32:11+01:00",
+   "dato": "2026-12-23",
+   "abonnement": true,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Holmen_Ris%C3%B8r_juli_2021.jpg/960px-Holmen_Ris%C3%B8r_juli_2021.jpg",
+    "kreditt": "Peulle",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Holmen_Ris%C3%B8r_juli_2021.jpg",
+    "alt": "Risør'ün tepeden görünüşü, Holmen (arşiv, 2021)"
+   },
+   "yer": [
+    "risor"
+   ]
+  },
+  {
+   "id": "2026-12-23-hjelpetelefon",
+   "seksjon": "norge",
+   "tema": "helse",
+   "tittel_tr": "Noel'de konuşacak birini arayanlara: 116 123 günün 24 saati açık",
+   "tittel_no": "Hjelpetelefonen er åpen hele jula",
+   "publisert": "2026-12-22T22:45:00+01:00",
+   "eklendi": "2026-12-23T12:32:11+01:00",
+   "dato": "2026-12-23",
+   "abonnement": false
+  },
   {
    "id": "2026-12-23-afghanistan-angrep",
    "seksjon": "verden",

@@ -1,7 +1,7 @@
 {
   "dato": "2026-12-23",
   "nummer": 3,
-  "oppdatert": "2026-12-23T06:35:49+01:00",
+  "oppdatert": "2026-12-23T12:32:11+01:00",
   "leder_tr": "Yılbaşında çok şey değişiyor: Norgespris, NAV ödemeleri ve tercüman kuralları. Agder'de ise işsizlik rakamları ve Tvedestrand'ın kreş ve SFO kararları öne çıkıyor.",
   "leder_no": "Mye blir nytt fra nyttår: Norgespris, satsene hos Nav og reglene for tolk.",
   "artikler": [
@@ -1190,6 +1190,556 @@
       "publisert": "2026-12-23T05:20:49+01:00",
       "eklendi": "2026-12-23T06:35:49+01:00",
       "galeri": "krig-konflikt-01"
+    },
+    {
+      "id": "2026-12-23-humana",
+      "seksjon": "norge",
+      "tema": "okonomi",
+      "tittel_tr": "280 çalışan davayı kazandı: Toplam 51 milyon kron alacaklar",
+      "tittel_no": "280 ansatte vant i Arbeidsretten",
+      "tr": "Sosyal hizmet şirketi Humana'nın 280 çalışanı, İş Mahkemesi'nde (Arbeidsretten) haklı bulundu. Çalışanlara geriye dönük toplam 51 milyon kron ödenecek. Kişi başına ortalama ödeme yaklaşık 180.000 kron; bazıları 500.000 krona kadar alacak.",
+      "bakgrunn": "Fagbladet dergisine göre anlaşmazlık 2023'te başladı. İşveren özel bir anlaşmayı feshetti, ama çalışanlar «medleverturnus» denen düzende çalışmaya devam etti. Bu düzende çalışan birkaç gün aralıksız iş yerinde kalır, sonra daha uzun süre izin yapar. Sağlık, bakım ve sosyal hizmet işlerinde kullanılır. Arbeidsretten, toplu iş sözleşmeleriyle ilgili anlaşmazlıklara bakan özel bir mahkemedir.",
+      "no": "Humana er et firma som jobber med omsorg. 280 ansatte var uenige med firmaet om en avtale. Saken gikk til Arbeidsretten, og de ansatte vant. Nå får de 51 millioner kroner til sammen. Mange får rundt 180.000 kroner hver, og noen får enda mer.",
+      "ord": [
+        {
+          "no": "etterbetaling",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "geriye dönük ödeme",
+          "setning": "280 ansatte i velferdsaktøren Humana får til sammen 51 millioner kroner i etterbetaling etter at de vant fram i Arbeidsretten.",
+          "form": "etterbetaling",
+          "setning_tr": "Sosyal hizmet şirketi Humana'nın 280 çalışanı, İş Mahkemesi'nde haklı bulunduktan sonra geriye dönük toplam 51 milyon kron alacak."
+        },
+        {
+          "no": "vinne fram",
+          "klasse": "uttrykk",
+          "tr": "haklı bulunmak, davayı kazanmak",
+          "setning": "280 ansatte i velferdsaktøren Humana får til sammen 51 millioner kroner i etterbetaling etter at de vant fram i Arbeidsretten.",
+          "form": "vant fram",
+          "setning_tr": "Sosyal hizmet şirketi Humana'nın 280 çalışanı, İş Mahkemesi'nde haklı bulunduktan sonra geriye dönük toplam 51 milyon kron alacak."
+        },
+        {
+          "no": "si opp",
+          "klasse": "verb",
+          "tr": "feshetmek; işten çıkarmak",
+          "setning": "Saken startet i 2023, da arbeidsgiveren sa opp en særavtale, samtidig som de ansatte fortsatt å jobbe i såkalt medleverturnus, skriver Fagbladet.",
+          "form": "sa opp",
+          "setning_tr": "Fagbladet'e göre dava 2023'te, işveren özel bir anlaşmayı feshettiğinde başladı; çalışanlar ise günlerce süren nöbet düzeninde çalışmaya devam etti."
+        },
+        {
+          "no": "arbeidsgiver",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "işveren",
+          "setning": "Saken startet i 2023, da arbeidsgiveren sa opp en særavtale, samtidig som de ansatte fortsatt å jobbe i såkalt medleverturnus, skriver Fagbladet.",
+          "form": "arbeidsgiveren",
+          "setning_tr": "Fagbladet'e göre dava 2023'te, işveren özel bir anlaşmayı feshettiğinde başladı; çalışanlar ise günlerce süren nöbet düzeninde çalışmaya devam etti."
+        }
+      ],
+      "kilde": {
+        "navn": "NRK",
+        "url": "https://www.nrk.no/nyheter/280-ansatte-far-opptil-en-halv-million-etter-arbeidsrettssak-1.18098154",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Humana çalışanları ortalama ne kadar geriye dönük ödeme alacak?",
+        "svar": [
+          "Yaklaşık 18.000 kron",
+          "Yaklaşık 180.000 kron",
+          "Yaklaşık 1 milyon kron"
+        ],
+        "riktig": 1
+      },
+      "konular": [
+        "is",
+        "hak"
+      ],
+      "galeri": "rett-vekt-01",
+      "publisert": "2026-12-23T08:35:42+01:00",
+      "eklendi": "2026-12-23T12:32:11+01:00"
+    },
+    {
+      "id": "2026-12-23-hjelpetelefon",
+      "seksjon": "norge",
+      "tema": "helse",
+      "tittel_tr": "Noel'de konuşacak birini arayanlara: 116 123 günün 24 saati açık",
+      "tittel_no": "Hjelpetelefonen er åpen hele jula",
+      "tr": "Ruh sağlığı örgütü Mental Helse'nin yardım telefonu ve internetteki yazışma (chat) hizmeti Noel boyunca 24 saat açık. Telefon numarası 116 123. İki hizmet de ücretsiz ve isim vermek gerekmiyor. Geçen yıl Noel döneminde yaklaşık 6000 kişi başvurdu.",
+      "bakgrunn": "Örgüt, Noel'in zaten zor olan şeyleri daha da ağırlaştırabildiğini söylüyor. Herkesin mutlu ve bir arada olması beklentisi, yalnız olanlar için farkı büyütebiliyor. Yazışma hizmetini daha çok gençler, telefonu ise yetişkinler ve yaşlılar kullanıyor. Hayati tehlike varsa Norveç'te acil sağlık numarası 113'tür.",
+      "no": "Jula kan være vanskelig for mange. Noen er alene, og noen er triste. Mental Helse har en hjelpetelefon som er åpen hele døgnet. Nummeret er 116 123. Det er gratis, og du trenger ikke å si navnet ditt.",
+      "ord": [
+        {
+          "no": "henvendelse",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "başvuru, arama",
+          "setning": "Mental Helse venter mange henvendelser til hjelpetelefonen og chattetjenesten i julen.",
+          "form": "henvendelser",
+          "setning_tr": "Mental Helse, Noel'de yardım hattına ve yazışma hizmetine çok sayıda başvuru bekliyor."
+        },
+        {
+          "no": "bety",
+          "klasse": "verb",
+          "tr": "anlamına gelmek, önemli olmak",
+          "setning": "– For mange kan det bety mye å ha noen å snakke med, uansett når på døgnet behovet oppstår, sier generalsekretær Linda Berg-Heggelund.",
+          "form": "bety",
+          "setning_tr": "Genel Sekreter Linda Berg-Heggelund, «Günün hangi saatinde ihtiyaç duyulursa duyulsun, konuşacak birinin olması birçok kişi için çok şey ifade edebilir» diyor."
+        },
+        {
+          "no": "døgn",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "24 saat, gece ve gündüz",
+          "setning": "– For mange kan det bety mye å ha noen å snakke med, uansett når på døgnet behovet oppstår, sier generalsekretær Linda Berg-Heggelund.",
+          "form": "døgnet",
+          "setning_tr": "Genel Sekreter Linda Berg-Heggelund, «Günün hangi saatinde ihtiyaç duyulursa duyulsun, konuşacak birinin olması birçok kişi için çok şey ifade edebilir» diyor."
+        },
+        {
+          "no": "anonym",
+          "klasse": "adj",
+          "tr": "anonim, isimsiz",
+          "setning": "De er gratis og anonyme.",
+          "form": "anonyme",
+          "setning_tr": "Bu hizmetler ücretsiz ve isim vermeden kullanılıyor."
+        }
+      ],
+      "kilde": {
+        "navn": "NTB / Lillesands-Posten",
+        "url": "https://www.lp.no/nyheter/n/oM6lbR/mental-helse-holder-hjelpetjenestene-aapne-doegnet-rundt-i-julen",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Mental Helse yardım telefonunun numarası hangisi?",
+        "svar": [
+          "116 123",
+          "113",
+          "02800"
+        ],
+        "riktig": 0
+      },
+      "publisert": "2026-12-22T22:45:00+01:00",
+      "eklendi": "2026-12-23T12:32:11+01:00"
+    },
+    {
+      "id": "2026-12-23-supermane",
+      "seksjon": "agder",
+      "tema": "natur",
+      "tittel_tr": "Noel arifesinde gökyüzünde 2018'den bu yana en büyük dolunay",
+      "tittel_no": "Stor supermåne på julaften",
+      "tr": "Ay, 24 Aralık'a bağlanan gece saat 02.28'de dolunay olacak ve dünyaya yalnızca 356.740 kilometre uzaklıkta bulunacak. Astrofizikçi Knut Jørgen Røed Ødegaard'a göre dolunay 2 Ocak 2018'den beri bu kadar yakın olmamıştı. Ay, normal bir dolunaydan yüzde 8 daha geniş ve yüzde 16 daha parlak görünecek. Tvedestrand ve çevresinde ise arifede bulut ve sis bekleniyor.",
+      "bakgrunn": "Ayın dünya çevresindeki yolu tam yuvarlak değil, bu yüzden uzaklığı değişiyor; ortalama 384.400 kilometre. Dolunay en yakın noktaya denk gelince buna süper ay deniyor. Bölgede 25 Aralık'ta bulutların azalması bekleniyor, ay o akşam da büyük görünecek. Sonraki süper aylar 22 Ocak ve 20 Şubat'ta.",
+      "no": "Natt til julaften blir det fullmåne. Månen er svært nær jorda, og derfor ser den stor ut. Vi kaller det en supermåne. Månen har ikke vært så nær siden 2018. På julaften kan det være skyer i Tvedestrand, men 1. juledag blir det kanskje bedre vær.",
+      "ord": [
+        {
+          "no": "lyssterk",
+          "klasse": "adj",
+          "tr": "parlak, ışığı güçlü",
+          "setning": "Natt til julaften og gjennom hele julekvelden blir månen større og mer lyssterk enn den har vært siden 2018.",
+          "form": "lyssterk",
+          "setning_tr": "Noel arifesine bağlanan gece ve bütün Noel akşamı boyunca ay, 2018'den bu yana olduğundan daha büyük ve daha parlak olacak."
+        },
+        {
+          "no": "fullmåne",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "dolunay",
+          "setning": "Når fullmånen sammenfaller med at månen er på sitt aller nærmeste oss, oppstår det vi kaller en supermåne.",
+          "form": "fullmånen",
+          "setning_tr": "Dolunay, ayın bize en yakın olduğu ana denk geldiğinde süper ay dediğimiz olay ortaya çıkıyor."
+        },
+        {
+          "no": "oppstå",
+          "klasse": "verb",
+          "tr": "ortaya çıkmak, oluşmak",
+          "setning": "Når fullmånen sammenfaller med at månen er på sitt aller nærmeste oss, oppstår det vi kaller en supermåne.",
+          "form": "oppstår",
+          "setning_tr": "Dolunay, ayın bize en yakın olduğu ana denk geldiğinde süper ay dediğimiz olay ortaya çıkıyor."
+        },
+        {
+          "no": "julaften",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "Noel arifesi (24 Aralık)",
+          "setning": "Natt til julaften og gjennom hele julekvelden blir månen større og mer lyssterk enn den har vært siden 2018.",
+          "form": "julaften",
+          "setning_tr": "Noel arifesine bağlanan gece ve bütün Noel akşamı boyunca ay, 2018'den bu yana olduğundan daha büyük ve daha parlak olacak."
+        }
+      ],
+      "kilde": {
+        "navn": "Tvedestrandsposten",
+        "url": "https://www.tvedestrandsposten.no/julaften-skjer-noe-vi-ikke-har-sett-pa-ni-ar-kan-foles-som-en-sommernatt/s/80-52-18295",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Süper ay ne zaman oluşuyor?",
+        "svar": [
+          "Ay dünyadan en uzaktayken",
+          "Dolunay, ayın dünyaya en yakın olduğu ana denk gelince",
+          "Ay tutulması olunca"
+        ],
+        "riktig": 1
+      },
+      "yer": [
+        "tvedestrand"
+      ],
+      "publisert": "2026-12-23T10:31:32+01:00",
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Dent_Blanche%2C_Supermoon_and_Matterhorn.jpg/960px-Dent_Blanche%2C_Supermoon_and_Matterhorn.jpg",
+        "kreditt": "Christian David",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Dent_Blanche%2C_Supermoon_and_Matterhorn.jpg",
+        "alt": "İsviçre Alpleri üzerinde süper ay (arşiv)"
+      },
+      "eklendi": "2026-12-23T12:32:11+01:00"
+    },
+    {
+      "id": "2026-12-23-ollie",
+      "seksjon": "agder",
+      "tema": "samfunn",
+      "tittel_tr": "Kristiansand: Bütün mahalle kayıp köpek Ollie'yi aradı, sonunda bulundu",
+      "tittel_no": "Hunden Ollie er funnet",
+      "tr": "Küçük köpek Ollie, salı sabahı Kristiansand'daki Justneshalvøya'da bir köpek pansiyonundan kaçtı. Mahalleden birçok kişi aramaya katıldı. Ollie bir gün boyunca birkaç kez görüldü, ama korktuğu için kimseye yaklaşmadı. Sahibinin kız kardeşi gelince ona gitti ve çarşamba günü güvenle geri döndü.",
+      "bakgrunn": "Ollie'nin sahipleri Oslo'da yaşıyor ve Noel tatilini yurt dışında geçiriyor. Aramayı yürüten Erlend Berge, köpeği görenlerden onu yakalamaya çalışmamalarını, yalnızca telefon etmelerini istedi. Ürkmüş bir köpek, kovalanınca daha da uzağa kaçabilir. Pansiyonda Noel'de 20'den fazla köpek kalıyor.",
+      "no": "Ollie er en liten hund. Han bodde på et hundepensjonat i Kristiansand i jula. Tirsdag løp han bort, og mange naboer lette etter ham. Ollie var redd og ville ikke komme. Så kom søsteren til eieren, og da ble han trygg.",
+      "ord": [
+        {
+          "no": "lete",
+          "klasse": "verb",
+          "tr": "aramak",
+          "setning": "Mange i nabolaget gikk ut for å lete på eget initiativ.",
+          "form": "lete",
+          "setning_tr": "Mahalleden birçok kişi kendiliğinden aramaya çıktı."
+        },
+        {
+          "no": "nabolag",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "mahalle, komşu çevre",
+          "setning": "Mange i nabolaget gikk ut for å lete på eget initiativ.",
+          "form": "nabolaget",
+          "setning_tr": "Mahalleden birçok kişi kendiliğinden aramaya çıktı."
+        },
+        {
+          "no": "på eget initiativ",
+          "klasse": "uttrykk",
+          "tr": "kendi isteğiyle, kendiliğinden",
+          "setning": "Mange i nabolaget gikk ut for å lete på eget initiativ.",
+          "form": "på eget initiativ",
+          "setning_tr": "Mahalleden birçok kişi kendiliğinden aramaya çıktı."
+        },
+        {
+          "no": "trygg",
+          "klasse": "adj",
+          "tr": "güvende, güvenli",
+          "setning": "Da hundeeierens søster kom, følte Ollie seg trygg nok til å komme bort til henne.",
+          "form": "trygg",
+          "setning_tr": "Köpeğin sahibinin kız kardeşi gelince Ollie, onun yanına gidecek kadar kendini güvende hissetti."
+        }
+      ],
+      "kilde": {
+        "navn": "Fædrelandsvennen",
+        "url": "https://www.fvn.no/nyheter/lokalt/n/qORw6L/ollie-forsvant-fra-hundepensjonatet",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Ollie sonunda kimin yanına gitti?",
+        "svar": [
+          "Bir polisin",
+          "Sahibinin kız kardeşinin",
+          "Bir komşu çocuğun"
+        ],
+        "riktig": 1
+      },
+      "yer": [
+        "kristiansand"
+      ],
+      "publisert": "2026-12-23T09:48:09+01:00",
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Dalane%2C_Kristiansand_-_December_2021.jpg/960px-Dalane%2C_Kristiansand_-_December_2021.jpg",
+        "kreditt": "Geir Pålsson",
+        "lisens": "CC BY 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Dalane%2C_Kristiansand_-_December_2021.jpg",
+        "alt": "Kristiansand'da kışın bir mahalle, Dalane (arşiv, 2021)"
+      },
+      "eklendi": "2026-12-23T12:32:11+01:00"
+    },
+    {
+      "id": "2026-12-23-matkasser",
+      "seksjon": "agder",
+      "tema": "samfunn",
+      "tittel_tr": "Sørlandet'te 500 ailenin kapısına Noel yemeği kolisi bırakıldı",
+      "tittel_no": "500 familier fikk mat til jul",
+      "tr": "Yardım kuruluşu Blå Kors, Noel arifesinden dört gün önce Sørlandet bölgesinde 500 aileye dolu gıda kolileri ulaştırdı. Koliler ailelerin evine kadar götürüldü.",
+      "bakgrunn": "Blå Kors, Hristiyan değerlere dayanan ve bağımlılık, yoksulluk gibi konularda çalışan bir yardım kuruluşu. Gıda yardımına ihtiyaç bu yıl ülke genelinde de büyük: Pazartesi günü rekor sayıda kişinin gıda yardımı istediğini yazmıştık. Haberin tamamı Lillesands-Posten'de abonelere açık.",
+      "no": "Blå Kors er en organisasjon som hjelper folk. Før jul ga de mat til 500 familier på Sørlandet. Familiene fikk en stor kasse med mat. De trengte ikke å hente den selv. Kassen kom hjem til døra.",
+      "ord": [
+        {
+          "no": "matkasse",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "gıda kolisi",
+          "setning": "Bare fire dager før julaften fikk 500 familier på Sørlandet en velfylt matkasse fra Blå Kors levert på døra.",
+          "form": "matkasse",
+          "setning_tr": "Noel arifesinden yalnızca dört gün önce Sørlandet'te 500 ailenin kapısına Blå Kors'tan dolu dolu bir gıda kolisi bırakıldı."
+        },
+        {
+          "no": "levere",
+          "klasse": "verb",
+          "tr": "teslim etmek, ulaştırmak",
+          "setning": "Bare fire dager før julaften fikk 500 familier på Sørlandet en velfylt matkasse fra Blå Kors levert på døra.",
+          "form": "levert",
+          "setning_tr": "Noel arifesinden yalnızca dört gün önce Sørlandet'te 500 ailenin kapısına Blå Kors'tan dolu dolu bir gıda kolisi bırakıldı."
+        },
+        {
+          "no": "velfylt",
+          "klasse": "adj",
+          "tr": "dolu dolu, iyi doldurulmuş",
+          "setning": "Bare fire dager før julaften fikk 500 familier på Sørlandet en velfylt matkasse fra Blå Kors levert på døra.",
+          "form": "velfylt",
+          "setning_tr": "Noel arifesinden yalnızca dört gün önce Sørlandet'te 500 ailenin kapısına Blå Kors'tan dolu dolu bir gıda kolisi bırakıldı."
+        }
+      ],
+      "kilde": {
+        "navn": "Lillesands-Posten",
+        "url": "https://www.lp.no/nyheter/n/GPQ2aq/500-familier-fikk-julemat-paa-doera",
+        "abonnement": true
+      },
+      "quiz": {
+        "q": "Blå Kors Sørlandet'te kaç aileye gıda kolisi ulaştırdı?",
+        "svar": [
+          "50",
+          "500",
+          "5000"
+        ],
+        "riktig": 1
+      },
+      "yer": [
+        "agder"
+      ],
+      "ilgili": [
+        "2026-12-21-matsentralen"
+      ],
+      "galeri": "samfunn-matkasse-01",
+      "publisert": "2026-12-23T07:30:00+01:00",
+      "eklendi": "2026-12-23T12:32:11+01:00"
+    },
+    {
+      "id": "2026-12-23-viddefjell-risor",
+      "seksjon": "agder",
+      "tema": "samfunn",
+      "tittel_tr": "Risør: Spor salonunun yanına 60 konut planı onaylandı",
+      "tittel_no": "Plan for 60 nye boliger i Risør",
+      "tr": "Risør'de Risørhallen spor salonunun yanındaki Viddefjell'de yaklaşık 60 konutluk plan onaylandı. Apartmanların çizimleri hazır. Yatırımcılar yılbaşından sonra iş ortağı arayacak ve konutlara ne kadar ilgi olduğuna bakacak.",
+      "bakgrunn": "Planın onaylanması inşaatın hemen başlayacağı anlamına gelmiyor. Norveç'te bir alana ne yapılacağını belediyenin imar planı (reguleringsplan) belirler; inşaat için ayrıca izin ve finansman gerekir. Büyük projelerde konutların bir kısmı çoğu zaman inşaattan önce satılır. Haberin tamamı Aust Agder Blad'da abonelere açık.",
+      "no": "I Risør er en ny plan godkjent. Det kan komme rundt 60 nye boliger på Viddefjell. Stedet ligger ved Risørhallen. Tegningene av blokkene er klare. Etter nyttår skal gruppen finne ut om mange vil kjøpe.",
+      "ord": [
+        {
+          "no": "bolig",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "konut, ev",
+          "setning": "Etter en reguleringsprosess Frode Antonsen beskriver som «smooth», er planene for rundt 60 boliger ved Risørhallen nå godkjent.",
+          "form": "boliger",
+          "setning_tr": "Frode Antonsen'in «sorunsuz» diye anlattığı imar sürecinin ardından, Risørhallen yanındaki yaklaşık 60 konutun planı artık onaylandı."
+        },
+        {
+          "no": "godkjenne",
+          "klasse": "verb",
+          "tr": "onaylamak",
+          "setning": "Etter en reguleringsprosess Frode Antonsen beskriver som «smooth», er planene for rundt 60 boliger ved Risørhallen nå godkjent.",
+          "form": "godkjent",
+          "setning_tr": "Frode Antonsen'in «sorunsuz» diye anlattığı imar sürecinin ardından, Risørhallen yanındaki yaklaşık 60 konutun planı artık onaylandı."
+        },
+        {
+          "no": "blokk",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "apartman, blok",
+          "setning": "Nå er blokkene allerede tegnet ut, og over nyttår skal investorgruppa jakte samarbeidspartnere og teste interessen.",
+          "form": "blokkene",
+          "setning_tr": "Bloklar şimdiden çizildi; yatırımcı grubu yılbaşından sonra ortak arayacak ve ilgiyi ölçecek."
+        },
+        {
+          "no": "samarbeidspartner",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "iş ortağı",
+          "setning": "Nå er blokkene allerede tegnet ut, og over nyttår skal investorgruppa jakte samarbeidspartnere og teste interessen.",
+          "form": "samarbeidspartnere",
+          "setning_tr": "Bloklar şimdiden çizildi; yatırımcı grubu yılbaşından sonra ortak arayacak ve ilgiyi ölçecek."
+        }
+      ],
+      "kilde": {
+        "navn": "Aust Agder Blad",
+        "url": "https://www.austagderblad.no/planen-videre-for-viddefjell-at-det-er-interesse-er-det-ingen-tvil-om/s/80-6-23328",
+        "abonnement": true
+      },
+      "quiz": {
+        "q": "Risør'deki Viddefjell'de yaklaşık kaç konut planlanıyor?",
+        "svar": [
+          "20",
+          "60",
+          "200"
+        ],
+        "riktig": 1
+      },
+      "yer": [
+        "risor"
+      ],
+      "publisert": "2026-12-23T07:01:00+01:00",
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Holmen_Ris%C3%B8r_juli_2021.jpg/960px-Holmen_Ris%C3%B8r_juli_2021.jpg",
+        "kreditt": "Peulle",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Holmen_Ris%C3%B8r_juli_2021.jpg",
+        "alt": "Risør'ün tepeden görünüşü, Holmen (arşiv, 2021)"
+      },
+      "eklendi": "2026-12-23T12:32:11+01:00"
+    },
+    {
+      "id": "2026-12-23-ukraina-vapenhvile",
+      "seksjon": "verden",
+      "tema": "krig",
+      "tittel_tr": "Ukrayna: Noel ateşkesi 23 Aralık akşamı başlıyor, öncesinde en az 10 kişi öldü",
+      "tittel_no": "Angrep i Ukraina før våpenhvilen",
+      "tr": "Rusya'nın Ukrayna'ya saldırılarında en az on kişi öldü. Yedi kişi Zaporijya'da, iki kişi başkent Kiev'de hayatını kaybetti; Kiev'de 18 kişi yaralandı. Elektrik şirketi DTEK'e göre Kiev'de yaklaşık 330.000 kişi elektriksiz kaldı. Noel ateşkesinin 23 Aralık'ta Norveç saatiyle 22.01'de başlaması ve 25 Aralık 22.01'e kadar sürmesi planlanıyor.",
+      "bakgrunn": "Ukrayna Devlet Başkanı Zelenskiy, ateşkesten hemen önce yapılan saldırılar nedeniyle Rusya'yı sert sözlerle eleştirdi. Rusya ise 850 Ukrayna insansız hava aracını düşürdüğünü açıkladı. Rusya, Ukrayna'nın tamamına yönelik işgali 24 Şubat 2022'de başlattı. Norveç'te çok sayıda Ukraynalı mülteci yaşıyor.",
+      "no": "Russland har angrepet flere byer i Ukraina. Minst ti mennesker er døde. I Kyiv mistet mange strømmen, og det er kaldt i byen. 23. desember klokken 22.01 skal det bli våpenhvile. Den skal vare til kvelden 25. desember.",
+      "ord": [
+        {
+          "no": "våpenhvile",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "ateşkes",
+          "setning": "Minst ti mennesker er drept i russiske angrep mot Ukraina, kort tid før julens våpenhvile trer i kraft.",
+          "form": "våpenhvile",
+          "setning_tr": "Noel ateşkesi yürürlüğe girmeden kısa süre önce Rusya'nın Ukrayna'ya saldırılarında en az on kişi öldü."
+        },
+        {
+          "no": "tre i kraft",
+          "klasse": "uttrykk",
+          "tr": "yürürlüğe girmek",
+          "setning": "Minst ti mennesker er drept i russiske angrep mot Ukraina, kort tid før julens våpenhvile trer i kraft.",
+          "form": "trer i kraft",
+          "setning_tr": "Noel ateşkesi yürürlüğe girmeden kısa süre önce Rusya'nın Ukrayna'ya saldırılarında en az on kişi öldü."
+        },
+        {
+          "no": "ødelegge",
+          "klasse": "verb",
+          "tr": "tahrip etmek, bozmak",
+          "setning": "Han sier angrepet ødela infrastruktur og førte til problemer med strøm- og varmeforsyningen i byen, der temperaturen ligger rundt frysepunktet.",
+          "form": "ødela",
+          "setning_tr": "Saldırının altyapıya zarar verdiğini ve sıcaklığın sıfır derece dolayında olduğu kentte elektrik ve ısınma sorunlarına yol açtığını söylüyor."
+        },
+        {
+          "no": "frysepunkt",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "donma noktası",
+          "setning": "Han sier angrepet ødela infrastruktur og førte til problemer med strøm- og varmeforsyningen i byen, der temperaturen ligger rundt frysepunktet.",
+          "form": "frysepunktet",
+          "setning_tr": "Saldırının altyapıya zarar verdiğini ve sıcaklığın sıfır derece dolayında olduğu kentte elektrik ve ısınma sorunlarına yol açtığını söylüyor."
+        }
+      ],
+      "kilde": {
+        "navn": "VG",
+        "url": "https://www.vg.no/nyheter/i/yz7n3R/doedsfall-i-ukraina-ti-mennesker-drept-i-russiske-angrep",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Noel ateşkesi ne zamana kadar sürecek?",
+        "svar": [
+          "24 Aralık sabahı",
+          "25 Aralık akşamı",
+          "1 Ocak"
+        ],
+        "riktig": 1
+      },
+      "ilgili": [
+        "2026-12-21-ukraina"
+      ],
+      "publisert": "2026-12-23T08:02:05+01:00",
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/2017-05-13_Maidan_Nezalezhnosti.jpg/960px-2017-05-13_Maidan_Nezalezhnosti.jpg",
+        "kreditt": "Maksym Kozlenko",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:2017-05-13_Maidan_Nezalezhnosti.jpg",
+        "alt": "Kiev'de Bağımsızlık Meydanı (arşiv, 2017)"
+      },
+      "eklendi": "2026-12-23T12:32:11+01:00"
+    },
+    {
+      "id": "2026-12-23-spania-eurovision",
+      "seksjon": "verden",
+      "tema": "kultur",
+      "tittel_tr": "İspanya, İsrail nedeniyle 2027 Eurovision'una da katılmıyor",
+      "tittel_no": "Spania blir ikke med i Eurovision",
+      "tr": "İspanya'nın devlet yayın kuruluşu RTVE, 2027 Eurovision Şarkı Yarışması'na katılmayacağını açıkladı. Yönetim kurulu, gerekçe olarak İsrail'in yarışmada yer almasını gösterdi. İspanya, Viyana'da yapılan bu yılki yarışmayı da aynı nedenle boykot etmişti.",
+      "bakgrunn": "Bu yılki yarışmaya İspanya'nın yanı sıra İzlanda, İrlanda, Hollanda ve Slovenya da katılmamıştı. Eurovision'a ülkeler adına devlet yayın kuruluşları katılır; Norveç'te bu kuruluş NRK'dir. Norveç'in şarkısı Melodi Grand Prix (MGP) yarışmasında seçilir.",
+      "no": "Eurovision er en stor sangkonkurranse. Spania vil ikke være med i 2027. Grunnen er at Israel skal delta. Spania var heller ikke med i år. Fire andre land sa også nei til konkurransen i år.",
+      "ord": [
+        {
+          "no": "delta",
+          "klasse": "verb",
+          "tr": "katılmak",
+          "setning": "Spanias kringkaster RTVE sier styret har stemt for å ikke delta i Eurovision 2027 på grunn av Israels deltakelse.",
+          "form": "delta",
+          "setning_tr": "İspanya'nın yayın kuruluşu RTVE, yönetim kurulunun İsrail'in katılımı nedeniyle Eurovision 2027'ye katılmama yönünde oy kullandığını söylüyor."
+        },
+        {
+          "no": "stemme for",
+          "klasse": "uttrykk",
+          "tr": "lehine oy vermek",
+          "setning": "Spanias kringkaster RTVE sier styret har stemt for å ikke delta i Eurovision 2027 på grunn av Israels deltakelse.",
+          "form": "stemt for",
+          "setning_tr": "İspanya'nın yayın kuruluşu RTVE, yönetim kurulunun İsrail'in katılımı nedeniyle Eurovision 2027'ye katılmama yönünde oy kullandığını söylüyor."
+        },
+        {
+          "no": "deltakelse",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "katılım",
+          "setning": "Spanias kringkaster RTVE sier styret har stemt for å ikke delta i Eurovision 2027 på grunn av Israels deltakelse.",
+          "form": "deltakelse",
+          "setning_tr": "İspanya'nın yayın kuruluşu RTVE, yönetim kurulunun İsrail'in katılımı nedeniyle Eurovision 2027'ye katılmama yönünde oy kullandığını söylüyor."
+        },
+        {
+          "no": "boikotte",
+          "klasse": "verb",
+          "tr": "boykot etmek",
+          "setning": "Spania boikottet også årets Eurovision sammen med Island, Irland, Nederland og Slovenia.",
+          "form": "boikottet",
+          "setning_tr": "İspanya bu yılki Eurovision'u da İzlanda, İrlanda, Hollanda ve Slovenya ile birlikte boykot etmişti."
+        }
+      ],
+      "kilde": {
+        "navn": "NRK",
+        "url": "https://www.nrk.no/nyheter/spania-varsler-boikott-av-neste-ars-eurovision-1.18098165",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "İspanya neden 2027 Eurovision'una katılmıyor?",
+        "svar": [
+          "Çok pahalı olduğu için",
+          "İsrail katıldığı için",
+          "Şarkı seçemediği için"
+        ],
+        "riktig": 1
+      },
+      "publisert": "2026-12-23T11:54:50+01:00",
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Celebrate%21_Eurovision_at_70_and_Opening_show_-_Eurovision_Song_Contest_2026_by_TheTokl_-_10.jpg/960px-Celebrate%21_Eurovision_at_70_and_Opening_show_-_Eurovision_Song_Contest_2026_by_TheTokl_-_10.jpg",
+        "kreditt": "Tobias Kleinlercher / Wikipedia",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Celebrate%21_Eurovision_at_70_and_Opening_show_-_Eurovision_Song_Contest_2026_by_TheTokl_-_10.jpg",
+        "alt": "Eurovision 2026 açılış gösterisi, Viyana"
+      },
+      "eklendi": "2026-12-23T12:32:11+01:00"
     }
   ],
   "prat": [
