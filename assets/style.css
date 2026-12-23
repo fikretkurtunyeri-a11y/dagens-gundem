@@ -394,3 +394,27 @@ details.bg{padding-bottom:1px}
 .ayrac{grid-column:1 / -1;display:flex;align-items:center;gap:12px;margin:8px 0 0;font-size:14px;color:var(--muted)}
 .ayrac b{color:var(--ink);margin-left:-8px}
 .ayrac::after{content:"";flex:1;border-top:1px solid #d5cdbb}
+
+/* derin içerik: günün dosyası, «Bu beni nasıl etkiler?», ilgili haberler */
+.s-dosya{--sr:var(--red)}
+.ustsatir{margin:0 0 16px}
+.pill.p-dosya{background:var(--navy);color:#fff}
+.pill.p-etki{background:#e2f1ee;color:#0a5a4f}
+.dosya{margin-top:20px;padding-top:4px;border-top:1px solid var(--line)}
+.dosya h2{font-size:22px;margin:20px 0 6px;color:var(--navy);text-wrap:pretty}
+.dosya p{margin:0 0 12px;font-size:17px;line-height:1.65}
+.etki{margin:20px 0 14px;padding:16px 16px 12px;background:#eef6f3;border-radius:12px}
+.etki h2{font-size:21px;color:#0a5a4f}
+.etki h3{font:700 16.5px/1.4 system-ui,sans-serif;margin:14px 0 3px}
+.etki p{margin:0 0 6px;font-size:16.5px}
+.dosya .d-kaynak,.etki .d-kaynak{font-size:14.5px;line-height:1.7;margin:14px 0 4px;color:#4a525b}
+.etki .d-not{font-size:14.5px;color:#4a525b}
+.no-box div p+p{margin-top:10px}
+.devam{max-width:720px;margin:26px auto 0}
+.devam h2{font-size:22px;margin-bottom:4px}
+.dkart{display:flex;align-items:center;gap:14px;padding:12px 0;border-bottom:1px solid #d5cdbb;color:var(--ink);text-decoration:none}
+.dkart .photo,.dkart .art{flex:none;width:112px;border-radius:10px}
+.dkart .art .art-ikon{font-size:32px}
+.dkart b{display:block;font:700 17px/1.3 var(--serif);margin-top:3px;text-wrap:pretty}
+.dkart:active{background:#ece7dc}
+.dkart:focus-visible{outline:3px solid var(--navy-2);outline-offset:2px}

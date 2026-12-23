@@ -205,6 +205,7 @@
     return { no: w.no, klasse: w.klasse, kjonn: w.kjonn, form: w.form, tr: w.tr, setning: w.setning, setning_tr: w.setning_tr, artikkel: a.id, tittel_tr: a.tittel_tr, url: a.kilde && a.kilde.url, dato };
   }
   const secOf = a => SECTIONS.find(s => s.key === a.seksjon) || SECTIONS[0];
+  const dosyaPill = `<span class="pill p-dosya">Günün dosyası</span>`;
   const plusPill = `<span class="pill plus">Abone haberi</span>`;
 
   // ---------- sayaç, tepki ve anket (Firebase Firestore, yalnızca toplam sayılar) ----------
@@ -349,6 +350,26 @@
     catch (err) { prompt("Haberin linki:", url); }
   });
 
+  // ---------- derin içerik: günün dosyası, «Bu beni nasıl etkiler?», ilgili haberler ----------
+  const kaynakSatiri = l => `<p class="d-kaynak">Kaynak: ${l.map(k => `<a href="${esc(safeUrl(k.url))}" target="_blank" rel="noopener">${esc(k.navn)} ↗</a>`).join(", ")}</p>`;
+  const paragraf = s => String(s).split("\n").filter(x => x.trim()).map(x => `<p>${esc(x)}</p>`).join("");
+  const dosyaView = d => `<section class="dosya" aria-label="Günün dosyası">${d.bolumler.map(b => `<h2>${esc(b.baslik)}</h2>${paragraf(b.metin)}`).join("")}${kaynakSatiri(d.kaynaklar)}</section>`;
+  const etkiView = e => `<section class="etki"><h2>Bu beni nasıl etkiler?</h2>${e.sorular.map(x => `<h3>${esc(x.s)}</h3>${paragraf(x.c)}`).join("")}${kaynakSatiri(e.kaynaklar)}<p class="d-not">Genel bilgidir. Kendi durumun için resmi sayfaya bak.</p></section>`;
+  // Elle seçilen ilgili haberler, bir de sonradan bu habere bağlanan yeni gelişmeler.
+  // Hiç yoksa aynı yer ya da konudan, o da yetmezse en yeni haberlerden üç öneri.
+  function devami(a, haberler) {
+    const bagli = haberler.filter(x => x.id !== a.id && ((x.ilgili || []).includes(a.id) || (a.ilgili || []).includes(x.id)));
+    if (bagli.length) return ["Bununla ilgili", yayinSirasi(bagli).slice(0, 3)];
+    const ortak = (x, y) => (x || []).filter(k => k !== "agder" && (y || []).includes(k)).length;
+    const puan = x => 2 * ortak(a.yer, x.yer) + 2 * ortak(a.konular, x.konular) + (x.tema === a.tema ? 2 : 0) + (x.seksjon === a.seksjon ? 1 : 0);
+    return ["Sıradaki haberler", yayinSirasi(haberler.filter(x => x.id !== a.id)).sort((x, y) => puan(y) - puan(x)).slice(0, 3)];
+  }
+  function devamView(a, haberler) {
+    const [ad, liste] = devami(a, haberler);
+    return !liste.length ? "" : `<section class="devam"><h2>${ad}</h2>${liste.map(x => `<a class="dkart sec-${secOf(x).key}" href="#/haber/${esc(x.id)}">${x.bilde && x.bilde.url ? `<span class="photo" data-tema="${esc(x.tema)}"><img src="${esc(safeUrl(x.bilde.url))}" alt="" loading="lazy" decoding="async"></span>` : cizim(x.tema)}
+      <span><span class="fmeta"><span class="bolge">${esc(secOf(x).tr)}</span>${timeTag(x.publisert)}</span><b>${esc(x.tittel_tr)}</b></span></a>`).join("")}</section>`;
+  }
+
   function articleView(a, dato) {
     const sec = secOf(a);
     const words = (a.ord || []).map(w => `<li>${wordFace(w)}${addBtn(wordObj(w, a, dato))}</li>`).join("");
@@ -356,12 +377,14 @@
     return `<article class="card story sec-${sec.key}">
       ${visual(a, true)}
       <div class="card-body">
-        <div class="fmeta"><span class="bolge">${esc(sec.tr)}</span>${timeTag(a.publisert)}<span>${esc(a.kilde.navn)}</span>${a.oppdatert ? `<span class="updated-badge">Güncellendi ${esc(a.oppdatert)}</span>` : ""}</div>
+        <div class="fmeta"><span class="bolge">${esc(sec.tr)}</span>${timeTag(a.publisert)}<span>${esc(a.kilde.navn)}</span>${a.oppdatert ? `<span class="updated-badge">Güncellendi ${esc(a.oppdatert)}</span>` : ""}${a.dosya ? dosyaPill : ""}</div>
         <h1>${esc(a.tittel_tr)}</h1>
         <p class="no-title" lang="nb">${esc(a.tittel_no)}</p>
         <p class="tr-text">${esc(a.tr)}</p>
+        ${a.dosya ? dosyaView(a.dosya) : ""}
+        ${a.etki ? etkiView(a.etki) : ""}
         ${a.bakgrunn ? `<details class="bg"><summary>Bakgrunn – arka plan ve neden önemli</summary><p>${esc(a.bakgrunn)}</p></details>` : ""}
-        ${a.no ? `<div class="no-box"><span class="lbl">Lett norsk · A2–B1</span><p lang="nb">${esc(a.no)}</p></div>` : ""}
+        ${a.no ? `<div class="no-box"><span class="lbl">Lett norsk · A2–B1</span><div lang="nb">${paragraf(a.dosya ? a.dosya.no : a.no)}</div></div>` : ""}
         ${words ? `<div class="words-h">Önemli kelimeler <span class="muted">· kelimeye dokun: anlamı · + listene ekle</span></div><ul class="words">${words}</ul>` : ""}
         <div class="src"><a href="${esc(safeUrl(a.kilde.url))}" target="_blank" rel="noopener">Orijinal haber: ${esc(a.kilde.navn)} ↗</a>${a.kilde.abonnement ? plusPill : ""}${nyn}</div>
         ${tepkiYeri(a.id)}
@@ -374,7 +397,7 @@
   function feedCard(a) {
     const sec = secOf(a);
     return `<a class="fcard sec-${sec.key}" href="#/haber/${esc(a.id)}">${visual(a, false)}
-      <span class="fbody"><span class="fmeta"><span class="bolge">${esc(sec.tr)}</span>${timeTag(a.publisert)}${a.abonnement ? plusPill : ""}${a.oppdatert ? `<span class="updated-badge">Güncellendi ${esc(a.oppdatert)}</span>` : ""}</span>
+      <span class="fbody"><span class="fmeta"><span class="bolge">${esc(sec.tr)}</span>${timeTag(a.publisert)}${a.abonnement ? plusPill : ""}${a.oppdatert ? `<span class="updated-badge">Güncellendi ${esc(a.oppdatert)}</span>` : ""}${a.dosya ? dosyaPill : a.etki ? `<span class="pill p-etki">Beni nasıl etkiler?</span>` : ""}</span>
       <b>${esc(a.tittel_tr)}</b><i lang="nb">${esc(a.tittel_no)}</i></span></a>`;
   }
 
@@ -418,6 +441,7 @@
     const satir = key ? null : await satirlar();
     const gunun = key ? null : (await getIndex()).issues[0];
     const anket = gunun && gunun.anket ? anketKart(gunun.dato, gunun.anket) : "";
+    const dosya = key ? null : feed.haberler.find(a => a.dosya && a.dato === gunun.dato);
     const kartlar = (from, to) => list.slice(from, to).map((a, i) => {
       const sira = from + i + 1;
       const onceki = list[sira - 2]; // yeni güncelleme grubunun başı: ince ayraç
@@ -426,6 +450,7 @@
     app.innerHTML = `<h1 class="sr">${key ? SECTIONS.find(s => s.key === key).tr + " haberleri" : "Haberler"}</h1>
       <p class="guncel">Son güncelleme: <b>${esc(when(feed.oppdatert))}</b></p>
       <nav class="chips" aria-label="Bölgeye göre süz">${chips}</nav>
+      ${dosya ? `<a class="satir s-dosya ustsatir" href="#/haber/${esc(dosya.id)}"><span class="s-ikon" aria-hidden="true">📂</span><span class="s-metin"><small>Günün dosyası · ${dosya.dosya} dakikalık okuma</small><b>${esc(dosya.tittel_tr)}</b></span><span class="s-ok" aria-hidden="true">›</span></a>` : ""}
       ${list.length ? `<div class="feed">${kartlar(0, n)}</div>` : `<p class="muted">Bu bölgede henüz haber yok.</p>`}
       <div class="cta center"><button class="btn alt" id="more">Daha eski haberler</button></div>`;
     const grid = app.querySelector(".feed"), more = app.querySelector("#more");
@@ -452,6 +477,7 @@
     if (!a) return;
     const g = (await getIndex()).issues.find(i => i.anket && i.anket.haber === id);
     if (g) app.insertAdjacentHTML("beforeend", anketKart(g.dato, g.anket, true));
+    app.insertAdjacentHTML("beforeend", devamView(a, (await getFeed()).haberler));
     anketKur(); tepkiKur(id); okunduSay(id);
   }
 
@@ -759,7 +785,7 @@
     app.innerHTML = back + `<div class="prose"><div class="sechead"><h1>ℹ️ Hakkında</h1></div>
       <p><b>Dagens Gündem</b>, Norveç'te yaşayan Türkçe konuşanlar için yarı Türkçe yarı Norveççe bir haber sitesidir. Amaç: Norveç, Agder (Arendal, Grimstad, Lillesand, Kristiansand, Tvedestrand, Risør ve çevresi) ve dünya gündemini takip etmek, Norveçlilerle bu konularda sohbet edebilmek ve bu arada Norveççeyi geliştirmek.</p>
       <h2>Nasıl kullanılır?</h2>
-      <ul><li><b>Haberler</b>: bütün haberler tek akışta. Son güncellemede eklenenler en üstte, önceki güncellemeler altında. Haberin üstündeki saat, orijinal haberin yayınlandığı saattir. Üstteki düğmelerle Norveç, Agder ya da Dünya haberlerini süzebilirsin.</li><li><b>Habere dokununca</b>: Türkçe özet, arka plan (Bakgrunn), basit Norveççe metin, önemli kelimeler ve orijinal haberin linki açılır. Geri dönünce kaldığın yerden devam edersin.</li><li><b>Småprat</b> (Norveççede «havadan sudan sohbet»): Norveçlilerle bugün konuşabileceğin konular ve hazır cümleler.</li><li><b>Öğren</b>: haftalık quiz, günün kelimesi, kelime arşivi ve kendi kelime listen.</li><li><b>Keşfet</b>: Haberler sayfasının üstündeki 🔍 düğmesi. Eski yeni bütün haberlerde kelime, tarih, yer ve konuya göre arama yaparsın.</li><li><b>Paylaş</b>: haberin üstündeki ya da altındaki düğmeyle haberi arkadaşlarına gönderirsin.</li></ul>
+      <ul><li><b>Haberler</b>: bütün haberler tek akışta. Son güncellemede eklenenler en üstte, önceki güncellemeler altında. Haberin üstündeki saat, orijinal haberin yayınlandığı saattir. Üstteki düğmelerle Norveç, Agder ya da Dünya haberlerini süzebilirsin.</li><li><b>Habere dokununca</b>: Türkçe özet, arka plan (Bakgrunn), basit Norveççe metin, önemli kelimeler ve orijinal haberin linki açılır. En altta ilgili ya da sıradaki haberler durur. Geri dönünce kaldığın yerden devam edersin.</li><li><b>Günün dosyası</b>: her gün bir haberi uzun ve ayrıntılı anlatırız. Linki Haberler sayfasının başında.</li><li><b>Bu beni nasıl etkiler?</b>: hak, para ve iş haberlerinde kısa soru ve cevaplar; kimler için geçerli, ne zaman başlıyor, nereye başvurulur. Bilgiler resmi kaynaklardan alınır.</li><li><b>Småprat</b> (Norveççede «havadan sudan sohbet»): Norveçlilerle bugün konuşabileceğin konular ve hazır cümleler.</li><li><b>Öğren</b>: haftalık quiz, günün kelimesi, kelime arşivi ve kendi kelime listen.</li><li><b>Keşfet</b>: Haberler sayfasının üstündeki 🔍 düğmesi. Eski yeni bütün haberlerde kelime, tarih, yer ve konuya göre arama yaparsın.</li><li><b>Paylaş</b>: haberin üstündeki ya da altındaki düğmeyle haberi arkadaşlarına gönderirsin.</li></ul>
       <h2>Kelimeler</h2>
       <p>İsimlerin artikeli parantez içinde (ör. <i>sluttpakke (en)</i>), fiiller «å» ile yazılır ve arşivde ayrı bölümde durur. Kelimeye dokununca Türkçesi açılır. Kelimenin haberde geçtiği cümlede kelime kalın yazılır.</p>
       <h2>Ne zaman yenilenir?</h2>

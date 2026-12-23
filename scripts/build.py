@@ -33,6 +33,13 @@ def parse_time(s):
     return datetime.datetime.fromisoformat(s.replace("Z", "+00:00"))
 
 
+def dosya_minutter(a):
+    """Reading time for the long story, summary included (Turkish and Norwegian, about 170 words a minute)."""
+    d = a["dosya"]
+    tekst = [a["tr"], d["no"]] + [b["baslik"] + " " + b["metin"] for b in d["bolumler"]]
+    return max(1, round(len(" ".join(tekst).split()) / 170))
+
+
 def stamp_added(issue, path):
     """Set "eklendi" (the update an article came in with) on new articles; existing values are never changed."""
     new = [a for a in issue.get("artikler", []) if not a.get("eklendi")]
@@ -50,9 +57,13 @@ def build_feed(issues):
             item = {k: a[k] for k in ("id", "seksjon", "tema", "tittel_tr", "tittel_no", "publisert", "eklendi")}
             item["dato"] = i["dato"]
             item["abonnement"] = bool(a["kilde"].get("abonnement"))
-            for k in ("bilde", "oppdatert", "yer", "konular"):
+            for k in ("bilde", "oppdatert", "yer", "konular", "ilgili"):
                 if a.get(k):
                     item[k] = a[k]
+            if a.get("dosya"):
+                item["dosya"] = dosya_minutter(a)
+            if a.get("etki"):
+                item["etki"] = True
             items.append(item)
     items.sort(key=lambda a: (parse_time(a["eklendi"]), parse_time(a["publisert"])), reverse=True)
     updated = max((i["oppdatert"] for i in issues if i.get("oppdatert")), key=parse_time)
@@ -65,7 +76,10 @@ def build_search(issues):
     for i in issues:
         for a in i.get("artikler", []):
             words = " ".join(w["no"] for w in a["ord"])
-            months.setdefault(i["dato"][:7], {})[a["id"]] = " ".join([a["tr"], a["bakgrunn"], a["no"], words, a["kilde"]["navn"]])
+            d, etki = a.get("dosya") or {}, a.get("etki") or {}
+            ek = [d.get("no", "")] + [b["baslik"] + " " + b["metin"] for b in d.get("bolumler", [])]
+            ek += [x["s"] + " " + x["c"] for x in etki.get("sorular", [])]
+            months.setdefault(i["dato"][:7], {})[a["id"]] = " ".join([a["tr"], a["bakgrunn"], a["no"], words, a["kilde"]["navn"], *ek]).strip()
     out = ROOT / "data" / "arama"
     out.mkdir(exist_ok=True)
     for m, texts in months.items():
@@ -101,11 +115,43 @@ def build_share_pages(issues):
             f.unlink()
 
 
+def validate_sources(kilder, hvor):
+    if not kilder or any(not k.get("navn") or not k.get("url", "").startswith("https://") for k in kilder):
+        fail(f"{hvor}: 'kaynaklar' må ha minst én kilde med 'navn' og https-'url'")
+
+
+def validate_depth(a, navn):
+    """Optional depth fields: dosya (long story), etki (what it means for the reader)."""
+    hvor = f"{navn}: {a['id']}"
+    if a.get("dosya"):
+        d = a["dosya"]
+        bol = d.get("bolumler", [])
+        if len(bol) < 3 or any(not b.get("baslik") or not b.get("metin") for b in bol):
+            fail(f"{hvor} dosya.bolumler må ha minst 3 deler med 'baslik' og 'metin'")
+        if not d.get("no"):
+            fail(f"{hvor} dosya mangler 'no' (lengre tekst på lett norsk)")
+        validate_sources(d.get("kaynaklar"), f"{hvor} dosya")
+    if a.get("etki"):
+        sorular = a["etki"].get("sorular", [])
+        if not 2 <= len(sorular) <= 6 or any(not x.get("s") or not x.get("c") for x in sorular):
+            fail(f"{hvor} etki.sorular må ha 2-6 spørsmål med 's' og 'c'")
+        validate_sources(a["etki"].get("kaynaklar"), f"{hvor} etki")
+
+
+def validate_related(issue, all_ids):
+    for a in issue.get("artikler", []):
+        ilgili = a.get("ilgili", [])
+        if not isinstance(ilgili, list) or len(ilgili) > 3 or a["id"] in ilgili or not set(ilgili) <= all_ids:
+            fail(f"{issue['dato']}.json: {a['id']} 'ilgili' må være 1-3 id-er til andre saker som finnes")
+
+
 def validate(issue, path):
     if not issue.get("oppdatert"):
         fail(f"{path.name}: mangler 'oppdatert' (tidspunkt for siste oppdatering)")
     if issue.get("dato") != path.stem:
         fail(f"{path.name}: dato ({issue.get('dato')}) må være lik filnavnet")
+    if sum(1 for a in issue.get("artikler", []) if a.get("dosya")) > 1:
+        fail(f"{path.name}: bare én sak per dag kan ha 'dosya'")
     ids = set()
     for a in issue.get("artikler", []):
         for k in REQUIRED:
@@ -142,6 +188,7 @@ def validate(issue, path):
                 fail(f"{path.name}: {a['id']} substantiv {w['no']} mangler kjonn (en/ei/et)")
             if w["form"].lower() not in w["setning"].lower():
                 fail(f"{path.name}: {a['id']} ord {w['no']}: form «{w['form']}» finnes ikke i setningen")
+        validate_depth(a, path.name)
         q = a.get("quiz")
         if q and not (0 <= q.get("riktig", -1) < len(q.get("svar", []))):
             fail(f"{path.name}: {a['id']} quiz.riktig utenfor svar")
@@ -177,6 +224,7 @@ def main():
     all_ids = {a["id"] for i in issues for a in i.get("artikler", [])}
     for i in issues:
         validate_poll(i, all_ids)
+        validate_related(i, all_ids)
     issues.sort(key=lambda i: i["dato"], reverse=True)
     index = {
         "latest": issues[0]["dato"],
@@ -208,6 +256,8 @@ def main():
     print(f"OK: {len(issues)} utgave(r), {len(words)} ord, siste {index['latest']}")
     if not issues[0].get("anket"):
         print("NOT: günün anketi yok (sabah güncellemesinde eklenir)")
+    if not any(a.get("dosya") for a in issues[0].get("artikler", [])):
+        print("NOT: günün dosyası yok (sabah güncellemesinde eklenir)")
     stamp_assets()
 
 
