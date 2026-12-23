@@ -20,30 +20,18 @@
 /* Paylaşılan adres; scripts/build.py yazar. */
 var DG_SITE="https://dagensgundem.web.app/";
 /* Eski (önbellekteki) sayfa açılırsa yeni sürümü yükle. DG_V'yi scripts/build.py yazar. */
-<<<<<<< HEAD
-var DG_V="645132af";
-=======
-var DG_V="645132af";
->>>>>>> yerel
+var DG_V="2088a339";
 (function(){try{fetch("version.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.json()}).then(function(j){
 if(j&&j.v&&j.v!==DG_V&&sessionStorage.getItem("dg-reload")!==j.v){sessionStorage.setItem("dg-reload",j.v);
 location.replace(location.pathname+"?v="+j.v+location.hash);}}).catch(function(){});}catch(e){}})();
 </script>
-<<<<<<< HEAD
-<link rel="stylesheet" href="assets/style.css?v=645132af">
-=======
-<link rel="stylesheet" href="assets/style.css?v=645132af">
->>>>>>> yerel
+<link rel="stylesheet" href="assets/style.css?v=2088a339">
 </head>
 <body>
 <div class="tepe" aria-hidden="true"></div>
 <header class="top">
   <a class="brand" href="#/">
-<<<<<<< HEAD
-    <span class="logo"><img src="assets/logo-sm.png?v=645132af" alt="Dagens Gündem logosu" width="56" height="56"></span>
-=======
-    <span class="logo"><img src="assets/logo-sm.png?v=645132af" alt="Dagens Gündem logosu" width="56" height="56"></span>
->>>>>>> yerel
+    <span class="logo"><img src="assets/logo-sm.png?v=2088a339" alt="Dagens Gündem logosu" width="56" height="56"></span>
     <span class="brand-text"><strong>Dagens Gündem</strong><small>Norveç · Agder · Dünya — Türkçe + lett norsk</small></span>
   </a>
 </header>
@@ -57,10 +45,6 @@ location.replace(location.pathname+"?v="+j.v+location.hash);}}).catch(function()
 <main id="app" tabindex="-1"><p class="loading">Yükleniyor…</p></main>
 
 <footer class="foot"><a href="#/hakkinda">Hakkında ve kaynaklar</a> <a href="#/hakkinda" data-yaz>Bize yaz</a></footer>
-<<<<<<< HEAD
-<script src="assets/app.js?v=645132af"></script>
-=======
-<script src="assets/app.js?v=645132af"></script>
->>>>>>> yerel
+<script src="assets/app.js?v=2088a339"></script>
 </body>
 </html>

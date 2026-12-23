@@ -71,14 +71,9 @@ Kullanıcı teknik iş yapmaz: git, commit, push, yayın tamamen Claude'da.
 4. Telif: haber metnini kopyalama. Özetler tamamen kendi sözlerinle. Alıntı sadece kelime cümlesi (tek cümle).
 5. Önemli gelişme olan eski bir haberi güncellersen o sayıdaki maddeye `"oppdatert": "HH:MM"` ekle ve metni düzelt.
 6. `python3 scripts/publisert.py && python3 scripts/build.py` → hata yoksa `git add -A && git commit -m "Utgave <tarih>" && git push`.
-<<<<<<< HEAD
-7. github.io adresi bulut ortamından açılmayabilir; push başarılıysa Pages birkaç dakikada günceller.
+7. Siteler bulut ortamından açılmayabilir; push başarılıysa iki adres de birkaç dakikada güncellenir. Yeni adresin yayını GitHub'daki `yayin` kontrolünde görünür.
 - **Kartlarla çalış, akıllı tekrar** (Fikret istedi, 2026-12-23; `#/listem/kart`): «Tekrar» üç kart sonra, «Zor» yarın, «Kolay» 3, 7, 15, 33… gün sonra (en çok 180) yeniden sorar; «Öğrendim, bir daha sorma» kelimeyi listede «Öğrendiklerim»e alır, oradan geri alınır. Bir turda en çok 15 kelime; yönü okur seçer (Norveççe → Türkçe ya da tersi). Kelimenin durumu listedeki `tekrar` alanında: `{gun, ara, son, bitti}`; alan yoksa kelime bugün sorulur. «Listemi taşı» bunu satırın 4. parçası olarak taşır, iki cihazda da varsa son cevap geçerlidir. Öğren sekmesindeki sayı ve akıştaki Listem satırı bugün sorulacak kelimeleri gösterir, yoksa gizlenir.
 - Kişisel kelime listesi («Listem», + düğmesi) tarayıcının localStorage'ında tutulur. **Listemi taşı** (Fikret onayladı, 2026-12-23): giriş/hesap yok; bir cihaz 8 haneli kod verir, öteki cihaz yazar, listeler birleşir (hiçbir kelime silinmez). Firestore `aktarim/<kod>` belgesinde yalnızca kelime kimlikleri (haber id + kelime), eklendiği gün ve tekrar bilgisi 1 saat okunabilir; öteki cihaz kelimeyi `data/words.json`'dan tamamlar. Bu yüzden eski günlerdeki haber `id`'sini ve kelimenin `no` alanını sonradan değiştirme.
-=======
-7. Siteler bulut ortamından açılmayabilir; push başarılıysa iki adres de birkaç dakikada güncellenir. Yeni adresin yayını GitHub'daki `yayin` kontrolünde görünür.
-- Kişisel kelime listesi («Listem», + düğmesi) tarayıcının localStorage'ında tutulur. **Listemi taşı** (Fikret onayladı, 2026-12-23): giriş/hesap yok; bir cihaz 8 haneli kod verir, öteki cihaz yazar, listeler birleşir (hiçbir kelime silinmez). Firestore `aktarim/<kod>` belgesinde yalnızca kelime kimlikleri (haber id + kelime) 1 saat okunabilir; öteki cihaz kelimeyi `data/words.json`'dan tamamlar. Bu yüzden eski günlerdeki haber `id`'sini ve kelimenin `no` alanını sonradan değiştirme.
->>>>>>> yerel
 
 ## Üslup
 - Türkçe: sade, gazete dili, kısa cümleler. Norveççe özet: günlük kelimeler, basit cümle yapısı.
