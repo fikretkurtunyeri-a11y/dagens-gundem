@@ -71,7 +71,7 @@ Kullanıcı teknik iş yapmaz: git, commit, push, yayın tamamen Claude'da.
 5. Önemli gelişme olan eski bir haberi güncellersen o sayıdaki maddeye `"oppdatert": "HH:MM"` ekle ve metni düzelt.
 6. `python3 scripts/publisert.py && python3 scripts/build.py` → hata yoksa `git add -A && git commit -m "Utgave <tarih>" && git push`.
 7. github.io adresi bulut ortamından açılmayabilir; push başarılıysa Pages birkaç dakikada günceller.
-- Kişisel kelime listesi («Listem», + düğmesi) tarayıcının localStorage'ında tutulur; sunucu tarafı yok.
+- Kişisel kelime listesi («Listem», + düğmesi) tarayıcının localStorage'ında tutulur. **Listemi taşı** (Fikret onayladı, 2026-12-23): giriş/hesap yok; bir cihaz 8 haneli kod verir, öteki cihaz yazar, listeler birleşir (hiçbir kelime silinmez). Firestore `aktarim/<kod>` belgesinde yalnızca kelime kimlikleri (haber id + kelime) 1 saat okunabilir; öteki cihaz kelimeyi `data/words.json`'dan tamamlar. Bu yüzden eski günlerdeki haber `id`'sini ve kelimenin `no` alanını sonradan değiştirme.
 
 ## Üslup
 - Türkçe: sade, gazete dili, kısa cümleler. Norveççe özet: günlük kelimeler, basit cümle yapısı.

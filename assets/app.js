@@ -742,15 +742,114 @@
     input.addEventListener("input", draw); draw();
   }
 
+  // ---------- listemi taşı (hesapsız: bir cihaz kod verir, öteki cihaz kodu yazar) ----------
+  // Firestore'a yalnızca kelimelerin kimliği gider (haber|kelime|eklendiği gün); öteki cihaz kelimeleri sitenin arşivinden
+  // tamamlar. Kod 1 saat geçerlidir (firebase/firestore.rules, aktarim). Süresi biten kodu, kodu alan cihaz sonraki açılışta siler.
+  const TASI = "dg-tasi", KOD_HARF = "23456789ABCDEFGHJKMNPQRSTUVWXYZ", KOD_BOY = 8; // 0/O, 1/I/L karışmasın
+  const tasiKey = w => (w.artikkel || "") + "|" + sortKey(w);
+  function yeniKod() {
+    let k = "";
+    while (k.length < KOD_BOY) for (const b of crypto.getRandomValues(new Uint8Array(16))) // 248 = 8 × 31: her harfin şansı eşit
+      if (b < 248 && k.length < KOD_BOY) k += KOD_HARF[b % 31];
+    return k;
+  }
+  const kodSil = kod => fetch(`${FS}/aktarim/${kod}`, { method: "DELETE" }).then(r => r.ok, () => false);
+  async function kodTemizle(hepsi) {
+    const o = bellek.al(TASI);
+    if (o.kod && (hepsi || Date.now() - o.zaman > 36e5) && await kodSil(o.kod) && bellek.al(TASI).kod === o.kod) localStorage.removeItem(TASI);
+  }
+  setTimeout(kodTemizle, 8000);
+  async function listeGonder() { // kodu döndürür
+    const liste = listem.all().map(w => `${tasiKey(w)}|${w.eklendi || ""}`).join("\n");
+    if (liste.length > 1e5) throw new Error("uzun");
+    await kodTemizle(true);
+    const kod = yeniKod();
+    const r = await fetch(FS + ":commit", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ writes: [{
+      update: { name: `${FS.slice(FS.indexOf("projects/"))}/aktarim/${kod}`, fields: { liste: { stringValue: liste } } },
+      updateTransforms: [{ fieldPath: "zaman", setToServerValue: "REQUEST_TIME" }], currentDocument: { exists: false } }] }) });
+    if (!r.ok) throw new Error("gonderilemedi");
+    try { localStorage.setItem(TASI, JSON.stringify({ kod, zaman: Date.now() })); } catch (e) { /* yer yok: kod yine çalışır */ }
+    return kod;
+  }
+  async function listeGetir(kod) { // { yeni, eksik }; kod geçersizse null. Var olan kelimeler yerinde kalır.
+    const r = await fetch(`${FS}/aktarim/${kod}`, { cache: "no-store" });
+    if (r.status === 404 || r.status === 403) return null; // yok ya da süresi dolmuş
+    if (!r.ok) throw new Error("alinamadi");
+    const satirlar = (await r.json()).fields.liste.stringValue.split("\n");
+    const arsiv = new Map((await getJSON("data/words.json")).map(w => [tasiKey(w), w]));
+    const a = listem.all(), var_ = new Set(a.map(w => listem.key(w))), gelen = [];
+    let eksik = 0;
+    for (const x of satirlar) {
+      const [haber, no, gun] = x.split("|"), w = arsiv.get(haber + "|" + no);
+      if (!w) { eksik++; continue; }
+      if (var_.has(listem.key(w))) continue;
+      var_.add(listem.key(w)); gelen.push(Object.assign({ eklendi: gun }, w));
+    }
+    if (gelen.length) listem.save([...gelen, ...a]);
+    return { yeni: gelen.length, eksik };
+  }
+  function tasiPenceresi() {
+    const n = listem.all().length, d = document.createElement("dialog");
+    d.className = "ekle-adim tasi"; d.setAttribute("aria-labelledby", "tasi-b");
+    d.innerHTML = `<h2 id="tasi-b">Listemi taşı</h2>
+      <p class="muted">Kelimelerini başka bir telefona, bilgisayara ya da ana ekrandaki uygulamaya geçir. Kayıt gerekmez.</p>
+      ${n ? `<section><h3>Liste bu cihazda</h3><div class="tasi-ver"><p>Kod al, sonra öteki cihazda yaz.</p><button class="btn" data-kodal>Kod al</button></div><p class="tasi-hata" role="alert"></p></section>` : ""}
+      <section><h3>Kodum var</h3><form><input name="kod" lang="en" placeholder="ABCD-2345" aria-label="Kod" autocomplete="off" autocapitalize="characters" autocorrect="off" spellcheck="false" enterkeyhint="done">
+        <button class="btn">Listeyi getir</button></form><p class="tasi-hata" role="alert"></p>
+        ${n ? "" : `<p class="muted">Kodu, listenin olduğu cihazda alırsın: Öğren → Kelime listem → Listemi taşı.</p>`}</section>
+      <div class="ek-alt"><button class="btn alt" data-kapat>Kapat</button></div>`;
+    const ver = d.querySelector(".tasi-ver"), form = d.querySelector("form");
+    const hata = (yer, m) => { yer.closest("section").querySelector(".tasi-hata").textContent = m; };
+    d.onclick = async e => {
+      if (e.target === d || e.target.closest("[data-kapat]")) { d.close(); return; }
+      const al = e.target.closest("[data-kodal]"), kopya = e.target.closest("[data-kopya]");
+      if (al) {
+        al.disabled = true; al.textContent = "Hazırlanıyor…"; hata(ver, "");
+        try {
+          const kod = await listeGonder(), yazi = kod.slice(0, 4) + "-" + kod.slice(4);
+          ver.innerHTML = `<div class="tasi-kod" role="status">${yazi}</div><button class="btn alt" data-kopya="${yazi}">Kopyala</button>
+            <ol><li><div>Öteki cihazda siteyi ya da uygulamayı aç.</div></li><li><div><b>Öğren → Kelime listem → Listemi taşı</b></div></li><li><div>Kodu yaz, <b>Listeyi getir</b>’e bas.</div></li></ol>
+            <p class="muted">Kod 1 saat geçerli. Buradaki listen silinmez.</p>`;
+        } catch (x) {
+          al.disabled = false; al.textContent = "Kod al";
+          hata(ver, x.message === "uzun" ? "Listen tek kodla taşınamayacak kadar uzun." : "Kod alınamadı. İnternetini kontrol edip tekrar dene.");
+        }
+      }
+      if (kopya) {
+        try { await navigator.clipboard.writeText(kopya.dataset.kopya); kopya.textContent = "Kopyalandı ✓"; }
+        catch (x) { kopya.textContent = "Kopyalanamadı, elle yaz"; }
+      }
+    };
+    form.onsubmit = async e => {
+      e.preventDefault();
+      const b = form.querySelector("button"), kod = form.kod.value.toUpperCase().replace(/[^A-Z0-9]/g, "");
+      if (kod.length !== KOD_BOY) { hata(form, `Kod ${KOD_BOY} harf ve rakamdan oluşur.`); return; }
+      b.disabled = true; hata(form, "");
+      try {
+        const s = await listeGetir(kod);
+        if (!s) hata(form, "Bu kod bulunamadı ya da süresi doldu. Harfleri kontrol et ya da yeni kod al.");
+        else {
+          d.close();
+          if (location.hash.startsWith("#/listem")) renderListem();
+          toast((s.yeni ? `${s.yeni} kelime listene eklendi` : "Bu kelimeler zaten listende") + (s.eksik ? `. ${s.eksik} kelime arşivde bulunamadı` : ""));
+        }
+      } catch (x) { hata(form, "Liste alınamadı. İnternetini kontrol edip tekrar dene."); }
+      b.disabled = false;
+    };
+    d.onclose = () => d.remove();
+    document.body.appendChild(d); d.showModal();
+  }
+  document.addEventListener("click", e => { if (e.target.closest("[data-tasi]")) tasiPenceresi(); });
+
   function renderListem() {
     const a = listem.all();
     if (!a.length) {
       app.innerHTML = back + `<div class="sechead"><h1>⭐ Kelime listem</h1><p class="muted">Henüz kelime eklemedin. Haberlerdeki ya da kelime arşivindeki kelimelerin yanındaki <b>+</b> düğmesine dokun, kelime buraya gelsin.</p></div>
-        <a class="btn" href="#/kelimeler">Kelime arşivine git</a>`;
+        <div class="ek-alt"><a class="btn" href="#/kelimeler">Kelime arşivine git</a><button class="btn alt" data-tasi>Başka cihazdan getir</button></div>`;
       return;
     }
-    app.innerHTML = back + `<div class="sechead"><h1>⭐ Kelime listem</h1><p class="muted">${a.length} kelime. Liste sadece bu cihazda, bu tarayıcıda saklanır.</p></div>
-      <div class="cta" style="margin-top:0"><button class="btn" id="cards">🃏 Kartlarla çalış</button></div>
+    app.innerHTML = back + `<div class="sechead"><h1>⭐ Kelime listem</h1><p class="muted">${a.length} kelime. Liste bu cihazda saklanır; istersen başka cihaza taşıyabilirsin.</p></div>
+      <div class="ek-alt" style="margin:0 0 14px"><button class="btn" id="cards">🃏 Kartlarla çalış</button><button class="btn alt" data-tasi>Listemi taşı</button></div>
       ${groupedWords(a, "az")}`;
     app.querySelector("#cards").onclick = () => flashcards(a);
   }
@@ -852,7 +951,7 @@
       <h2>Ne zaman yenilenir?</h2>
       <p>Haberler gün içinde eklenir; son güncelleme saati Haberler sayfasının başında yazar. Småprat konuları her sabah yenilenir. Önemli bir gelişme olursa ilgili haber güncellenir ve «Güncellendi» etiketi alır.</p>
       <h2>Kelime listem</h2>
-      <p>Eklediğin kelimeler sadece kendi telefonunda/tarayıcında saklanır; kimseyle paylaşılmaz. Tarayıcı verilerini silersen liste de silinir.</p>
+      <p>Eklediğin kelimeler kendi telefonunda/tarayıcında saklanır. Tarayıcı verilerini silersen liste de silinir. Listeyi başka bir cihaza geçirmek için Kelime listem sayfasındaki <b>Listemi taşı</b> düğmesine bas: bir kod alırsın, öteki cihazda yazarsın. İki cihazın kelimeleri birleşir, hiçbiri silinmez. Kod alırsan yalnızca kelimelerin listesi internete konur, adın ya da başka bir bilgin değil. Kod 1 saat sonra çalışmaz.</p>
       <h2>Bize yaz</h2>
       <p>Bir hata mı gördün, bir önerin mi var? <a href="${esc(yazUrl)}">${esc(POSTA)}</a></p>
       <h2>Sayılar ve gizlilik</h2>
@@ -908,7 +1007,7 @@
     const d = document.createElement("dialog");
     d.className = "ekle-adim"; d.setAttribute("aria-labelledby", "ekle-b");
     d.innerHTML = `<h2 id="ekle-b">Telefonuna ekle</h2><ol>${ekleAdimlari().map(x => `<li><div>${x}</div></li>`).join("")}</ol>
-      ${ios && listem.all().length ? `<p class="muted">Kelime listen bu tarayıcıda kalır, uygulamaya taşınmaz.</p>` : ""}
+      ${ios && listem.all().length ? `<p class="muted">Kelime listeni uygulamaya geçirmek için: burada <b>Öğren → Kelime listem → Listemi taşı</b> ile kod al, uygulamada aynı yerde kodu yaz.</p>` : ""}
       <div class="ek-alt">${icTarayici ? "" : `<button class="btn" data-ekledim>Ekledim</button>`}<button class="btn alt" data-kapat>Kapat</button></div>`;
     d.onclick = x => {
       if (x.target.closest("[data-ekledim]")) eklendi();
