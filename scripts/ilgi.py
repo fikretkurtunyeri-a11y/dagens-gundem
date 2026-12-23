@@ -16,6 +16,10 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 BASE = "https://firestore.googleapis.com/v1/projects/dagens-gundem-fk/databases/(default)/documents/"
 
 
+# 23 Aralık 2026 akşamına kadar botlar ve kendi denemelerimiz de sayılıyordu; o günlerin okumaları seçimde kullanılmaz.
+CLEAN_FROM = "2026-12-24"
+
+
 def counts(path):
     try:
         with urllib.request.urlopen(BASE + path, timeout=15) as r:
@@ -34,13 +38,18 @@ def main():
     index = json.loads((ROOT / "data/index.json").read_text(encoding="utf-8"))["issues"]
     columns = {i["kose"]["id"]: i["kose"] for i in index if i.get("kose")}
     reads, column_reads = collections.Counter(), collections.Counter()
-    print("Ziyaret:", ", ".join(f"{d[5:]}: {sum(counts('ziyaret/' + d).values())}" for d in days))
+    print("Ziyaret (Norveç + yurt dışı; 24 Aralık 2026'dan öncesine botlar karışık):")
+    for d in days:
+        c = counts("ziyaret/" + d)
+        norway = sum(v for k, v in c.items() if k.startswith("NO-"))
+        print(f"  {d[5:]}: {norway} + {sum(c.values()) - norway}")
+    days = [d for d in days if d >= CLEAN_FROM]
     for d in days:
         c = counts("okuma/" + d)
         reads.update({k: v for k, v in c.items() if k in feed})
         column_reads.update({k: v for k, v in c.items() if k in columns})
     total = sum(reads.values())
-    print(f"Okunan haber (7 gün): {total}")
+    print(f"Okunan haber (son {len(days)} gün): {total}")
     for i, n in reads.most_common(10):
         print(f"  {n:4}  [{feed[i]['seksjon']}/{feed[i]['tema']}] {feed[i]['tittel_tr']}")
     # Yayınlanan haber başına okunma: çok haber çıkan konu haksız avantaj almasın

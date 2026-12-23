@@ -402,6 +402,13 @@ details.bg{padding-bottom:1px}
 .es-an{max-width:640px;border-bottom:1px solid var(--line);padding:4px 0 10px}
 .es-an summary{cursor:pointer;padding:8px 0;font-weight:650}
 .ist-ust{display:flex;gap:28px}
+.ist-yer small{display:block;font-weight:700}
+.ist-renk{margin:0 0 8px}
+.ist-renk i{display:inline-block;width:12px;height:12px;border-radius:3px;background:#a9c8ea;margin:0 5px 0 0}
+.ist-renk i.dis{background:#e9e4da;margin-left:12px}
+.ist-gun i{background:#a9c8ea}
+.ist-gun i.dis{right:auto;background:#e9e4da}
+.ist-gun em{font-style:normal;font-weight:400;color:#5d6470}
 .ist-ust b{display:block;font:700 38px/1.1 var(--serif);color:var(--navy)}
 
 /* akışta güncellemeleri ayıran ince satır */

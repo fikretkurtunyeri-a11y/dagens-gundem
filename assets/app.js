@@ -259,7 +259,11 @@
   // Kurallar: firebase/firestore.rules. Her yazma tek bir sayacı 1 artırır; okura ait hiçbir bilgi gönderilmez.
   const FS = "https://firestore.googleapis.com/v1/projects/dagens-gundem-fk/databases/(default)/documents";
   const eskiAdres = /\.github\.io$/.test(location.hostname); // eski adres açık kalır, sayılar iki adreste ortaktır
-  const canli = eskiAdres || location.origin === new URL(DG_SITE).origin; // deneme ortamı gerçek sayıları bozmasın
+  // Sayılmayanlar: kendini belli eden botlar, otomatik tarayıcılar ve ?deneme ile açılan sekme (index.html).
+  let deneme = false; try { deneme = !!sessionStorage.getItem("dg-deneme"); } catch (e) { /* gizli sekme */ }
+  const bot = navigator.webdriver || /bot|crawl|spider|slurp|headless|lighthouse|phantomjs|bingpreview|inspectiontool|googleother|facebookexternalhit/i
+    .test(navigator.userAgent.replace(/cubot/ig, "")); // Cubot gerçek bir telefon markası
+  const canli = !bot && !deneme && (eskiAdres || location.origin === new URL(DG_SITE).origin); // denemeler gerçek sayıları bozmasın
   async function sayilar(yol) { // { sayaç: sayı }; ulaşılamazsa null
     try {
       const r = await fetch(`${FS}/${yol}`, { cache: "no-store" });
@@ -290,6 +294,18 @@
   };
   // «Beni izleme» ayarı açık olan okur sayılmaz.
   const izleme = navigator.globalPrivacyControl || navigator.doNotTrack === "1";
+  // Kendini gizleyen botlar sayfayı açar ama dokunmaz: ilk gerçek dokunuş, tuş ya da fare hareketine kadar sayılmaz.
+  // Kaydırma (scroll) olayı kullanılmaz; onu sayfanın kendisi de tetikler.
+  let insan = false;
+  const bekleyen = [], ISARET = ["pointerdown", "pointermove", "touchstart", "wheel", "keydown", "click"];
+  const insanOlunca = is => { if (insan) is(); else bekleyen.push(is); };
+  function insanGeldi(e) {
+    if (!e.isTrusted) return;
+    insan = true;
+    ISARET.forEach(t => removeEventListener(t, insanGeldi, true));
+    bekleyen.splice(0).forEach(is => is());
+  }
+  ISARET.forEach(t => addEventListener(t, insanGeldi, { capture: true, passive: true }));
   let sonZiyaret = 0;
   function ziyaret() {
     if (izleme || document.hidden || Date.now() - sonZiyaret < 30 * 60e3) return;
@@ -300,15 +316,15 @@
   const nav0 = performance.getEntriesByType && performance.getEntriesByType("navigation")[0];
   if (nav0 && nav0.type === "reload") sonZiyaret = Date.now(); // yenileme yeni ziyaret değildir
   try { if (sessionStorage.getItem("dg-sayma")) { sessionStorage.removeItem("dg-sayma"); sonZiyaret = Date.now(); } } catch (e) { /* gizli sekme */ }
-  setTimeout(ziyaret, 4000);
-  document.addEventListener("visibilitychange", () => setTimeout(ziyaret, 1000));
+  setTimeout(() => insanOlunca(ziyaret), 4000);
+  document.addEventListener("visibilitychange", () => setTimeout(() => { if (insan) ziyaret(); }, 1000));
   const okundu = new Set();
   function okunduSay(id) { // haberde en az 4 saniye kalan, ziyaret başına bir kez
     if (izleme || okundu.has(id)) return;
-    setTimeout(() => {
+    setTimeout(() => insanOlunca(() => {
       if (okundu.has(id) || document.hidden || !location.hash.includes(id)) return;
       okundu.add(id); artir("okuma/" + gunOnce(0), id);
-    }, 4000);
+    }), 4000);
   }
 
   const TEPKI_ACIK = false; // Fikret şimdilik istemedi (2026-12-23); geri açmak için true yap
@@ -713,12 +729,17 @@
     const kutu = app.querySelector("#ist"), gunler = Array.from({ length: 14 }, (_, i) => gunOnce(i));
     const [z, okunan] = await Promise.all([Promise.all(gunler.map(g => sayilar("ziyaret/" + g))), enCok(7)]);
     if (z.every(x => x === null)) { kutu.innerHTML = `<p>Sayılara şu an ulaşılamıyor, biraz sonra tekrar dene.</p>`; return; }
-    const n = z.map(toplam), enb = Math.max(1, ...n), hafta = {};
+    const no = z.map(o => toplam(o) && ((o["NO-tel"] || 0) + (o["NO-pc"] || 0))), dis = z.map((o, i) => toplam(o) - no[i]);
+    const n = z.map(toplam), enb = Math.max(1, ...n), hafta = {}, ilk7 = l => l.slice(0, 7).reduce((a, b) => a + b, 0);
     z.slice(0, 7).forEach(o => Object.entries(o || {}).forEach(([k, v]) => k.split("-").forEach(p => { hafta[p] = (hafta[p] || 0) + v; })));
-    const t7 = n.slice(0, 7).reduce((a, b) => a + b, 0), yuzde = k => t7 ? `%${Math.round((hafta[k] || 0) / t7 * 100)}` : "–";
-    kutu.innerHTML = `<div class="ist-ust"><div><b>${n[0]}</b>bugünkü ziyaret</div><div><b>${t7}</b>son 7 gün</div></div>
-      <h2>Günlük ziyaret</h2><div class="an-son">${gunler.map((g, i) => `<div class="an-sat"><i style="width:${n[i] / enb * 100}%"></i><span>${esc(trShort(g))}</span><b>${n[i]}</b></div>`).join("")}</div>
+    const t7 = ilk7(n), yuzde = k => t7 ? `%${Math.round((hafta[k] || 0) / t7 * 100)}` : "–";
+    const kart = (baslik, i7, bugun) => `<div><small>${baslik}</small><b>${bugun}</b>bugün<br>son 7 gün: ${i7}</div>`;
+    kutu.innerHTML = `<div class="ist-ust ist-yer">${kart("Norveç’ten", ilk7(no), no[0])}${kart("Yurt dışından", ilk7(dis), dis[0])}</div>
+      <p class="muted">Bir ziyaret bir kişi demek değildir; aynı kişi gün içinde yeniden girince yeniden sayılabilir. Tanınan botlar 23 Aralık 2026 akşamından beri sayılmıyor; daha önceki sayılara botlar ve kendi denemelerimiz de karışmış olabilir.</p>
+      <h2>Günlük ziyaret</h2><p class="ist-renk"><i></i>Norveç <i class="dis"></i>Yurt dışı</p>
+      <div class="an-son">${gunler.map((g, i) => `<div class="an-sat ist-gun"><i style="width:${no[i] / enb * 100}%"></i><i class="dis" style="left:${no[i] / enb * 100}%;width:${dis[i] / enb * 100}%"></i><span>${esc(trShort(g))}</span><b>${no[i]}<em> + ${dis[i]}</em></b></div>`).join("")}</div>
       <h2>Nereden (son 7 gün)</h2><p>Norveç ${yuzde("NO")} · Türkiye ${yuzde("TR")} · Diğer ${yuzde("XX")}<br>Telefon ${yuzde("tel")} · Bilgisayar ${yuzde("pc")}</p>
+      <p class="muted">Ülke, cihazın saat diliminden tahmin edilir.</p>
       <h2>En çok okunanlar (son 7 gün)</h2>${okunan.length ? `<ol class="encok">${okunan.slice(0, 15).map(([a, k]) => `<li><a href="#/haber/${esc(a.id)}">${esc(a.tittel_tr)}</a> <span class="muted">${k}</span></li>`).join("")}</ol>` : `<p class="muted">Henüz veri yok.</p>`}`;
   }
 
@@ -1075,7 +1096,7 @@
       <h2>Bize yaz</h2>
       <p>Bir hata mı gördün, bir önerin mi var? <a href="${esc(yazUrl)}">${esc(POSTA)}</a></p>
       <h2>Sayılar ve gizlilik</h2>
-      <p>Site yalnızca toplamları sayar: kaç ziyaret oldu, hangi haber kaç kez okundu, hangi anket şıkkı kaç kez seçildi. Ülke, cihazın saat diliminden kabaca tahmin edilir. İsim, kayıt ve çerez yoktur; kimin ne okuduğu ya da ne seçtiği saklanmaz. Kendi oyun yalnızca bu cihazda hatırlanır. Sayaçlar Google'ın Firebase hizmetinde durur; her internet bağlantısında olduğu gibi Google bağlantı sırasında IP adresini görür, biz görmeyiz. Tarayıcında «Beni izleme» açıksa ziyaretin sayılmaz. <a href="#/sayilar">Site istatistikleri</a></p>
+      <p>Site yalnızca toplamları sayar (tanınan botlar sayılmaz): kaç ziyaret oldu, hangi haber kaç kez okundu, hangi anket şıkkı kaç kez seçildi. Ülke, cihazın saat diliminden kabaca tahmin edilir. İsim, kayıt ve çerez yoktur; kimin ne okuduğu ya da ne seçtiği saklanmaz. Kendi oyun yalnızca bu cihazda hatırlanır. Sayaçlar Google'ın Firebase hizmetinde durur; her internet bağlantısında olduğu gibi Google bağlantı sırasında IP adresini görür, biz görmeyiz. Tarayıcında «Beni izleme» açıksa ziyaretin sayılmaz. <a href="#/sayilar">Site istatistikleri</a></p>
       <h2>Telif ve görseller</h2>
       <p>Haber metinleri kopyalanmaz. Özetler kendi sözlerimizle yazılır ve her zaman orijinal habere link verilir. Kelime arşivindeki örnek cümleler ve köşe yazılarındaki alıntılar kısadır, kaynağı yanında yazar. Abonelik gerektiren haberler sadece kısa bilgi ve link olarak verilir. Haber sitelerinin fotoğrafları kullanılmaz; görseller sitenin kendi çizimleri ya da serbest lisanslı Wikimedia Commons fotoğraflarıdır. Fotoğraf olmayan haberlerdeki çizimler yapay zekâ ile hazırlanmıştır; konuyu anlatır, haberdeki olayı ya da kişileri göstermez.</p>
       <h2>Kaynaklar</h2>
