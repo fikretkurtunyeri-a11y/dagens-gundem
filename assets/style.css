@@ -150,6 +150,7 @@ details.bg p{margin:0 0 12px}
 .opt.wrong{border-color:var(--bad);background:#fdecea}
 .opt:disabled{cursor:default}
 .feedback{margin-top:12px;font-size:15px}
+.feedback .satir{margin-top:16px;border-bottom:0}
 .score{font:700 48px var(--serif);color:var(--navy);margin:6px 0}
 
 /* words archive & list */
