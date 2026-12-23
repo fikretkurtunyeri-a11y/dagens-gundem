@@ -56,6 +56,17 @@
   ]
  },
  {
+  "id": "helse-vaksine-01",
+  "tema": "helse",
+  "baslik": "Aşı",
+  "uygun": "aşı, grip, salgın",
+  "etiketler": [
+   "aşı",
+   "grip",
+   "salgın"
+  ]
+ },
+ {
   "id": "krig-fredsdue-01",
   "tema": "krig",
   "baslik": "Ateşkes, barış görüşmesi",
@@ -133,6 +144,17 @@
   ]
  },
  {
+  "id": "kultur-konsert-01",
+  "tema": "kultur",
+  "baslik": "Konser, festival",
+  "uygun": "konser, festival, müzik",
+  "etiketler": [
+   "konser",
+   "müzik",
+   "festival"
+  ]
+ },
+ {
   "id": "landbruk-drivhus-01",
   "tema": "landbruk",
   "baslik": "Sera, mevsimlik iş",
@@ -152,6 +174,28 @@
    "tarım",
    "çiftlik",
    "çiftçi"
+  ]
+ },
+ {
+  "id": "mat-kjokken-01",
+  "tema": "mat",
+  "baslik": "Yemek yapma",
+  "uygun": "yemek, tarif, mutfak kültürü",
+  "etiketler": [
+   "yemek",
+   "mutfak",
+   "tarif"
+  ]
+ },
+ {
+  "id": "natur-skog-01",
+  "tema": "natur",
+  "baslik": "Orman, doğa",
+  "uygun": "orman, doğa yürüyüşü, çevre",
+  "etiketler": [
+   "orman",
+   "doğa",
+   "çevre"
   ]
  },
  {
@@ -227,6 +271,17 @@
   ]
  },
  {
+  "id": "politikk-forhandling-01",
+  "tema": "politikk",
+  "baslik": "Görüşme, müzakere",
+  "uygun": "müzakere, bütçe, koalisyon",
+  "etiketler": [
+   "müzakere",
+   "bütçe",
+   "anlaşma"
+  ]
+ },
+ {
   "id": "politikk-storting-01",
   "tema": "politikk",
   "baslik": "Meclis, siyaset",
@@ -257,6 +312,28 @@
    "mahkeme",
    "dava",
    "hukuk"
+  ]
+ },
+ {
+  "id": "rett-lovbok-01",
+  "tema": "rett",
+  "baslik": "Yasa ve kurallar",
+  "uygun": "yeni yasa, kural değişikliği, yönetmelik",
+  "etiketler": [
+   "yasa",
+   "kural",
+   "değişiklik"
+  ]
+ },
+ {
+  "id": "rett-vekt-01",
+  "tema": "rett",
+  "baslik": "Adalet, haklar",
+  "uygun": "haklar, ayrımcılık, eşitlik",
+  "etiketler": [
+   "adalet",
+   "hak",
+   "eşitlik"
   ]
  },
  {
@@ -395,6 +472,17 @@
   ]
  },
  {
+  "id": "trafikk-buss-01",
+  "tema": "trafikk",
+  "baslik": "Otobüs",
+  "uygun": "otobüs, bilet, sefer",
+  "etiketler": [
+   "otobüs",
+   "bilet",
+   "sefer"
+  ]
+ },
+ {
   "id": "trafikk-ferge-01",
   "tema": "trafikk",
   "baslik": "Feribot",
@@ -441,6 +529,17 @@
   ]
  },
  {
+  "id": "utdanning-skole-klasserom-01",
+  "tema": "utdanning",
+  "baslik": "Okul, sınıf",
+  "uygun": "okul, öğretmen, öğrenci",
+  "etiketler": [
+   "okul",
+   "öğrenci",
+   "öğretmen"
+  ]
+ },
+ {
   "id": "vaer-regn-storm-01",
   "tema": "vaer",
   "baslik": "Yağmur, fırtına",
@@ -449,6 +548,17 @@
    "yağmur",
    "fırtına",
    "sel"
+  ]
+ },
+ {
+  "id": "vaer-sno-01",
+  "tema": "vaer",
+  "baslik": "Kar",
+  "uygun": "kar, soğuk hava, kar uyarısı",
+  "etiketler": [
+   "kar",
+   "soğuk",
+   "uyarı"
   ]
  },
  {
