@@ -115,6 +115,7 @@ details.bg p{margin:0 0 12px}
 
 /* buttons */
 .btn{display:inline-block;font:inherit;font-weight:700;border:0;border-radius:999px;padding:11px 20px;background:var(--navy);color:#fff;cursor:pointer;text-decoration:none;margin-top:8px}
+.btn[hidden]{display:none}
 .btn.alt{background:transparent;color:var(--navy);box-shadow:inset 0 0 0 2px var(--navy)}
 .btn:disabled{opacity:.4;cursor:default}
 .cta{margin-top:26px}
@@ -345,15 +346,14 @@ details.bg{padding-bottom:1px}
   .chip.ara{position:sticky;right:0;padding:0 11px;box-shadow:0 0 0 6px var(--bg)}
   .ara-ad{display:none}
 }
-.ksec:nth-child(3){grid-column:1 / -1}
-.ksecler{display:grid;grid-template-columns:1fr 1fr;gap:10px;max-width:640px}
-.ksec span{display:block;font-size:13.5px;font-weight:700;color:var(--muted);margin-bottom:3px}
-.ksec select,.kgun{width:100%;min-height:46px;font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:13px;padding:0 10px}
-.kgun{display:block;max-width:640px;margin-top:10px}
-.kgun[hidden]{display:none}
-.ksonuc{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:44px}
-.temizle{flex:none;font:700 14px/1 system-ui,sans-serif;min-height:40px;border:0;background:none;color:var(--navy-2);text-decoration:underline;cursor:pointer}
-@media (min-width:640px){.ksecler{grid-template-columns:repeat(3,1fr)}.ksec:nth-child(3){grid-column:auto}}
+.kbar{display:flex;align-items:center;gap:6px;min-height:44px;margin-bottom:8px;max-width:640px}
+.kbar .count{margin:0 0 0 auto}
+.kgun{position:relative;display:inline-flex;align-items:center;gap:7px;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--paper);font-size:15px}
+.kgun.on{background:var(--navy);border-color:var(--navy);color:#fff}
+.kgun input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;font-size:16px}
+.kgun:focus-within{outline:3px solid var(--navy-2);outline-offset:2px}
+.kgun-sil{width:44px;height:44px;border:0;background:none;font:700 17px/1 system-ui,sans-serif;color:var(--muted);cursor:pointer}
+.kbos{grid-column:1 / -1;margin:8px 0}
 
 /* tepkiler */
 .tepki{display:flex;gap:8px;margin-top:18px;flex-wrap:wrap}
@@ -382,6 +382,21 @@ details.bg{padding-bottom:1px}
 
 /* en çok okunanlar, istatistik */
 #kust h2,#ist h2{font-size:20px;margin:20px 0 8px}
+.ec{max-width:640px;background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:14px 16px 4px;margin-bottom:22px}
+.ec-bas{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 12px}
+#kust .ec h2{margin:0;font-size:19px}
+.ec .seg{margin:0}.ec .seg button{min-height:38px;padding:7px 11px}
+.ec ol{list-style:none;margin:6px 0 0;padding:0}
+.ec li + li{border-top:1px solid var(--line)}
+.ec-sat{display:flex;align-items:center;gap:12px;padding:12px 0;color:var(--ink);text-decoration:none}
+.ec-no{flex:none;width:26px;text-align:center;font:700 30px/1 var(--serif);color:var(--sec)}
+.ec-ad{flex:1;min-width:0}
+.ec-ad .bolge{display:block;font-size:13px;font-weight:800;color:var(--sec)}
+.ec-ad b{display:block;font:700 17px/1.3 var(--serif);text-wrap:pretty}
+.ec-sat .photo,.ec-sat .art{flex:none;width:76px;height:60px;min-height:0;aspect-ratio:auto;padding:0;border-radius:10px;overflow:hidden}
+.ec-sat .art .art-ikon{font-size:28px}
+.ec-sat:active{background:#f4efe4}
+.ec-sat:focus-visible{outline:3px solid var(--navy-2);outline-offset:2px}
 .encok{margin:0;padding-left:26px;max-width:640px}
 .encok li{padding:7px 0;font-weight:650}
 .encok a{color:var(--ink)}

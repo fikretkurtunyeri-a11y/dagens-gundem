@@ -17,7 +17,7 @@ ISSUES = ROOT / "data" / "issues"
 SECTIONS = {"norge", "agder", "verden"}
 REQUIRED = ["id", "seksjon", "tema", "tittel_tr", "tittel_no", "tr", "bakgrunn", "no", "ord", "kilde", "publisert"]
 SITE = "https://fikretkurtunyeri-a11y.github.io/dagens-gundem/"
-# Keşfet süzgeçleri; assets/app.js içindeki KONU ve YER ile aynı olmalı.
+# Keşfet araması; assets/app.js içindeki KONU ve YER ile aynı olmalı.
 KONULAR = {"hak", "is", "suc", "siyaset", "toplum", "saglik", "egitim", "sanat", "spor", "ulasim", "teknoloji", "savas"}
 YERLER = {"agder", "arendal", "grimstad", "lillesand", "kristiansand", "tvedestrand", "risor", "froland",
           "birkenes", "amli", "gjerstad", "vegarshei"}

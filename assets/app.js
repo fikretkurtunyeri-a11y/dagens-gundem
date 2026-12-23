@@ -30,24 +30,23 @@
     krim:      { ikon: "🚨", tr: "Asayiş",     no: "Krim",       c1: "#4a1f1f", c2: "#a34b4b" },
     nyheter:   { ikon: "📰", tr: "Haber",      no: "Nyheter",    c1: "#0b2a4a", c2: "#3f6d9e" }
   };
-  // Keşfet süzgeçleri. Konu, haberin temasından çıkar; haberde ek olarak "konular": ["hak"] gibi alan olabilir.
-  // Anahtarlar scripts/build.py içindeki KONULAR ve YERLER ile aynı olmalı.
+  // Keşfet araması konu adlarını da bulur: haberin tema adı (TEMA) + buradaki kelimeler.
+  // Haberde ek olarak "konular": ["hak"] gibi alan olabilir; anahtarlar scripts/build.py içindeki KONULAR ile aynı olmalı.
   const KONU = [
-    { key: "hak",       ikon: "🪪", tr: "NAV, UDI, haklar", tema: [] },
-    { key: "is",        ikon: "💼", tr: "İş ve para",       tema: ["okonomi", "landbruk", "energi"] },
-    { key: "suc",       ikon: "🚨", tr: "Suç ve hukuk",     tema: ["krim", "rett"] },
-    { key: "siyaset",   ikon: "🏛️", tr: "Siyaset",          tema: ["politikk", "valg"] },
-    { key: "toplum",    ikon: "🤝", tr: "Toplum",           tema: ["samfunn", "mat", "nyheter"] },
-    { key: "saglik",    ikon: "🏥", tr: "Sağlık",           tema: ["helse"] },
-    { key: "egitim",    ikon: "🎓", tr: "Eğitim",           tema: ["utdanning"] },
-    { key: "sanat",     ikon: "🎭", tr: "Kültür ve sanat",  tema: ["kultur", "jul"] },
-    { key: "spor",      ikon: "⚽", tr: "Spor",             tema: ["sport"] },
-    { key: "ulasim",    ikon: "🚆", tr: "Ulaşım ve hava",   tema: ["trafikk", "vaer", "natur"] },
-    { key: "teknoloji", ikon: "💻", tr: "Teknoloji",        tema: ["teknologi"] },
-    { key: "savas",     ikon: "🛡️", tr: "Savaş",            tema: ["krig"] }
+    { key: "hak",       ara: "hak haklar göçmen mülteci", tema: [] },
+    { key: "is",        ara: "iş para ekonomi",           tema: ["okonomi"] },
+    { key: "suc",       ara: "suç hukuk",                 tema: ["krim", "rett"] },
+    { key: "siyaset",   ara: "siyaset politika",          tema: ["politikk", "valg"] },
+    { key: "toplum",    ara: "toplum",                    tema: ["samfunn", "mat"] },
+    { key: "saglik",    ara: "sağlık",                    tema: ["helse"] },
+    { key: "egitim",    ara: "eğitim",                    tema: ["utdanning"] },
+    { key: "sanat",     ara: "kültür sanat",              tema: ["kultur"] },
+    { key: "spor",      ara: "spor",                      tema: ["sport"] },
+    { key: "ulasim",    ara: "ulaşım trafik",             tema: ["trafikk"] },
+    { key: "teknoloji", ara: "teknoloji",                 tema: ["teknologi"] },
+    { key: "savas",     ara: "savaş",                     tema: ["krig"] }
   ];
   const YER = [["arendal", "Arendal"], ["grimstad", "Grimstad"], ["lillesand", "Lillesand"], ["kristiansand", "Kristiansand"], ["tvedestrand", "Tvedestrand"], ["risor", "Risør"], ["froland", "Froland"], ["birkenes", "Birkenes"], ["amli", "Åmli"], ["gjerstad", "Gjerstad"], ["vegarshei", "Vegårshei"]];
-  const ANA_YER = 6; // ilk altı yer (yerel odak), haberi olmasa da Keşfet listesinde görünür
   const AYLAR = ["Ocak","Şubat","Mart","Nisan","Mayıs","Haziran","Temmuz","Ağustos","Eylül","Ekim","Kasım","Aralık"];
   const GUNLER = ["Pazar","Pazartesi","Salı","Çarşamba","Perşembe","Cuma","Cumartesi"];
   const MANEDER = ["januar","februar","mars","april","mai","juni","juli","august","september","oktober","november","desember"];
@@ -562,63 +561,61 @@
       <div class="kose-liste">${liste.map(i => koseKart(i.kose, trDate(i.dato))).join("") || `<p class="muted">Henüz köşe yazısı yok.</p>`}</div>`;
   }
 
-  // ---------- Keşfet: arama ve süzgeçler ----------
-  const kes = { q: "", tarih: "", gun: "", yer: "", konu: "" }; // habere girip dönünce aynı arama kalsın
+  // ---------- Keşfet: arama ve gün seçme ----------
+  const kes = { q: "", gun: "" }; // habere girip dönünce aynı arama kalsın
   const HARF = { "ı": "i", "ø": "o", "æ": "ae" };
   const kucuk = s => " " + String(s || "").replace(/İ/g, "i").toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ") + " ";
   const sade = s => kucuk(s).normalize("NFD").replace(/\p{M}/gu, "").replace(/[ıøæ]/g, c => HARF[c]);
   // Kelime başından arar («arendal» → «Arendal'da»). Özel harfsiz yazılan kelime özel harfli olanı da bulur, tersi olmaz.
-  function eslesir(metin, q) {
-    return kucuk(q).trim().split(" ").filter(Boolean).every(k => {
-      const s = sade(k).trim();
-      return s === k ? metin.sade.includes(" " + k) : metin.tam.includes(" " + k) || metin.buyuk.includes(" " + k);
+  const BOS = ["haber", "haberi", "haberler", "haberleri", "nyheter", "ve", "og"]; // «spor haberleri» = «spor»
+  // tamKelime: üç harfe kadar olan kelimeler bütün aranır («NAV» → «NAV'ın», ama «navn» değil).
+  function eslesir(metin, q, tamKelime) {
+    const hepsi = kucuk(q).trim().split(" ").filter(Boolean), asil = hepsi.filter(k => !BOS.includes(k));
+    return (asil.length ? asil : hepsi).every(k => {
+      const s = sade(k).trim(), ara = " " + k + (tamKelime && k.length <= 3 ? " " : "");
+      return s === k ? metin.sade.includes(ara) : metin.tam.includes(ara) || metin.buyuk.includes(ara);
     });
   }
-  const konuVar = (a, key) => (a.konular || []).includes(key) || KONU.find(k => k.key === key).tema.includes(a.tema);
-  function yerVar(a, yer) {
-    if (SECTIONS.some(s => s.key === yer)) return a.seksjon === yer || (yer === "agder" && (a.yer || []).length > 0);
-    return (a.yer || []).includes(yer);
-  }
-
   async function renderKesfet(shown) {
     const feed = await getFeed();
     const aylar = [...new Set(feed.haberler.map(a => a.dato.slice(0, 7)))];
     const bugun = oslo(new Date()).gun, gunOf = a => oslo(new Date(a.publisert)).gun;
     const metinler = {}; let hazir = false, n = Math.max(SAYFA, shown || 0);
-    const sec = (id, ad, ilk, liste) => `<label class="ksec"><span>${ad}</span><select data-k="${id}"><option value="">${ilk}</option>${liste.map(([k, v]) => `<option value="${k}"${kes[id] === k ? " selected" : ""}>${v}</option>`).join("")}</select></label>`;
-    const varOlan = YER.filter(([k], i) => i < ANA_YER || feed.haberler.some(a => (a.yer || []).includes(k)));
-    app.innerHTML = `<div class="sechead"><h1>🔍 Keşfet</h1><p class="muted">Bütün haberlerde ara. Türkçe ya da Norveççe yazabilirsin.</p></div>
-      <input class="search" type="search" placeholder="Kelime, yer ya da kişi adı…" aria-label="Haberlerde ara" enterkeyhint="search">
-      <div class="ksecler">${sec("tarih", "Tarih", "Bütün günler", [["bugun", "Bugün"], ["7", "Son 7 gün"], ["30", "Son 30 gün"], ["gun", "Gün seç…"]])}
-        ${sec("yer", "Yer", "Her yer", [["norge", "Norveç geneli"], ["agder", "Agder (hepsi)"], ...varOlan, ["verden", "Dünya"]])}
-        ${sec("konu", "Konu", "Bütün konular", KONU.map(k => [k.key, k.ikon + " " + k.tr]))}</div>
-      <input class="kgun" type="date" aria-label="Gün seç" max="${bugun}" min="${feed.haberler.map(gunOf).sort()[0] || ""}" hidden>
+    app.innerHTML = `<div class="sechead"><h1>🔍 Keşfet</h1></div>
+      <input class="search" type="search" placeholder="Kelime, konu, yer veya kişi" aria-label="Haberlerde ara: kelime, konu, yer veya kişi" enterkeyhint="search">
+      <div class="kbar"><span class="kgun"><span aria-hidden="true">📅</span> <b></b><input type="date" aria-label="Gün seç" max="${bugun}" min="${feed.haberler.map(gunOf).sort()[0] || ""}"></span><button class="kgun-sil" aria-label="Gün seçimini kaldır" hidden>✕</button><p class="count" role="status"></p></div>
       <div id="kust"></div>
-      <div class="ksonuc"><p class="count" role="status"></p><button class="temizle" hidden>Süzgeçleri temizle</button></div>
       <div class="feed"></div><div class="cta center"><button class="btn alt" id="more">Daha fazla göster</button></div>`;
     const el = s => app.querySelector(s);
-    const input = el(".search"), gun = el(".kgun"), grid = el(".feed"), more = el("#more"), sayi = el(".count"), sil = el(".temizle");
+    const input = el(".search"), gun = el(".kgun input"), gunAd = el(".kgun b"), gunSil = el(".kgun-sil"), grid = el(".feed"), more = el("#more"), sayi = el(".count");
     input.value = kes.q; gun.value = kes.gun;
-    function uyar(a) {
-      const g = gunOf(a), fark = gunSayisi(bugun) - gunSayisi(g);
-      if (kes.tarih === "bugun" && g !== bugun) return false;
-      if (kes.tarih === "gun" && kes.gun && g !== kes.gun) return false;
-      if (Number(kes.tarih) && fark >= Number(kes.tarih)) return false;
-      if (kes.yer && !yerVar(a, kes.yer)) return false;
-      if (kes.konu && !konuVar(a, kes.konu)) return false;
-      return !kes.q.trim() || eslesir(metinler[a.id] || (metinler[a.id] = metin(a, "")), kes.q);
+    // Başlığında, konusunda ya da yerinde geçenler önce, yalnızca metninde geçenler sonra
+    function bul() {
+      const gunun = yayinSirasi(feed.haberler.filter(a => !kes.gun || gunOf(a) === kes.gun));
+      if (!kes.q.trim()) return gunun;
+      const ara = tamKelime => {
+        const uyan = gunun.filter(a => eslesir(metinler[a.id] || (metinler[a.id] = metin(a, "")), kes.q, tamKelime));
+        const onde = uyan.filter(a => eslesir(metin(a, ""), kes.q, tamKelime));
+        return [...onde, ...uyan.filter(a => !onde.includes(a))];
+      };
+      const tam = ara(true);
+      return tam.length ? tam : ara(false);
     }
     function metin(a, ek) {
-      const ham = [a.tittel_tr, a.tittel_no, ek, ...(a.yer || []).map(y => (YER.find(x => x[0] === y) || [0, "Agder"])[1])].join(" ");
+      const tema = TEMA[a.tema] || TEMA.nyheter, bolge = secOf(a);
+      const konu = KONU.filter(k => k.tema.includes(a.tema) || (a.konular || []).includes(k.key)).map(k => k.ara);
+      const yer = (a.yer || []).map(y => (YER.find(x => x[0] === y) || [0, "Agder"])[1]);
+      const ham = [a.tittel_tr, a.tittel_no, ek, tema.tr, tema.no, ...konu, ...yer, bolge.tr, bolge.key].join(" ");
       return { tam: kucuk(ham), buyuk: kucuk(ham.toLocaleLowerCase("tr")), sade: sade(ham) };
     }
     function ciz() {
-      const list = yayinSirasi(feed.haberler.filter(uyar)), suzuk = kes.q.trim() || kes.tarih || kes.yer || kes.konu;
-      gun.hidden = kes.tarih !== "gun";
-      sayi.textContent = list.length ? `${list.length} haber` : kes.q.trim() && !hazir ? "Aranıyor…"
-        : kes.yer && !feed.haberler.some(a => yerVar(a, kes.yer)) ? "Buradan henüz haber yok. İlk haber eklenince burada görünecek." : "Buna uyan haber yok. Daha kısa bir kelime dene ya da süzgeci kaldır.";
-      sil.hidden = !suzuk; el("#kust").hidden = !!suzuk;
-      grid.innerHTML = list.slice(0, n).map(feedCard).join("");
+      const list = bul(), suzuk = kes.q.trim() || kes.gun;
+      gunAd.textContent = kes.gun ? (kes.gun === bugun ? "Bugün" : trShort(kes.gun) + " " + GUNLER[parseDate(kes.gun).getDay()]) : "Gün seç";
+      gunAd.parentNode.classList.toggle("on", !!kes.gun); gunSil.hidden = !kes.gun;
+      sayi.textContent = list.length || !kes.q.trim() || hazir ? `${list.length} haber` : "Aranıyor…";
+      el("#kust").hidden = !!suzuk;
+      grid.innerHTML = list.length ? list.slice(0, n).map(feedCard).join("")
+        : kes.q.trim() && !hazir ? "" : `<p class="kbos">${kes.gun && kes.q.trim() ? "O gün buna uyan haber yok. Günü kaldırıp bütün haberlerde arayabilirsin." : kes.gun ? "O gün haber yok. Başka bir gün seç." : "Buna uyan haber yok. Daha kısa bir kelime dene."}</p>`;
       app.dataset.shown = n; more.hidden = n >= list.length;
     }
     const degis = () => { n = SAYFA; ciz(); };
@@ -631,9 +628,9 @@
     }
     input.addEventListener("focus", yukle, { once: true });
     input.addEventListener("input", async () => { kes.q = input.value; degis(); if (!hazir) { await yukle(); ciz(); } });
-    app.querySelectorAll("select").forEach(s => s.onchange = () => { kes[s.dataset.k] = s.value; if (s.value === "gun" && !kes.gun) { kes.gun = bugun; gun.value = bugun; } degis(); });
     gun.onchange = () => { kes.gun = gun.value; degis(); };
-    sil.onclick = () => { Object.keys(kes).forEach(k => { kes[k] = ""; }); input.value = gun.value = ""; app.querySelectorAll("select").forEach(s => { s.value = ""; }); degis(); };
+    gun.onclick = () => { try { gun.showPicker(); } catch (e) { /* telefonda takvim kendiliğinden açılır */ } };
+    gunSil.onclick = () => { kes.gun = gun.value = ""; degis(); };
     more.onclick = () => { n += SAYFA; ciz(); };
     if (kes.q.trim()) await yukle();
     ciz();
@@ -641,14 +638,25 @@
   }
 
   // Keşfet'in üstü: en çok okunanlar ve geçmiş anketler. Yeterli veri yoksa hiç görünmez.
+  let ecSecili = 0;
   async function kesfetUst(kutu) {
     const idx = await getIndex(), bugun = gunOnce(0);
     const eskiler = idx.issues.filter(i => i.anket && i.dato < bugun).slice(0, 7);
     const [g1, g7, ...oylar] = await Promise.all([enCok(1), enCok(7), ...eskiler.map(i => sayilar("anket/" + i.dato))]);
-    const liste = (ad, l) => yeterli(l) ? `<h2>🔥 ${ad}</h2><ol class="encok">${l.slice(0, 5).map(([a]) => `<li><a href="#/haber/${esc(a.id)}">${esc(a.tittel_tr)}</a></li>`).join("")}</ol>` : "";
+    const listeler = [["Bugün", g1], ["Bu hafta", g7]].filter(x => yeterli(x[1])); // iki liste çok benzer: aynı anda yalnızca biri görünür
+    const satirlar = l => l.slice(0, 5).map(([a], i) => `<li><a class="ec-sat sec-${secOf(a).key}" href="#/haber/${esc(a.id)}"><span class="ec-no" aria-hidden="true">${i + 1}</span><span class="ec-ad"><small class="bolge">${esc(secOf(a).tr)}</small><b>${esc(a.tittel_tr)}</b></span>${a.bilde && a.bilde.url ? `<span class="photo" data-tema="${esc(a.tema)}"><img src="${esc(safeUrl(a.bilde.url))}" alt="" loading="lazy" decoding="async"></span>` : cizim(a.tema)}</a></li>`).join("");
+    const enCokHtml = listeler.length ? `<section class="ec"><div class="ec-bas"><h2>🔥 En çok okunanlar</h2>${listeler.length > 1 ? `<div class="seg" role="group" aria-label="Süre">${listeler.map(([ad], i) => `<button data-ec="${i}">${ad}</button>`).join("")}</div>` : `<span class="muted">${listeler[0][0]}</span>`}</div><ol></ol></section>` : "";
     const anketler = eskiler.map((i, k) => toplam(oylar[k]) >= ENAZ ? `<details class="es-an"><summary>${esc(i.anket.soru)} <span class="muted">${esc(trShort(i.dato))}</span></summary>${anketSonuc(i.anket, oylar[k], oyOf(i.dato))}</details>` : "").join("");
-    const html = liste("Bugün en çok okunanlar", g1) + liste("Bu hafta en çok okunanlar", g7) + (anketler ? `<h2>📊 Anket sonuçları</h2>${anketler}` : "");
-    if (html) kutu.innerHTML = html + "<h2>Bütün haberler</h2>";
+    const html = enCokHtml + (anketler ? `<h2>📊 Anket sonuçları</h2>${anketler}` : "");
+    if (!html) return;
+    kutu.innerHTML = html + "<h2>Bütün haberler</h2>";
+    if (!listeler.length) return;
+    const goster = i => {
+      ecSecili = i; kutu.querySelector(".ec ol").innerHTML = satirlar(listeler[i][1]);
+      kutu.querySelectorAll("[data-ec]").forEach(b => { const on = Number(b.dataset.ec) === i; b.classList.toggle("on", on); b.setAttribute("aria-pressed", on); });
+    };
+    kutu.querySelectorAll("[data-ec]").forEach(b => { b.onclick = () => goster(Number(b.dataset.ec)); });
+    goster(listeler[ecSecili] ? ecSecili : 0);
   }
 
   // Site istatistikleri: yalnızca toplam sayılar
@@ -827,7 +835,7 @@
     app.innerHTML = back + `<div class="prose"><div class="sechead"><h1>ℹ️ Hakkında</h1></div>
       <p><b>Dagens Gündem</b>, Norveç'te yaşayan Türkçe konuşanlar için yarı Türkçe yarı Norveççe bir haber sitesidir. Amaç: Norveç, Agder (Arendal, Grimstad, Lillesand, Kristiansand, Tvedestrand, Risør ve çevresi) ve dünya gündemini takip etmek, Norveçlilerle bu konularda sohbet edebilmek ve bu arada Norveççeyi geliştirmek.</p>
       <h2>Nasıl kullanılır?</h2>
-      <ul><li><b>Haberler</b>: bütün haberler tek akışta. Son güncellemede eklenenler en üstte, önceki güncellemeler altında. Haberin üstündeki saat, orijinal haberin yayınlandığı saattir. Üstteki düğmelerle Norveç, Agder ya da Dünya haberlerini süzebilirsin.</li><li><b>Habere dokununca</b>: Türkçe özet, arka plan (Bakgrunn), basit Norveççe metin, önemli kelimeler ve orijinal haberin linki açılır. En altta ilgili ya da sıradaki haberler durur. Geri dönünce kaldığın yerden devam edersin.</li><li><b>Günün dosyası</b>: her gün bir haberi uzun ve ayrıntılı anlatırız. Haberlerin arasında ve Öğren sayfasında bulursun.</li><li><b>Bu beni nasıl etkiler?</b>: hak, para ve iş haberlerinde kısa soru ve cevaplar; kimler için geçerli, ne zaman başlıyor, nereye başvurulur. Bilgiler resmi kaynaklardan alınır.</li><li><b>Günün köşe yazısı</b>: her sabah Norveç basınındaki görüş yazılarından birini seçer, Türkçe ve basit Norveççe özetleriz. Yazarın adı ve yazının aslı her zaman verilir. Görüşler yazara aittir, sitenin görüşü değildir. Eskileri Öğren sayfasında, «Köşe yazıları» altında.</li><li><b>Småprat</b> (Norveççede «havadan sudan sohbet»): Norveçlilerle bugün konuşabileceğin konular ve hazır cümleler.</li><li><b>Öğren</b>: haftalık quiz, günün kelimesi, kelime arşivi ve kendi kelime listen.</li><li><b>Keşfet</b>: Haberler sayfasının üstündeki 🔍 düğmesi. Eski yeni bütün haberlerde kelime, tarih, yer ve konuya göre arama yaparsın.</li><li><b>Paylaş</b>: haberin üstündeki ya da altındaki düğmeyle haberi arkadaşlarına gönderirsin.</li></ul>
+      <ul><li><b>Haberler</b>: bütün haberler tek akışta. Son güncellemede eklenenler en üstte, önceki güncellemeler altında. Haberin üstündeki saat, orijinal haberin yayınlandığı saattir. Üstteki düğmelerle Norveç, Agder ya da Dünya haberlerini süzebilirsin.</li><li><b>Habere dokununca</b>: Türkçe özet, arka plan (Bakgrunn), basit Norveççe metin, önemli kelimeler ve orijinal haberin linki açılır. En altta ilgili ya da sıradaki haberler durur. Geri dönünce kaldığın yerden devam edersin.</li><li><b>Günün dosyası</b>: her gün bir haberi uzun ve ayrıntılı anlatırız. Haberlerin arasında ve Öğren sayfasında bulursun.</li><li><b>Bu beni nasıl etkiler?</b>: hak, para ve iş haberlerinde kısa soru ve cevaplar; kimler için geçerli, ne zaman başlıyor, nereye başvurulur. Bilgiler resmi kaynaklardan alınır.</li><li><b>Günün köşe yazısı</b>: her sabah Norveç basınındaki görüş yazılarından birini seçer, Türkçe ve basit Norveççe özetleriz. Yazarın adı ve yazının aslı her zaman verilir. Görüşler yazara aittir, sitenin görüşü değildir. Eskileri Öğren sayfasında, «Köşe yazıları» altında.</li><li><b>Småprat</b> (Norveççede «havadan sudan sohbet»): Norveçlilerle bugün konuşabileceğin konular ve hazır cümleler.</li><li><b>Öğren</b>: haftalık quiz, günün kelimesi, kelime arşivi ve kendi kelime listen.</li><li><b>Keşfet</b>: Haberler sayfasının üstündeki 🔍 düğmesi. Eski yeni bütün haberlerde kelime, konu, yer ya da kişi adıyla ararsın; istersen gün de seçersin.</li><li><b>Paylaş</b>: haberin üstündeki ya da altındaki düğmeyle haberi arkadaşlarına gönderirsin.</li></ul>
       <h2>Kelimeler</h2>
       <p>İsimlerin artikeli parantez içinde (ör. <i>sluttpakke (en)</i>), fiiller «å» ile yazılır ve arşivde ayrı bölümde durur. Kelimeye dokununca Türkçesi açılır. Kelimenin haberde geçtiği cümlede kelime kalın yazılır.</p>
       <h2>Ne zaman yenilenir?</h2>
