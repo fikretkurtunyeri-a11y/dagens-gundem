@@ -20,18 +20,18 @@
 /* Paylaşılan adres; scripts/build.py yazar. */
 var DG_SITE="https://dagensgundem.web.app/";
 /* Eski (önbellekteki) sayfa açılırsa yeni sürümü yükle. DG_V'yi scripts/build.py yazar. */
-var DG_V="2088a339";
+var DG_V="d0eb485d";
 (function(){try{fetch("version.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.json()}).then(function(j){
 if(j&&j.v&&j.v!==DG_V&&sessionStorage.getItem("dg-reload")!==j.v){sessionStorage.setItem("dg-reload",j.v);
 location.replace(location.pathname+"?v="+j.v+location.hash);}}).catch(function(){});}catch(e){}})();
 </script>
-<link rel="stylesheet" href="assets/style.css?v=2088a339">
+<link rel="stylesheet" href="assets/style.css?v=d0eb485d">
 </head>
 <body>
 <div class="tepe" aria-hidden="true"></div>
 <header class="top">
   <a class="brand" href="#/">
-    <span class="logo"><img src="assets/logo-sm.png?v=2088a339" alt="Dagens Gündem logosu" width="56" height="56"></span>
+    <span class="logo"><img src="assets/logo-sm.png?v=d0eb485d" alt="Dagens Gündem logosu" width="56" height="56"></span>
     <span class="brand-text"><strong>Dagens Gündem</strong><small>Norveç · Agder · Dünya — Türkçe + lett norsk</small></span>
   </a>
 </header>
@@ -45,6 +45,6 @@ location.replace(location.pathname+"?v="+j.v+location.hash);}}).catch(function()
 <main id="app" tabindex="-1"><p class="loading">Yükleniyor…</p></main>
 
 <footer class="foot"><a href="#/hakkinda">Hakkında ve kaynaklar</a> <a href="#/hakkinda" data-yaz>Bize yaz</a></footer>
-<script src="assets/app.js?v=2088a339"></script>
+<script src="assets/app.js?v=d0eb485d"></script>
 </body>
 </html>
