@@ -112,11 +112,11 @@ details.bg p{margin:0 0 12px}
 .phrases li{background:#fff7ee;border-radius:12px;padding:8px 12px;border-left:3px solid var(--prat)}
 .phrases .pno{font-weight:700;color:var(--ink);font-size:16.5px;display:block}
 .phrases .ptr{color:var(--muted);display:block;font-size:14.5px}
-.prat-git{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
-.prat-git .chip{min-height:44px;font-family:inherit;cursor:pointer}
-.prat-bolum{margin-top:34px}
-.prat-bolum > h2{font-size:24px;padding-bottom:8px;border-bottom:3px solid var(--prat);outline:0}
-.prat-bolum > .muted{margin:10px 0 12px}
+.prat-git{position:sticky;top:var(--ust);z-index:9;display:flex;gap:8px;overflow-x:auto;margin:0 -14px 12px;padding:8px 14px;background:var(--bg);scrollbar-width:none}
+.prat-git::-webkit-scrollbar{display:none}
+.prat-git .chip{min-height:44px}
+@media (max-width:359px){.prat-git{gap:6px}.prat-git .chip{padding:0 11px;font-size:14px}}
+@media (min-width:760px){.prat-git{top:calc(55px + var(--ust));margin:0 0 14px;padding:8px 0}}
 .prat-gun h3{margin:20px 0 8px;font:700 15px/1.4 system-ui,sans-serif;color:var(--muted)}
 .prat-sat{background:var(--paper);border:1px solid var(--line);border-radius:14px;margin-bottom:8px}
 .prat-sat summary{display:flex;align-items:center;gap:12px;min-height:60px;padding:8px 14px 8px 10px;cursor:pointer;list-style:none}
