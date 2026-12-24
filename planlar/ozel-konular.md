@@ -10,6 +10,9 @@ Fikret bu konuları onayladı ve **günlere yayılmasını** istedi (24 Aralık 
 - Bizim hazırladığımız rehber türü yazıda `publisert` = o sabahın saati (kaynak sayfanın eski tarihi değil). `ord` cümleleri kaynaktan birebir alınır.
 - Konu yayınlanınca başlığının sonuna `YAYINLANDI` yaz. Hepsi bitince dosya silinebilir.
 
+## 27–31 Aralık: 2026 Almanağı kendiliğinden çıkar
+Beş bölüm hazır (`data/almanak/`), her gün gece yarısı bir bölüm açılır. Sabah güncellemesi bunun için bir şey yapmaz ve aynı yıl özetini haber olarak yazmaz. Aşağıdaki günlük konular eskisi gibi verilir; 29 Aralık dosyası 2027'de **değişecekleri**, 28 Aralık almanağı 2026'da **değişenleri** anlatır.
+
 ## 25 Aralık Cuma – Günün dosyası: Kırmızı günde çalışana ne ödenir?
 `dosya` alanıyla, `"konular": ["hak", "is"]`, tema `rett` ya da `okonomi`. Fotoğraf: `python3 scripts/foto.py iş` (ör. `market-kasa`, `kristiansand-hastane`).
 

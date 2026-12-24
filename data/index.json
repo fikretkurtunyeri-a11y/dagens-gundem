@@ -105,5 +105,92 @@
   "2026-12-26",
   "2026-12-25",
   "2026-12-24"
+ ],
+ "almanak": [
+  {
+   "gun": "2026-12-27",
+   "sira": 1,
+   "ikon": "🇳🇴",
+   "tema": "samfunn",
+   "tittel_tr": "Norveç’te 2026: Bir kral gitti, bir kral geldi",
+   "tittel_no": "Norge i 2026: Et år med sorg og glede",
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Flags_at_Half_mast_down_Karl_Johan_Street_in_Oslo%2C_Aug_30.jpg/960px-Flags_at_Half_mast_down_Karl_Johan_Street_in_Oslo%2C_Aug_30.jpg",
+    "kreditt": "Jonathan Mazin",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Flags_at_Half_mast_down_Karl_Johan_Street_in_Oslo,_Aug_30.jpg",
+    "alt": "Oslo’da Karl Johan caddesi, 30 Ağustos 2026: bayraklar yarıya indirilmiş, kalabalık Saray’a yürüyor"
+   },
+   "giris": "Norveç bu yıl 35 yıllık kralına veda etti. Ama aynı yıl bir film Oscar’ı eve getirdi, bir ay boyunca da trenleri bekledi. Yılın en çok konuşulan olaylarını sırayla topladık."
+  },
+  {
+   "gun": "2026-12-28",
+   "sira": 2,
+   "ikon": "📋",
+   "tema": "rett",
+   "tittel_tr": "Bizi ilgilendirenler: 2026’da değişen 10 kural",
+   "tittel_no": "Ti nye regler i 2026",
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/H%C3%B8yblokken_%282026%29.jpg/960px-H%C3%B8yblokken_%282026%29.jpg",
+    "kreditt": "Jan-Tore Egge",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:H%C3%B8yblokken_(2026).jpg",
+    "alt": "Oslo'daki hükümet mahallesi, Høyblokken (2026)"
+   },
+   "giris": "Oturum, NAV, iş, sağlık ve okul: Bu yıl hayatımıza dokunan on değişikliği seçtik. Her birinde iki kısa cevap var: Ne değişti, kimi ilgilendiriyor?"
+  },
+  {
+   "gun": "2026-12-29",
+   "sira": 3,
+   "ikon": "⚓",
+   "tema": "samfunn",
+   "tittel_tr": "Agder’de 2026: Aslan yavruları, pembe ıstakoz ve 10.000 kişilik maç",
+   "tittel_no": "Agder i 2026: Løveunger, rosa hummer og fotballfest",
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Arendal_Pollen_c.JPG/960px-Arendal_Pollen_c.JPG",
+    "kreditt": "Karl Ragnar GjertsenKrg",
+    "lisens": "CC BY-SA 3.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Arendal_Pollen_c.JPG",
+    "alt": "Arendal, Pollen limanı (yazın)"
+   },
+   "giris": "Arendal’dan Risør’e, Lillesand’dan Kristiansand’a: Yaşadığımız yerde bu yıl neler oldu? Üzen haberler de var, gülümsetenler de."
+  },
+  {
+   "gun": "2026-12-30",
+   "sira": 4,
+   "ikon": "🏅",
+   "tema": "sport",
+   "tittel_tr": "Spor ve eğlence: Norveç’in rüya gibi yılı",
+   "tittel_no": "Sport og moro: Norges drømmeår",
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/France_v_Norway_26_June_26-091.jpg/960px-France_v_Norway_26_June_26-091.jpg",
+    "kreditt": "Bryan Berlin",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:France_v_Norway_26_June_26-091.jpg",
+    "alt": "Dünya Kupası’nda Norveçli taraftarlar, Fransa–Norveç maçı, 26 Haziran 2026"
+   },
+   "giris": "Kışın 18 olimpiyat altını, yazın Brezilya’yı eleyen bir futbol takımı. Araya bir gezgin mors ile 28 yıl sonra eve yürüyerek dönen bir adam da girdi. Yılın en keyifli sayfası bu."
+  },
+  {
+   "gun": "2026-12-31",
+   "sira": 5,
+   "ikon": "🎆",
+   "tema": "nyheter",
+   "tittel_tr": "Büyük almanak: 2026’nın tamamı bir sayfada",
+   "tittel_no": "Hele 2026 på én side",
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Orion%2C_the_Moon%2C_Earth_%28art002e016277%29.jpg/960px-Orion%2C_the_Moon%2C_Earth_%28art002e016277%29.jpg",
+    "kreditt": "NASA Johnson Space Center",
+    "lisens": "Public domain",
+    "lisens_url": "https://commons.wikimedia.org/wiki/File:Orion,_the_Moon,_Earth_(art002e016277).jpg",
+    "side": "https://commons.wikimedia.org/wiki/File:Orion,_the_Moon,_Earth_(art002e016277).jpg",
+    "alt": "Orion uzay aracı, Ay ve çok uzakta küçücük Dünya: Artemis II ekibinin yolculuğundan, Nisan 2026"
+   },
+   "giris": "Aya giden dört kişi, Budapeşte’de değişen iktidar, gündüz vakti kararan gökyüzü… Dünyanın yılı, yılın kelimesi, veda ettiklerimiz ve ay ay bütün 2026 burada.\n\nEn sonda da küçük bir test var: Bu yılı ne kadar hatırlıyorsun? Şimdiden mutlu yıllar, godt nytt år!"
+  }
  ]
 }

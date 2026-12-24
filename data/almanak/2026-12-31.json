@@ -1,0 +1,791 @@
+{
+ "gun": "2026-12-31",
+ "sira": 5,
+ "ikon": "🎆",
+ "tema": "nyheter",
+ "tittel_tr": "Büyük almanak: 2026’nın tamamı bir sayfada",
+ "tittel_no": "Hele 2026 på én side",
+ "giris": "Aya giden dört kişi, Budapeşte’de değişen iktidar, gündüz vakti kararan gökyüzü… Dünyanın yılı, yılın kelimesi, veda ettiklerimiz ve ay ay bütün 2026 burada.\n\nEn sonda da küçük bir test var: Bu yılı ne kadar hatırlıyorsun? Şimdiden mutlu yıllar, godt nytt år!",
+ "bilde": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Orion%2C_the_Moon%2C_Earth_%28art002e016277%29.jpg/960px-Orion%2C_the_Moon%2C_Earth_%28art002e016277%29.jpg",
+  "kreditt": "NASA Johnson Space Center",
+  "lisens": "Public domain",
+  "lisens_url": "https://commons.wikimedia.org/wiki/File:Orion,_the_Moon,_Earth_(art002e016277).jpg",
+  "side": "https://commons.wikimedia.org/wiki/File:Orion,_the_Moon,_Earth_(art002e016277).jpg",
+  "alt": "Orion uzay aracı, Ay ve çok uzakta küçücük Dünya: Artemis II ekibinin yolculuğundan, Nisan 2026"
+ },
+ "olaylar": [
+  {
+   "tarih": "28 Şubat",
+   "tema": "krig",
+   "tittel_tr": "İran’da savaş",
+   "tittel_no": "Krig i Iran",
+   "tr": "ABD ve İsrail İran’a saldırdı, ülkenin dinî lideri Ali Hamaney öldürüldü. Hürmüz Boğazı kapanınca petrol fiyatı bütün dünyayı etkiledi. Nisanda ateşkes ilan edildi, temmuzda saldırılar yeniden başladı.",
+   "no": "USA og Israel angrep Iran i februar. Krigen gjorde olje og bensin dyrere i mange land.",
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Alaskan_Navigator_Silhouetted_in_Long_Beach_Harbor.jpg/960px-Alaskan_Navigator_Silhouetted_in_Long_Beach_Harbor.jpg",
+    "kreditt": "Jon DiNisio",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Alaskan_Navigator_Silhouetted_in_Long_Beach_Harbor.jpg",
+    "alt": "Gün batımında bir petrol tankeri (arşiv)"
+   },
+   "kilde": {
+    "navn": "NTB / Radio H: Dünyanın haber yılı",
+    "url": "https://radioh.no/epstein-krig-utroskap-og-databrikker-dette-var-nyhetsaret-2026/"
+   }
+  },
+  {
+   "tarih": "1–10 Nisan",
+   "tema": "teknologi",
+   "tittel_tr": "İnsanlar yeniden Ay’a gitti",
+   "tittel_no": "Mennesker reiste til månen igjen",
+   "tr": "Artemis II’nin dört astronotu Ay’ın çevresini dolaşıp Dünya’ya döndü. Bizden yaklaşık 406.800 kilometre uzaklaştılar; hiçbir insan bu kadar uzağa gitmemişti. Eski rekor 1970’ten, Apollo 13’tendi.",
+   "no": "Fire astronauter reiste rundt månen i april. Ingen mennesker har vært så langt fra jorda før.",
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Artemis_II_Crew_%22Rise-ing%22_To_the_Occasion_%28art002e013365%29.jpg/960px-Artemis_II_Crew_%22Rise-ing%22_To_the_Occasion_%28art002e013365%29.jpg",
+    "kreditt": "NASA Johnson Space Center",
+    "lisens": "Public domain",
+    "lisens_url": "https://commons.wikimedia.org/wiki/File:Artemis_II_Crew_%22Rise-ing%22_To_the_Occasion_(art002e013365).jpg",
+    "side": "https://commons.wikimedia.org/wiki/File:Artemis_II_Crew_%22Rise-ing%22_To_the_Occasion_(art002e013365).jpg",
+    "alt": "Artemis II’nin dört kişilik ekibi uzay aracının içinde"
+   },
+   "kilde": {
+    "navn": "NASA",
+    "url": "https://www.nasa.gov/news-release/nasa-welcomes-record-setting-artemis-ii-moonfarers-back-to-earth/"
+   }
+  },
+  {
+   "tarih": "12 Nisan",
+   "tema": "valg",
+   "tittel_tr": "Macaristan’da 16 yıllık Orbán dönemi bitti",
+   "tittel_no": "Orbán tapte valget i Ungarn",
+   "tr": "Seçimi Péter Magyar’ın partisi Tisza kazandı. Magyar mayısta başbakan oldu, Viktor Orbán’ın 16 yıllık iktidarı sona erdi.",
+   "no": "Péter Magyar vant valget i Ungarn. Viktor Orbán hadde styrt landet i 16 år.",
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Tourists_in_a_mist_sprayer%2C_Hungarian_Parliament_Building.jpg/960px-Tourists_in_a_mist_sprayer%2C_Hungarian_Parliament_Building.jpg",
+    "kreditt": "Jules Verne Times Two",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Tourists_in_a_mist_sprayer,_Hungarian_Parliament_Building.jpg",
+    "alt": "Budapeşte’deki parlamento binası"
+   },
+   "kilde": {
+    "navn": "NTB / Radio H: Dünyanın haber yılı",
+    "url": "https://radioh.no/epstein-krig-utroskap-og-databrikker-dette-var-nyhetsaret-2026/"
+   }
+  },
+  {
+   "tarih": "19 Temmuz",
+   "tema": "sport",
+   "tittel_tr": "Dünya Kupası İspanya’nın",
+   "tittel_no": "Spania vant fotball-VM",
+   "tr": "Finalde İspanya, Arjantin’i uzatmada Ferran Torres’in golüyle 1–0 yendi. İspanya kupayı ikinci kez kazandı.",
+   "no": "Spania slo Argentina 1–0 i VM-finalen. Det er andre gang Spania vinner VM.",
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Spain_World_Cup_Winners_Argentina_v_Spain_19_July_2026-1.jpg/960px-Spain_World_Cup_Winners_Argentina_v_Spain_19_July_2026-1.jpg",
+    "kreditt": "Bryan Berlin",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Spain_World_Cup_Winners_Argentina_v_Spain_19_July_2026-1.jpg",
+    "alt": "İspanyol futbolcular Dünya Kupası’yla, 19 Temmuz 2026"
+   },
+   "kilde": {
+    "navn": "NPR",
+    "url": "https://www.npr.org/2026/07/19/nx-s1-5899071/spain-2026-world-cup-champion"
+   }
+  },
+  {
+   "tarih": "12 Ağustos",
+   "tema": "natur",
+   "tittel_tr": "Gündüz gökyüzü karardı",
+   "tittel_no": "Det ble mørkt midt på dagen",
+   "tr": "Tam güneş tutulması Grönland, İzlanda ve İspanya’dan geçti. Reykjavik şehir merkezi yaklaşık bir dakika karanlıkta kaldı. Orada böyle bir tutulma neredeyse 600 yıldır görülmemişti.",
+   "no": "Månen dekket hele sola 12. august. Mange reiste til Island og Spania for å se det.",
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Eclipse-totale-2026-couronne-Luc-Viatour.jpg/960px-Eclipse-totale-2026-couronne-Luc-Viatour.jpg",
+    "kreditt": "Lviatour",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Eclipse-totale-2026-couronne-Luc-Viatour.jpg",
+    "alt": "12 Ağustos 2026 tutulmasında Güneş’in çevresinde parlayan taç"
+   },
+   "kilde": {
+    "navn": "Astronomy",
+    "url": "https://www.astronomy.com/observing/total-solar-eclipse-2026-live-updates-from-iceland-and-spain/"
+   }
+  },
+  {
+   "tarih": "29 Ağustos",
+   "tema": "politikk",
+   "tittel_tr": "İzlanda AB görüşmelerine «hayır» dedi",
+   "tittel_no": "Island sa nei til EU-samtaler",
+   "tr": "Halk oylamasında soru şuydu: AB üyeliği görüşmeleri yeniden başlasın mı? Yüzde 52,8 hayır dedi. İzlanda da Norveç gibi AB dışında kalıyor.",
+   "no": "Folket på Island stemte nei til nye samtaler med EU. 52,8 prosent stemte nei.",
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Al%C3%BEingish%C3%BAsi%C3%B0.jpg/960px-Al%C3%BEingish%C3%BAsi%C3%B0.jpg",
+    "kreditt": "APK",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Al%C3%BEingish%C3%BAsi%C3%B0.jpg",
+    "alt": "Reykjavik’teki İzlanda parlamentosu"
+   },
+   "kilde": {
+    "navn": "OPB / NPR",
+    "url": "https://www.opb.org/article/2026/08/30/icelanders-vote-no-to-talks-aimed-at-joining-the-eu-in-close-referendum/"
+   }
+  },
+  {
+   "tarih": "3 Kasım",
+   "tema": "valg",
+   "tittel_tr": "ABD’de Kongre el değiştirdi",
+   "tittel_no": "Demokratene vant valget til Kongressen",
+   "tr": "Ara seçimlerde Demokratlar hem Temsilciler Meclisi’nde hem Senato’da çoğunluğu aldı. Trump görevde, ama Kongre artık öteki partinin elinde.",
+   "no": "Demokratene vant flertall i Kongressen i USA. Donald Trump er fortsatt president.",
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/2017_US_Capitol_02.jpg/960px-2017_US_Capitol_02.jpg",
+    "kreditt": "Farragutful",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:2017_US_Capitol_02.jpg",
+    "alt": "ABD Kongresi, Washington"
+   },
+   "kilde": {
+    "navn": "NTB / Radio H: Dünyanın haber yılı",
+    "url": "https://radioh.no/epstein-krig-utroskap-og-databrikker-dette-var-nyhetsaret-2026/"
+   }
+  }
+ ],
+ "kelime": {
+  "kelime": "Ro!",
+  "tema": "sport",
+  "tr": "«Kürek çek!» demek. Dünya Kupası’nda futbolcular ve taraftarlar hep birlikte kürek çeker gibi yaparak bu kelimeyi bağırdı. Dil Kurulu’na göre çok az kelime bu kadar çok Norveçliyi birleştirdi.\n\nKelimenin kendisi yepyeni değil: Kökü Eski Norsçaya uzanıyor.",
+  "no": "Årets ord er «ro!». Under fotball-VM rodde spillere og fans sammen.",
+  "bilde": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/SagaOseberg_tbg.JPG/960px-SagaOseberg_tbg.JPG",
+   "kreditt": "Karl Ragnar Gjertsen Krg",
+   "lisens": "CC BY-SA 3.0",
+   "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "side": "https://commons.wikimedia.org/wiki/File:SagaOseberg_tbg.JPG",
+   "alt": "Saga Oseberg: Tønsberg’de yapılmış bir Viking gemisi kopyası"
+  },
+  "kilde": {
+   "navn": "NHH",
+   "url": "https://nhh.no/en/nhh-bulletin/article-archive/2026/december/ro-is-norways-word-of-the-year/"
+  },
+  "liste": [
+   {
+    "no": "boktober",
+    "tr": "«kitap» ve «ekim»: okuma ayı"
+   },
+   {
+    "no": "KI-språk",
+    "tr": "yapay zekâ dili"
+   },
+   {
+    "no": "maksing",
+    "tr": "bir şeyi en iyi, en yüksek hâline getirme"
+   },
+   {
+    "no": "kjipflasjon",
+    "tr": "«kjip» (kötü, tatsız) ve «enflasyon»: İngilizcesi cheapflation"
+   },
+   {
+    "no": "skyggehotell",
+    "tr": "gölge otel: otel gibi işletilen evler"
+   },
+   {
+    "no": "skuddtime",
+    "tr": "artık saat"
+   },
+   {
+    "no": "vikingestetikk",
+    "tr": "Viking tarzı görünüş"
+   },
+   {
+    "no": "ploger",
+    "tr": "kayakta hep kar küreme duruşuyla yavaşlayan kişi"
+   },
+   {
+    "no": "dieselbrøl",
+    "tr": "«dizel kükremesi»: akaryakıt vergilerine karşı protesto"
+   }
+  ]
+ },
+ "veda": [
+  {
+   "ad": "Kral V. Harald",
+   "tarih": "28 Ağustos",
+   "yas": 89,
+   "kim": "35 yıl Norveç’in kralıydı.",
+   "tema": "samfunn",
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Prince_Sverre_Magnus_Crown_Prince_Haakon_Crown_Princess_Mette-Marit_Queen_Sonja_King_Harald_V_17_mai_2026_Vadim_Chuprina.jpg/960px-Prince_Sverre_Magnus_Crown_Prince_Haakon_Crown_Princess_Mette-Marit_Queen_Sonja_King_Harald_V_17_mai_2026_Vadim_Chuprina.jpg",
+    "kreditt": "Vadim Chuprina",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Prince_Sverre_Magnus_Crown_Prince_Haakon_Crown_Princess_Mette-Marit_Queen_Sonja_King_Harald_V_17_mai_2026_Vadim_Chuprina.jpg",
+    "alt": "Kral Harald (en sağda) ailesiyle Saray’ın balkonunda, 17 Mayıs 2026"
+   },
+   "odakx": 97
+  },
+  {
+   "ad": "Sverre Anker Ousdal",
+   "tarih": "3 Ocak",
+   "yas": 81,
+   "kim": "Norveç sahnesinin ve sinemasının büyük oyuncusu.",
+   "tema": "kultur",
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Sverre_Anker_Ousdal.jpg/960px-Sverre_Anker_Ousdal.jpg",
+    "kreditt": "Fritz Solvang / DEXTRA Photo",
+    "lisens": "CC BY 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Sverre_Anker_Ousdal.jpg",
+    "alt": "Oyuncu Sverre Anker Ousdal"
+   }
+  },
+  {
+   "ad": "Kirsti Sparboe",
+   "tarih": "18 Haziran",
+   "yas": 79,
+   "kim": "Tromsø’lu şarkıcı ve oyuncu; Norveç’i Eurovision’da üç kez temsil etti.",
+   "tema": "kultur",
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Eurovision_Song_Contest_1965_-_Kirsti_Sparboe.jpg/500px-Eurovision_Song_Contest_1965_-_Kirsti_Sparboe.jpg",
+    "kreditt": "RAI",
+    "lisens": "Public domain",
+    "lisens_url": "https://commons.wikimedia.org/wiki/File:Eurovision_Song_Contest_1965_-_Kirsti_Sparboe.jpg",
+    "side": "https://commons.wikimedia.org/wiki/File:Eurovision_Song_Contest_1965_-_Kirsti_Sparboe.jpg",
+    "alt": "Kirsti Sparboe, Eurovision 1965"
+   }
+  },
+  {
+   "ad": "Olaf Tufte",
+   "tarih": "21 Temmuz",
+   "yas": 50,
+   "kim": "Olimpiyat şampiyonu kürekçi.",
+   "tema": "sport",
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Aviron_2015_-_World_Championships_-_29_%28Olaf_Tufte_-_cropped%29.JPG/500px-Aviron_2015_-_World_Championships_-_29_%28Olaf_Tufte_-_cropped%29.JPG",
+    "kreditt": "Shev123",
+    "lisens": "CC0",
+    "lisens_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "side": "https://commons.wikimedia.org/wiki/File:Aviron_2015_-_World_Championships_-_29_(Olaf_Tufte_-_cropped).JPG",
+    "alt": "Olaf Tufte teknesinde kürek çekiyor, 2015"
+   }
+  },
+  {
+   "ad": "Jesse Jackson",
+   "tarih": "17 Şubat",
+   "yas": 84,
+   "kim": "ABD’de siyahların eşit hakları için mücadelenin öncülerinden.",
+   "tema": "samfunn",
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Jesse_Jackson%2C_half-length_portrait_of_Jackson_seated_at_a_table%2C_July_1%2C_1983_edit.jpg/960px-Jesse_Jackson%2C_half-length_portrait_of_Jackson_seated_at_a_table%2C_July_1%2C_1983_edit.jpg",
+    "kreditt": "Warren K. Leffler / Fletcher6",
+    "lisens": "Public domain",
+    "lisens_url": "https://commons.wikimedia.org/wiki/File:Jesse_Jackson,_half-length_portrait_of_Jackson_seated_at_a_table,_July_1,_1983_edit.jpg",
+    "side": "https://commons.wikimedia.org/wiki/File:Jesse_Jackson,_half-length_portrait_of_Jackson_seated_at_a_table,_July_1,_1983_edit.jpg",
+    "alt": "Jesse Jackson, 1983"
+   },
+   "odak": 15
+  },
+  {
+   "ad": "Chuck Norris",
+   "tarih": "19 Mart",
+   "yas": 86,
+   "kim": "Dövüş sanatları ustası, aksiyon filmlerinin yıldızı.",
+   "tema": "kultur",
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Chuck_Norris%2C_The_Delta_Force_1986_%28slight_cropped%29.jpg/960px-Chuck_Norris%2C_The_Delta_Force_1986_%28slight_cropped%29.jpg",
+    "kreditt": "Yoni S.Hamenahem",
+    "lisens": "CC BY-SA 3.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Chuck_Norris,_The_Delta_Force_1986_(slight_cropped).jpg",
+    "alt": "Chuck Norris bir filmde, 1986"
+   },
+   "odak": 8
+  },
+  {
+   "ad": "Bonnie Tyler",
+   "tarih": "8 Temmuz",
+   "yas": 75,
+   "kim": "Galli şarkıcı, «Total Eclipse of the Heart»ın sesi.",
+   "tema": "kultur",
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/2016_Bonnie_Tyler_-_by_2eight_-_DSC8647.jpg/960px-2016_Bonnie_Tyler_-_by_2eight_-_DSC8647.jpg",
+    "kreditt": "Stefan Brending (2eight)",
+    "lisens": "CC BY-SA 3.0 de",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "side": "https://commons.wikimedia.org/wiki/File:2016_Bonnie_Tyler_-_by_2eight_-_DSC8647.jpg",
+    "alt": "Bonnie Tyler sahnede, 2016"
+   },
+   "odak": 18
+  },
+  {
+   "ad": "Yayoi Kusama",
+   "tarih": "14 Ağustos",
+   "yas": 97,
+   "kim": "Puantiyeleri ve kabaklarıyla tanınan Japon sanatçı.",
+   "tema": "kultur",
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Yayoi_Kusama_in_2005.jpg/960px-Yayoi_Kusama_in_2005.jpg",
+    "kreditt": "Muriel Guingand",
+    "lisens": "CC BY 3.0",
+    "lisens_url": "https://creativecommons.org/licenses/by/3.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Yayoi_Kusama_in_2005.jpg",
+    "alt": "Yayoi Kusama, 2005"
+   }
+  },
+  {
+   "ad": "Dolly Parton",
+   "tarih": "25 Ağustos",
+   "yas": 80,
+   "kim": "Country müziğin kraliçesi.",
+   "tema": "kultur",
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Young-Dolly-Parton.jpg/500px-Young-Dolly-Parton.jpg",
+    "kreditt": "David Gahr",
+    "lisens": "Public domain",
+    "lisens_url": "https://commons.wikimedia.org/wiki/File:Young-Dolly-Parton.jpg",
+    "side": "https://commons.wikimedia.org/wiki/File:Young-Dolly-Parton.jpg",
+    "alt": "Dolly Parton gençlik yıllarında"
+   }
+  },
+  {
+   "ad": "Patrick Stewart",
+   "tarih": "28 Ekim",
+   "yas": 86,
+   "kim": "«Star Trek» ve «X-Men»in unutulmaz İngiliz oyuncusu.",
+   "tema": "kultur",
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Patrick_Stewart_by_Gage_Skidmore_2.jpg/960px-Patrick_Stewart_by_Gage_Skidmore_2.jpg",
+    "kreditt": "Gage Skidmore",
+    "lisens": "CC BY-SA 3.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Patrick_Stewart_by_Gage_Skidmore_2.jpg",
+    "alt": "Patrick Stewart bir çizgi roman fuarında"
+   },
+   "odak": 18
+  },
+  {
+   "ad": "Michael Caine",
+   "tarih": "1 Aralık",
+   "yas": 93,
+   "kim": "İki Oscarlı İngiliz oyuncu.",
+   "tema": "kultur",
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Michael_Caine_-_Viennale_2012_a_%28cropped%29.jpg/500px-Michael_Caine_-_Viennale_2012_a_%28cropped%29.jpg",
+    "kreditt": "Manfred Werner / Tsui",
+    "lisens": "CC BY-SA 3.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Michael_Caine_-_Viennale_2012_a_(cropped).jpg",
+    "alt": "Michael Caine, 2012"
+   },
+   "odak": 18
+  }
+ ],
+ "aylar": [
+  {
+   "ay": "Ocak",
+   "ay_no": "januar",
+   "satirlar": [
+    {
+     "gun": "1",
+     "tr": "İsviçre’nin Crans-Montana kasabasında yılbaşı gecesi çıkan bar yangınında 41 kişi öldü."
+    },
+    {
+     "gun": "3",
+     "tr": "ABD, Venezuela lideri Maduro’yu yakaladı."
+    },
+    {
+     "gun": "18",
+     "tr": "İspanya’da tren kazası: 46 ölü."
+    },
+    {
+     "gun": "22",
+     "tr": "UDI, Suriyelilerin iltica başvurularını yeniden incelemeye başladı."
+    }
+   ]
+  },
+  {
+   "ay": "Şubat",
+   "ay_no": "februar",
+   "satirlar": [
+    {
+     "gun": "3",
+     "tr": "Marius Borg Høiby davası başladı."
+    },
+    {
+     "gun": "6–22",
+     "tr": "Kış Olimpiyatları: Norveç 18 altınla rekor kırdı."
+    },
+    {
+     "gun": "14",
+     "tr": "Erna Solberg 22 yıl sonra Høyre liderliğini bıraktı; yerine Ine Eriksen Søreide geçti."
+    },
+    {
+     "gun": "28",
+     "tr": "ABD ve İsrail İran’a saldırdı."
+    }
+   ]
+  },
+  {
+   "ay": "Mart",
+   "ay_no": "mars",
+   "satirlar": [
+    {
+     "gun": "8",
+     "tr": "ABD’nin Oslo Büyükelçiliği’nde patlama; yaralanan olmadı."
+    },
+    {
+     "gun": "16",
+     "tr": "«Affeksjonsverdi» Oscar aldı."
+    },
+    {
+     "gun": "24",
+     "tr": "Danimarka’da genel seçim yapıldı."
+    }
+   ]
+  },
+  {
+   "ay": "Nisan",
+   "ay_no": "april",
+   "satirlar": [
+    {
+     "gun": "1",
+     "tr": "Benzin ve dizel vergisi geçici olarak indi."
+    },
+    {
+     "gun": "1–10",
+     "tr": "Artemis II, Ay’ın çevresini dolaştı."
+    },
+    {
+     "gun": "5",
+     "tr": "Fırtına Dave: Norveç’te 6.600 ev elektriksiz kaldı."
+    },
+    {
+     "gun": "12",
+     "tr": "Macaristan’da Orbán seçimi kaybetti."
+    },
+    {
+     "gun": "26",
+     "tr": "Doğu Norveç’te 3,6 büyüklüğünde deprem."
+    }
+   ]
+  },
+  {
+   "ay": "Mayıs",
+   "ay_no": "mai",
+   "satirlar": [
+    {
+     "gun": "7",
+     "tr": "Politika faizi yüzde 4,25’e çıktı."
+    },
+    {
+     "gun": "Mayıs",
+     "tr": "Arendal’daki pil fabrikası Morrow iflas etti."
+    },
+    {
+     "gun": "16",
+     "tr": "Eurovision’u Bulgaristan’dan Dara kazandı."
+    },
+    {
+     "gun": "17",
+     "tr": "Kongo’daki Ebola salgını için uluslararası acil durum ilan edildi."
+    }
+   ]
+  },
+  {
+   "ay": "Haziran",
+   "ay_no": "juni",
+   "satirlar": [
+    {
+     "gun": "15",
+     "tr": "Høiby davasında ilk karar: 4 yıl hapis. Karar temyiz edildi."
+    },
+    {
+     "gun": "17",
+     "tr": "Mette-Marit’e akciğer nakli yapıldı."
+    },
+    {
+     "gun": "24",
+     "tr": "Venezuela’daki depremlerde 6.500’den fazla kişi öldü."
+    },
+    {
+     "gun": "25",
+     "tr": "Dyreparken 60 yaşına girdi."
+    }
+   ]
+  },
+  {
+   "ay": "Temmuz",
+   "ay_no": "juli",
+   "satirlar": [
+    {
+     "gun": "5",
+     "tr": "Norveç, Haaland’ın iki golüyle Brezilya’yı eledi."
+    },
+    {
+     "gun": "13",
+     "tr": "Yaklaşık 160.000 kişi millî takımı Oslo’da karşıladı."
+    },
+    {
+     "gun": "17",
+     "tr": "Krokstadelva’da 118 ev yandı."
+    },
+    {
+     "gun": "19",
+     "tr": "İspanya dünya şampiyonu oldu."
+    },
+    {
+     "gun": "22",
+     "tr": "22 Temmuz saldırılarının 15. yılı anıldı."
+    }
+   ]
+  },
+  {
+   "ay": "Ağustos",
+   "ay_no": "august",
+   "satirlar": [
+    {
+     "gun": "1",
+     "tr": "16 ve 17 yaşındakiler için doktorda katkı payı kalktı."
+    },
+    {
+     "gun": "10–14",
+     "tr": "Arendalsuka: 2.247 etkinlik."
+    },
+    {
+     "gun": "12",
+     "tr": "Tam güneş tutulması."
+    },
+    {
+     "gun": "26",
+     "tr": "Nepal–Tibet sınırındaki buzul selinde 5.300’den fazla kişi öldü."
+    },
+    {
+     "gun": "28",
+     "tr": "Kral Harald hayatını kaybetti."
+    }
+   ]
+  },
+  {
+   "ay": "Eylül",
+   "ay_no": "september",
+   "satirlar": [
+    {
+     "gun": "1",
+     "tr": "Kral Haakon Storting’de yemin etti."
+    },
+    {
+     "gun": "9",
+     "tr": "Kral Harald’ın cenaze töreni."
+    },
+    {
+     "gun": "11",
+     "tr": "Kral Harald’ın ablası Prenses Astrid 94 yaşında öldü."
+    },
+    {
+     "gun": "13",
+     "tr": "İsveç’te genel seçim yapıldı."
+    },
+    {
+     "gun": "18",
+     "tr": "Makinistler greve çıktı."
+    },
+    {
+     "gun": "24",
+     "tr": "Politika faizi yüzde 4,5’e çıktı."
+    }
+   ]
+  },
+  {
+   "ay": "Ekim",
+   "ay_no": "oktober",
+   "satirlar": [
+    {
+     "gun": "5",
+     "tr": "Risør Akvaryumu’na pembe bir ıstakoz geldi."
+    },
+    {
+     "gun": "8",
+     "tr": "Telefonlar sustu, bütün trenler durdu."
+    },
+    {
+     "gun": "9",
+     "tr": "Nobel Barış Ödülü Navi Pillay’a verildi."
+    },
+    {
+     "gun": "17",
+     "tr": "Dört haftalık tren grevi bitti."
+    }
+   ]
+  },
+  {
+   "ay": "Kasım",
+   "ay_no": "november",
+   "satirlar": [
+    {
+     "gun": "2",
+     "tr": "Karl Bushby 28 yıllık yürüyüşünü Hull’daki evinde bitirdi."
+    },
+    {
+     "gun": "3",
+     "tr": "ABD ara seçimlerini Demokratlar kazandı."
+    },
+    {
+     "gun": "13",
+     "tr": "Yüksek Mahkeme üç petrol sahasının iznini geçersiz saydı."
+    },
+    {
+     "gun": "22",
+     "tr": "Antalya’daki iklim zirvesi COP31 ortak karar çıkmadan bitti."
+    }
+   ]
+  },
+  {
+   "ay": "Aralık",
+   "ay_no": "desember",
+   "satirlar": [
+    {
+     "gun": "6",
+     "tr": "Start, Eliteserien’den düştü."
+    },
+    {
+     "gun": "10",
+     "tr": "Trondheim Spektrum’un bir bölümü yandı."
+    },
+    {
+     "gun": "15",
+     "tr": "Yılın kelimesi açıklandı: «Ro!»"
+    },
+    {
+     "gun": "18",
+     "tr": "Hükümet, Ukraynalılar için geçici korumayı Mart 2028’e kadar sürdüreceğini duyurdu."
+    }
+   ]
+  }
+ ],
+ "test": [
+  {
+   "q": "Norveç, Kış Olimpiyatları’nda kaç altın madalya kazandı?",
+   "svar": [
+    "12",
+    "18",
+    "25"
+   ],
+   "riktig": 1,
+   "aciklama": "18 altın: Kış Olimpiyatları tarihinin rekoru."
+  },
+  {
+   "q": "Oscar kazanan Norveç filminin adı neydi?",
+   "svar": [
+    "Affeksjonsverdi",
+    "Verdens verste menneske",
+    "Kon-Tiki"
+   ],
+   "riktig": 0,
+   "aciklama": "Joachim Trier’in «Affeksjonsverdi» filmi en iyi uluslararası film seçildi."
+  },
+  {
+   "q": "Norveç’in Brezilya’ya attığı iki golü kim attı?",
+   "svar": [
+    "Martin Ødegaard",
+    "Antonio Nusa",
+    "Erling Haaland"
+   ],
+   "riktig": 2,
+   "aciklama": "İkisini de Haaland attı ve Norveç ilk kez çeyrek finale çıktı."
+  },
+  {
+   "q": "Yeni kral hangi adla tahta çıktı?",
+   "svar": [
+    "Haakon VIII",
+    "Olav VI",
+    "Harald VI"
+   ],
+   "riktig": 0,
+   "aciklama": "Kral Haakon VIII, 1 Eylül’de Storting’de yemin etti."
+  },
+  {
+   "q": "Risør Akvaryumu’na gelen ıstakoz ne renkti?",
+   "svar": [
+    "Altın sarısı",
+    "Pembe-lila",
+    "Beyaz"
+   ],
+   "riktig": 1,
+   "aciklama": "2,5 kiloluk pembe-lila bir dişi ıstakozdu."
+  },
+  {
+   "q": "Tren grevi yaklaşık ne kadar sürdü?",
+   "svar": [
+    "Dört gün",
+    "İki hafta",
+    "Dört hafta"
+   ],
+   "riktig": 2,
+   "aciklama": "18 Eylül’den 17 Ekim’e kadar."
+  },
+  {
+   "q": "«Bangaranga» ile Eurovision’u hangi ülke kazandı?",
+   "svar": [
+    "Bulgaristan",
+    "Norveç",
+    "İtalya"
+   ],
+   "riktig": 0,
+   "aciklama": "Dara, Viyana’daki finalde Bulgaristan adına yarıştı."
+  },
+  {
+   "q": "Ağustostan beri doktorda katkı payı ödemeyen yeni grup kim?",
+   "svar": [
+    "Öğrenciler",
+    "16 ve 17 yaşındakiler",
+    "60 yaşını geçenler"
+   ],
+   "riktig": 1,
+   "aciklama": "Muafiyet 1 Ağustos’ta 18 yaşa kadar genişledi."
+  },
+  {
+   "q": "Artemis II’de kaç astronot Ay’ın çevresini dolaştı?",
+   "svar": [
+    "İki",
+    "Üç",
+    "Dört"
+   ],
+   "riktig": 2,
+   "aciklama": "Wiseman, Glover, Koch ve Hansen."
+  },
+  {
+   "q": "Norveç’te yılın kelimesi ne oldu?",
+   "svar": [
+    "Boktober",
+    "Ro!",
+    "Skuddtime"
+   ],
+   "riktig": 1,
+   "aciklama": "«Ro!», yani «Kürek çek!». Ötekiler de listedeydi."
+  }
+ ],
+ "kaynaklar": [
+  {
+   "navn": "NTB / Romsdals Budstikke: Norveç’in haber yılı",
+   "url": "https://www.rbnett.no/nyheter/norgeogverden/n/z0rAPr/sorg-skandaler-og-seiersrus-dette-var-det-norske-nyhetsaaret-2026"
+  },
+  {
+   "navn": "NTB / Radio H: Dünyanın haber yılı",
+   "url": "https://radioh.no/epstein-krig-utroskap-og-databrikker-dette-var-nyhetsaret-2026/"
+  },
+  {
+   "navn": "Dhaka Tribune: 2026’da kaybettiklerimiz",
+   "url": "https://www.dhakatribune.com/amp/world/middle-east/427822/from-dolly-parton-to-ali-khamenei-the-notable"
+  },
+  {
+   "navn": "Eurovoix: Kirsti Sparboe",
+   "url": "https://eurovoix.com/2026/06/19/norway-kirsti-sparboe-dies-aged-79/"
+  }
+ ],
+ "not": "Fotoğrafların bir kısmı olayın kendisini değil, o yeri ya da konuyu gösterir."
+}

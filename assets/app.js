@@ -585,10 +585,11 @@
     const dosya = key ? null : feed.haberler.find(a => a.dosya && a.dato === gunun.dato);
     const kose = gunun && gunun.kose ? koseKart(gunun.kose) : ""; // ilk ince satırın yerine geçer
     const tarih = key ? "" : await tbKart(); // 12. haberden sonra, oradaki ince satırın yerine
+    const almanak = key ? "" : await almAkis(); // yıl sonunda, 2. haberden sonra
     const kartlar = (from, to) => list.slice(from, to).map((a, i) => {
       const sira = from + i + 1;
       const onceki = list[sira - 2]; // yeni güncelleme grubunun başı: ince ayraç
-      return (onceki && onceki.eklendi !== a.eklendi ? `<p class="ayrac">Önceki güncelleme: <b>${esc(when(a.eklendi))}</b></p>` : "") + feedCard(a) + (sira === Math.min(3, list.length) ? anket + oyun : "") + (!key && sira === Math.min(4, list.length) ? ekleKarti() : "") + (dosya && sira === Math.min(9, list.length) ? dosyaKart(dosya) : "") + (kose && sira === Math.min(ARA, list.length) ? kose : tarih && sira === 2 * ARA ? tarih : satir && sira % ARA === 0 && sira < list.length ? satir(sira / ARA - (kose ? 2 : 1) - (tarih && sira > 2 * ARA ? 1 : 0)) : "");
+      return (onceki && onceki.eklendi !== a.eklendi ? `<p class="ayrac">Önceki güncelleme: <b>${esc(when(a.eklendi))}</b></p>` : "") + feedCard(a) + (sira === Math.min(2, list.length) ? almanak : "") + (sira === Math.min(3, list.length) ? anket + oyun : "") + (!key && sira === Math.min(4, list.length) ? ekleKarti() : "") + (dosya && sira === Math.min(9, list.length) ? dosyaKart(dosya) : "") + (kose && sira === Math.min(ARA, list.length) ? kose : tarih && sira === 2 * ARA ? tarih : satir && sira % ARA === 0 && sira < list.length ? satir(sira / ARA - (kose ? 2 : 1) - (tarih && sira > 2 * ARA ? 1 : 0)) : "");
     }).join("");
     app.innerHTML = `<h1 class="sr">${key ? SECTIONS.find(s => s.key === key).tr + " haberleri" : "Haberler"}</h1>
       <p class="guncel">Son güncelleme: <b>${esc(when(feed.oppdatert))}</b></p>
@@ -614,7 +615,7 @@
   const sorudan = () => parca((history.state || {}).nereden)[0] === "gunun-sorulari";
   const oyundan = () => parca((history.state || {}).nereden)[0] === "gunun-kelimesi";
   const ogrenden = () => sekmeOf((history.state || {}).nereden) === "ogren";
-  const geriBar = a => `<div class="geribar"><a class="geri" data-geri href="#/">← ${kesfetten() ? "Keşfet'e" : parca((history.state || {}).nereden)[0] === "koseler" ? "Köşe yazılarına" : parca((history.state || {}).nereden)[0] === "rakamlar" ? "Rakamlara" : parca((history.state || {}).nereden)[0] === "dosyalar" ? "Dosyalara" : quizden() ? "Quize" : sorudan() ? "Sorulara" : oyundan() ? "Günün kelimesine" : ogrenden() ? "Öğren'e" : "Haberlere"} dön</a>${a ? `<button class="payb" data-paylas="${esc(a.id)}" data-baslik="${esc(a.tittel_tr)}">Paylaş</button>` : ""}</div>`;
+  const geriBar = a => `<div class="geribar"><a class="geri" data-geri href="#/">← ${kesfetten() ? "Keşfet'e" : parca((history.state || {}).nereden)[0] === "koseler" ? "Köşe yazılarına" : parca((history.state || {}).nereden)[0] === "rakamlar" ? "Rakamlara" : parca((history.state || {}).nereden)[0] === "dosyalar" ? "Dosyalara" : parca((history.state || {}).nereden)[0] === "almanak" ? "Almanağa" : quizden() ? "Quize" : sorudan() ? "Sorulara" : oyundan() ? "Günün kelimesine" : ogrenden() ? "Öğren'e" : "Haberlere"} dön</a>${a ? `<button class="payb" data-paylas="${esc(a.id)}" data-baslik="${esc(a.tittel_tr)}">Paylaş</button>` : ""}</div>`;
   async function renderArticle(id) {
     const dato = String(id).slice(0, 10); // haber id'si her zaman günün tarihiyle başlar
     const is = /^\d{4}-\d\d-\d\d$/.test(dato) ? await getIssue(dato) : {};
@@ -733,6 +734,83 @@
       } catch (e) { toast("Yüklenemedi, biraz sonra yeniden dene"); }
       more.disabled = false;
     };
+  }
+
+  // ---------- Yıl almanağı ----------
+  // Bölümler data/almanak/<gün>.json; önceden yazılır, günü gelince gece yarısı kendiliğinden görünür. Son bölüm (yılın özeti) aylar, veda, kelime ve test de taşır.
+  const ALM_GUN = 3; // son bölümden sonra kart akışta kaç gün daha durur
+  const almListe = async () => ((await getIndex()).almanak || []).filter(b => b.gun <= bugunku()); // eskiden yeniye
+  const almYil = b => esc(b.gun.slice(0, 4));
+  const almOdak = o => Number.isFinite(o.odak) || Number.isFinite(o.odakx) ? ` style="--odak:${o.odak ?? 50}%;--odakx:${o.odakx ?? 50}%"` : ""; // dikey fotoğrafta görünecek yer (yukarıdan ve soldan yüzde)
+  const almFoto = (o, link) => `<div class="alm-foto"${almOdak(o)}>${visual(o, link)}</div>`;
+  const almKart = (b, buyuk) => `<a class="alm-kart${buyuk ? " buyuk" : ""}" href="#/almanak/${esc(b.gun)}">${almFoto(b)}<span class="alm-yazi"><small>${esc(b.ikon)} ${almYil(b)} Almanağı · ${b.sira}. bölüm</small><b>${esc(b.tittel_tr)}</b><i lang="nb">${esc(b.tittel_no)}</i></span></a>`;
+  async function almAkis() { // akışta yalnızca en yeni bölüm, yılbaşından birkaç gün sonrasına kadar
+    try {
+      const b = (await almListe()).pop();
+      return b && Math.round((parseDate(bugunku()) - parseDate(b.gun)) / 864e5) <= ALM_GUN ? almKart(b, true) : "";
+    } catch (e) { return ""; }
+  }
+  const almNo = t => `<div class="no-box"><span class="lbl">Lett norsk · A2–B1</span><p lang="nb">${esc(t)}</p></div>`;
+  const almOlay = o => `<article class="alm-olay">${almFoto(o, true)}<div class="alm-ic"><span class="alm-tarih">${esc(o.tarih)}</span>
+        <h2>${esc(o.tittel_tr)}</h2><p class="no-title" lang="nb">${esc(o.tittel_no)}</p>
+        ${o.tr ? paragraf(o.tr) : ""}${o.ne ? `<dl class="alm-kural"><dt>Ne değişti?</dt><dd>${esc(o.ne)}</dd><dt>Kimi ilgilendiriyor?</dt><dd>${esc(o.kim)}</dd></dl>` : ""}
+        ${almNo(o.no)}
+        <div class="src"><a href="${esc(safeUrl(o.kilde.url))}" target="_blank" rel="noopener">Kaynak: ${esc(o.kilde.navn)} ↗</a>${o.haber ? `<a href="#/haber/${esc(o.haber)}">Sitemizdeki haber ›</a>` : ""}</div></div></article>`;
+  const almKelime = k => `<section class="alm-bolum" id="alm-kelime"><h2>💬 Yılın kelimesi</h2><article class="alm-olay">${almFoto(k, true)}<div class="alm-ic"><p class="alm-soz" lang="nb">${esc(k.kelime)}</p>${paragraf(k.tr)}${almNo(k.no)}
+        <h3>Listedeki öteki kelimeler</h3><ul class="alm-kelimeler">${k.liste.map(x => `<li><b lang="nb">${esc(x.no)}</b> ${esc(x.tr)}</li>`).join("")}</ul>
+        <div class="src"><a href="${esc(safeUrl(k.kilde.url))}" target="_blank" rel="noopener">Kaynak: ${esc(k.kilde.navn)} ↗</a></div></div></article></section>`;
+  const almVeda = l => `<section class="alm-bolum" id="alm-veda"><h2>🕯️ Veda ettiklerimiz</h2><ul class="alm-veda">${l.map(v => `<li>${almFoto(v, true)}<div><b>${esc(v.ad)}</b><small>${esc(v.tarih)} · ${esc(v.yas)} yaşında</small><p>${esc(v.kim)}</p></div></li>`).join("")}</ul></section>`;
+  const almAylar = l => `<section class="alm-bolum" id="alm-aylar"><h2>🗓️ Ay ay bütün yıl</h2><p class="muted">Bir aya dokun, o ay neler olduğunu gör.</p>${l.map(a => `<details class="alm-ay"><summary><b>${esc(a.ay)}</b><i lang="nb">${esc(a.ay_no)}</i></summary><ul>${a.satirlar.map(x => `<li><b>${esc(x.gun)}</b><span>${esc(x.tr)}</span></li>`).join("")}</ul></details>`).join("")}</section>`;
+  function almTestKur(kutu, sorular, pay) {
+    let i = 0, dogru = 0;
+    const gor = () => { if (kutu.getBoundingClientRect().top < 70) kutu.parentElement.scrollIntoView(); }; // yeni soru ve sonuç üst şeridin altında kalmasın
+    const ciz = () => {
+      if (i >= sorular.length) {
+        const o = dogru / sorular.length;
+        kutu.innerHTML = `<div class="score" tabindex="-1">${dogru} / ${sorular.length}</div><p class="center">${o === 1 ? "Hepsi doğru. Bu yılı senden iyi hatırlayan yok!" : o >= .6 ? "Çok iyi, yılı yakından izlemişsin." : "Olsun, artık hepsini biliyorsun."}</p><div class="cta center"><button class="btn" data-tekrar>Yeniden çöz</button><button class="btn alt" data-paylas="${esc(pay.id)}" data-baslik="${esc(pay.tittel_tr)}">Arkadaşına gönder</button></div>`;
+        kutu.querySelector("[data-tekrar]").onclick = () => { i = dogru = 0; ciz(); };
+        kutu.querySelector(".score").focus({ preventScroll: true });
+        gor();
+        return;
+      }
+      const s = sorular[i];
+      kutu.innerHTML = `<p class="muted">Soru ${i + 1} / ${sorular.length}</p><h3 class="q" tabindex="-1">${esc(s.q)}</h3><div class="opts">${s.svar.map((x, k) => `<button class="opt" data-k="${k}">${esc(x)}</button>`).join("")}</div><div class="alm-cevap" aria-live="polite"></div>`;
+      if (i) { kutu.querySelector(".q").focus({ preventScroll: true }); gor(); }
+      const dugmeler = [...kutu.querySelectorAll(".opt")];
+      dugmeler.forEach((d, k) => d.onclick = () => {
+        dugmeler.forEach(x => x.disabled = true);
+        dugmeler[s.riktig].classList.add("right");
+        if (k === s.riktig) dogru++; else d.classList.add("wrong");
+        kutu.querySelector(".alm-cevap").innerHTML = `<p><b>${k === s.riktig ? "Doğru!" : "Bu kez olmadı."}</b> ${esc(s.aciklama)}</p><button class="btn">${i + 1 < sorular.length ? "Sonraki soru" : "Sonucu gör"}</button>`;
+        kutu.querySelector(".alm-cevap .btn").onclick = () => { i++; ciz(); };
+      });
+    };
+    ciz();
+  }
+  async function renderAlmanakBolum(gun) {
+    const liste = await almListe(), b = liste.find(x => x.gun === gun);
+    if (!b) { app.innerHTML = back + `<p>Bu bölüm henüz yayında değil. <a href="#/almanak">Almanağın bölümleri</a></p>`; return; }
+    const d = await getJSON(`data/almanak/${gun}.json`), pay = { id: "almanak-" + gun, tittel_tr: `${gun.slice(0, 4)} Almanağı: ${d.tittel_tr}` }, diger = liste.filter(x => x !== b);
+    const git = [["alm-dunya", "🌍 Dünya", d.aylar], ["alm-kelime", "💬 Yılın kelimesi", d.kelime], ["alm-veda", "🕯️ Veda", d.veda], ["alm-aylar", "🗓️ Ay ay", d.aylar], ["alm-test", "🧠 Test", d.test]].filter(x => x[2]);
+    app.innerHTML = `${geriBar(pay)}<div class="alm">
+      <header class="alm-kapak">${almFoto(d, true)}<div class="alm-ic"><small>${esc(d.ikon)} ${almYil(d)} Almanağı · ${d.sira}. bölüm</small><h1>${esc(d.tittel_tr)}</h1><p class="no-title" lang="nb">${esc(d.tittel_no)}</p>${paragraf(d.giris)}</div></header>
+      ${git.length ? `<nav class="alm-git" aria-label="Bu sayfada">${git.map(x => `<button class="chip" data-git="${x[0]}">${x[1]}</button>`).join("")}</nav>` : ""}
+      ${d.aylar && diger.length ? `<section class="alm-bolum"><h2>📖 Almanağın bölümleri</h2><div class="alm-kartlar">${diger.map(x => almKart(x)).join("")}</div></section>` : ""}
+      ${d.aylar ? `<h2 class="alm-ara" id="alm-dunya">🌍 Dünyada 2026</h2>`.replace("2026", almYil(d)) : ""}
+      <div class="alm-liste">${d.olaylar.map(almOlay).join("")}</div>
+      ${d.not ? `<p class="d-not">${esc(d.not)}</p>` : ""}
+      ${d.kelime ? almKelime(d.kelime) : ""}${d.veda ? almVeda(d.veda) : ""}${d.aylar ? almAylar(d.aylar) : ""}
+      ${d.test ? `<section class="alm-bolum" id="alm-test"><h2>🧠 ${almYil(d)}’yı ne kadar hatırlıyorsun?</h2><div class="quiz-box"></div></section>` : ""}
+      ${d.kaynaklar ? kaynakSatiri(d.kaynaklar) : ""}
+      ${paylasKutusu(pay, "bölümü")}
+      ${!d.aylar && diger.length ? `<section class="alm-bolum"><h2>Öteki bölümler</h2><div class="alm-kartlar">${diger.map(x => almKart(x)).join("")}</div></section>` : ""}</div>`;
+    app.querySelectorAll("[data-git]").forEach(x => x.onclick = () => document.getElementById(x.dataset.git).scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" }));
+    if (d.test) almTestKur(app.querySelector("#alm-test .quiz-box"), d.test, pay);
+  }
+  async function renderAlmanak() {
+    const l = (await almListe()).reverse();
+    app.innerHTML = `<div class="alm">${back}<div class="sechead"><h1>📖 ${l.length ? almYil(l[0]) + " " : ""}Almanağı</h1><p class="muted">Geride kalan yıl: fotoğraflarla, Türkçe ve basit Norveççe.</p></div>
+      ${l.length ? `<div class="alm-kartlar">${l.map((b, i) => almKart(b, !i)).join("")}</div>` : `<p>İlk bölüm çok yakında.</p>`}</div>`;
   }
 
   // ---------- Rakamlarla Norveç: grafikli haberler ve klasörü ----------
@@ -895,9 +973,11 @@
     const n = listem.all().length, bugunN = bugunSorulacak().length;
     const idx = await getIndex(), is = await getIssue(idx.latest);
     const kelime = await gununKelimesi(), sorular = gununSorulari(is);
+    const alm = (await almListe()).pop();
     const [dosya] = await dosyaListe(), [rakam] = await rkListe(), koseler = idx.issues.filter(i => i.kose);
     app.innerHTML = `<div class="sechead"><h1>🎓 Öğren</h1><p class="muted">Haberlerden Norveççe öğrenmek için araçlar.</p></div>
       <div class="gunluk">${kelime ? oyunKarti(kelime) : ""}${sorular.length ? soruKarti(is.dato, sorular) : ""}</div>
+      ${await almAkis()}
       ${await tbKart()}
       ${rakam ? rkKart(rakam) : ""}
       ${dosya ? dosyaKart(dosya) : ""}
@@ -910,6 +990,7 @@
         <a href="#/tarihte-bugun"><span class="ti">📜</span><b>Tarihte bugün</b><span>Bugünün ve önceki günlerin olayları</span></a>
         ${rakam ? `<a href="#/rakamlar"><span class="ti">🔢</span><b>Rakamlarla Norveç</b><span>Haberi çıkan bütün konular, grafiklerle</span></a>` : ""}
         ${dosya ? `<a href="#/dosyalar"><span class="ti">📂</span><b>Günün dosyası</b><span>Uzun haberlerin hepsi, eskiler de</span></a>` : ""}
+        ${alm ? `<a href="#/almanak"><span class="ti">📖</span><b>${almYil(alm)} Almanağı</b><span>Geride kalan yıl, fotoğraflarla</span></a>` : ""}
       </div>`;
     const goster = app.querySelector("[data-goster]");
     if (goster) goster.onclick = async () => { oyunYaz(kelime.gun, { durum: "gosterildi" }); await renderOgren(); app.querySelector(".oyun-kart").focus({ preventScroll: true }); };
@@ -1710,7 +1791,7 @@
     app.innerHTML = back + `<div class="prose"><div class="sechead"><h1>ℹ️ Hakkında</h1></div>
       <p><b>Dagens Gündem</b>, Norveç'te yaşayan Türkçe konuşanlar için yarı Türkçe yarı Norveççe bir haber sitesidir. Amaç: Norveç, Agder (Arendal, Grimstad, Lillesand, Kristiansand, Tvedestrand, Risør ve çevresi) ve dünya gündemini takip etmek, Norveçlilerle bu konularda sohbet edebilmek ve bu arada Norveççeyi geliştirmek.</p>
       <h2>Nasıl kullanılır?</h2>
-      <ul><li><b>Haberler</b>: bütün haberler tek akışta. Son güncellemede eklenenler en üstte, önceki güncellemeler altında. Haberin üstündeki saat, orijinal haberin yayınlandığı saattir. Üstteki düğmelerle Norveç, Agder ya da Dünya haberlerini süzebilirsin.</li><li><b>Habere dokununca</b>: Türkçe özet, arka plan (Bakgrunn), basit Norveççe metin, önemli kelimeler ve orijinal haberin linki açılır. En altta ilgili ya da sıradaki haberler durur. Geri dönünce kaldığın yerden devam edersin.</li><li><b>Günün dosyası</b>: her gün bir haberi uzun ve ayrıntılı anlatırız. Haberlerin arasında bulursun; eskileri Öğren sayfasında, «Günün dosyası» altında birikir.</li><li><b>Bu beni nasıl etkiler?</b>: hak, para ve iş haberlerinde kısa soru ve cevaplar; kimler için geçerli, ne zaman başlıyor, nereye başvurulur. Bilgiler resmi kaynaklardan alınır.</li><li><b>Günün köşe yazısı</b>: her sabah Norveç basınındaki görüş yazılarından birini seçer, Türkçe ve basit Norveççe özetleriz. Yazarın adı ve yazının aslı her zaman verilir. Görüşler yazara aittir, sitenin görüşü değildir. Eskileri Öğren sayfasında, «Köşe yazıları» altında.</li><li><b>Småprat</b> (Norveççede «havadan sudan sohbet»): Norveçlilerle bugün konuşabileceğin konular ve hazır cümleler. Üstteki düğmelerle önceki günlerin konularına ve hiç eskimeyen konulara («Her zaman») geçersin; başlığa dokununca cümleler açılır.</li><li><b>Günün kelimesi</b>: haberlerimizden seçilen Norveççe kelimeyi 6 denemede bulursun. Yeşil harfin yeri doğrudur, sarı harf kelimede başka yerdedir, gri harf kelimede yoktur. Bir kutuya dokunup harfi oraya yazabilirsin. İpucu alabilir ya da kelimeyi doğrudan gösterebilirsin. Her gece yeni bir kelime gelir.</li><li><b>Günün 3 sorusu</b>: o günün haberlerinden bir dakikalık küçük quiz.</li><li><b>Tarihte bugün</b>: aynı tarihte geçmişte neler olmuş? Her gün çoğu Norveç'ten birkaç olay, Türkçe ve basit Norveççe. Haberlerin arasında ve Öğren sayfasında; önceki günler de orada.</li><li><b>Rakamlarla Norveç</b>: rakamlarla anlatılan haberler; büyük bir sayı, grafikler ve tablolar, bazen de kendi aramanı yapabileceğin bir kutu. Kutulara yazdıkların cihazından çıkmaz, saklanmaz. Bu haberler Öğren sayfasında, «Rakamlarla Norveç» altında kalır. Kaynak her haberin altında yazar; çoğu, Norveç İstatistik Kurumu (SSB).</li><li><b>Öğren</b>: günün kelimesi, günün 3 sorusu, tarihte bugün, rakamlarla Norveç, günün dosyaları, köşe yazıları, haftalık quiz, kelime arşivi ve kendi kelime listen.</li><li><b>Keşfet</b>: Haberler sayfasının üstündeki 🔍 düğmesi. Eski yeni bütün haberlerde kelime, konu, yer ya da kişi adıyla ararsın; istersen gün de seçersin.</li><li><b>Paylaş</b>: haberin üstündeki ya da altındaki düğmeyle haberi arkadaşlarına gönderirsin.</li></ul>
+      <ul><li><b>Haberler</b>: bütün haberler tek akışta. Son güncellemede eklenenler en üstte, önceki güncellemeler altında. Haberin üstündeki saat, orijinal haberin yayınlandığı saattir. Üstteki düğmelerle Norveç, Agder ya da Dünya haberlerini süzebilirsin.</li><li><b>Habere dokununca</b>: Türkçe özet, arka plan (Bakgrunn), basit Norveççe metin, önemli kelimeler ve orijinal haberin linki açılır. En altta ilgili ya da sıradaki haberler durur. Geri dönünce kaldığın yerden devam edersin.</li><li><b>Günün dosyası</b>: her gün bir haberi uzun ve ayrıntılı anlatırız. Haberlerin arasında bulursun; eskileri Öğren sayfasında, «Günün dosyası» altında birikir.</li><li><b>Bu beni nasıl etkiler?</b>: hak, para ve iş haberlerinde kısa soru ve cevaplar; kimler için geçerli, ne zaman başlıyor, nereye başvurulur. Bilgiler resmi kaynaklardan alınır.</li><li><b>Günün köşe yazısı</b>: her sabah Norveç basınındaki görüş yazılarından birini seçer, Türkçe ve basit Norveççe özetleriz. Yazarın adı ve yazının aslı her zaman verilir. Görüşler yazara aittir, sitenin görüşü değildir. Eskileri Öğren sayfasında, «Köşe yazıları» altında.</li><li><b>Småprat</b> (Norveççede «havadan sudan sohbet»): Norveçlilerle bugün konuşabileceğin konular ve hazır cümleler. Üstteki düğmelerle önceki günlerin konularına ve hiç eskimeyen konulara («Her zaman») geçersin; başlığa dokununca cümleler açılır.</li><li><b>Günün kelimesi</b>: haberlerimizden seçilen Norveççe kelimeyi 6 denemede bulursun. Yeşil harfin yeri doğrudur, sarı harf kelimede başka yerdedir, gri harf kelimede yoktur. Bir kutuya dokunup harfi oraya yazabilirsin. İpucu alabilir ya da kelimeyi doğrudan gösterebilirsin. Her gece yeni bir kelime gelir.</li><li><b>Günün 3 sorusu</b>: o günün haberlerinden bir dakikalık küçük quiz.</li><li><b>Tarihte bugün</b>: aynı tarihte geçmişte neler olmuş? Her gün çoğu Norveç'ten birkaç olay, Türkçe ve basit Norveççe. Haberlerin arasında ve Öğren sayfasında; önceki günler de orada.</li><li><b>Rakamlarla Norveç</b>: rakamlarla anlatılan haberler; büyük bir sayı, grafikler ve tablolar, bazen de kendi aramanı yapabileceğin bir kutu. Kutulara yazdıkların cihazından çıkmaz, saklanmaz. Bu haberler Öğren sayfasında, «Rakamlarla Norveç» altında kalır. Kaynak her haberin altında yazar; çoğu, Norveç İstatistik Kurumu (SSB).</li><li><b>Almanak</b>: yılın son günlerinde geride kalan yılı bölüm bölüm anlatırız: Norveç, hayatımızı etkileyen kurallar, Agder, spor ve son gün bütün yıl. Fotoğraflarla, Türkçe ve basit Norveççe. Öğren sayfasında kalır.</li><li><b>Öğren</b>: günün kelimesi, günün 3 sorusu, tarihte bugün, rakamlarla Norveç, günün dosyaları, köşe yazıları, haftalık quiz, kelime arşivi ve kendi kelime listen.</li><li><b>Keşfet</b>: Haberler sayfasının üstündeki 🔍 düğmesi. Eski yeni bütün haberlerde kelime, konu, yer ya da kişi adıyla ararsın; istersen gün de seçersin.</li><li><b>Paylaş</b>: haberin üstündeki ya da altındaki düğmeyle haberi arkadaşlarına gönderirsin.</li></ul>
       <h2>Kelimeler</h2>
       <p>İsimlerin artikeli parantez içinde (ör. <i>sluttpakke (en)</i>), fiiller «å» ile yazılır ve arşivde ayrı bölümde durur. Kelimeye dokununca Türkçesi açılır. Kelimenin haberde geçtiği cümlede kelime kalın yazılır.</p>
       <h2>Ne zaman yenilenir?</h2>
@@ -1827,7 +1908,7 @@
   // 2) Menü sekmeleri: başka sekmeden gelince o sekmede en son bakılan sayfa, kaldığı yerden açılır.
   //    Aynı sekmeye tekrar basınca: alt sayfadaysa sekmenin ana sayfasına (kaldığı yere), ana sayfadaysa en başa.
   history.scrollRestoration = "manual";
-  const OGREN = ["ogren", "gunun-kelimesi", "gunun-sorulari", "quiz", "kelimeler", "listem", "koseler", "tarihte-bugun", "rakamlar", "dosyalar", "maas", "plaka", "isim", "hakkinda"];
+  const OGREN = ["ogren", "gunun-kelimesi", "gunun-sorulari", "quiz", "kelimeler", "listem", "koseler", "tarihte-bugun", "rakamlar", "dosyalar", "maas", "plaka", "isim", "almanak", "hakkinda"];
   const norm = h => (!h || h === "#" ? "#/" : h);
   const parca = h => norm(h).replace(/^#\/?/, "").split("/");
   const sekmeOf = h => { const r = parca(h)[0]; return r === "sohbet" ? "sohbet" : OGREN.includes(r) ? "ogren" : ""; };
@@ -1976,7 +2057,7 @@
   function gunDegisti() { // sayfa gece açık kaldıysa yeni günün kelimesi gelsin
     if (document.hidden || sonGun === bugunku()) return;
     sonGun = bugunku();
-    if (["ogren", "gunun-kelimesi", "tarihte-bugun"].includes(parca(location.hash)[0]) && acik !== null) route();
+    if (["ogren", "gunun-kelimesi", "tarihte-bugun", "almanak"].includes(parca(location.hash)[0]) && acik !== null) route();
   }
   let gizlendi = 0, sonTik = Date.now();
   function dondu() {
@@ -2045,6 +2126,7 @@
       else if (r === "tarihte-bugun") await renderTarihte();
       else if (r === "rakamlar") await renderRakamlar();
       else if (r === "dosyalar") await renderDosyalar();
+      else if (r === "almanak") await (arg ? renderAlmanakBolum(arg) : renderAlmanak());
       else if (r === "maas") await renderMaas();
       else if (r === "plaka") await renderPlaka();
       else if (r === "gunun-kelimesi") await renderKelime();
@@ -2082,9 +2164,9 @@
   window.addEventListener("hashchange", route);
   updateBadge();
   // Site yeni açıldığında (tarayıcı son sekmeyi hatırlasa bile) haber akışının başından başla.
-  // Sadece tek bir haberin, eski bir günün, günün kelimesinin; isim, maaş ya da plaka aracının linki olduğu gibi açılır (paylaşılan linkler).
+  // Sadece tek bir haberin, eski bir günün, günün kelimesinin, almanağın; isim, maaş ya da plaka aracının linki olduğu gibi açılır (paylaşılan linkler).
   const first = location.hash.replace(/^#\/?/, "");
-  if (!yeriAl() && !/^(haber|norge|agder|verden)\/.+/.test(first) && !/^sayi\//.test(first) && !["gunun-kelimesi", "isim", "maas", "plaka"].includes(first)) {
+  if (!yeriAl() && !/^(haber|norge|agder|verden)\/.+/.test(first) && !/^sayi\//.test(first) && !/^almanak(\/|$)/.test(first) && !["gunun-kelimesi", "isim", "maas", "plaka"].includes(first)) {
     history.replaceState(null, "", location.pathname + location.search);
   }
   route();

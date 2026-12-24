@@ -1,0 +1,265 @@
+{
+ "gun": "2026-12-30",
+ "sira": 4,
+ "ikon": "🏅",
+ "tema": "sport",
+ "tittel_tr": "Spor ve eğlence: Norveç’in rüya gibi yılı",
+ "tittel_no": "Sport og moro: Norges drømmeår",
+ "giris": "Kışın 18 olimpiyat altını, yazın Brezilya’yı eleyen bir futbol takımı. Araya bir gezgin mors ile 28 yıl sonra eve yürüyerek dönen bir adam da girdi. Yılın en keyifli sayfası bu.",
+ "bilde": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/France_v_Norway_26_June_26-091.jpg/960px-France_v_Norway_26_June_26-091.jpg",
+  "kreditt": "Bryan Berlin",
+  "lisens": "CC BY-SA 4.0",
+  "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "side": "https://commons.wikimedia.org/wiki/File:France_v_Norway_26_June_26-091.jpg",
+  "alt": "Dünya Kupası’nda Norveçli taraftarlar, Fransa–Norveç maçı, 26 Haziran 2026"
+ },
+ "olaylar": [
+  {
+   "tarih": "6–22 Şubat",
+   "tema": "sport",
+   "tittel_tr": "Kış Olimpiyatları’nda 18 altın: Rekor!",
+   "tittel_no": "18 OL-gull til Norge",
+   "tr": "Norveç, Milano Cortina’da 18 altın ve toplam 41 madalya kazandı. Kış Olimpiyatları’nda bugüne kadar hiçbir ülke bu kadar altın alamamıştı.",
+   "no": "Norge vant 18 gull i vinter-OL i Italia. Det er ny rekord.",
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/20260218_093617_Cross-country_skiing_at_the_2026_Winter_Olympics.jpg/960px-20260218_093617_Cross-country_skiing_at_the_2026_Winter_Olympics.jpg",
+    "kreditt": "Bearas",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:20260218_093617_Cross-country_skiing_at_the_2026_Winter_Olympics.jpg",
+    "alt": "2026 Kış Olimpiyatları’nda kayaklı koşu alanı, 18 Şubat 2026"
+   },
+   "kilde": {
+    "navn": "Life in Norway",
+    "url": "https://www.lifeinnorway.net/norway-at-2026-winter-olympics/"
+   }
+  },
+  {
+   "tarih": "Şubat",
+   "tema": "sport",
+   "tittel_tr": "Klæbo altı yarışta altı altın aldı",
+   "tittel_no": "Klæbo tok seks gull",
+   "tr": "Kayakçı Johannes Høsflot Klæbo koştuğu altı yarışı da kazandı. Tek bir kış olimpiyatında altı altını ondan önce kimse alamamıştı. Toplamda 11 olimpiyat altını oldu; evdeki vitrin herhâlde doldu.",
+   "no": "Johannes Høsflot Klæbo vant seks gull i samme OL. Ingen har klart det før.",
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Johannes_H%C3%B8sflot_Kl%C3%A6bo_0736.jpg/960px-Johannes_H%C3%B8sflot_Kl%C3%A6bo_0736.jpg",
+    "kreditt": "Stein Langørgen",
+    "lisens": "CC BY 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Johannes_H%C3%B8sflot_Kl%C3%A6bo_0736.jpg",
+    "alt": "Johannes Høsflot Klæbo elinde madalyayla (arşiv)"
+   },
+   "odak": 30,
+   "kilde": {
+    "navn": "Store norske leksikon",
+    "url": "https://snl.no/Johannes_Høsflot_Klæbo"
+   }
+  },
+  {
+   "tarih": "Şubat",
+   "tema": "sport",
+   "tittel_tr": "Birkenes’li Martin Uldal’a olimpiyat gümüşü",
+   "tittel_no": "OL-sølv til Martin Uldal",
+   "tr": "Biatlon bayrak yarışında ilk etabı Birkenes’li Martin Uldal koştu. Norveç, Fransa’nın 9,8 saniye arkasından gümüş madalya aldı.",
+   "no": "Martin Uldal fra Birkenes tok OL-sølv i skiskyting. Frankrike vant gull.",
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/2025-01-11_IBU_World_Cup_Biathlon_Oberhof_2025_STP_5116.jpg/960px-2025-01-11_IBU_World_Cup_Biathlon_Oberhof_2025_STP_5116.jpg",
+    "kreditt": "Steffen Prößdorf",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:2025-01-11_IBU_World_Cup_Biathlon_Oberhof_2025_STP_5116.jpg",
+    "alt": "Martin Uldal (sağda, arkada) bir dünya kupası yarışında, Oberhof, 2025"
+   },
+   "kilde": {
+    "navn": "NRK Sørlandet",
+    "url": "https://www.nrk.no/sorlandet/1.17773600"
+   }
+  },
+  {
+   "tarih": "16 Mayıs",
+   "tema": "kultur",
+   "tittel_tr": "Eurovision’u «Bangaranga» kazandı",
+   "tittel_no": "Bulgaria vant Eurovision",
+   "tr": "Viyana’daki finalde Bulgaristan birinci oldu. Dara’nın «Bangaranga» şarkısını bir kez duyan, bütün gün mırıldandı. Kabul et, şimdi sen de merak ettin.",
+   "no": "Dara fra Bulgaria vant Eurovision med sangen «Bangaranga». Finalen var i Wien.",
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/20260513_Dara_Z09_7272.jpg/960px-20260513_Dara_Z09_7272.jpg",
+    "kreditt": "Granada",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:20260513_Dara_Z09_7272.jpg",
+    "alt": "Dara ve dansçıları Eurovision sahnesinde, Viyana, Mayıs 2026"
+   },
+   "kilde": {
+    "navn": "NTB / Radio H: Dünyanın haber yılı",
+    "url": "https://radioh.no/epstein-krig-utroskap-og-databrikker-dette-var-nyhetsaret-2026/"
+   }
+  },
+  {
+   "tarih": "Mayıs",
+   "tema": "natur",
+   "tittel_tr": "Gezgin mors Magnus Norveç’e geldi",
+   "tittel_no": "Hvalrossen Magnus kom til Norge",
+   "tr": "Magnus adlı mors yaklaşık bir ay İskoçya’yı iskele iskele gezdi, kalabalıkların önünde güneşlendi. Sonra Norveç’te, yüzen bir iskelede yine güneşlenirken görüldü. Vize soran olmadı.",
+   "no": "Hvalrossen Magnus svømte fra Skottland til Norge. Her lå han på en flytebrygge i sola.",
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/%27Thor%27_the_Walrus_at_Blyth_Harbour%2C_Northumberland_1.jpg/960px-%27Thor%27_the_Walrus_at_Blyth_Harbour%2C_Northumberland_1.jpg",
+    "kreditt": "MPF",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:%27Thor%27_the_Walrus_at_Blyth_Harbour,_Northumberland_1.jpg",
+    "alt": "İskelede uyuyan bir mors: Magnus değil, daha önce İngiltere’ye uğrayan Thor"
+   },
+   "kilde": {
+    "navn": "KUNC / NPR",
+    "url": "https://www.kunc.org/2026-05-16/magnus-the-wandering-walrus-who-charmed-locals-across-scotland-arrives-in-norway"
+   }
+  },
+  {
+   "tarih": "5 Temmuz",
+   "tema": "sport",
+   "tittel_tr": "Norveç Brezilya’yı eledi",
+   "tittel_no": "Norge slo Brasil",
+   "tr": "Dünya Kupası’nın son 16 turunda Norveç, Brezilya’yı 2–1 yendi. İki golü de Erling Haaland attı. Erkek millî takımı ilk kez bir Dünya Kupası çeyrek finaline çıktı.",
+   "no": "Norge slo Brasil 2–1 i fotball-VM. Erling Haaland scoret begge målene.",
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/France_v_Norway_26_June_26-051.jpg/960px-France_v_Norway_26_June_26-051.jpg",
+    "kreditt": "Bryan Berlin",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:France_v_Norway_26_June_26-051.jpg",
+    "alt": "Norveç millî takımı maç öncesi kenetlenmiş, Dünya Kupası, 26 Haziran 2026"
+   },
+   "kilde": {
+    "navn": "Al Jazeera",
+    "url": "https://www.aljazeera.com/sports/2026/7/5/haaland-scores-twice-as-norway-stun-brazil-2-1-in-world-cup-2026-last-16"
+   }
+  },
+  {
+   "tarih": "11 Temmuz",
+   "tema": "sport",
+   "tittel_tr": "Rüya, İngiltere maçında bitti",
+   "tittel_no": "England ble for sterke",
+   "tr": "Miami’deki çeyrek finalde Norveç, Schjelderup’un golüyle öne geçti. Ama Jude Bellingham önce eşitliği sağladı, uzatmada da maçı bitirdi: 2–1. Bütün ülke üzgündü ama gururluydu.",
+   "no": "Norge tapte 2–1 mot England etter ekstraomganger. Men hele landet var stolt av laget.",
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Erling_Haaland_France_v_Norway_26_June_26-008.jpg/960px-Erling_Haaland_France_v_Norway_26_June_26-008.jpg",
+    "kreditt": "Bryan Berlin",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Erling_Haaland_France_v_Norway_26_June_26-008.jpg",
+    "alt": "Erling Haaland Dünya Kupası’nda, 26 Haziran 2026"
+   },
+   "odak": 17,
+   "kilde": {
+    "navn": "Fox Sports",
+    "url": "https://www.foxsports.com/stories/soccer/world-cup-england-norway-jude-bellingham-haaland"
+   }
+  },
+  {
+   "tarih": "13 Temmuz",
+   "tema": "sport",
+   "tittel_tr": "160.000 kişi takımı karşıladı",
+   "tittel_no": "160 000 møtte laget i Oslo",
+   "tr": "Futbolcular eve dönünce Oslo sokakları doldu: Kral Harald ve yaklaşık 160.000 kişi takımı karşıladı. Kralın halkla son büyük sevinçlerinden biri oldu.",
+   "no": "Rundt 160 000 mennesker møtte fotballaget i Oslo. Kong Harald var også der.",
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/FIFA_World_Cup_2026_Slottsparken_Oslo.jpg/960px-FIFA_World_Cup_2026_Slottsparken_Oslo.jpg",
+    "kreditt": "kallerna",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:FIFA_World_Cup_2026_Slottsparken_Oslo.jpg",
+    "alt": "Oslo’da Saray Parkı’nda Dünya Kupası maçını dev ekranda izleyenler, 2026"
+   },
+   "kilde": {
+    "navn": "NTB / Romsdals Budstikke: Norveç’in haber yılı",
+    "url": "https://www.rbnett.no/nyheter/norgeogverden/n/z0rAPr/sorg-skandaler-og-seiersrus-dette-var-det-norske-nyhetsaaret-2026"
+   }
+  },
+  {
+   "tarih": "Eylül",
+   "tema": "sport",
+   "tittel_tr": "Plaj voleybolunda Avrupa altını",
+   "tittel_no": "EM-gull i sandvolleyball",
+   "tr": "Kristiansand’lı Johannes Ringøen ve takım arkadaşı Sebastian Kjemperud 20 yaş altı Avrupa şampiyonu oldu. Finalde İsviçreli rakiplerini 2–1 yendiler.",
+   "no": "Johannes Ringøen fra Kristiansand vant EM-gull i sandvolleyball sammen med Sebastian Kjemperud.",
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Furuset_aktivitetspark_sandvolley.JPG/960px-Furuset_aktivitetspark_sandvolley.JPG",
+    "kreditt": "Helge Høifødt",
+    "lisens": "CC BY-SA 3.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Furuset_aktivitetspark_sandvolley.JPG",
+    "alt": "Norveç’te bir plaj voleybolu sahası (Furuset, Oslo)"
+   },
+   "kilde": {
+    "navn": "NRK Sørlandet",
+    "url": "https://www.nrk.no/sorlandet/1.18016262"
+   }
+  },
+  {
+   "tarih": "12 Eylül",
+   "tema": "sport",
+   "tittel_tr": "Norveç disk golfte dünya şampiyonu",
+   "tittel_no": "Verdensmestere i diskgolf",
+   "tr": "Öteki Haaland da dünya şampiyonu: Mandal’lı Henrik Syvertsen Haaland ve Norveç takımı, Litvanya’daki finalde Finlandiya’yı 8–0 yendi. Disk golf, frizbiyi en az atışla sepete sokma oyunu.",
+   "no": "Norge vant VM i diskgolf. I finalen slo de Finland 8–0.",
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Alatskivi%2C_2015_%2834%29.jpg/960px-Alatskivi%2C_2015_%2834%29.jpg",
+    "kreditt": "Draceane",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Alatskivi,_2015_(34).jpg",
+    "alt": "Ağaçların arasında bir disk golf sepeti"
+   },
+   "kilde": {
+    "navn": "NRK Sørlandet",
+    "url": "https://www.nrk.no/sorlandet/1.18022976"
+   }
+  },
+  {
+   "tarih": "Kasım",
+   "tema": "natur",
+   "tittel_tr": "28 yıl yürüdü, annesine kavuştu",
+   "tittel_no": "Han gikk i 28 år",
+   "tr": "İngiliz Karl Bushby 1998’de Şili’nin ucundan yürümeye başladı. 30 ülkeden geçti ve kasımda Hull’daki evine ulaştı: yaklaşık 50.000 kilometre. «Bir yürüyüşe çıkıyorum» demenin en uzun hâli.",
+   "no": "Karl Bushby gikk hjem til England fra Chile. Turen tok 28 år.",
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Karl_Bushby_Homecoming_Family_Photo%2C_Kingston_upon_Hull_Nov26_%28cropped%29.jpg/960px-Karl_Bushby_Homecoming_Family_Photo%2C_Kingston_upon_Hull_Nov26_%28cropped%29.jpg",
+    "kreditt": "Hullian111",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Karl_Bushby_Homecoming_Family_Photo,_Kingston_upon_Hull_Nov26_(cropped).jpg",
+    "alt": "Karl Bushby ve ailesi Hull’daki karşılamada, Kasım 2026"
+   },
+   "odak": 25,
+   "kilde": {
+    "navn": "ITV News",
+    "url": "https://www.itv.com/news/calendar/2026-11-02/adventurer-arrives-back-in-home-city-after-28-year-walk-round-the-world"
+   }
+  },
+  {
+   "tarih": "Aralık",
+   "tema": "natur",
+   "tittel_tr": "Emu Sid arkadaş arıyor",
+   "tittel_no": "Emuen Sid vil ha en venn",
+   "tr": "Yılın son kahramanı Songdalen’den: En yakın arkadaşını kaybeden emu Sid için sahibi yeni bir emu arıyor. Bu arada Sid, sahibi ve kızlarıyla bahçede koşu yapıyor.",
+   "no": "Emuen Sid bor i Songdalen. Han ønsker seg en ny emuvenn.",
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Emu_1_-_Tidbinbilla.jpg/960px-Emu_1_-_Tidbinbilla.jpg",
+    "kreditt": "JJ Harrison (https://www.jjharrison.com.au/)",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Emu_1_-_Tidbinbilla.jpg",
+    "alt": "Çayırda yürüyen bir emu (Sid değil)"
+   },
+   "odak": 5,
+   "kilde": {
+    "navn": "NRK Sørlandet",
+    "url": "https://www.nrk.no/artikkel/emuen-sid-mista-bestevennen-onskjer-ny-emuvenn-til-jul-1536733"
+   },
+   "haber": "2026-12-23-emu-sid"
+  }
+ ],
+ "not": "Fotoğrafların bir kısmı olayın kendisini değil, o yeri ya da konuyu gösterir."
+}

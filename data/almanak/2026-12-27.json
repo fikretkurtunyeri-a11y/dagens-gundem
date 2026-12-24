@@ -1,0 +1,261 @@
+{
+ "gun": "2026-12-27",
+ "sira": 1,
+ "ikon": "🇳🇴",
+ "tema": "samfunn",
+ "tittel_tr": "Norveç’te 2026: Bir kral gitti, bir kral geldi",
+ "tittel_no": "Norge i 2026: Et år med sorg og glede",
+ "giris": "Norveç bu yıl 35 yıllık kralına veda etti. Ama aynı yıl bir film Oscar’ı eve getirdi, bir ay boyunca da trenleri bekledi. Yılın en çok konuşulan olaylarını sırayla topladık.",
+ "bilde": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Flags_at_Half_mast_down_Karl_Johan_Street_in_Oslo%2C_Aug_30.jpg/960px-Flags_at_Half_mast_down_Karl_Johan_Street_in_Oslo%2C_Aug_30.jpg",
+  "kreditt": "Jonathan Mazin",
+  "lisens": "CC BY-SA 4.0",
+  "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "side": "https://commons.wikimedia.org/wiki/File:Flags_at_Half_mast_down_Karl_Johan_Street_in_Oslo,_Aug_30.jpg",
+  "alt": "Oslo’da Karl Johan caddesi, 30 Ağustos 2026: bayraklar yarıya indirilmiş, kalabalık Saray’a yürüyor"
+ },
+ "olaylar": [
+  {
+   "tarih": "8 Mart",
+   "tema": "krim",
+   "tittel_tr": "Oslo’daki ABD Büyükelçiliği’nde patlama",
+   "tittel_no": "Bombe ved USAs ambassade i Oslo",
+   "tr": "Büyükelçilikte bir bomba patladı. Yaralanan olmadı. 20 yaşında bir kişi terör suçlamasıyla soruşturuluyor.",
+   "no": "En bombe eksploderte ved den amerikanske ambassaden i Oslo. Ingen ble skadet.",
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/US_Embassy_in_Oslo%2C_Morgedalsveien.jpg/960px-US_Embassy_in_Oslo%2C_Morgedalsveien.jpg",
+    "kreditt": "Ahz",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:US_Embassy_in_Oslo,_Morgedalsveien.jpg",
+    "alt": "ABD’nin Oslo Büyükelçiliği binası"
+   },
+   "kilde": {
+    "navn": "NTB / Romsdals Budstikke: Norveç’in haber yılı",
+    "url": "https://www.rbnett.no/nyheter/norgeogverden/n/z0rAPr/sorg-skandaler-og-seiersrus-dette-var-det-norske-nyhetsaaret-2026"
+   }
+  },
+  {
+   "tarih": "15–16 Mart",
+   "tema": "kultur",
+   "tittel_tr": "Norveç ilk kez en iyi uluslararası film Oscar’ını aldı",
+   "tittel_no": "Norge vant Oscar for «Affeksjonsverdi»",
+   "tr": "Joachim Trier’in «Affeksjonsverdi» filmi Oscar gecesinde en iyi uluslararası film seçildi. Norveç bu ödülü ilk kez kazandı. Film yönetmen bir baba ile iki kızının zor ilişkisini anlatıyor ve toplam dokuz dalda aday gösterilmişti.",
+   "no": "Filmen «Affeksjonsverdi» vant en Oscar. Det er første gang en norsk film vinner denne prisen.",
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/The_two_sisters_with_the_Director_%40_Sentimental_Value_screening%2C_tiff_2025.jpg/960px-The_two_sisters_with_the_Director_%40_Sentimental_Value_screening%2C_tiff_2025.jpg",
+    "kreditt": "Jyo in Toronto",
+    "lisens": "CC BY 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:The_two_sisters_with_the_Director_@_Sentimental_Value_screening,_tiff_2025.jpg",
+    "alt": "Filmde kardeşleri oynayan iki oyuncu ve yönetmen Joachim Trier (sağda), Toronto film festivalinde, 2025"
+   },
+   "kilde": {
+    "navn": "Store norske leksikon",
+    "url": "https://snl.no/Affeksjonsverdi_-_film"
+   }
+  },
+  {
+   "tarih": "1 Nisan",
+   "tema": "okonomi",
+   "tittel_tr": "Benzin ve dizelde vergi beş ay indirildi",
+   "tittel_no": "Lavere avgift på bensin og diesel",
+   "tr": "Orta Doğu’daki savaş akaryakıt fiyatlarını da konuşulur hâle getirmişti. Storting, hükümetin istememesine rağmen benzin ve dizel vergisini geçici olarak indirdi. İndirim 1 Nisan’da başladı, 1 Eylül’e kadar sürdü.",
+   "no": "Stortinget kuttet avgiften på bensin og diesel. Kuttet varte fra 1. april til 1. september.",
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Fueling_Car.jpg/960px-Fueling_Car.jpg",
+    "kreditt": "Santeri Viinamäki",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Fueling_Car.jpg",
+    "alt": "Bir otomobile benzin dolduran el"
+   },
+   "kilde": {
+    "navn": "NTB / Romsdals Budstikke: Norveç’in haber yılı",
+    "url": "https://www.rbnett.no/nyheter/norgeogverden/n/z0rAPr/sorg-skandaler-og-seiersrus-dette-var-det-norske-nyhetsaaret-2026"
+   }
+  },
+  {
+   "tarih": "7 Mayıs ve 24 Eylül",
+   "tema": "okonomi",
+   "tittel_tr": "Faiz iki kez yükseldi",
+   "tittel_no": "Renta gikk opp to ganger",
+   "tr": "Merkez Bankası (Norges Bank) politika faizini mayısta yüzde 4,25’e, eylülde yüzde 4,5’e çıkardı. Faiz yükselince ev kredisi olanların aylık ödemesi genelde artar.",
+   "no": "Norges Bank satte opp renta i mai og i september. Da må mange betale mer for boliglånet.",
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Norges_Bank%2C_2024.jpg/960px-Norges_Bank%2C_2024.jpg",
+    "kreditt": "Ssu",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Norges_Bank,_2024.jpg",
+    "alt": "Norges Bank’ın Oslo’daki binası"
+   },
+   "kilde": {
+    "navn": "NTB / Romsdals Budstikke: Norveç’in haber yılı",
+    "url": "https://www.rbnett.no/nyheter/norgeogverden/n/z0rAPr/sorg-skandaler-og-seiersrus-dette-var-det-norske-nyhetsaaret-2026"
+   }
+  },
+  {
+   "tarih": "15 Haziran",
+   "tema": "rett",
+   "tittel_tr": "Marius Borg Høiby davasında karar",
+   "tittel_no": "Dom i saken mot Marius Borg Høiby",
+   "tr": "Oslo mahkemesi, Mette-Marit’in oğlu Marius Borg Høiby’yi 4 yıl hapse mahkûm etti. Mahkeme onu iki tecavüz suçlamasından akladı, başka suçlardan suçlu buldu. Karar temyiz edildi; yani henüz kesinleşmedi.",
+   "no": "Oslo tingrett dømte Marius Borg Høiby til fire års fengsel. Dommen er anket.",
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Oslo_tinghus.jpg/960px-Oslo_tinghus.jpg",
+    "kreditt": "Mahlum",
+    "lisens": "Public domain",
+    "lisens_url": "https://commons.wikimedia.org/wiki/File:Oslo_tinghus.jpg",
+    "side": "https://commons.wikimedia.org/wiki/File:Oslo_tinghus.jpg",
+    "alt": "Oslo Adliyesi"
+   },
+   "kilde": {
+    "navn": "NTB / Romsdals Budstikke: Norveç’in haber yılı",
+    "url": "https://www.rbnett.no/nyheter/norgeogverden/n/z0rAPr/sorg-skandaler-og-seiersrus-dette-var-det-norske-nyhetsaaret-2026"
+   }
+  },
+  {
+   "tarih": "17 Haziran",
+   "tema": "helse",
+   "tittel_tr": "Mette-Marit’e akciğer nakli yapıldı",
+   "tittel_no": "Mette-Marit fikk nye lunger",
+   "tr": "O gün hâlâ veliaht prenses olan Mette-Marit’e Oslo’daki Rikshospitalet’te akciğer nakli yapıldı. Ameliyat başarılı geçti. 14 Temmuz’da hastaneden çıktı; ağustosun sonunda da kraliçe oldu.",
+   "no": "Mette-Marit fikk nye lunger på Rikshospitalet. I juli kunne hun reise hjem.",
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Kronprinsesse_Mette_Marit_p%C3%A5_bes%C3%B8k_i_Spr%C3%A5kkafeen_%2826787421834%29.jpg/960px-Kronprinsesse_Mette_Marit_p%C3%A5_bes%C3%B8k_i_Spr%C3%A5kkafeen_%2826787421834%29.jpg",
+    "kreditt": "Bergen Offentlige Bibliotek",
+    "lisens": "CC BY 2.0",
+    "lisens_url": "https://creativecommons.org/licenses/by/2.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Kronprinsesse_Mette_Marit_p%C3%A5_bes%C3%B8k_i_Spr%C3%A5kkafeen_(26787421834).jpg",
+    "alt": "Mette-Marit bir dil kafesinde konuklarla konuşuyor (arşiv)"
+   },
+   "kilde": {
+    "navn": "Kraliyet Sarayı",
+    "url": "https://www.royalcourt.no/press/press-releases/the-crown-princess-has-undergone-a-lung-transplant"
+   }
+  },
+  {
+   "tarih": "17 Temmuz",
+   "tema": "krim",
+   "tittel_tr": "Krokstadelva: 118 ev yandı",
+   "tittel_no": "118 boliger brant i Krokstadelva",
+   "tr": "Drammen’in Krokstadelva semtinde çıkan yangın yakın tarihin en büyük yangını oldu. 118 ev yandı, söndürme çalışması günlerce sürdü.",
+   "no": "En stor brann startet i Krokstadelva ved Drammen. 118 boliger brant ned.",
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Brann_i_Krokstadelva_sett_fra_Berg_i_Vestfossen.jpg/960px-Brann_i_Krokstadelva_sett_fra_Berg_i_Vestfossen.jpg",
+    "kreditt": "Eao",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Brann_i_Krokstadelva_sett_fra_Berg_i_Vestfossen.jpg",
+    "alt": "Krokstadelva’daki yangının dumanı, uzaktan, 17 Temmuz 2026"
+   },
+   "odak": 68,
+   "kilde": {
+    "navn": "NTB / Romsdals Budstikke: Norveç’in haber yılı",
+    "url": "https://www.rbnett.no/nyheter/norgeogverden/n/z0rAPr/sorg-skandaler-og-seiersrus-dette-var-det-norske-nyhetsaaret-2026"
+   }
+  },
+  {
+   "tarih": "28 Ağustos",
+   "tema": "samfunn",
+   "tittel_tr": "Kral Harald hayatını kaybetti",
+   "tittel_no": "Kong Harald døde",
+   "tr": "Kral V. Harald 28 Ağustos sabahı 89 yaşında öldü. 35 yıl tahtta kalmıştı. İnsanlar Saray’ın önüne çiçek ve bayrak bıraktı. Cenazesi 9 Eylül’de Oslo Katedrali’nden kalktı.",
+   "no": "Kong Harald døde 28. august. Han ble 89 år og var konge i 35 år. Mange la ned blomster foran Slottet.",
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Det_kongelige_slott_i_Oslo_og_slottsplassen_etter_Kong_Harald_Vs_d%C3%B8d.jpg/960px-Det_kongelige_slott_i_Oslo_og_slottsplassen_etter_Kong_Harald_Vs_d%C3%B8d.jpg",
+    "kreditt": "Sivbenteu",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Det_kongelige_slott_i_Oslo_og_slottsplassen_etter_Kong_Harald_Vs_d%C3%B8d.jpg",
+    "alt": "Oslo’daki Saray’ın önünde Kral Harald için bırakılan çiçekler ve bayraklar, 2026"
+   },
+   "kilde": {
+    "navn": "NTB / Romsdals Budstikke: Norveç’in haber yılı",
+    "url": "https://www.rbnett.no/nyheter/norgeogverden/n/z0rAPr/sorg-skandaler-og-seiersrus-dette-var-det-norske-nyhetsaaret-2026"
+   }
+  },
+  {
+   "tarih": "1 Eylül",
+   "tema": "politikk",
+   "tittel_tr": "Yeni kral: VIII. Haakon",
+   "tittel_no": "Haakon ble Norges nye konge",
+   "tr": "Haakon, babası ölünce kral oldu ve 1 Eylül’de Storting’de anayasaya bağlılık yemini etti. Kızı Ingrid Alexandra artık veliaht prenses: sıradaki hükümdar o olacak.",
+   "no": "Haakon er Norges nye konge. Han avla ed i Stortinget 1. september. Ingrid Alexandra er kronprinsesse.",
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/King_Haakon_VIII_leaves_Stortinget.jpg/960px-King_Haakon_VIII_leaves_Stortinget.jpg",
+    "kreditt": "Birgit Fostervold",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:King_Haakon_VIII_leaves_Stortinget.jpg",
+    "alt": "Kral Haakon yemin töreninin ardından Storting’den çıkıyor, 1 Eylül 2026"
+   },
+   "kilde": {
+    "navn": "Stortinget",
+    "url": "https://stortinget.no/no/Hva-skjer-pa-Stortinget/Nyhetsarkiv/Hva-skjer-nyheter/2025-2026/kong-haakon-avla-ed-for-stortinget/"
+   }
+  },
+  {
+   "tarih": "18 Eylül – 17 Ekim",
+   "tema": "trafikk",
+   "tittel_tr": "Trenler bir ay durdu",
+   "tittel_no": "Togstreiken varte i en måned",
+   "tr": "Ücret görüşmeleri anlaşmasız bitince makinistler greve çıktı. Grev dört hafta sürdü, birçok sefer iptal oldu. Taraflar 17 Ekim sabahı anlaştı ve trenler yavaş yavaş geri döndü.",
+   "no": "Lokførerne streiket i fire uker. Mange tog sto stille. 17. oktober ble partene enige.",
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/FLIRT_Type_75-09_Vy_colors_at_Oslo_S.jpg/960px-FLIRT_Type_75-09_Vy_colors_at_Oslo_S.jpg",
+    "kreditt": "Taara001",
+    "lisens": "CC BY 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:FLIRT_Type_75-09_Vy_colors_at_Oslo_S.jpg",
+    "alt": "Oslo S istasyonunda bir Vy treni"
+   },
+   "kilde": {
+    "navn": "Vy",
+    "url": "https://www.vy.no/vygruppen/presse-og-nyheter/2026/3472966"
+   }
+  },
+  {
+   "tarih": "8 Ekim",
+   "tema": "teknologi",
+   "tittel_tr": "Telefonlar sustu, trenler durdu",
+   "tittel_no": "Mobilnettet sviktet",
+   "tr": "Telenor’daki arıza yüzünden birçok kişi iki saatten uzun süre telefonla konuşamadı. Acil numaralar da etkilendi, ülkedeki bütün trenler durdu. O günden sonra herkes aynı şeyi sordu: Telefon çalışmazsa ne yaparız?",
+   "no": "Mange kunne ikke ringe 8. oktober. Nødnumrene hadde problemer, og alle tog stoppet.",
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Telenor%2C_Fornebu%2C_2013.jpg/960px-Telenor%2C_Fornebu%2C_2013.jpg",
+    "kreditt": "Ssu",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Telenor,_Fornebu,_2013.jpg",
+    "alt": "Telenor’un Fornebu’daki merkezi"
+   },
+   "kilde": {
+    "navn": "Telenor / NTB",
+    "url": "https://kommunikasjon.ntb.no/pressemelding/19108449/oppdatering-om-feil-i-mobilnettet-torsdag-8-oktober?publisherId=17848695"
+   }
+  },
+  {
+   "tarih": "9 Ekim",
+   "tema": "politikk",
+   "tittel_tr": "Nobel Barış Ödülü Navi Pillay’a",
+   "tittel_no": "Navi Pillay fikk Nobels fredspris",
+   "tr": "Güney Afrikalı hukukçu Navi Pillay, uluslararası hukuk ve barış için yaptığı çalışmalarla ödüle değer görüldü. Pillay 2008–2014 arasında BM İnsan Hakları Yüksek Komiseri’ydi. Ödül töreni her yıl olduğu gibi 10 Aralık’ta Oslo’daydı.",
+   "no": "Navi Pillay fra Sør-Afrika fikk Nobels fredspris. Hun er jurist og har jobbet for menneskerettigheter.",
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Haakon_VIII_and_Ingrid_Alexandra%2C_Crown_Princess_of_Norway_at_the_2026_Nobel_Peace_Prize_Ceremony-4.jpg/960px-Haakon_VIII_and_Ingrid_Alexandra%2C_Crown_Princess_of_Norway_at_the_2026_Nobel_Peace_Prize_Ceremony-4.jpg",
+    "kreditt": "Jonathan Mazin",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Haakon_VIII_and_Ingrid_Alexandra,_Crown_Princess_of_Norway_at_the_2026_Nobel_Peace_Prize_Ceremony-4.jpg",
+    "alt": "Kral Haakon ve Veliaht Prenses Ingrid Alexandra Nobel Barış Ödülü töreninde, Oslo, 2026"
+   },
+   "kilde": {
+    "navn": "Euronews",
+    "url": "https://www.euronews.com/2026/10/09/jurist-navi-pillay-wins-nobel-peace-prize-for-2026"
+   }
+  }
+ ],
+ "not": "Fotoğrafların bir kısmı olayın kendisini değil, o yeri ya da konuyu gösterir."
+}
