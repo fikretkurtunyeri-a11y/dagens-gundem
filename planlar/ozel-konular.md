@@ -91,7 +91,7 @@ Henüz yazılmamış olanlar (24 Aralık'ta kaynaktan okundu):
 Sitede zaten yazılanlar (yalnızca kısa hatırlatma): NAV tutarları `2026-12-23-nav-satser`, NAV üst itiraz `2026-12-24-nav-anke`, tercüman kuralı `2026-12-23-tolk`, Norgespris `2026-12-23-norgespris` (sipariş 5–20 Ocak), HMS kartı `2026-12-24-hms-kort`.
 
 ## 30 Aralık Çarşamba – Norveç'te kaç Mehmet, kaç Ayşe var?
-Fikret onayladı. Neşeli haber, `"seksjon": "norge"`, tema `samfunn`, `"konular": ["eglence"]` ve mutlaka **`"arac": "isim"`**: arama kutusu haberin içinde çıkar, okur kendi adını sitemizde arar (sayfası `#/isim`). Metnin sonunda okuru kutuya çağır; dışarı yönlendirme.
+Fikret onayladı. Neşeli haber, `"seksjon": "norge"`, tema `samfunn`, `"konular": ["eglence"]` ve mutlaka **`"arac": "isim"`**: arama kutusu haberin içinde çıkar, okur kendi adını sitemizde arar. Haber «Rakamlarla Norveç» türünde görünür ve Öğren'deki aynı adlı klasöre kendiliğinden düşer; isim araması o güne kadar Öğren'de yoktur. Metnin sonunda okuru kutuya çağır; dışarı yönlendirme.
 - `kilde`: SSB, [Navn](https://www.ssb.no/navn) (buluttan açılıyor). `publisert` = o sabahın saati. `ord` cümlesi için o sayfadaki Norveççe metin: «Alle navn med mer enn tre navnebærere gir treff i navnesøket.»
 - Sayılar 31 Aralık 2025 durumu; Norveç'te nüfusa kayıtlı olanlar, yalnızca **ilk ad** sayılır. Parantezdeki sayılar adlarda 2013, soyadlarında 2018 sonu. Hepsi `data/isim.json`'da; yazarken oradan ya da `#/isim` sayfasından yeniden bak.
 - Erkek: Mehmet 615 (493), Emre 485 (250), Ahmet 407 (306), Murat 235, Ömer 200 («Ømer» yazılışı), Hüseyin 170 («Huseyin»), Hakan 165.
@@ -104,6 +104,6 @@ Fikret onayladı. Neşeli haber, `"seksjon": "norge"`, tema `samfunn`, `"konular
 
 ## 2 Ocak 2027 Cumartesi – Plakadaki harfler ne anlatıyor?
 Fikret 24 Aralık 2026'da onayladı; gün 31 Aralık'tan buraya alındı, 31 Aralık almanağın. **Haber hazır**: `planlar/2027-01-02-bilskilt.json`. Sabah güncellemesinde nesneyi olduğu gibi bugünün `artikler` listesine kopyala, yalnızca `publisert`i ekle (o sabahın saati; build `eklendi`yi kendisi yazar).
-- Haberin `"arac": "plaka"` alanı kalsın: plaka aracını haberin içinde bu gösterir ve Öğren'deki «Plaka nereden?» kutusu da bu haberle birlikte ortaya çıkar. Araç o güne kadar yalnızca `#/plaka` adresinden açılır.
+- Haberin `"arac": "plaka"` alanı kalsın: plaka aracını haberin içinde bu gösterir. Haber «Rakamlarla Norveç» türünde görünür ve Öğren'deki aynı adlı klasöre kendiliğinden düşer. Araç o güne kadar yalnızca `#/plaka` adresinden açılır.
 - Kaynaklar 24 Aralık'ta okundu (curl ile değil, WebFetch ile): [SNL](https://snl.no/norske_bilkjennetegn), [Statens vegvesen: harfler](https://www.vegvesen.no/kjoretoy/eie-og-vedlikeholde/skilt/skiltserier/), [kişisel plaka](https://www.vegvesen.no/kjoretoy/eie-og-vedlikeholde/skilt/personlig-skilt/). Yayından önce yalnızca kişisel plaka fiyatını (9.000 kron) son sayfadan yeniden kontrol et (yılbaşında değişmiş olabilir); açılmazsa fiyat cümlesini çıkar.
 - Eğlenceli haber sayılır (`eglence`), o sabahın eğlence payı budur.
