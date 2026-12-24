@@ -676,9 +676,10 @@
 
   // ---------- Tarihte bugün ----------
   // Olaylar data/tarihte/YYYY-MM.json içinde güne bağlıdır ve önceden yazılır; yeni gün gece yarısı kendiliğinden açılır.
-  const TB_YER = { norge: "Norveç", turkiye: "Türkiye", dunya: "Dünya" }, TB_GUN = 7; // bir seferde gösterilen eski gün
+  const TB_YER = { norge: "Norveç", dunya: "Dünya" }, TB_GUN = 7; // bir seferde gösterilen eski gün
   const tbGunleri = async () => ((await getIndex()).tarihte || []).filter(g => g <= bugunku()); // yeniden eskiye, yarınınki görünmez
-  const tbOlaylar = async gun => (await getJSON(`data/tarihte/${gun.slice(0, 7)}.json`))[gun] || [];
+  const tbYil = o => (/^MÖ/.test(o.yil) ? -1 : 1) * Number((String(o.yil).match(/\d+/) || [0])[0]); // «900'ler» → 900
+  const tbOlaylar = async gun => ((await getJSON(`data/tarihte/${gun.slice(0, 7)}.json`))[gun] || []).slice().sort((a, b) => tbYil(a) - tbYil(b)); // eskiden yeniye
   const tbYer = o => `<span class="tb-yer tb-${esc(o.yer)}">${esc(TB_YER[o.yer])}</span>`;
   const tbIc = o => `<p>${esc(o.tr)}</p>
         <div class="no-box"><span class="lbl">Lett norsk · A2–B1</span><p lang="nb">${esc(o.no)}</p></div>
@@ -688,7 +689,7 @@
   async function tbKart() {
     try {
       const gun = bugunku(), l = (await tbGunleri())[0] === gun ? await tbOlaylar(gun) : [];
-      return l.length ? `<a class="kose-kart sec-tarih" href="#/tarihte-bugun"><small>📜 Tarihte bugün · ${esc(trShort(gun))}</small><b>${esc(l[0].yil)}: ${esc(l[0].tittel_tr)}</b><i lang="nb">${esc(l[0].tittel_no)}</i><span>${l.length} olay: Norveç, Türkiye ve dünyadan</span></a>` : "";
+      return l.length ? `<a class="kose-kart sec-tarih" href="#/tarihte-bugun"><small>📜 Tarihte bugün · ${esc(trShort(gun))}</small><b>${esc(l[0].yil)}: ${esc(l[0].tittel_tr)}</b><i lang="nb">${esc(l[0].tittel_no)}</i><span>${l.length} olay: Norveç'ten ve dünyadan</span></a>` : "";
     } catch (e) { return ""; }
   }
   async function renderTarihte() {
@@ -696,7 +697,7 @@
     if (!gun) { app.innerHTML = back + `<h1>📜 Tarihte bugün</h1><p class="muted">Henüz bir şey yok. Biraz sonra yeniden bak.</p>`; return; }
     const eski = gunler.slice(1), olaylar = await tbOlaylar(gun);
     const eskiHtml = async l => (await Promise.all(l.map(async g => `<section class="prat-gun"><h3>${esc(trDate(g))}</h3>${(await tbOlaylar(g)).map(tbSatir).join("")}</section>`))).join("");
-    app.innerHTML = `<div class="tb" data-tb="${esc(bugunku())}">${back}<div class="sechead"><div class="issue-date">${esc(trShort(gun))}</div><h1>📜 ${gun === bugunku() ? "Tarihte bugün" : "Tarihte o gün"}</h1><p class="muted">Bu tarihte Norveç'te, Türkiye'de ve dünyada neler oldu?</p></div>
+    app.innerHTML = `<div class="tb" data-tb="${esc(bugunku())}">${back}<div class="sechead"><div class="issue-date">${esc(trShort(gun))}</div><h1>📜 ${gun === bugunku() ? "Tarihte bugün" : "Tarihte o gün"}</h1><p class="muted">Bu tarihte Norveç'te ve dünyada neler oldu?</p></div>
       <div class="tb-liste">${olaylar.map(o => `<article class="tb-olay"><div class="tb-bas"><span class="tb-yil">${esc(o.yil)}</span>${tbYer(o)}<span class="tb-ikon" aria-hidden="true">${esc(o.ikon)}</span></div>
         <h2>${esc(o.tittel_tr)}</h2><p class="no-title" lang="nb">${esc(o.tittel_no)}</p>${tbIc(o)}</article>`).join("")}</div>
       ${eski.length ? `<h2 class="tb-eski">Önceki günler</h2><p class="muted">Bir olaya dokun, ayrıntısı açılsın.</p><div class="tb-gunler">${await eskiHtml(eski.slice(0, TB_GUN))}</div>

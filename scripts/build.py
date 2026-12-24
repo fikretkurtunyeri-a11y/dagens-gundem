@@ -177,8 +177,10 @@ def build_history():
                 mangler = [k for k in TARIHTE_FELT if not o.get(k)]
                 if mangler:
                     fail(f"{hvor} «{o.get('tittel_tr', '?')}» mangler {', '.join(mangler)}")
-                if o["yer"] not in ("norge", "turkiye", "dunya") or o["tur"] not in ("ciddi", "ilginc", "komik"):
+                if o["yer"] not in ("norge", "dunya") or o["tur"] not in ("ciddi", "ilginc", "komik"):
                     fail(f"{hvor} «{o['tittel_tr']}» har ukjent 'yer' eller 'tur'")
+                if not re.search(r"\d", str(o["yil"])):
+                    fail(f"{hvor} «{o['tittel_tr']}»: 'yil' må ha et årstall (rekkefølgen kommer av det)")
                 if not o["kilde"].get("navn") or not o["kilde"].get("url", "").startswith("https://"):
                     fail(f"{hvor} «{o['tittel_tr']}»: kilde må ha navn og https-url")
             if len(olaylar) < 3 or 2 * sum(o["yer"] == "norge" for o in olaylar) < len(olaylar):
