@@ -1,14 +1,8 @@
 {
- "gun": "2026-12-25",
- "ikon": "🏠",
- "konu": "Kira",
- "tittel_tr": "Norveç'te kira ne kadar?",
- "tittel_no": "Hva koster det å leie bolig i Norge?",
  "sayi": 12370,
  "birim": "kron",
  "sayi_tr": "2026'da iki odalı bir evin ortalama aylık kirası",
  "sayi_no": "Gjennomsnittlig leie for en toroms bolig i 2026",
- "tr": "Norveç İstatistik Kurumu (SSB) her yıl binlerce kiracıya ne kadar kira ödediğini soruyor. 2026'nın sonuçları 21 Aralık'ta açıklandı: İki odalı bir evin aylık kirası ülke genelinde ortalama 12.370 kron.\n\n«İki oda» derken mutfak ve banyo sayılmıyor. Yani salon ve bir yatak odası, Türkiye'deki söyleyişle 1+1. Nerede oturduğun çok şey değiştiriyor: İki odalı ev Oslo ve Bærum'da 16.190 kron, 2.000'den az nüfuslu yerlerde 7.660 kron.",
  "bloklar": [
   {
    "tip": "cubuk",
@@ -180,7 +174,6 @@
    "metin": "SSB kira yasasını (husleieloven) şöyle özetliyor: Kira en erken 12 ayda bir değişebilir. Artış, genel fiyat artışını (konsumprisindeksen, KPI) geçemez. En az bir ay önce yazılı haber vermek gerekir.\n\nÖrnek: Kiran 10.000 kron ve en son Kasım 2025'te değişti diyelim. Fiyatlar Kasım 2026'ya kadar yüzde 3,3 arttı. Yeni kira en çok yaklaşık 10.330 kron olabilir. Kendi kiran için SSB'nin ücretsiz hesaplayıcısı var, linki aşağıda.\n\nBir istisna var: Kira en az iki yıl altı ay boyunca yalnızca KPI'ye göre değiştiyse, iki taraf da onu bölgedeki benzer evlerin kirasına (gjengs leie) göre ayarlamayı isteyebilir. Bunun için altı ay önceden yazılı bildirim gerekir. Bu genel bilgidir; kendi durumun için sözleşmene ve resmi kaynaklara bak."
   }
  ],
- "no": "Mange i Norge leier bolig. SSB spør leietakere hvert år hva de betaler. I 2026 koster en toroms bolig i gjennomsnitt 12 370 kroner i måneden. I Oslo og Bærum er leien mye høyere, 16 190 kroner. På små steder er det billigere å leie. Utleieren kan øke leien én gang i året, men ikke mer enn prisene i samfunnet har økt. Du må få skriftlig beskjed minst én måned før.",
  "kaynaklar": [
   {
    "navn": "SSB: Leiemarkedsundersøkelsen, 21 Aralık 2026",

@@ -1,6 +1,35 @@
 {
- "oppdatert": "2026-12-24T18:51:31+01:00",
+ "oppdatert": "2026-12-25T00:20:47+01:00",
  "haberler": [
+  {
+   "id": "2026-12-24-kira-ne-kadar",
+   "seksjon": "norge",
+   "tema": "okonomi",
+   "tittel_tr": "Norveç'te kira ne kadar?",
+   "tittel_no": "Hva koster det å leie bolig i Norge?",
+   "publisert": "2026-12-25T00:20:47+01:00",
+   "eklendi": "2026-12-25T00:20:47+01:00",
+   "dato": "2026-12-24",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Funkis_kvit_boligblokk_Gj%C3%B8vik_Viken_strand.JPG/960px-Funkis_kvit_boligblokk_Gj%C3%B8vik_Viken_strand.JPG",
+    "kreditt": "Øyvind Holmstad",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Funkis_kvit_boligblokk_Gj%C3%B8vik_Viken_strand.JPG",
+    "alt": "Gjøvik'te beyaz bir apartman"
+   },
+   "konular": [
+    "hak"
+   ],
+   "ilgili": [
+    "2026-12-23-faktura-grimstad"
+   ],
+   "rakam": {
+    "sayi": 12370,
+    "birim": "kron"
+   }
+  },
   {
    "id": "2026-12-24-nisse-e6",
    "seksjon": "norge",

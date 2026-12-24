@@ -20,7 +20,7 @@ REQUIRED = ["id", "seksjon", "tema", "tittel_tr", "tittel_no", "tr", "bakgrunn",
 SITE = "https://dagensgundem.web.app/"  # paylaşılan adres; eski github.io adresi de aynı siteyi gösterir
 # Keşfet araması; assets/app.js içindeki KONU ve YER ile aynı olmalı.
 KONULAR = {"hak", "is", "suc", "siyaset", "toplum", "saglik", "egitim", "sanat", "spor", "ulasim", "teknoloji", "savas", "eglence"}
-ARACLAR = {"isim", "plaka"}  # haberin içinde gösterilen araçlar ("arac"); assets/app.js içindeki ARACLAR ile aynı olmalı
+ARACLAR = {"isim", "maas", "plaka"}  # haberin içinde gösterilen araçlar ("arac"); assets/app.js içindeki ARACLAR ile aynı olmalı
 YERLER = {"agder", "arendal", "grimstad", "lillesand", "kristiansand", "tvedestrand", "risor", "froland",
           "birkenes", "amli", "gjerstad", "vegarshei"}
 # Günün köşe yazısı ("kose", dosyanın en üst düzeyinde); id her zaman <dato>-kose
@@ -53,7 +53,7 @@ def stamp_added(issue, path):
         path.write_text(json.dumps(issue, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
 
-def build_feed(issues):
+def build_feed(issues, rakamlar):
     """One stream across all days: latest site update first, then original publication time within each update."""
     items = []
     for i in issues:
@@ -68,13 +68,15 @@ def build_feed(issues):
                 item["dosya"] = dosya_minutter(a)
             if a.get("etki"):
                 item["etki"] = True
+            if a.get("rakam"):
+                item["rakam"] = {k: rakamlar[a["rakam"]][k] for k in ("sayi", "birim")}
             items.append(item)
     items.sort(key=lambda a: (parse_time(a["eklendi"]), parse_time(a["publisert"])), reverse=True)
     updated = max((i["oppdatert"] for i in issues if i.get("oppdatert")), key=parse_time)
     return {"oppdatert": updated, "haberler": items}
 
 
-def build_search(issues):
+def build_search(issues, rakamlar):
     """Search text per month (data/arama/YYYY-MM.json), fetched only when someone searches."""
     months = {}
     for i in issues:
@@ -83,6 +85,9 @@ def build_search(issues):
             d, etki = a.get("dosya") or {}, a.get("etki") or {}
             ek = [d.get("no", "")] + [b["baslik"] + " " + b["metin"] for b in d.get("bolumler", [])]
             ek += [x["s"] + " " + x["c"] for x in etki.get("sorular", [])]
+            if a.get("rakam"):
+                r = rakamlar[a["rakam"]]
+                ek += [r["sayi_tr"], r["sayi_no"]] + [b["baslik"] + " " + b.get("metin", "") for b in r["bloklar"]]
             months.setdefault(i["dato"][:7], {})[a["id"]] = " ".join([a["tr"], a["bakgrunn"], a["no"], words, a["kilde"]["navn"], *ek]).strip()
     out = ROOT / "data" / "arama"
     out.mkdir(exist_ok=True)
@@ -194,22 +199,20 @@ def build_history():
     return sorted(gunler, reverse=True)
 
 
-RAKAM_FELT = ("gun", "ikon", "konu", "tittel_tr", "tittel_no", "sayi", "birim", "sayi_tr", "sayi_no", "tr", "bloklar", "no", "kaynaklar")
+RAKAM_FELT = ("sayi", "birim", "sayi_tr", "sayi_no", "bloklar", "kaynaklar")
 
 
-def build_numbers():
-    """Check the weekly «Rakamlarla Norveç» topics (data/rakamlar/<Friday>.json) and return their cards, newest first.
+def load_numbers(issues):
+    """Check the figures behind the «Rakamlarla Norveç» stories (data/rakamlar/<topic>.json) and return {topic: figures}.
 
-    Topics may be written ahead; the site shows one from midnight on its date.
+    A story uses them with "rakam": "<topic>"; a topic is only shown on the site once its story is published.
     """
-    konular = []
-    for f in sorted((ROOT / "data" / "rakamlar").glob("*.json"), reverse=True):
+    konular = {}
+    for f in sorted((ROOT / "data" / "rakamlar").glob("*.json")):
         hvor, r = f"rakamlar/{f.name}", json.loads(f.read_text(encoding="utf-8"))
         mangler = [k for k in RAKAM_FELT if not r.get(k)]
         if mangler:
             fail(f"{hvor} mangler {', '.join(mangler)}")
-        if r["gun"] != f.stem or datetime.date.fromisoformat(f.stem).weekday() != 4:
-            fail(f"{hvor}: 'gun' må være lik filnavnet, og dagen må være en fredag")
         tall = lambda x: isinstance(x, (int, float)) and not isinstance(x, bool)
         if not tall(r["sayi"]):
             fail(f"{hvor}: 'sayi' må være et tall uten punktum")
@@ -226,11 +229,16 @@ def build_numbers():
                 fail(f"{navn}: ugyldig blokk (tip: cubuk, cizgi, tablo eller metin; se siste fil)")
         if not any(b["tip"] in ("cubuk", "cizgi") for b in r["bloklar"]) or not any(b["tip"] == "tablo" for b in r["bloklar"]):
             fail(f"{hvor} må ha minst én grafikk og én tabell")
-        konular.append({k: r[k] for k in ("gun", "ikon", "konu", "tittel_tr", "tittel_no", "sayi", "birim", "sayi_tr")})
-    idag = datetime.datetime.now(zoneinfo.ZoneInfo("Europe/Oslo")).date()
-    fredag = (idag - datetime.timedelta(days=(idag.weekday() - 4) % 7)).isoformat()
-    if fredag not in {k["gun"] for k in konular}:
-        print(f"NOT: «Rakamlarla Norveç» {fredag} yazılmamış (cuma sabahı eklenir, bkz. planlar/rakamlar-konular.md)")
+        konular[f.stem] = r
+    brukt = [a["rakam"] for i in issues for a in i.get("artikler", []) if a.get("rakam")]
+    ukjent = [k for k in brukt if k not in konular]
+    if ukjent or len(brukt) != len(set(brukt)):
+        fail(f"'rakam' må være navnet på en fil i data/rakamlar, og hver fil brukes i bare én sak: {', '.join(ukjent or brukt)}")
+    if set(konular) - set(brukt):
+        print(f"NOT: haberi henüz çıkmayan rakam konuları (sitede görünmez): {', '.join(sorted(set(konular) - set(brukt)))}")
+    uke = (datetime.datetime.now(zoneinfo.ZoneInfo("Europe/Oslo")).date() - datetime.timedelta(days=7)).isoformat()
+    if not any(i["dato"] > uke and (a.get("rakam") or a.get("arac")) for i in issues for a in i.get("artikler", [])):
+        print("NOT: son yedi günde «Rakamlarla Norveç» haberi yok (cuma sabahı eklenir, bkz. planlar/rakamlar-konular.md)")
     return konular
 
 
@@ -239,7 +247,7 @@ def with_kose(issue):
     return issue.get("artikler", []) + ([issue["kose"]] if issue.get("kose") else [])
 
 
-def build_share_pages(issues, rakamlar):
+def build_share_pages(issues):
     """h/<id>.html: title and picture for WhatsApp/Facebook previews; people are sent on to the story."""
     out = ROOT / "h"
     out.mkdir(exist_ok=True)
@@ -285,23 +293,7 @@ def build_share_pages(issues, rakamlar):
 </head><body><p><a href="{to}">{tittel}</a></p></body></html>
 """, encoding="utf-8")
         keep.add(f"{side}.html")
-    for r in rakamlar:
-        ad, to = f"rakam-{r['gun']}.html", f"../#/rakamlar/{r['gun']}"
-        ozet = f"{r['sayi']:,} {r['birim']}: ".translate(str.maketrans(",.", ".,")) + f"{r['sayi_tr']}. Grafikler ve tablolarla."
-        (out / ad).write_text(f"""<!DOCTYPE html>
-<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{e(r['tittel_tr'])} – Dagens Gündem</title>
-<meta name="description" content="{e(ozet)}">
-<meta property="og:type" content="article"><meta property="og:site_name" content="Dagens Gündem">
-<meta property="og:title" content="{e(r['tittel_tr'])}">
-<meta property="og:description" content="{e(ozet)}">
-<meta property="og:url" content="{SITE}h/{ad}">
-<meta property="og:image" content="{SITE}assets/paylas/rakamlar.jpg">
-<meta name="twitter:card" content="summary_large_image">
-<script>location.replace("{to}")</script>
-</head><body><p><a href="{to}">{e(r['tittel_tr'])}</a></p></body></html>
-""", encoding="utf-8")
-        keep.add(ad)
+    keep.add("rakam-2026-12-25.html")  # eldre delt lenke til leiesaken; skrives ikke av build
     for f in out.glob("*.html"):
         if f.name not in keep:
             f.unlink()
@@ -500,7 +492,6 @@ def main():
             for i in issues
         ],
         "tarihte": build_history(),
-        "rakamlar": build_numbers(),
     }
     words, seen = [], set()
     for i in issues:
@@ -516,15 +507,16 @@ def main():
                     "dato": i["dato"], "artikkel": a["id"], "tittel_tr": a["tittel_tr"],
                     "url": a["kilde"]["url"],
                 })
-    feed = build_feed(issues)
+    rakamlar = load_numbers(issues)
+    feed = build_feed(issues, rakamlar)
     warn_gallery_repeats(feed["haberler"])
     (ROOT / "data" / "index.json").write_text(json.dumps(index, ensure_ascii=False, indent=1), encoding="utf-8")
     (ROOT / "data" / "feed.json").write_text(json.dumps(feed, ensure_ascii=False, indent=1), encoding="utf-8")
     (ROOT / "data" / "words.json").write_text(json.dumps(words, ensure_ascii=False, indent=1), encoding="utf-8")
-    build_search(issues)
+    build_search(issues, rakamlar)
     build_prat(issues)
     build_word_game(issues, words)
-    build_share_pages(issues, index["rakamlar"])
+    build_share_pages(issues)
     print(f"OK: {len(issues)} utgave(r), {len(words)} ord, siste {index['latest']}")
     if not issues[0].get("anket"):
         print("NOT: günün anketi yok (sabah güncellemesinde eklenir)")

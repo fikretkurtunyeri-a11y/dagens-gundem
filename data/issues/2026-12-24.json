@@ -1,7 +1,7 @@
 {
   "dato": "2026-12-24",
   "nummer": 4,
-  "oppdatert": "2026-12-24T18:51:31+01:00",
+  "oppdatert": "2026-12-25T00:20:47+01:00",
   "leder_tr": "Bakan, mültecilere on yıla kadar taşınma sınırı önerisini savunuyor; NAV kararlarına üst itiraz yolu 1 Ocak'ta değişiyor. Agder'den: bulunan sanat eserleri, bedava kayaklar ve Risør'ün yan yatan Noel ağacı.",
   "leder_no": "Statsråden forsvarer forslaget om flyttegrense, og ankeregelen hos Nav endres 1. januar. I Agder er stjålet kunst funnet.",
   "artikler": [
@@ -2436,6 +2436,83 @@
         "alt": "Meta'nın akıllı gözlüğündeki küçük kamera (arşiv)"
       },
       "eklendi": "2026-12-24T18:51:31+01:00"
+    },
+    {
+      "id": "2026-12-24-kira-ne-kadar",
+      "seksjon": "norge",
+      "tema": "okonomi",
+      "konular": [
+        "hak"
+      ],
+      "rakam": "kira",
+      "tittel_tr": "Norveç'te kira ne kadar?",
+      "tittel_no": "Hva koster det å leie bolig i Norge?",
+      "tr": "Norveç İstatistik Kurumu (SSB) her yıl binlerce kiracıya ne kadar kira ödediğini soruyor. 2026'nın sonuçları 21 Aralık'ta açıklandı: İki odalı bir evin aylık kirası ülke genelinde ortalama 12.370 kron.\n\n«İki oda» derken mutfak ve banyo sayılmıyor. Yani salon ve bir yatak odası, Türkiye'deki söyleyişle 1+1. Nerede oturduğun çok şey değiştiriyor: İki odalı ev Oslo ve Bærum'da 16.190 kron, 2.000'den az nüfuslu yerlerde 7.660 kron.",
+      "bakgrunn": "SSB bu araştırmayı 2005'ten beri her yıl yapıyor. Tipik kirayı bilmek, yeni ev ararken ya da kira artışı mektubu gelince karşılaştırma yapmayı kolaylaştırıyor. Ama rakamlar ortalama: Evin yeri, durumu ve elektriğin kiraya dahil olup olmaması fiyatı değiştirir. Kendi durumun için sözleşmene ve resmi kaynaklara bak.",
+      "no": "Mange i Norge leier bolig. SSB spør leietakere hvert år hva de betaler. I 2026 koster en toroms bolig i gjennomsnitt 12 370 kroner i måneden. I Oslo og Bærum er leien mye høyere, 16 190 kroner. På små steder er det billigere å leie. Utleieren kan øke leien én gang i året, men ikke mer enn prisene i samfunnet har økt. Du må få skriftlig beskjed minst én måned før.",
+      "ord": [
+        {
+          "no": "husleie",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "ev kirası",
+          "setning": "Loven sier at husleien kan endres hver 12. måned.",
+          "form": "husleien",
+          "setning_tr": "Yasa, kiranın 12 ayda bir değiştirilebileceğini söylüyor."
+        },
+        {
+          "no": "endre",
+          "klasse": "verb",
+          "tr": "değiştirmek",
+          "setning": "I henhold til husleieloven kan husleien endres tidligst ett år etter forrige leiefastsetting.",
+          "form": "endres",
+          "setning_tr": "Kira yasasına göre kira, en erken bir önceki belirlemeden bir yıl sonra değiştirilebilir."
+        },
+        {
+          "no": "varsle",
+          "klasse": "verb",
+          "tr": "önceden haber vermek, bildirmek",
+          "setning": "Dersom husleien skal justeres til gjengs leie, må dette varsles skriftlig med seks måneders frist.",
+          "form": "varsles",
+          "setning_tr": "Kira bölgedeki benzer kiralara göre ayarlanacaksa bu, altı ay önceden yazılı olarak bildirilmelidir."
+        },
+        {
+          "no": "tjeneste",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "hizmet",
+          "setning": "Konsumprisindeksen viser den faktiske utviklingen av priser for varer og tjenester i Norge.",
+          "form": "tjenester",
+          "setning_tr": "Tüketici fiyat endeksi, Norveç'teki mal ve hizmet fiyatlarının gerçek seyrini gösterir."
+        }
+      ],
+      "kilde": {
+        "navn": "SSB",
+        "url": "https://www.ssb.no/priser-og-prisindekser/boligpriser-og-boligprisindekser/statistikk/leiemarkedsundersokelsen",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "2026'da Norveç'te iki odalı bir evin ortalama aylık kirası ne kadar?",
+        "svar": [
+          "8.400 kron",
+          "12.370 kron",
+          "18.900 kron"
+        ],
+        "riktig": 1
+      },
+      "ilgili": [
+        "2026-12-23-faktura-grimstad"
+      ],
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Funkis_kvit_boligblokk_Gj%C3%B8vik_Viken_strand.JPG/960px-Funkis_kvit_boligblokk_Gj%C3%B8vik_Viken_strand.JPG",
+        "kreditt": "Øyvind Holmstad",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Funkis_kvit_boligblokk_Gj%C3%B8vik_Viken_strand.JPG",
+        "alt": "Gjøvik'te beyaz bir apartman"
+      },
+      "publisert": "2026-12-25T00:20:47+01:00",
+      "eklendi": "2026-12-25T00:20:47+01:00"
     }
   ],
   "prat": [
