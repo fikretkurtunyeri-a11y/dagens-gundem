@@ -1,0 +1,280 @@
+{
+ "gun": "2026-12-29",
+ "sira": 3,
+ "ikon": "⚓",
+ "tema": "samfunn",
+ "tittel_tr": "Agder’de 2026: Aslan yavruları, pembe ıstakoz ve 10.000 kişilik maç",
+ "tittel_no": "Agder i 2026: Løveunger, rosa hummer og fotballfest",
+ "giris": "Arendal’dan Risør’e, Lillesand’dan Kristiansand’a: Yaşadığımız yerde bu yıl neler oldu? Üzen haberler de var, gülümsetenler de.",
+ "bilde": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Arendal_Pollen_c.JPG/960px-Arendal_Pollen_c.JPG",
+  "kreditt": "Karl Ragnar GjertsenKrg",
+  "lisens": "CC BY-SA 3.0",
+  "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "side": "https://commons.wikimedia.org/wiki/File:Arendal_Pollen_c.JPG",
+  "alt": "Arendal, Pollen limanı (yazın)"
+ },
+ "olaylar": [
+  {
+   "tarih": "1 Ocak",
+   "tema": "samfunn",
+   "tittel_tr": "Lillesand ve Birkenes büyüyor",
+   "tittel_no": "Flere bor i Lillesand og Birkenes",
+   "tr": "Yıl başında Lillesand’da 11.841, Birkenes’te 5.442 kişi yaşıyordu. İkisi de bir önceki yıldan kalabalık. Lillesand taşınanlarla büyüyor, Birkenes ise doğan bebeklerle.",
+   "no": "Det bor 11 841 mennesker i Lillesand. Mange flytter dit.",
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Lillesand_2009.jpg/960px-Lillesand_2009.jpg",
+    "kreditt": "Espen Seng",
+    "lisens": "CC BY 3.0",
+    "lisens_url": "https://creativecommons.org/licenses/by/3.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Lillesand_2009.jpg",
+    "alt": "Lillesand limanı (2009)"
+   },
+   "kilde": {
+    "navn": "NRK Sørlandet",
+    "url": "https://www.nrk.no/sorlandet/1.17911580"
+   }
+  },
+  {
+   "tarih": "29 Nisan",
+   "tema": "natur",
+   "tittel_tr": "Dyreparken’de dört aslan yavrusu",
+   "tittel_no": "Fire løveunger i Dyreparken",
+   "tr": "Kristiansand’daki hayvanat bahçesinde Kira ile Mufasa’nın dört yavrusu doğdu. Evet, babanın adı gerçekten Mufasa. Yavrular doğduğunda bir iki kiloydu; bir aylıkken koşmaya başlıyorlar.",
+   "no": "Løvene Kira og Mufasa fikk fire unger i Dyreparken. De små løvene veide bare en eller to kilo.",
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Two_Lion_Cubs_Across.jpg/960px-Two_Lion_Cubs_Across.jpg",
+    "kreditt": "Eric Kilby",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Two_Lion_Cubs_Across.jpg",
+    "alt": "İki aslan yavrusu (Dyreparken’deki yavrular değil)"
+   },
+   "kilde": {
+    "navn": "NRK Sørlandet",
+    "url": "https://www.nrk.no/sorlandet/1.17866838"
+   }
+  },
+  {
+   "tarih": "Mayıs",
+   "tema": "okonomi",
+   "tittel_tr": "Arendal’ın pil fabrikası Morrow iflas etti",
+   "tittel_no": "Morrow gikk konkurs",
+   "tr": "Batarya fabrikası Morrow iflas etti, 210 çalışanın hepsi işten çıkarıldı; 80’ine geçici iş önerildi. Ağustosta Amerikan şirketi Lyten devralmak için niyet anlaşması imzaladı. Şirket, yeni bir fabrikanın başlangıçta 70 kişiye iş sağlayabileceğini söylüyor; kesinleşmiş değil.",
+   "no": "Batterifabrikken Morrow gikk konkurs. Alle de 210 ansatte mistet jobben.",
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Lithium-ion_batteries_%2832206461334%29.jpg/960px-Lithium-ion_batteries_%2832206461334%29.jpg",
+    "kreditt": "Oak Ridge National Laboratory",
+    "lisens": "CC BY 2.0",
+    "lisens_url": "https://creativecommons.org/licenses/by/2.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Lithium-ion_batteries_(32206461334).jpg",
+    "alt": "Laboratuvarda lityum iyon pil inceleyen bir araştırmacı (Morrow değil)"
+   },
+   "kilde": {
+    "navn": "NRK Sørlandet",
+    "url": "https://www.nrk.no/sorlandet/1.18068570"
+   }
+  },
+  {
+   "tarih": "23 Haziran",
+   "tema": "teknologi",
+   "tittel_tr": "Arendal arsasını 600 milyona satıyor",
+   "tittel_no": "Arendal selger tomt for 600 millioner",
+   "tr": "Belediye, Longum Nord’daki arsayı veri merkezi kurmak isteyen Bulk şirketine 600 milyon krona satmak için anlaştı. Arsayı 200 milyona almıştı. Belediye bu parayla borç ödemek istiyor; eleştirenler elektrik ve su tüketimine dikkat çekiyor.",
+   "no": "Arendal kommune selger en tomt for 600 millioner kroner. Der skal det komme et datasenter.",
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/CERN_Server_03.jpg/960px-CERN_Server_03.jpg",
+    "kreditt": "Florian Hirzinger - www.fh-ap.com",
+    "lisens": "CC BY-SA 3.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "side": "https://commons.wikimedia.org/wiki/File:CERN_Server_03.jpg",
+    "alt": "Bir veri merkezinin içi (CERN, İsviçre)"
+   },
+   "kilde": {
+    "navn": "NRK Sørlandet",
+    "url": "https://www.nrk.no/sorlandet/1.17933001"
+   }
+  },
+  {
+   "tarih": "25 Haziran",
+   "tema": "kultur",
+   "tittel_tr": "Dyreparken 60 yaşında",
+   "tittel_no": "Dyreparken fylte 60 år",
+   "tr": "Hayvanat bahçesi 25 Haziran 1966’da açılmıştı. Doğum günü pasta, gösteri ve yeni şempanze eviyle kutlandı. Bugün parkta yıl boyu 200, sezonda 1.400’den fazla kişi çalışıyor.",
+   "no": "Dyreparken i Kristiansand fylte 60 år. De feiret med kake og et nytt hus for sjimpansene.",
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Panthera_tigris_kristiansand_dyrepark_IMG_4042.JPG/960px-Panthera_tigris_kristiansand_dyrepark_IMG_4042.JPG",
+    "kreditt": "Bjoertvedt",
+    "lisens": "CC BY-SA 3.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Panthera_tigris_kristiansand_dyrepark_IMG_4042.JPG",
+    "alt": "Kristiansand Dyreparken’de dinlenen bir kaplan (arşiv)"
+   },
+   "kilde": {
+    "navn": "NRK Sørlandet",
+    "url": "https://www.nrk.no/sorlandet/1.17935092"
+   }
+  },
+  {
+   "tarih": "Temmuz",
+   "tema": "sport",
+   "tittel_tr": "Kristiansand maçı hep birlikte izledi",
+   "tittel_no": "Kristiansand så VM sammen",
+   "tr": "Norveç–Brezilya maçı için Odderøya’daki açık hava sahnesine 10.000 bilet daha çıkarıldı. Organizatöre göre biletleri yalnızca futbolseverler istemiyordu: «Dikiş kulüpleri bile geliyor.» Lillesand’da çeyrek final için ortaokulun salonuna dev ekran kuruldu, giriş ücretsizdi.",
+   "no": "Mange i Kristiansand så VM-kampene sammen på storskjerm. Det var 10 000 nye billetter til kampen mot Brasil.",
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Gravanekanalen_16.jpg/960px-Gravanekanalen_16.jpg",
+    "kreditt": "Carsten R D",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Gravanekanalen_16.jpg",
+    "alt": "Kristiansand’da Gravane kanalı ve balık rıhtımı (arşiv)"
+   },
+   "kilde": {
+    "navn": "NRK",
+    "url": "https://www.nrk.no/sorlandet/1.17943034"
+   }
+  },
+  {
+   "tarih": "21 Temmuz",
+   "tema": "vaer",
+   "tittel_tr": "Kurak yaz, büyük orman yangınları",
+   "tittel_no": "Tørr sommer og store skogbranner",
+   "tr": "Birkenes’teki Vestøl yangınında 700–800 dekar orman yandı: 100’den fazla futbol sahası kadar. Ağustosta Tromøya’da da yangın çıktı. İtfaiye, yangınlı günlerin artacağını söylüyor.",
+   "no": "Det var mange skogbranner i Agder i sommer. Den største var i Birkenes.",
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Brann_ved_Randselva_i_Ringerike%2C_2025_%282%29.jpg/960px-Brann_ved_Randselva_i_Ringerike%2C_2025_%282%29.jpg",
+    "kreditt": "Ssu",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Brann_ved_Randselva_i_Ringerike,_2025_(2).jpg",
+    "alt": "Norveç’te orman üzerinde yangın dumanı (Ringerike, 2025)"
+   },
+   "kilde": {
+    "navn": "NRK Sørlandet",
+    "url": "https://www.nrk.no/sorlandet/1.18003328"
+   }
+  },
+  {
+   "tarih": "27 Temmuz",
+   "tema": "kultur",
+   "tittel_tr": "Kraliyet gemisi Kunstsilo’ya yanaştı",
+   "tittel_no": "Kongefamilien besøkte Kunstsilo",
+   "tr": "Kraliçe Sonja, Märtha Louise ve kraliyet torunları Kristiansand’daki sanat müzesini gezdi. Sonradan Kral Harald da geldi; bir ay sonra onu kaybettik. Sonja haziranda da şehirde 77 eserlik kendi sergisini açmıştı.",
+   "no": "Dronning Sonja og familien besøkte Kunstsilo i Kristiansand. Dronningen er veldig glad i kunst.",
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Kunstsilo_art_museum_Kristiansand_6.jpg/960px-Kunstsilo_art_museum_Kristiansand_6.jpg",
+    "kreditt": "kallerna",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Kunstsilo_art_museum_Kristiansand_6.jpg",
+    "alt": "Kristiansand’daki Kunstsilo müzesi"
+   },
+   "kilde": {
+    "navn": "NRK Sørlandet",
+    "url": "https://www.nrk.no/sorlandet/1.17970565"
+   }
+  },
+  {
+   "tarih": "10–14 Ağustos",
+   "tema": "politikk",
+   "tittel_tr": "Arendalsuka: Bir haftada 2.247 etkinlik",
+   "tittel_no": "2247 arrangementer på Arendalsuka",
+   "tr": "Siyasetçiler, dernekler ve şirketler yine Arendal’da buluştu. Meydanlarda 177 stant kuruldu. Düzenleyenler ziyaret sayısını yaklaşık 200.000 olarak tahmin ediyor.",
+   "no": "Arendalsuka er en stor politisk uke i Arendal. I år var det 2247 arrangementer.",
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Arendalsuka2019_%2818%29.jpg/960px-Arendalsuka2019_%2818%29.jpg",
+    "kreditt": "Krg",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Arendalsuka2019_(18).jpg",
+    "alt": "Arendalsuka sırasında stantlar ve kalabalık (2019)"
+   },
+   "kilde": {
+    "navn": "Arendalsuka",
+    "url": "https://www.arendalsuka.no/om-arendalsuka/noekkeltall-for-arendalsuka"
+   }
+  },
+  {
+   "tarih": "1 Eylül",
+   "tema": "krim",
+   "tittel_tr": "Tvedestrand’ın eski merkezinde yangın",
+   "tittel_no": "Brann i gamle Tvedestrand",
+   "tr": "Tarihî ahşap evlerin arasındaki bir apartmanda gece yangın çıktı. 26 kişi evinden çıkarıldı, bir kişi kontrol için acil servise götürüldü. Alevler öteki evlere sıçramadı.",
+   "no": "Det brant i et hus i Tvedestrand sentrum. 26 personer måtte ut av hjemmene sine.",
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Tvedestrand_med_kirken_og_middelskolen.jpg/960px-Tvedestrand_med_kirken_og_middelskolen.jpg",
+    "kreditt": "Far min",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Tvedestrand_med_kirken_og_middelskolen.jpg",
+    "alt": "Tvedestrand’ın beyaz ahşap evleri ve kilisesi"
+   },
+   "kilde": {
+    "navn": "NRK Sørlandet",
+    "url": "https://www.nrk.no/sorlandet/1.18009827"
+   }
+  },
+  {
+   "tarih": "5 Ekim",
+   "tema": "natur",
+   "tittel_tr": "Risør’ün pembe ıstakozu",
+   "tittel_no": "Rosa hummer i Risør",
+   "tr": "Bir balıkçı 2,5 kiloluk, pembe-lila bir dişi ıstakoz yakaladı ve Risør Akvaryumu’na verdi. Akvaryumun müdürü ihbarı duyunca önce şaka sanmış. Uzmana göre bu renk nadir ve yaşla birlikte ortaya çıkıyor. Adını yarışmayla seçmek istediler.",
+   "no": "En fisker fant en rosa hummer. Nå bor den i Risør Akvarium. Hummeren veier 2,5 kilo.",
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/KreeftbijDenOsse.jpg/960px-KreeftbijDenOsse.jpg",
+    "kreditt": "Bart Braun",
+    "lisens": "Public domain",
+    "lisens_url": "https://commons.wikimedia.org/wiki/File:KreeftbijDenOsse.jpg",
+    "side": "https://commons.wikimedia.org/wiki/File:KreeftbijDenOsse.jpg",
+    "alt": "Bildiğimiz lacivert Avrupa ıstakozu (Risør’deki pembe ıstakoz değil)"
+   },
+   "kilde": {
+    "navn": "NRK Sørlandet",
+    "url": "https://www.nrk.no/sorlandet/1.18046016"
+   }
+  },
+  {
+   "tarih": "29 Ekim",
+   "tema": "trafikk",
+   "tittel_tr": "Grimstad tünelden vazgeçmiyor",
+   "tittel_no": "Grimstad vil ha tunnel",
+   "tr": "Yeni E18 dört şeritli olacak. Planlanan tüneli yapmayıp bugünkü yolu genişletmek iki milyar krona kadar tasarruf sağlayabilir. Belediye meclisi ise otoyolun şehri ikiye bölmesinden korkuyor ve tünelde ısrar etti.",
+   "no": "Grimstad vil ha E18 i tunnel. Politikerne er redde for at en stor vei skal dele byen i to.",
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Grimstad_41.JPG/960px-Grimstad_41.JPG",
+    "kreditt": "Colliekar",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Grimstad_41.JPG",
+    "alt": "Grimstad, tepeden"
+   },
+   "kilde": {
+    "navn": "NRK Sørlandet",
+    "url": "https://www.nrk.no/sorlandet/1.18067786"
+   }
+  },
+  {
+   "tarih": "6 Aralık",
+   "tema": "sport",
+   "tittel_tr": "Start bir yıl sonra küme düştü",
+   "tittel_no": "Start rykket ned",
+   "tr": "Kristiansand’ın takımı Start, Tromsø’ya 5–0 yenilince Eliteserien’e veda etti. Kulübün maçtan yaklaşık 15 dakika sonra paylaştığı duygusal mesajı yapay zekânın yazdığı ortaya çıkınca taraftar bir de ona kızdı.",
+   "no": "Start tapte 5–0 mot Tromsø og rykket ned. Klubben brukte KI til å skrive en melding, og fansen ble sinte.",
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/S%C3%B8r-Arena-1.jpg/960px-S%C3%B8r-Arena-1.jpg",
+    "kreditt": "Havstad112",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:S%C3%B8r-Arena-1.jpg",
+    "alt": "Start'ın sahası Sør Arena, Kristiansand (arşiv)"
+   },
+   "kilde": {
+    "navn": "NRK Sørlandet",
+    "url": "https://www.nrk.no/sorlandet/1.18094237"
+   }
+  }
+ ],
+ "not": "Fotoğrafların bir kısmı olayın kendisini değil, o yeri ya da konuyu gösterir."
+}

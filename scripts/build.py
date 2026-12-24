@@ -234,12 +234,55 @@ def build_numbers():
     return konular
 
 
+ALM_FELT = ("gun", "sira", "ikon", "tema", "tittel_tr", "tittel_no", "giris", "bilde", "olaylar")
+ALM_OLAY = ("tarih", "tema", "tittel_tr", "tittel_no", "no", "bilde", "kilde")
+
+
+def build_almanac(all_ids):
+    """Check the year-end almanac (data/almanak/<date>.json, one part a day) and return its cards, oldest first.
+
+    Parts are written ahead; the site shows one from midnight on its date.
+    """
+    deler = []
+    for f in sorted((ROOT / "data" / "almanak").glob("*.json")):
+        hvor, d = f"almanak/{f.name}", json.loads(f.read_text(encoding="utf-8"))
+
+        def krev(ting, felt, navn):
+            mangler = [k for k in felt if not ting.get(k)]
+            if mangler:
+                fail(f"{hvor} «{navn}» mangler {', '.join(mangler)}")
+            validate_photo(ting["bilde"], f"{hvor} «{navn}»")
+        krev(d, ALM_FELT, "forside")
+        if d["gun"] != f.stem:
+            fail(f"{hvor}: 'gun' må være lik filnavnet")
+        for o in d["olaylar"]:
+            krev(o, ALM_OLAY, o.get("tittel_tr", "?"))
+            validate_sources([o["kilde"]], f"{hvor} «{o['tittel_tr']}»")
+            if not o.get("tr") and not (o.get("ne") and o.get("kim")):
+                fail(f"{hvor} «{o['tittel_tr']}» må ha 'tr', eller 'ne' og 'kim'")
+            if o.get("haber") and o["haber"] not in all_ids:
+                fail(f"{hvor} «{o['tittel_tr']}»: 'haber' {o['haber']} finnes ikke")
+        if d.get("kelime"):
+            krev(d["kelime"], ("kelime", "tema", "tr", "no", "liste", "bilde", "kilde"), "kelime")
+        for v in d.get("veda", []):
+            krev(v, ("ad", "tarih", "yas", "kim", "tema", "bilde"), v.get("ad", "?"))
+        if d.get("aylar") and (len(d["aylar"]) != 12 or any(not a.get("ay") or not a.get("ay_no") or not a.get("satirlar") for a in d["aylar"])):
+            fail(f"{hvor}: 'aylar' må ha alle 12 månedene med navn og hendelser")
+        for t in d.get("test", []):
+            if not t.get("q") or not t.get("aciklama") or len(t.get("svar", [])) != 3 or t.get("riktig") not in (0, 1, 2):
+                fail(f"{hvor}: ugyldig testspørsmål «{t.get('q', '?')}» (q, svar[3], riktig, aciklama)")
+        if d.get("kaynaklar"):
+            validate_sources(d["kaynaklar"], hvor)
+        deler.append({k: d[k] for k in ("gun", "sira", "ikon", "tema", "tittel_tr", "tittel_no", "bilde", "odak", "giris") if k in d})
+    return deler
+
+
 def with_kose(issue):
     """The day's articles plus the opinion piece, which has the same words, share page and reading page."""
     return issue.get("artikler", []) + ([issue["kose"]] if issue.get("kose") else [])
 
 
-def build_share_pages(issues, rakamlar):
+def build_share_pages(issues, rakamlar, almanak):
     """h/<id>.html: title and picture for WhatsApp/Facebook previews; people are sent on to the story."""
     out = ROOT / "h"
     out.mkdir(exist_ok=True)
@@ -302,6 +345,23 @@ def build_share_pages(issues, rakamlar):
 </head><body><p><a href="{to}">{e(r['tittel_tr'])}</a></p></body></html>
 """, encoding="utf-8")
         keep.add(ad)
+    for b in almanak:
+        ad, to = f"almanak-{b['gun']}.html", f"../#/almanak/{b['gun']}"
+        tittel, ozet = f"{b['gun'][:4]} Almanağı: {b['tittel_tr']}", b["giris"].split("\n")[0]
+        (out / ad).write_text(f"""<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{e(tittel)} – Dagens Gündem</title>
+<meta name="description" content="{e(ozet)}">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Dagens Gündem">
+<meta property="og:title" content="{e(tittel)}">
+<meta property="og:description" content="{e(ozet)}">
+<meta property="og:url" content="{SITE}h/{ad}">
+<meta property="og:image" content="{e(b['bilde']['url'])}">
+<meta name="twitter:card" content="summary_large_image">
+<script>location.replace("{to}")</script>
+</head><body><p><a href="{to}">{e(tittel)}</a></p></body></html>
+""", encoding="utf-8")
+        keep.add(ad)
     for f in out.glob("*.html"):
         if f.name not in keep:
             f.unlink()
@@ -317,6 +377,12 @@ def validate_gallery(issues):
                 fail(f"{i['dato']}.json: {a['id']} galeri «{g}» finnes ikke (se python3 scripts/galeri.py)")
 
 
+def validate_photo(b, hvor):
+    mangler = [k for k in ("url", "kreditt", "lisens", "side", "alt") if not b.get(k)]
+    if mangler:
+        fail(f"{hvor}: 'bilde' mangler {', '.join(mangler)}")
+
+
 def validate_photos(issues):
     """Every photo needs its author and licence, both in the news and in the photo archive (data/foto.json)."""
     arkiv = json.loads((ROOT / "data" / "foto.json").read_text(encoding="utf-8"))
@@ -325,9 +391,7 @@ def validate_photos(issues):
     bilder = [(f"foto.json: {f['id']}", f["bilde"]) for f in arkiv]
     bilder += [(f"{i['dato']}.json: {a['id']}", a["bilde"]) for i in issues for a in with_kose(i) if a.get("bilde")]
     for hvor, b in bilder:
-        mangler = [k for k in ("url", "kreditt", "lisens", "side", "alt") if not b.get(k)]
-        if mangler:
-            fail(f"{hvor}: 'bilde' mangler {', '.join(mangler)}")
+        validate_photo(b, hvor)
 
 
 def warn_gallery_repeats(haberler):
@@ -501,6 +565,7 @@ def main():
         ],
         "tarihte": build_history(),
         "rakamlar": build_numbers(),
+        "almanak": build_almanac(all_ids),
     }
     words, seen = [], set()
     for i in issues:
@@ -524,7 +589,7 @@ def main():
     build_search(issues)
     build_prat(issues)
     build_word_game(issues, words)
-    build_share_pages(issues, index["rakamlar"])
+    build_share_pages(issues, index["rakamlar"], index["almanak"])
     print(f"OK: {len(issues)} utgave(r), {len(words)} ord, siste {index['latest']}")
     if not issues[0].get("anket"):
         print("NOT: günün anketi yok (sabah güncellemesinde eklenir)")
