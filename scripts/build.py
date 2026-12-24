@@ -186,23 +186,26 @@ def build_share_pages(issues):
 </head><body><p><a href="{to}">{e(a['tittel_tr'])}</a></p></body></html>
 """, encoding="utf-8")
             keep.add(f"{a['id']}.html")
-    # Delt resultat fra ordspillet: egen tittel og bilde i WhatsApp
-    to, tittel = "../#/gunun-kelimesi", "Günün kelimesini bulabilir misin?"
-    tekst = "Haberlerden seçilen Norveççe kelimeyi 6 denemede bul. Her gün yeni bir kelime."
-    (out / "gunun-kelimesi.html").write_text(f"""<!DOCTYPE html>
+    # Delt resultat fra ordspillet og navnesøket: egen tittel og bilde i WhatsApp
+    for side, tittel, tekst in [
+        ("gunun-kelimesi", "Günün kelimesini bulabilir misin?", "Haberlerden seçilen Norveççe kelimeyi 6 denemede bul. Her gün yeni bir kelime."),
+        ("isim", "Norveç'te kaç adaşın var?", "Adını yaz, Norveç'te kaç kişide olduğunu gör."),
+    ]:
+        to = f"../#/{side}"
+        (out / f"{side}.html").write_text(f"""<!DOCTYPE html>
 <html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{tittel} – Dagens Gündem</title>
 <meta name="description" content="{tekst}">
 <meta property="og:type" content="website"><meta property="og:site_name" content="Dagens Gündem">
 <meta property="og:title" content="{tittel}">
 <meta property="og:description" content="{tekst}">
-<meta property="og:url" content="{SITE}h/gunun-kelimesi.html">
-<meta property="og:image" content="{SITE}assets/paylas/gunun-kelimesi.jpg">
+<meta property="og:url" content="{SITE}h/{side}.html">
+<meta property="og:image" content="{SITE}assets/paylas/{side}.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <script>location.replace("{to}")</script>
 </head><body><p><a href="{to}">{tittel}</a></p></body></html>
 """, encoding="utf-8")
-    keep.add("gunun-kelimesi.html")
+        keep.add(f"{side}.html")
     for f in out.glob("*.html"):
         if f.name not in keep:
             f.unlink()
@@ -331,6 +334,8 @@ def validate(issue, path):
                 fail(f"{path.name}: artikkel {a.get('id')} mangler '{k}'")
         if a["seksjon"] not in SECTIONS:
             fail(f"{path.name}: ukjent seksjon {a['seksjon']}")
+        if a.get("arac") not in (None, "isim"):
+            fail(f"{path.name}: {a['id']} arac: bare «isim» finnes")
         if not re.fullmatch(r"[a-z0-9-]+", a["id"]):
             fail(f"{path.name}: id {a['id']} kan bare ha a-z, 0-9 og -")
         if a["seksjon"] == "agder" and not a.get("yer"):
