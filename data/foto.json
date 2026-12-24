@@ -1799,5 +1799,57 @@
    "side": "https://commons.wikimedia.org/wiki/File:S%C3%B8r-Arena-1.jpg",
    "alt": "Start'ın sahası Sør Arena, Kristiansand (arşiv)"
   }
+ },
+ {
+  "id": "klavye",
+  "yer": [],
+  "uygun": "bilgisayar, internet, siber güvenlik, veri",
+  "bilde": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Clavier_de_mon_PC.jpg/960px-Clavier_de_mon_PC.jpg",
+   "kreditt": "Bendahou imane",
+   "lisens": "CC BY-SA 4.0",
+   "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "side": "https://commons.wikimedia.org/wiki/File:Clavier_de_mon_PC.jpg",
+   "alt": "Arapça ve Latin harfli bir bilgisayar klavyesi (arşiv)"
+  }
+ },
+ {
+  "id": "noel-sapkasi",
+  "yer": [],
+  "uygun": "Noel, eğlence",
+  "bilde": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Weihnachtsmann_Muetzen.jpg/960px-Weihnachtsmann_Muetzen.jpg",
+   "kreditt": "Erkaha",
+   "lisens": "CC BY-SA 4.0",
+   "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "side": "https://commons.wikimedia.org/wiki/File:Weihnachtsmann_Muetzen.jpg",
+   "alt": "Kırmızı, pullu Noel şapkaları (arşiv)"
+  }
+ },
+ {
+  "id": "ukrayna-lviv-noel",
+  "yer": [],
+  "uygun": "Ukrayna, Noel, kültür",
+  "bilde": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Christmas_Parade_of_Star-bearers_in_the_centre_of_Lviv.jpg/960px-Christmas_Parade_of_Star-bearers_in_the_centre_of_Lviv.jpg",
+   "kreditt": "Halyna Kuchmanych",
+   "lisens": "CC BY-SA 4.0",
+   "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "side": "https://commons.wikimedia.org/wiki/File:Christmas_Parade_of_Star-bearers_in_the_centre_of_Lviv.jpg",
+   "alt": "Lviv merkezinde Noel yıldızlarıyla yürüyüş (arşiv)"
+  }
+ },
+ {
+  "id": "meta-gozluk",
+  "yer": [],
+  "uygun": "Meta, gözlük, kamera, gizlilik, teknoloji",
+  "bilde": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Camera_of_Meta_Glasses.jpg/960px-Camera_of_Meta_Glasses.jpg",
+   "kreditt": "Kyu3a",
+   "lisens": "CC BY-SA 4.0",
+   "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "side": "https://commons.wikimedia.org/wiki/File:Camera_of_Meta_Glasses.jpg",
+   "alt": "Meta'nın akıllı gözlüğündeki küçük kamera (arşiv)"
+  }
  }
 ]

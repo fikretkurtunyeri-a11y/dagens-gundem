@@ -1,7 +1,7 @@
 {
   "dato": "2026-12-24",
   "nummer": 4,
-  "oppdatert": "2026-12-24T12:28:01+01:00",
+  "oppdatert": "2026-12-24T18:51:31+01:00",
   "leder_tr": "Bakan, mültecilere on yıla kadar taşınma sınırı önerisini savunuyor; NAV kararlarına üst itiraz yolu 1 Ocak'ta değişiyor. Agder'den: bulunan sanat eserleri, bedava kayaklar ve Risør'ün yan yatan Noel ağacı.",
   "leder_no": "Statsråden forsvarer forslaget om flyttegrense, og ankeregelen hos Nav endres 1. januar. I Agder er stjålet kunst funnet.",
   "artikler": [
@@ -1828,6 +1828,614 @@
       },
       "publisert": "2026-12-24T07:42:27+01:00",
       "eklendi": "2026-12-24T12:28:01+01:00"
+    },
+    {
+      "id": "2026-12-24-sykehus-smitte",
+      "seksjon": "agder",
+      "tema": "helse",
+      "yer": [
+        "arendal",
+        "kristiansand",
+        "agder"
+      ],
+      "tittel_tr": "Sørlandet hastaneleri dolu: Ziyaret için yeni önlemler",
+      "tittel_no": "Sykehusene på Sørlandet er fulle",
+      "tr": "Grip ve covid yüzünden Sørlandet sykehus'un bütün hastanelerinde enfeksiyon önlemleri başladı. Hastane, ziyaretçilerden normal ziyaret saatlerine uymalarını, solunum yolu enfeksiyonu belirtileri varsa ziyareti ertelemelerini istiyor. Ziyaret bekleyemiyorsa, örneğin hasta kritik durumdaysa, istisna yapılabiliyor; o zaman maske takmak gerekiyor.",
+      "bakgrunn": "Önlemler Arendal, Kristiansand ve Flekkefjord hastanelerini kapsıyor. Habere göre Kristiansand'da dahiliye bölümleri dolu, Arendal'da ise altı hasta kapasitenin üstünde yatıyor. Çalışanlar arasında da hastalık çok. Hastane hem yatan hastaları hem de personeli korumak istediğini söylüyor. Yakınını ziyaret edecek olanlar güncel bilgi için hastanenin kendi sayfasına, sshf.no'ya bakabilir.",
+      "no": "Mange har influensa og covid nå. Sykehusene på Sørlandet er nesten fulle. Derfor kommer det nye tiltak mot smitte. Har du symptomer på luftveisinfeksjon, for eksempel hoste, bør du vente med besøket. Hvis besøket ikke kan vente, må du bruke munnbind.",
+      "ord": [
+        {
+          "no": "besøk",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "ziyaret",
+          "setning": "Har du symptomer på luftveisinfeksjon, ber vi deg utsette besøket.",
+          "form": "besøket",
+          "setning_tr": "Solunum yolu enfeksiyonu belirtileriniz varsa ziyareti ertelemenizi rica ediyoruz."
+        },
+        {
+          "no": "beskytte",
+          "klasse": "verb",
+          "tr": "korumak",
+          "setning": "Dette gjør vi for i best mulig grad å beskytte egne ansatte og inneliggende pasienter mot mulig smitte og håper på forståelse for det, sier Høiberg.",
+          "form": "beskytte",
+          "setning_tr": "«Bunu, çalışanlarımızı ve yatan hastaları olası bulaşmadan mümkün olduğunca korumak için yapıyoruz ve anlayış bekliyoruz» diyor Høiberg."
+        },
+        {
+          "no": "munnbind",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "maske",
+          "setning": "Har du luftveissymptomer, må du bruke munnbind.",
+          "form": "munnbind",
+          "setning_tr": "Solunum yolu belirtileriniz varsa maske takmalısınız."
+        },
+        {
+          "no": "kapasitet",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "kapasite",
+          "setning": "Ifølge Fædrelandsvennen er kapasiteten presset på tvers av sykehusene.",
+          "form": "kapasiteten",
+          "setning_tr": "Fædrelandsvennen'e göre bütün hastanelerde kapasite zorlanıyor."
+        }
+      ],
+      "ilgili": [
+        "2026-12-23-hjemmebesok-arendal",
+        "2026-12-22-syk-julereise"
+      ],
+      "kilde": {
+        "navn": "Aust Agder Blad",
+        "url": "https://www.austagderblad.no/innforer-restriksjoner-pa-grunnet-smitte-vi-kaster-dem-ikke-pa-dor/s/80-6-23148",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Solunum yolu enfeksiyonu belirtisi olan ziyaretçiden hastane ne istiyor?",
+        "svar": [
+          "Bir form doldurmasını",
+          "Ziyareti ertelemesini",
+          "Akşam gelmesini"
+        ],
+        "riktig": 1
+      },
+      "publisert": "2026-12-23T05:00:00+01:00",
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/S%C3%B8rlandet_Sykehus_Arendal_1.jpg/960px-S%C3%B8rlandet_Sykehus_Arendal_1.jpg",
+        "kreditt": "KEN",
+        "lisens": "CC BY 3.0",
+        "lisens_url": "https://creativecommons.org/licenses/by/3.0",
+        "side": "https://commons.wikimedia.org/wiki/File:S%C3%B8rlandet_Sykehus_Arendal_1.jpg",
+        "alt": "Arendal'daki Sørlandet hastanesi"
+      },
+      "eklendi": "2026-12-24T18:51:31+01:00"
+    },
+    {
+      "id": "2026-12-24-bymisjon-kristiansand",
+      "seksjon": "agder",
+      "tema": "jul",
+      "yer": [
+        "kristiansand"
+      ],
+      "tittel_tr": "Kristiansand: Noel yemeğine ilgi büyük, 80 kişilik liste haftalar önce doldu",
+      "tittel_no": "Fullt på julaften hos Kirkens Bymisjon",
+      "tr": "Kirkens Bymisjon'un Kristiansand'daki Noel arifesi yemeği için 80 kişilik liste yaklaşık iki hafta önce doldu. Gönüllü sorumlusu Inger May Ommedal, birçok kişiye «yer yok» demek zorunda kaldıklarını söylüyor. Yönlendirdiği başka bir etkinlik de dolmuş.",
+      "bakgrunn": "Kirkens Bymisjon, 50'den fazla yerde çalışan bir yardım kuruluşu. Kuruluşa göre talep birkaç yıldır bütün ülkede artıyor; zaten zor durumda olanların durumu daha da ağırlaştı. Davet sayısını salonların büyüklüğü ve gönüllü sayısı sınırlıyor. Noel ile yılbaşı arasında (romjul) da birçok etkinlik düzenleniyor. Gönüllü olmak, Norveç'te insanlarla tanışmanın yaygın yollarından biri.",
+      "no": "Mange vil feire julaften hos Kirkens Bymisjon. I Kristiansand er det plass til 80 gjester. Listen var full for et par uker siden. Mange fikk nei. Bymisjonen ønsker seg flere frivillige og flere slike fester i byen.",
+      "ord": [
+        {
+          "no": "frivillig",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "gönüllü",
+          "setning": "Han legger til at de også er avhengige av frivillige.",
+          "form": "frivillige",
+          "setning_tr": "Gönüllülere de bağlı olduklarını ekliyor."
+        },
+        {
+          "no": "plass",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "yer",
+          "setning": "Frivillighetsleder Inger May Ommedal forteller at det ikke er plass til alle som vil feire julaften hos Kirkens Bymisjon i Kristiansand.",
+          "form": "plass",
+          "setning_tr": "Gönüllü sorumlusu Inger May Ommedal, Noel arifesini Kristiansand'daki Kirkens Bymisjon'da kutlamak isteyen herkese yer olmadığını anlatıyor."
+        },
+        {
+          "no": "feire",
+          "klasse": "verb",
+          "tr": "kutlamak",
+          "setning": "Stadig flere ønsker å feire julaften hos Kirkens Bymisjon.",
+          "form": "feire",
+          "setning_tr": "Gitgide daha çok insan Noel arifesini Kirkens Bymisjon'da kutlamak istiyor."
+        },
+        {
+          "no": "avvise",
+          "klasse": "verb",
+          "tr": "geri çevirmek",
+          "setning": "Kirkens Bymisjon opplever stor pågang og må avvise folk som ønsker å feire julaften hos dem på grunn av plassmangel.",
+          "form": "avvise",
+          "setning_tr": "Kirkens Bymisjon büyük talep görüyor ve yer olmadığı için Noel arifesini orada kutlamak isteyenleri geri çevirmek zorunda kalıyor."
+        }
+      ],
+      "ilgili": [
+        "2026-12-24-julegryte-kristiansand",
+        "2026-12-23-hjelpetelefon"
+      ],
+      "kilde": {
+        "navn": "NRK Agder",
+        "url": "https://www.nrk.no/artikkel/mange-vil-feire-julaften-hos-kirkens-bymisjon-det-er-fullt-hos-oss-1536841",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Kristiansand'daki Noel yemeğinde kaç konuğa yer vardı?",
+        "svar": [
+          "80",
+          "30",
+          "500"
+        ],
+        "riktig": 0
+      },
+      "publisert": "2026-12-24T15:03:04+01:00",
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Earth_Hour_2010_%284468419282%29.jpg/960px-Earth_Hour_2010_%284468419282%29.jpg",
+        "kreditt": "Jesro Christoffer Cena from Sperrebotn, Norway",
+        "lisens": "CC BY 2.0",
+        "lisens_url": "https://creativecommons.org/licenses/by/2.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Earth_Hour_2010_(4468419282).jpg",
+        "alt": "Mum ışığında bir masa"
+      },
+      "eklendi": "2026-12-24T18:51:31+01:00"
+    },
+    {
+      "id": "2026-12-24-matkasser-gjerstad",
+      "seksjon": "agder",
+      "tema": "samfunn",
+      "yer": [
+        "gjerstad"
+      ],
+      "tittel_tr": "Gjerstad: Bir çift, ihtiyacı olanlara 30 kadar Noel kolisi dağıttı",
+      "tittel_no": "Par deler ut julemat i Gjerstad",
+      "tr": "Tom Inge Ausland ve Elisabeth Sauvik Engenes, Gjerstad'da ihtiyacı olanlar için bu yıl yaklaşık 30 gıda kolisi hazırladı. Çift bunu 2020'den beri her Noel'de yapıyor. Ausland'a göre birçok kişi bu yardımdan haberdar değil ya da utandığı için istemiyor.",
+      "bakgrunn": "Çift belediyeden bağımsız çalışıyor; yardım alanların adını kimseye söylemiyor. Koliler bağışlarla ve Brokelandsheia'daki Eurospar gibi dükkânların desteğiyle doluyor. Ausland, güzel bir evin ve arabanın dolu bir buzdolabı anlamına gelmediğini hatırlatıyor. Mesajı kısa: «Yardım etmek için buradayız, yargılamak için değil.»",
+      "no": "Tom Inge og Elisabeth bor sammen og hjelper folk i Gjerstad. De gir matkasser til familier som har lite penger. I år er det rundt 30 kasser. Noen skammer seg og vil ikke be om hjelp. Paret forteller ikke til andre hvem som får mat.",
+      "ord": [
+        {
+          "no": "skam",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "utanç",
+          "setning": "Skammen hindrer fortsatt noen i å ta imot julehjelp – men rundt 30 matkasser skal ut",
+          "form": "Skammen",
+          "setning_tr": "Utanç bazılarının Noel yardımını kabul etmesine hâlâ engel oluyor, ama 30 kadar gıda kolisi yola çıkacak."
+        },
+        {
+          "no": "hjelpe",
+          "klasse": "verb",
+          "tr": "yardım etmek",
+          "setning": "Vi er her for å hjelpe, ikke for å dømme.",
+          "form": "hjelpe",
+          "setning_tr": "Yardım etmek için buradayız, yargılamak için değil."
+        },
+        {
+          "no": "fattigdom",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "yoksulluk",
+          "setning": "Den skjulte fattigdommen rammer bredt, og selv om noen faller fra mens nye kommer til, merker Ausland at terskelen for å be om hjelp fremdeles er høy.",
+          "form": "fattigdommen",
+          "setning_tr": "Gizli yoksulluk geniş bir kesimi vuruyor; bazıları listeden çıkıp yenileri gelse de Ausland, yardım istemenin hâlâ zor geldiğini fark ediyor."
+        },
+        {
+          "no": "taushetsplikt",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "gizlilik yükümlülüğü",
+          "setning": "Alt bygger på anonymitet og streng taushetsplikt.",
+          "form": "taushetsplikt",
+          "setning_tr": "Her şey isimlerin gizli kalmasına ve sıkı bir gizlilik yükümlülüğüne dayanıyor."
+        }
+      ],
+      "ilgili": [
+        "2026-12-23-matkasser"
+      ],
+      "kilde": {
+        "navn": "Aust Agder Blad",
+        "url": "https://www.austagderblad.no/skammen-hindrer-fortsatt-noen-i-a-ta-imot-julehjelp-men-rundt-30-matkasser-skal-ut/s/80-6-23367",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Gjerstad'daki çift bu yardımı ne zamandan beri yapıyor?",
+        "svar": [
+          "2010'dan beri",
+          "Bu yıl başladı",
+          "2020'den beri"
+        ],
+        "riktig": 2
+      },
+      "publisert": "2026-12-24T09:33:46+01:00",
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Brokelandsheia.jpg/960px-Brokelandsheia.jpg",
+        "kreditt": "Far min",
+        "lisens": "CC BY 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Brokelandsheia.jpg",
+        "alt": "Gjerstad, Brokelandsheia"
+      },
+      "eklendi": "2026-12-24T18:51:31+01:00"
+    },
+    {
+      "id": "2026-12-24-sosial-kontroll",
+      "seksjon": "norge",
+      "tema": "samfunn",
+      "konular": [
+        "hak"
+      ],
+      "tittel_tr": "Aile baskısı ve zorla yurt dışında tutulma: IMDi ilk kez rakamları açıkladı",
+      "tittel_no": "Nye tall om sosial kontroll",
+      "tr": "Göç ve uyum kurumu IMDi, negatif sosyal kontrol ve namus gerekçeli şiddet dosyalarının istatistiğini ilk kez yayımladı. 2025'te okullardaki «mangfoldsrådgiver» denen danışmanlar 2.122, yurt dışı temsilciliklerindeki uzmanlar 384 yeni dosya kaydetti. Rakamlar her ay güncellenecek.",
+      "bakgrunn": "Negatif sosyal kontrol, ailenin ya da çevrenin bir kişinin hayatını baskıyla yönetmesi demek. Dosyaların bir kısmı, isteği dışında yurt dışında tutulanlarla ilgili. IMDi'nin 69 danışmanı ortaokul, lise ve yetişkin eğitimi merkezlerinde çalışıyor. Yurt dışındaki uzmanlar Norveç vatandaşlarına ve Norveç'te yasal oturumu olanlara yardım ediyor. İstatistikte kimsenin adı ya da kimliği yer almıyor. Kendi durumu için bilgi arayanların imdi.no'daki resmi sayfalara bakması gerekir.",
+      "no": "IMDi viser for første gang tall om negativ sosial kontroll. Sosial kontroll betyr at familien eller andre bestemmer for mye over livet ditt. I 2025 fikk rådgiverne på skolene 2122 nye saker. Rådgiverne jobber på ungdomsskoler, videregående skoler og voksenopplæring. De hjelper unge og voksne som ikke får velge selv.",
+      "ord": [
+        {
+          "no": "rådgiver",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "danışman",
+          "setning": "I 2025 registrerte mangfoldsrådgiverne 2 122 nye saker, og spesialutsendingene 384.",
+          "form": "mangfoldsrådgiverne",
+          "setning_tr": "2025'te okullardaki danışmanlar 2.122, yurt dışındaki özel görevliler 384 yeni dosya kaydetti."
+        },
+        {
+          "no": "forebygge",
+          "klasse": "verb",
+          "tr": "önlemek",
+          "setning": "De forebygger og følger opp personer utsatt for negativ sosial kontroll og æresmotivert vold.",
+          "form": "forebygger",
+          "setning_tr": "Önleyici çalışma yapıyor, negatif sosyal kontrole ve namus gerekçeli şiddete maruz kalanları takip ediyorlar."
+        },
+        {
+          "no": "opplysning",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "bilgi",
+          "setning": "Statistikken inneholder ingen opplysninger om enkeltpersoner.",
+          "form": "opplysninger",
+          "setning_tr": "İstatistikte tek tek kişiler hakkında hiçbir bilgi yok."
+        },
+        {
+          "no": "oppdatere",
+          "klasse": "verb",
+          "tr": "güncellemek",
+          "setning": "Statistikken vil oppdateres hver måned.",
+          "form": "oppdateres",
+          "setning_tr": "İstatistik her ay güncellenecek."
+        }
+      ],
+      "ilgili": [
+        "2026-12-23-innvandrerkvinner-jobb"
+      ],
+      "kilde": {
+        "navn": "IMDi",
+        "url": "https://www.imdi.no/aktuelt/nyheter/lanserer-statistikk-for-sosial-kontroll-og-aeresvold/",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "IMDi'nin «mangfoldsrådgiver» danışmanları nerede çalışıyor?",
+        "svar": [
+          "Hastanelerde",
+          "Okullarda ve yetişkin eğitimi merkezlerinde",
+          "Belediye meclislerinde"
+        ],
+        "riktig": 1
+      },
+      "publisert": "2026-12-17T09:00:00+01:00",
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Akademiet_Drammen_klasserom3.JPG/960px-Akademiet_Drammen_klasserom3.JPG",
+        "kreditt": "Peulle",
+        "lisens": "CC BY-SA 3.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Akademiet_Drammen_klasserom3.JPG",
+        "alt": "Drammen'de bir sınıf"
+      },
+      "eklendi": "2026-12-24T18:51:31+01:00"
+    },
+    {
+      "id": "2026-12-24-datalekkasje",
+      "seksjon": "norge",
+      "tema": "teknologi",
+      "nynorsk": true,
+      "tittel_tr": "Bilgilerim çalındı mesajı geldi: Ne kadar tehlikeli?",
+      "tittel_no": "Hvor farlig er det når data blir stjålet?",
+      "tr": "Coop, Ikea, Scandic ve Ryanair'in de aralarında olduğu şirketlerde son haftalarda veri hırsızlığı oldu. Kişisel Verileri Koruma Kurumu Datatilsynet'e göre siber saldırılar ağustos ve eylülde 70 kadarken kasımda 700'e çıktı. Uzmanlara göre çalınan telefon numarası ya da e-posta tek başına çok tehlikeli değil; ama bilgiler birleşince dolandırıcı daha inandırıcı oluyor.",
+      "bakgrunn": "Örnek: Dolandırıcı adınızı ve hangi mağazadan alışveriş yaptığınızı bilirse, gönderdiği bağlantı güvenilir görünür. Datatilsynet'e göre fødselsnummer gizli bir şifre değildir, tek başına banka hesabı açmaya yetmez. Kurum şifre değiştirmeyi ve dolandırıcılık denemelerine karşı dikkatli olmayı öneriyor. Uzman Harrison Sand'a göre «hemen yapmalısın» diyen mesajda durup düşünmek için neredeyse her zaman vakit vardır. Resmi yardım sayfası: sikkert.no.",
+      "no": "Mange firmaer har mistet data om kundene sine. En e-postadresse alene er ikke så farlig. Men svindlere kan samle mange små opplysninger om deg. Da er det lettere å lure deg. Vent litt før du trykker på en lenke, og bytt passord.",
+      "ord": [
+        {
+          "no": "svindler (nyn. svindlar)",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "dolandırıcı",
+          "setning": "Jo meir informasjon ein svindlar har om deg, jo lettare kan det òg vera å overtyda deg om å trykka på ei lenke eller gi frå deg informasjon.",
+          "form": "svindlar",
+          "setning_tr": "Bir dolandırıcı hakkınızda ne kadar çok bilgiye sahipse, sizi bir bağlantıya tıklamaya ya da bilgi vermeye ikna etmesi de o kadar kolay olabilir."
+        },
+        {
+          "no": "passord",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "şifre",
+          "setning": "Det er ikkje eit passord og det er ikkje meint å vera hemmeleg informasjon, seier Gulbrandsen i Datatilsynet.",
+          "form": "passord",
+          "setning_tr": "«Bu bir şifre değil ve gizli bilgi olması da amaçlanmamış» diyor Datatilsynet'ten Gulbrandsen."
+        },
+        {
+          "no": "samle (nyn. samla)",
+          "klasse": "verb",
+          "tr": "toplamak",
+          "setning": "Difor kan det løna seg for svindlarar å samla små bitar av informasjon om folk for å danna seg eit større bilete.",
+          "form": "samla",
+          "setning_tr": "Bu yüzden insanlar hakkında küçük bilgi parçaları toplayıp daha büyük bir resim oluşturmak dolandırıcıların işine gelebilir."
+        },
+        {
+          "no": "hemmelig (nyn. hemmeleg)",
+          "klasse": "adj",
+          "tr": "gizli",
+          "setning": "Fødselsnummer i seg sjølv er ikkje hemmeleg informasjon.",
+          "form": "hemmeleg",
+          "setning_tr": "Kimlik numarası (fødselsnummer) kendi başına gizli bilgi değildir."
+        }
+      ],
+      "ilgili": [
+        "2026-12-24-coop-data",
+        "2026-12-22-nsm-angrep"
+      ],
+      "kilde": {
+        "navn": "NRK",
+        "url": "https://www.nrk.no/artikkel/kor-ille-er-det-at-uvedkomande-far-tak-i-personopplysingane-dine-1536179",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Datatilsynet'e göre kasımda kaç siber saldırı oldu?",
+        "svar": [
+          "700 kadar",
+          "70 kadar",
+          "7.000 kadar"
+        ],
+        "riktig": 0
+      },
+      "publisert": "2026-12-24T08:08:30+01:00",
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Clavier_de_mon_PC.jpg/960px-Clavier_de_mon_PC.jpg",
+        "kreditt": "Bendahou imane",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Clavier_de_mon_PC.jpg",
+        "alt": "Arapça ve Latin harfli bir bilgisayar klavyesi (arşiv)"
+      },
+      "eklendi": "2026-12-24T18:51:31+01:00"
+    },
+    {
+      "id": "2026-12-24-nisse-e6",
+      "seksjon": "norge",
+      "tema": "trafikk",
+      "konular": [
+        "eglence"
+      ],
+      "tittel_tr": "Kızağı servisteydi herhâlde: «Noel Baba» E6'da elektrikli tekerlekli sandalyeyle durduruldu",
+      "tittel_no": "«Julenisse» stoppet på E6",
+      "tr": "Noel arifesinde, saat 17.10'da polise peş peşe ihbar geldi: E6'da biri elektrikli tekerlekli sandalyeyle gidiyordu. Trondheim'da ekipler çok geçmeden 40'lı yaşlarında, başında nisse şapkası olan bir adamı durdurdu. Polis çocukları rahatlattı: Adam yola devam edemese de hediye dağıtımı aksamayacak.",
+      "bakgrunn": "Polisin günlüğüne göre «sebep ve planlanan güzergâh şu an için belirlenemedi». Baca güzergâhı da sorulmuş mu, yazmıyor. E6, Norveç'i güneyden kuzeye geçen ana yol. Nisse, Norveç'in kırmızı şapkalı Noel figürü; hediyeleri Noel arifesi akşamı, yani tam o saatlerde getirir. Polis kısa olayları «politiloggen» adlı açık günlükte yazıyor; basit ve kısa cümleleriyle Norveççe okumaya da iyi gelir.",
+      "no": "Det var julaften, og klokka var litt over fem. En mann kjørte på E6 i elektrisk rullestol. Han hadde nisselue på hodet. Politiet stoppet mannen. De sier at barna får gavene sine likevel!",
+      "ord": [
+        {
+          "no": "rullestol",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "tekerlekli sandalye",
+          "setning": "En mann i 40-årene iført nisselue ble stoppet av politiet da han kom kjørende på E6 i Trondheim på en elektrisk rullestol.",
+          "form": "rullestol",
+          "setning_tr": "40'lı yaşlarında, nisse şapkalı bir adam, Trondheim'da E6'da elektrikli tekerlekli sandalyeyle giderken polis tarafından durduruldu."
+        },
+        {
+          "no": "forstyrre",
+          "klasse": "verb",
+          "tr": "aksatmak, rahatsız etmek",
+          "setning": "Politiet er av den oppfatning at gaveutdelingen i de tusen hjem ikke blir forstyrret av at denne mannen ikke får fortsette ferden, het det i politiloggen litt over klokken 17.30 julaften.",
+          "form": "forstyrret",
+          "setning_tr": "Noel arifesinde 17.30'u biraz geçe polis günlüğünde, bu adamın yola devam edememesinin evlerdeki hediye dağıtımını aksatmayacağı görüşü yazıyordu."
+        },
+        {
+          "no": "på vei",
+          "klasse": "uttrykk",
+          "tr": "yolda, yola çıkmış",
+          "setning": "Det er ikke klart hvor «nissen» var på vei.",
+          "form": "på vei",
+          "setning_tr": "«Nisse»nin nereye gittiği belli değil."
+        },
+        {
+          "no": "kjørerute",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "güzergâh",
+          "setning": "Motiv og planlagt kjørerute er i skrivende stund ikke kartlagt, opplyser politiet.",
+          "form": "kjørerute",
+          "setning_tr": "Polis, sebep ve planlanan güzergâhın şu an için belirlenmediğini bildiriyor."
+        }
+      ],
+      "ilgili": [
+        "2026-12-24-skjevt-juletre",
+        "2026-12-23-bulkedagen"
+      ],
+      "kilde": {
+        "navn": "VG",
+        "url": "https://www.vg.no/nyheter/i/9BEdyr/julenisse-stoppet-paa-elektrisk-rullestol-paa-e6",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "«Noel Baba» E6'da neyle gidiyordu?",
+        "svar": [
+          "Kızakla",
+          "Traktörle",
+          "Elektrikli tekerlekli sandalyeyle"
+        ],
+        "riktig": 2
+      },
+      "publisert": "2026-12-24T18:07:46+01:00",
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Weihnachtsmann_Muetzen.jpg/960px-Weihnachtsmann_Muetzen.jpg",
+        "kreditt": "Erkaha",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Weihnachtsmann_Muetzen.jpg",
+        "alt": "Kırmızı, pullu Noel şapkaları (arşiv)"
+      },
+      "eklendi": "2026-12-24T18:51:31+01:00"
+    },
+    {
+      "id": "2026-12-24-ukraina-forlenge",
+      "seksjon": "verden",
+      "tema": "krig",
+      "nynorsk": true,
+      "tittel_tr": "Ukrayna ve Avrupa: Noel ateşkesi kesintisiz uzatılsın",
+      "tittel_no": "Ukraina vil ha lengre julefred",
+      "tr": "Ukrayna'da 48 saatlik Noel ateşkesi büyük ölçüde korunuyor. Cumhurbaşkanı Zelenskıy, planlanan üç ayrı ateşkesin tek ve kesintisiz bir ateşkese dönüştürülmesini önerdi. İngiltere, Fransa, Almanya, İtalya, Polonya ve Avrupa Komisyonu da bunu destekliyor. Kremlin ise uzatmanın görüşülmediğini söylüyor.",
+      "bakgrunn": "ABD'nin aracılık ettiği anlaşma üç kısa ateşkes içeriyor: 25 Aralık, yılbaşı ve 6–7 Ocak'taki Ortodoks Noeli. İki taraf birbirini çok sayıda ihlalle suçluyor, ama Putin de Zelenskıy de ateşkesin genel olarak tutulduğunu söylüyor. Ülkede elektrik durumu hâlâ kritik; bazı yerlerde günde 14 saate varan kesintiler bekleniyor.",
+      "no": "Det er våpenhvile i Ukraina i jula. Den varer i 48 timer. Ukraina og flere land i Europa vil ha en lengre pause i krigen. Russland sier at de ikke har snakket om det. Mange i Ukraina mangler fortsatt strøm.",
+      "ord": [
+        {
+          "no": "våpenhvile (nyn. våpenkvile)",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "ateşkes",
+          "setning": "Ukraina og europeiske allierte ber om samanhengande julevåpenkvile.",
+          "form": "julevåpenkvile",
+          "setning_tr": "Ukrayna ve Avrupalı müttefikleri kesintisiz bir Noel ateşkesi istiyor."
+        },
+        {
+          "no": "forlenge (nyn. forlengje)",
+          "klasse": "verb",
+          "tr": "uzatmak",
+          "setning": "Frå Kreml heiter det at dei ikkje har diskutert å forlengje våpenkvila.",
+          "form": "forlengje",
+          "setning_tr": "Kremlin'den, ateşkesi uzatmayı görüşmedikleri açıklaması geldi."
+        },
+        {
+          "no": "brudd (nyn. brot)",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "ihlal",
+          "setning": "Det ukrainske forsvaret hadde på si side registrert over hundre russiske brot.",
+          "form": "brot",
+          "setning_tr": "Ukrayna ordusu ise yüzden fazla Rus ihlali kaydetmişti."
+        },
+        {
+          "no": "innbygger (nyn. innbyggjar)",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "sakin, nüfustan kişi",
+          "setning": "Enkelte stader i landet må innbyggjarane bu seg på opptil 14 timar utan straum i døgnet.",
+          "form": "innbyggjarane",
+          "setning_tr": "Ülkenin bazı yerlerinde halk, günde 14 saate kadar elektriksizliğe hazırlanmak zorunda."
+        }
+      ],
+      "ilgili": [
+        "2026-12-23-ukraina-vapenhvile",
+        "2026-12-24-starlink-ukraina"
+      ],
+      "kilde": {
+        "navn": "NRK",
+        "url": "https://www.nrk.no/artikkel/vil-ha-forlenga-julefred-i-blodig-krig-1536913",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Zelenskıy ne önerdi?",
+        "svar": [
+          "Ateşkesin hemen bitmesini",
+          "Üç ateşkesin tek, kesintisiz bir ateşkes olmasını",
+          "Görüşmelerin Oslo'da yapılmasını"
+        ],
+        "riktig": 1
+      },
+      "publisert": "2026-12-24T17:37:41+01:00",
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Christmas_Parade_of_Star-bearers_in_the_centre_of_Lviv.jpg/960px-Christmas_Parade_of_Star-bearers_in_the_centre_of_Lviv.jpg",
+        "kreditt": "Halyna Kuchmanych",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Christmas_Parade_of_Star-bearers_in_the_centre_of_Lviv.jpg",
+        "alt": "Lviv merkezinde Noel yıldızlarıyla yürüyüş (arşiv)"
+      },
+      "eklendi": "2026-12-24T18:51:31+01:00"
+    },
+    {
+      "id": "2026-12-24-meta-briller",
+      "seksjon": "verden",
+      "tema": "teknologi",
+      "tittel_tr": "Hollanda'da mahkeme, Meta'nın kameralı gözlüklerinin satışını yasakladı",
+      "tittel_no": "Nederland forbyr briller med kamera",
+      "tr": "Amsterdam'da mahkeme, Meta'nın kameralı akıllı gözlüklerinin Hollanda'da satışını hemen yasakladı. Gerekçe: Gözlükle insanlar gizlice filme alınabiliyor, küçük uyarı ışığı da her zaman görünmüyor. Satış sürerse Meta, 18 Ocak'tan itibaren günde 100.000 avro ceza ödeyecek; üst sınır 10 milyon avro.",
+      "bakgrunn": "Davayı Hollandalı tüketici dernekleri açtı. Meta karara katılmadığını, gözlüklerinin telefonlardan daha iyi güvenlik önlemleri olduğunu söylüyor. Norveç'te gözlükler serbestçe satılıyor. Hükümet ekimde, kullanımın bazı yerlerde geçici olarak yasaklanmasını önerdi; bu henüz bir öneri. Dijitalleşme Bakanı Torgeir Micaelsen gözlükleri «ürkütücü» buluyor.",
+      "no": "Meta selger briller med et lite kamera. Nå er det forbudt å selge dem i Nederland. Retten sier at folk kan bli filmet uten å vite det. Meta er ikke enig. I Norge er det fortsatt lov å selge brillene.",
+      "ord": [
+        {
+          "no": "briller",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "gözlük",
+          "setning": "I dag selges Meta-briller helt lovlig her til lands.",
+          "form": "Meta-briller",
+          "setning_tr": "Bugün Meta gözlükleri Norveç'te tamamen yasal olarak satılıyor."
+        },
+        {
+          "no": "forby",
+          "klasse": "verb",
+          "tr": "yasaklamak",
+          "setning": "Tingretten i Amsterdam forbyr salg av Metas omstridte kamerabriller.",
+          "form": "forbyr",
+          "setning_tr": "Amsterdam'daki mahkeme, Meta'nın tartışmalı kameralı gözlüklerinin satışını yasaklıyor."
+        },
+        {
+          "no": "bot",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "para cezası",
+          "setning": "Hvis Meta fortsetter å selge kamerabrillene sine i landet, vil de måtte betale bøter på 100.000 euro om dagen, slår retten fast.",
+          "form": "bøter",
+          "setning_tr": "Mahkemeye göre Meta kameralı gözlüklerini ülkede satmaya devam ederse günde 100.000 avro ceza ödemek zorunda kalacak."
+        },
+        {
+          "no": "synlig",
+          "klasse": "adj",
+          "tr": "görünür",
+          "setning": "Dommeren mener det lille kameraet ikke er synlig nok.",
+          "form": "synlig",
+          "setning_tr": "Hâkim, küçük kameranın yeterince görünür olmadığını düşünüyor."
+        }
+      ],
+      "kilde": {
+        "navn": "NRK",
+        "url": "https://www.nrk.no/artikkel/nederland-forbyr-meta-briller-1536906",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Mahkeme gözlüklerin satışını neden yasakladı?",
+        "svar": [
+          "İnsanlar gizlice filme alınabildiği için",
+          "Çok pahalı olduğu için",
+          "Gözlere zarar verdiği için"
+        ],
+        "riktig": 0
+      },
+      "publisert": "2026-12-24T13:14:01+01:00",
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Camera_of_Meta_Glasses.jpg/960px-Camera_of_Meta_Glasses.jpg",
+        "kreditt": "Kyu3a",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Camera_of_Meta_Glasses.jpg",
+        "alt": "Meta'nın akıllı gözlüğündeki küçük kamera (arşiv)"
+      },
+      "eklendi": "2026-12-24T18:51:31+01:00"
     }
   ],
   "prat": [

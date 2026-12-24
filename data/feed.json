@@ -1,6 +1,201 @@
 {
- "oppdatert": "2026-12-24T12:28:01+01:00",
+ "oppdatert": "2026-12-24T18:51:31+01:00",
  "haberler": [
+  {
+   "id": "2026-12-24-nisse-e6",
+   "seksjon": "norge",
+   "tema": "trafikk",
+   "tittel_tr": "Kızağı servisteydi herhâlde: «Noel Baba» E6'da elektrikli tekerlekli sandalyeyle durduruldu",
+   "tittel_no": "«Julenisse» stoppet på E6",
+   "publisert": "2026-12-24T18:07:46+01:00",
+   "eklendi": "2026-12-24T18:51:31+01:00",
+   "dato": "2026-12-24",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Weihnachtsmann_Muetzen.jpg/960px-Weihnachtsmann_Muetzen.jpg",
+    "kreditt": "Erkaha",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Weihnachtsmann_Muetzen.jpg",
+    "alt": "Kırmızı, pullu Noel şapkaları (arşiv)"
+   },
+   "konular": [
+    "eglence"
+   ],
+   "ilgili": [
+    "2026-12-24-skjevt-juletre",
+    "2026-12-23-bulkedagen"
+   ]
+  },
+  {
+   "id": "2026-12-24-ukraina-forlenge",
+   "seksjon": "verden",
+   "tema": "krig",
+   "tittel_tr": "Ukrayna ve Avrupa: Noel ateşkesi kesintisiz uzatılsın",
+   "tittel_no": "Ukraina vil ha lengre julefred",
+   "publisert": "2026-12-24T17:37:41+01:00",
+   "eklendi": "2026-12-24T18:51:31+01:00",
+   "dato": "2026-12-24",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Christmas_Parade_of_Star-bearers_in_the_centre_of_Lviv.jpg/960px-Christmas_Parade_of_Star-bearers_in_the_centre_of_Lviv.jpg",
+    "kreditt": "Halyna Kuchmanych",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Christmas_Parade_of_Star-bearers_in_the_centre_of_Lviv.jpg",
+    "alt": "Lviv merkezinde Noel yıldızlarıyla yürüyüş (arşiv)"
+   },
+   "ilgili": [
+    "2026-12-23-ukraina-vapenhvile",
+    "2026-12-24-starlink-ukraina"
+   ]
+  },
+  {
+   "id": "2026-12-24-bymisjon-kristiansand",
+   "seksjon": "agder",
+   "tema": "jul",
+   "tittel_tr": "Kristiansand: Noel yemeğine ilgi büyük, 80 kişilik liste haftalar önce doldu",
+   "tittel_no": "Fullt på julaften hos Kirkens Bymisjon",
+   "publisert": "2026-12-24T15:03:04+01:00",
+   "eklendi": "2026-12-24T18:51:31+01:00",
+   "dato": "2026-12-24",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Earth_Hour_2010_%284468419282%29.jpg/960px-Earth_Hour_2010_%284468419282%29.jpg",
+    "kreditt": "Jesro Christoffer Cena from Sperrebotn, Norway",
+    "lisens": "CC BY 2.0",
+    "lisens_url": "https://creativecommons.org/licenses/by/2.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Earth_Hour_2010_(4468419282).jpg",
+    "alt": "Mum ışığında bir masa"
+   },
+   "yer": [
+    "kristiansand"
+   ],
+   "ilgili": [
+    "2026-12-24-julegryte-kristiansand",
+    "2026-12-23-hjelpetelefon"
+   ]
+  },
+  {
+   "id": "2026-12-24-meta-briller",
+   "seksjon": "verden",
+   "tema": "teknologi",
+   "tittel_tr": "Hollanda'da mahkeme, Meta'nın kameralı gözlüklerinin satışını yasakladı",
+   "tittel_no": "Nederland forbyr briller med kamera",
+   "publisert": "2026-12-24T13:14:01+01:00",
+   "eklendi": "2026-12-24T18:51:31+01:00",
+   "dato": "2026-12-24",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Camera_of_Meta_Glasses.jpg/960px-Camera_of_Meta_Glasses.jpg",
+    "kreditt": "Kyu3a",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Camera_of_Meta_Glasses.jpg",
+    "alt": "Meta'nın akıllı gözlüğündeki küçük kamera (arşiv)"
+   }
+  },
+  {
+   "id": "2026-12-24-matkasser-gjerstad",
+   "seksjon": "agder",
+   "tema": "samfunn",
+   "tittel_tr": "Gjerstad: Bir çift, ihtiyacı olanlara 30 kadar Noel kolisi dağıttı",
+   "tittel_no": "Par deler ut julemat i Gjerstad",
+   "publisert": "2026-12-24T09:33:46+01:00",
+   "eklendi": "2026-12-24T18:51:31+01:00",
+   "dato": "2026-12-24",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Brokelandsheia.jpg/960px-Brokelandsheia.jpg",
+    "kreditt": "Far min",
+    "lisens": "CC BY 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Brokelandsheia.jpg",
+    "alt": "Gjerstad, Brokelandsheia"
+   },
+   "yer": [
+    "gjerstad"
+   ],
+   "ilgili": [
+    "2026-12-23-matkasser"
+   ]
+  },
+  {
+   "id": "2026-12-24-datalekkasje",
+   "seksjon": "norge",
+   "tema": "teknologi",
+   "tittel_tr": "Bilgilerim çalındı mesajı geldi: Ne kadar tehlikeli?",
+   "tittel_no": "Hvor farlig er det når data blir stjålet?",
+   "publisert": "2026-12-24T08:08:30+01:00",
+   "eklendi": "2026-12-24T18:51:31+01:00",
+   "dato": "2026-12-24",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Clavier_de_mon_PC.jpg/960px-Clavier_de_mon_PC.jpg",
+    "kreditt": "Bendahou imane",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Clavier_de_mon_PC.jpg",
+    "alt": "Arapça ve Latin harfli bir bilgisayar klavyesi (arşiv)"
+   },
+   "ilgili": [
+    "2026-12-24-coop-data",
+    "2026-12-22-nsm-angrep"
+   ]
+  },
+  {
+   "id": "2026-12-24-sykehus-smitte",
+   "seksjon": "agder",
+   "tema": "helse",
+   "tittel_tr": "Sørlandet hastaneleri dolu: Ziyaret için yeni önlemler",
+   "tittel_no": "Sykehusene på Sørlandet er fulle",
+   "publisert": "2026-12-23T05:00:00+01:00",
+   "eklendi": "2026-12-24T18:51:31+01:00",
+   "dato": "2026-12-24",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/S%C3%B8rlandet_Sykehus_Arendal_1.jpg/960px-S%C3%B8rlandet_Sykehus_Arendal_1.jpg",
+    "kreditt": "KEN",
+    "lisens": "CC BY 3.0",
+    "lisens_url": "https://creativecommons.org/licenses/by/3.0",
+    "side": "https://commons.wikimedia.org/wiki/File:S%C3%B8rlandet_Sykehus_Arendal_1.jpg",
+    "alt": "Arendal'daki Sørlandet hastanesi"
+   },
+   "yer": [
+    "arendal",
+    "kristiansand",
+    "agder"
+   ],
+   "ilgili": [
+    "2026-12-23-hjemmebesok-arendal",
+    "2026-12-22-syk-julereise"
+   ]
+  },
+  {
+   "id": "2026-12-24-sosial-kontroll",
+   "seksjon": "norge",
+   "tema": "samfunn",
+   "tittel_tr": "Aile baskısı ve zorla yurt dışında tutulma: IMDi ilk kez rakamları açıkladı",
+   "tittel_no": "Nye tall om sosial kontroll",
+   "publisert": "2026-12-17T09:00:00+01:00",
+   "eklendi": "2026-12-24T18:51:31+01:00",
+   "dato": "2026-12-24",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Akademiet_Drammen_klasserom3.JPG/960px-Akademiet_Drammen_klasserom3.JPG",
+    "kreditt": "Peulle",
+    "lisens": "CC BY-SA 3.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Akademiet_Drammen_klasserom3.JPG",
+    "alt": "Drammen'de bir sınıf"
+   },
+   "konular": [
+    "hak"
+   ],
+   "ilgili": [
+    "2026-12-23-innvandrerkvinner-jobb"
+   ]
+  },
   {
    "id": "2026-12-24-erik-soler",
    "seksjon": "agder",
