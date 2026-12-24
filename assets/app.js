@@ -194,10 +194,18 @@
     const on = listem.has(w);
     return `<button class="add${on ? " on" : ""}" data-add="${id}" aria-pressed="${on}" title="${on ? "Listemden çıkar" : "Listeme ekle"}">${on ? "✓" : "+"}</button>`;
   }
+  // Aynı işin yazılı düğmesi (günün kelimesi bulununca)
+  const addYazi = on => on ? "✓ Listende" : "+ Listeme ekle";
+  function addBtnYazili(w) {
+    const id = "w" + (++wid); wordStore[id] = w;
+    const on = listem.has(w);
+    return `<button class="btn alt add-y${on ? " on" : ""}" data-add="${id}" aria-pressed="${on}">${addYazi(on)}</button>`;
+  }
   // + düğmesini listenin şimdiki hâline göre göster
   function isaretle(x) {
     const w = wordStore[x.dataset.add]; if (!w) return;
     const on = listem.has(w);
+    if (x.classList.contains("add-y")) { x.classList.toggle("on", on); x.textContent = addYazi(on); x.setAttribute("aria-pressed", on); return; }
     x.classList.toggle("on", on); x.textContent = on ? "✓" : "+"; x.setAttribute("aria-pressed", on); x.title = on ? "Listemden çıkar" : "Listeme ekle";
   }
   let toastT;
@@ -491,6 +499,8 @@
   // ---------- pages ----------
   const ARA = 6; // akışta kaç haberde bir ince satır gelir
   const gunSayisi = d => Math.round(parseDate(d).getTime() / 864e5);
+  const inceSatir = (tur, ikon, ad, metin, yol) => `<a class="satir s-${tur}" href="#/${esc(yol)}"><span class="s-ikon" aria-hidden="true">${esc(ikon)}</span><span class="s-metin"><small>${esc(ad)}</small><b>${esc(metin)}</b></span><span class="s-ok" aria-hidden="true">›</span></a>`;
+  const haberSatiri = (id, baslik, ad) => inceSatir("quiz", "📰", ad, baslik, "haber/" + id);
   // Akıştaki ince satırlar: sırayla Småprat, quiz, kelime arşivi, Listem (yalnızca kelime kaydedene).
   // Dönen işlev k. satırı verir; her turda konu, soru ve kelime değişir.
   async function satirlar() {
@@ -510,8 +520,7 @@
     if (n) turler.push(() => ["listem", "⭐", "Kelime listem", `Bugün ${n} kelimen var, kartlarla tekrar et`, "listem"]);
     return k => {
       if (!turler.length) return "";
-      const [tur, ikon, ad, metin, yol] = turler[k % turler.length](Math.floor(k / turler.length));
-      return `<a class="satir s-${tur}" href="#/${esc(yol)}"><span class="s-ikon" aria-hidden="true">${esc(ikon)}</span><span class="s-metin"><small>${ad}</small><b>${esc(metin)}</b></span><span class="s-ok" aria-hidden="true">›</span></a>`;
+      return inceSatir(...turler[k % turler.length](Math.floor(k / turler.length)));
     };
   }
 
@@ -525,7 +534,7 @@
     suzgec = key;
     const chips = [{ route: "", tr: "Hepsi" }, ...SECTIONS].map(s =>
       `<a class="chip${s.route === key ? " on" : ""}${s.key ? " sec-" + s.key : ""}" href="#/${s.route}"${s.route === key ? ' aria-current="true"' : ""}>${s.tr}</a>`).join("") + `<a class="chip ara" href="#/kesfet" aria-label="Keşfet: haber ara"><span aria-hidden="true">🔍</span><span class="ara-ad">Keşfet</span></a>`;
-    const satir = key ? null : await satirlar();
+    const satir = key ? null : await satirlar(), oyun = key ? "" : await oyunSatiri();
     const gunun = key ? null : (await getIndex()).issues[0];
     const anket = gunun && gunun.anket ? anketKart(gunun.dato, gunun.anket) : "";
     const dosya = key ? null : feed.haberler.find(a => a.dosya && a.dato === gunun.dato);
@@ -533,7 +542,7 @@
     const kartlar = (from, to) => list.slice(from, to).map((a, i) => {
       const sira = from + i + 1;
       const onceki = list[sira - 2]; // yeni güncelleme grubunun başı: ince ayraç
-      return (onceki && onceki.eklendi !== a.eklendi ? `<p class="ayrac">Önceki güncelleme: <b>${esc(when(a.eklendi))}</b></p>` : "") + feedCard(a) + (sira === Math.min(3, list.length) ? anket : "") + (!key && sira === Math.min(4, list.length) ? ekleKarti() : "") + (dosya && sira === Math.min(9, list.length) ? dosyaKart(dosya) : "") + (kose && sira === Math.min(ARA, list.length) ? kose : satir && sira % ARA === 0 && sira < list.length ? satir(sira / ARA - (kose ? 2 : 1)) : "");
+      return (onceki && onceki.eklendi !== a.eklendi ? `<p class="ayrac">Önceki güncelleme: <b>${esc(when(a.eklendi))}</b></p>` : "") + feedCard(a) + (sira === Math.min(3, list.length) ? anket + oyun : "") + (!key && sira === Math.min(4, list.length) ? ekleKarti() : "") + (dosya && sira === Math.min(9, list.length) ? dosyaKart(dosya) : "") + (kose && sira === Math.min(ARA, list.length) ? kose : satir && sira % ARA === 0 && sira < list.length ? satir(sira / ARA - (kose ? 2 : 1)) : "");
     }).join("");
     app.innerHTML = `<h1 class="sr">${key ? SECTIONS.find(s => s.key === key).tr + " haberleri" : "Haberler"}</h1>
       <p class="guncel">Son güncelleme: <b>${esc(when(feed.oppdatert))}</b></p>
@@ -545,7 +554,7 @@
     more.hidden = n >= list.length;
     if (anket) anketKur();
     if (!key && parseDate(gunOnce(0)).getDay() === 0) enCok(7).then(l => { // pazar günü: haftanın en çok okunanı
-      const yer = yeterli(l) && grid && grid.isConnected && grid.querySelector(".satir");
+      const yer = yeterli(l) && grid && grid.isConnected && grid.querySelector(".satir:not(.s-oyun)");
       if (yer) yer.outerHTML = `<a class="satir s-quiz" href="#/haber/${esc(l[0][0].id)}"><span class="s-ikon" aria-hidden="true">🔥</span><span class="s-metin"><small>Bu hafta en çok okunan</small><b>${esc(l[0][0].tittel_tr)}</b></span><span class="s-ok" aria-hidden="true">›</span></a>`;
     });
     more.onclick = () => {
@@ -556,8 +565,10 @@
 
   const kesfetten = () => parca((history.state || {}).nereden)[0] === "kesfet";
   const quizden = () => parca((history.state || {}).nereden)[0] === "quiz";
+  const sorudan = () => parca((history.state || {}).nereden)[0] === "gunun-sorulari";
+  const oyundan = () => parca((history.state || {}).nereden)[0] === "gunun-kelimesi";
   const ogrenden = () => sekmeOf((history.state || {}).nereden) === "ogren";
-  const geriBar = a => `<div class="geribar"><a class="geri" data-geri href="#/">← ${kesfetten() ? "Keşfet'e" : parca((history.state || {}).nereden)[0] === "koseler" ? "Köşe yazılarına" : quizden() ? "Quize" : ogrenden() ? "Öğren'e" : "Haberlere"} dön</a>${a ? `<button class="payb" data-paylas="${esc(a.id)}" data-baslik="${esc(a.tittel_tr)}">Paylaş</button>` : ""}</div>`;
+  const geriBar = a => `<div class="geribar"><a class="geri" data-geri href="#/">← ${kesfetten() ? "Keşfet'e" : parca((history.state || {}).nereden)[0] === "koseler" ? "Köşe yazılarına" : quizden() ? "Quize" : sorudan() ? "Sorulara" : oyundan() ? "Günün kelimesine" : ogrenden() ? "Öğren'e" : "Haberlere"} dön</a>${a ? `<button class="payb" data-paylas="${esc(a.id)}" data-baslik="${esc(a.tittel_tr)}">Paylaş</button>` : ""}</div>`;
   async function renderArticle(id) {
     const dato = String(id).slice(0, 10); // haber id'si her zaman günün tarihiyle başlar
     const is = /^\d{4}-\d\d-\d\d$/.test(dato) ? await getIssue(dato) : {};
@@ -638,12 +649,11 @@
   async function renderOgren() {
     const n = listem.all().length, bugunN = bugunSorulacak().length;
     const idx = await getIndex(), is = await getIssue(idx.latest);
-    const words = (is.artikler || []).flatMap(a => a.ord || []);
-    const pick = words.length ? words[parseDate(is.dato).getDate() % words.length] : null; // günün kelimesi
+    const kelime = await gununKelimesi(), sorular = gununSorulari(is);
     const [dosya, ...eskiler] = (await getFeed()).haberler.filter(a => a.dosya).sort((a, b) => b.dato.localeCompare(a.dato));
     const koseler = idx.issues.filter(i => i.kose);
     app.innerHTML = `<div class="sechead"><h1>🎓 Öğren</h1><p class="muted">Haberlerden Norveççe öğrenmek için araçlar.</p></div>
-      ${pick ? `<div class="tile t-word"><span class="ti">📌</span><b>Günün kelimesi</b>${wordFace(pick)}${sentence(pick)}</div>` : ""}
+      <div class="gunluk">${kelime ? oyunKarti(kelime) : ""}${sorular.length ? soruKarti(is.dato, sorular) : ""}</div>
       ${dosya ? dosyaKart(dosya) : ""}
       ${koseler.length ? koseKart(koseler[0].kose) : ""}
       <div class="hub">
@@ -653,6 +663,8 @@
         ${koseler.length ? `<a href="#/koseler"><span class="ti">✍️</span><b>Köşe yazıları</b><span>Bütün köşe yazıları, Türkçe ve basit Norveççe</span></a>` : ""}
       </div>
       ${eskiler.length ? `<section class="kose-eski"><h2>Önceki dosyalar</h2><ul>${eskiler.slice(0, 7).map(a => `<li><a href="#/haber/${esc(a.id)}">${esc(a.tittel_tr)}</a> <span class="muted">${esc(trShort(a.dato))}, ${a.dosya} dakika</span></li>`).join("")}</ul></section>` : ""}`;
+    const goster = app.querySelector("[data-goster]");
+    if (goster) goster.onclick = async () => { oyunYaz(kelime.gun, { durum: "gosterildi" }); await renderOgren(); app.querySelector(".oyun-kart").focus({ preventScroll: true }); };
   }
   const back = `<a class="backlink" href="#/ogren">← Öğren</a>`;
 
@@ -1051,6 +1063,264 @@
     ciz();
   }
 
+  // ---------- günün kelimesini bul ----------
+  // Kelime data/oyun/YYYY-MM.json içinde güne bağlıdır (build seçer, sonradan değişmez); gece yarısı yenisi gelir.
+  // Okurun oyunu yalnızca bu cihazda durur: { gun, t: [tahminler], ipucu: açılan ipucu sayısı, durum: "" | "bildi" | "olmadi" | "gosterildi" }.
+  const OYUN = "dg-oyun", HAK = 6, TUSLAR = ["QWERTYUIOPÅ", "ASDFGHJKLØÆ", "+ZXCVBNM-"];
+  const RENK = { d: ["🟩", "yeri doğru"], y: ["🟨", "başka yerde"], x: ["⬜", "kelimede yok"] };
+  async function gununKelimesi() { // o gün için kelime yoksa null
+    const gun = bugunku();
+    try { const w = (await getJSON(`data/oyun/${gun.slice(0, 7)}.json`))[gun]; return w ? { ...w, gun } : null; }
+    catch (e) { return null; }
+  }
+  const oyunBos = gun => ({ gun, t: [], ipucu: 0, durum: "" });
+  let oyunSon = null; // kayıt tutulamayan tarayıcıda (gizli sekme) da oyun yürüsün
+  function oyunAl(gun) { const o = oyunSon || bellek.al(OYUN); return o.gun === gun && Array.isArray(o.t) ? o : oyunBos(gun); }
+  function oyunYaz(gun, yeni) {
+    oyunSon = { ...oyunAl(gun), ...yeni };
+    try { localStorage.setItem(OYUN, JSON.stringify(oyunSon)); } catch (e) { /* gizli sekme */ }
+    return oyunSon;
+  }
+  addEventListener("storage", e => { if (e.key === OYUN) oyunSon = null; }); // başka sekmede oynandı
+  const harfler = w => [...w.no.toLocaleUpperCase("nb")];
+  // d: doğru yer, y: kelimede var ama başka yerde, x: yok (aynı harf iki kezse doğru sayıda boyanır)
+  function renkle(tahmin, cevap) {
+    const k = [...cevap], r = [...tahmin].map((h, i) => { if (h !== k[i]) return "x"; k[i] = null; return "d"; });
+    [...tahmin].forEach((h, i) => { const j = r[i] === "d" ? -1 : k.indexOf(h); if (j >= 0) { r[i] = "y"; k[j] = null; } });
+    return r;
+  }
+  const kutucuk = (h, r) => `<span class="kutu${r ? " " + r : ""}"${r ? ` role="img" aria-label="${esc(h)}, ${RENK[r][1]}"` : ""}>${esc(h)}</span>`;
+  const oyunTuru = w => `${harfler(w).length} harfli bir ${{ subst: "isim", verb: "fiil", adj: "sıfat", adv: "zarf" }[w.klasse] || "kelime"}`;
+  const oyunSkoru = o => `${o.durum === "bildi" ? o.t.length : "X"}/${HAK}`;
+
+  // Öğren'in en üstündeki kart: önce boş kutular, oyun bitince kelime, anlamı ve cümlesi
+  function oyunKarti(w) {
+    const o = oyunAl(w.gun), son = o.t[o.t.length - 1], c = harfler(w);
+    const bas = `<small>📌 Günün kelimesi</small>`;
+    if (!o.durum) return `<section class="oyun-kart" tabindex="-1">${bas}<h2>${o.t.length ? "Kaldığın yerden devam et" : "Bugünün kelimesini bul"}</h2>
+      <a class="satirk" href="#/gunun-kelimesi" tabindex="-1" aria-hidden="true">${c.map((_, i) => son ? kutucuk(son[i], renkle(son, c)[i]) : kutucuk("")).join("")}</a>
+      <p>${oyunTuru(w)}. ${o.t.length ? `${HAK - o.t.length} hakkın kaldı.` : "Takılırsan ipucu var."}</p>
+      <div class="ok-alt"><a class="btn" href="#/gunun-kelimesi">${o.t.length ? "Devam et" : "Oyna"}</a><button class="duz" data-goster>Kelimeyi göster</button></div></section>`;
+    return `<section class="oyun-kart bitti" tabindex="-1">${bas}${kelimeAcik(w)}
+      ${o.durum === "gosterildi" ? "" : `<a class="duz" href="#/gunun-kelimesi">${o.durum === "bildi" ? `Bildin, ${oyunSkoru(o)}` : "Oyununa bak"} · Sonucu paylaş</a>`}</section>`;
+  }
+  const kelimeAcik = w => `<div class="ka"><div><b class="ka-no" lang="nb">${esc(label(w))}</b><span class="ka-tr">${esc(w.tr)}</span></div>${addBtnYazili(w)}</div>
+      <blockquote class="ka-cumle"><span lang="nb">«${highlight(w.setning, w.form)}»</span><span class="fceviri">${esc(w.setning_tr)}</span></blockquote>`;
+
+  // Akıştaki ince satır: önce kelime, o bitince günün 3 sorusu, ikisi de bitince hiçbiri
+  async function oyunSatiri() {
+    const w = await gununKelimesi();
+    if (w && !oyunAl(w.gun).durum) return inceSatir("oyun", "📌", "Günün kelimesi", "Bugünün kelimesini buldun mu?", "gunun-kelimesi");
+    const is = await getIssue((await getIndex()).latest), l = gununSorulari(is), s = soruAl(is.dato, l);
+    return l.length && s.i < s.ids.length ? inceSatir("oyun", "🎯", "Günün 3 sorusu", "Bugünün haberlerinden kaçını bileceksin?", "gunun-sorulari") : "";
+  }
+
+  function oyunMetni(w, o) {
+    const c = harfler(w);
+    return `Günün kelimesi, ${trShort(w.gun)}: ${oyunSkoru(o)}${o.ipucu ? " 💡" : ""}\n${o.t.map(t => renkle(t, c).map(r => RENK[r][0]).join("")).join("\n")}\n\nSen de dene:`;
+  }
+  const oyunUrl = () => new URL("h/gunun-kelimesi.html", DG_SITE).href;
+
+  let taslak = null; // yazılmakta olan satır: { gun, kutu: harfler, sira: sıradaki harfin gideceği kutu }
+  const SILIK = `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 5H9l-6 7 6 7h12z"/><path d="m17 9-6 6m0-6 6 6"/></svg>`;
+  let oyunTusu = null;  // açık oyunun tuş işlevi (bilgisayar klavyesi de bunu kullanır)
+  async function renderKelime() {
+    const w = await gununKelimesi();
+    oyunTusu = null;
+    if (!w) { app.innerHTML = back + `<h1>📌 Günün kelimesi</h1><p>Bugünün kelimesi henüz hazır değil. Biraz sonra yeniden bak.</p>`; return; }
+    const c = harfler(w), n = c.length;
+    if (!taslak || taslak.gun !== w.gun) taslak = { gun: w.gun, kutu: Array(n).fill(""), sira: 0 };
+    let yeni = -1, surukle = null, suruklendi = false;
+    const oku = () => oyunAl(w.gun), el = s => app.querySelector(s);
+    if (oku().durum) { sonuc(); return; }
+
+    app.innerHTML = `<div class="oyun" ><div class="oyun-ust">${back}<span class="haklar"></span></div>
+      <div class="oyun-ust"><h1>📌 Günün kelimesi</h1><span class="muted">${oyunTuru(w)}</span></div>
+      <div class="izgara"></div><p class="oyun-not" role="status"></p><div class="oyun-ipucu"></div>
+      <div class="klavye">${TUSLAR.map(s => `<div>${[...s].map(h => h === "+" ? `<button class="dene" data-h="+">Dene</button>` : h === "-" ? `<button class="sil" data-h="-" aria-label="Sil">${SILIK}</button>` : `<button data-h="${h}">${h}</button>`).join("")}</div>`).join("")}</div></div>`;
+    const not = m => { el(".oyun-not").textContent = m; };
+
+    function ciz() {
+      const o = oku(), odak = document.activeElement && document.activeElement.dataset.kutu;
+      const renkler = o.t.map(t => renkle(t, c));
+      el(".izgara").innerHTML = o.t.map((t, r) => `<div class="satirk${r === yeni ? " donen" : ""}">${[...t].map((h, i) => kutucuk(h, renkler[r][i])).join("")}</div>`).join("")
+        + `<div class="satirk yazilan">${taslak.kutu.map((h, i) => `<button class="kutu${h ? " dolu" : ""}${i === taslak.sira ? " sirada" : ""}" data-kutu="${i}" aria-label="${i + 1}. kutu, ${h || "boş"}"${i === taslak.sira ? ' aria-current="true"' : ""}>${h}</button>`).join("")}</div>`
+        + (o.t.length ? "" : `<div class="lejant"><span>${kutucuk("A", "d")}yeri doğru</span><span>${kutucuk("A", "y")}başka yerde</span><span>${kutucuk("A", "x")}kelimede yok</span></div>`);
+      yeni = -1;
+      if (odak != null) el(".sirada").focus({ preventScroll: true });
+      const kalan = HAK - o.t.length;
+      el(".haklar").innerHTML = `<span class="sr">${kalan} hakkın kaldı.</span>${Array.from({ length: HAK }, (_, i) => `<i${i < kalan ? ' class="var"' : ""}></i>`).join("")}`;
+      const durum = {}; // harfin klavyedeki rengi: en iyi sonuç kalır
+      o.t.forEach((t, r) => [...t].forEach((h, i) => { if (!durum[h] || "xyd".indexOf(renkler[r][i]) > "xyd".indexOf(durum[h])) durum[h] = renkler[r][i]; }));
+      app.querySelectorAll(".klavye [data-h]").forEach(b => { const d = durum[b.dataset.h]; if (d) { b.className = d; b.setAttribute("aria-label", `${b.dataset.h}, ${RENK[d][1]}`); } });
+      el(".oyun-ipucu").innerHTML = `${o.ipucu ? `<p lang="nb">«${highlight(w.setning, w.form, true)}»</p>` : ""}${o.ipucu > 1 ? `<p><b>Anlamı:</b> ${esc(w.tr)}</p>` : ""}
+        <button class="duz" data-ipucu>${["💡 İpucu: kelimenin cümlesi", "💡 Bir ipucu daha: anlamı", "Kelimeyi göster"][o.ipucu]}</button>`;
+    }
+    const siradakiBos = i => { for (let k = 0; k < n; k++) if (!taslak.kutu[(i + k) % n]) return (i + k) % n; return Math.min(i, n - 1); };
+    function koy(i, h) { taslak.kutu[i] = h; taslak.sira = siradakiBos((i + 1) % n); not(""); ciz(); }
+    function salla(m) { const s = el(".yazilan"); not(m); s.classList.remove("salla"); void s.offsetWidth; s.classList.add("salla"); }
+    function dene() {
+      const t = taslak.kutu.join(""), o = oku();
+      if (taslak.kutu.some(h => !h)) { salla("Önce bütün kutuları doldur."); return; }
+      if (o.t.includes(t)) { salla("Bunu zaten denedin."); return; }
+      const bildi = t === c.join(""), l = [...o.t, t];
+      taslak = { gun: w.gun, kutu: Array(n).fill(""), sira: 0 };
+      oyunYaz(w.gun, { t: l, durum: bildi ? "bildi" : l.length >= HAK ? "olmadi" : "" });
+      if (oku().durum) { sonuc(true); return; }
+      yeni = l.length - 1; ciz();
+      const r = renkle(t, c), d = r.filter(x => x === "d").length, y = r.filter(x => x === "y").length;
+      not(d || y ? [d && `${d} harfin yeri doğru`, y && `${y} harf başka yerde`].filter(Boolean).join(", ") + "." : "Bu harfler kelimede yok. Başka harfler dene.");
+      const s = el(".yazilan").getBoundingClientRect(), k = el(".klavye").getBoundingClientRect(); // küçük ekranda satır klavyenin altında kalmasın
+      if (s.bottom > k.top - 6) window.scrollBy({ top: s.bottom - k.top + 14, behavior: "instant" });
+    }
+    function bas(h) {
+      if (h === "+") { dene(); return; }
+      if (h === "<") taslak.sira = Math.max(0, taslak.sira - 1);
+      else if (h === ">") taslak.sira = Math.min(n - 1, taslak.sira + 1);
+      else if (h === "-") { // işaretli kutuyu sil; boşsa bir soldakini
+        if (!taslak.kutu[taslak.sira] && taslak.sira > 0) taslak.sira--;
+        taslak.kutu[taslak.sira] = ""; not("");
+      } else { koy(taslak.sira, h); return; }
+      ciz();
+    }
+    oyunTusu = bas;
+    ciz();
+
+    el(".oyun").addEventListener("click", e => {
+      if (suruklendi) { suruklendi = false; return; }
+      const tus = e.target.closest("[data-h]"), kutu = e.target.closest("[data-kutu]");
+      if (tus) { if (e.detail) tus.blur(); bas(tus.dataset.h); }
+      else if (kutu) { taslak.sira = Number(kutu.dataset.kutu); ciz(); }
+      else if (e.target.closest("[data-ipucu]")) {
+        const o = oku();
+        if (o.ipucu < 2) { oyunYaz(w.gun, { ipucu: o.ipucu + 1 }); ciz(); el("[data-ipucu]").focus({ preventScroll: true }); }
+        else { oyunYaz(w.gun, { durum: "gosterildi" }); sonuc(true); }
+      }
+    });
+
+    // Harfi klavyeden kutuya sürükle, kutular arasında taşı ya da satırın dışına bırakıp sil (Dostlar Kahvehanesi'ndeki gibi)
+    el(".oyun").addEventListener("pointerdown", e => {
+      const tus = e.target.closest("[data-h]"), kutu = e.target.closest("[data-kutu]");
+      const nereden_ = kutu ? Number(kutu.dataset.kutu) : -1, h = kutu ? taslak.kutu[nereden_] : tus ? tus.dataset.h : "";
+      suruklendi = false;
+      if (surukle || !h || h === "+" || h === "-" || e.button > 0) return;
+      const yukari = e.pointerType === "mouse" ? 0 : 46; // harf parmağın altında kalmasın
+      const s = surukle = { id: e.pointerId, x: e.clientX, y: e.clientY, yuzen: null, hedef: null };
+      const alttaki = (x, y) => {
+        const sat = el(".yazilan"), a = sat && sat.getBoundingClientRect(), yy = y - yukari;
+        if (!a || x < a.left - 12 || x > a.right + 12 || yy < a.top - 20 || yy > a.bottom + 20) return null;
+        return sat.children[Math.max(0, Math.min(n - 1, Math.floor((x - a.left) / (a.width / n))))];
+      };
+      const oynat = m => {
+        if (m.pointerId !== s.id) return;
+        if (!s.yuzen) {
+          if (Math.hypot(m.clientX - s.x, m.clientY - s.y) < 9) return;
+          s.yuzen = document.createElement("div"); s.yuzen.className = "kutu dolu yuzen"; s.yuzen.textContent = h;
+          document.body.appendChild(s.yuzen);
+          if (kutu) kutu.style.opacity = ".3";
+        }
+        s.yuzen.style.transform = `translate(${m.clientX - 25}px,${m.clientY - yukari - 25}px)`;
+        const y = alttaki(m.clientX, m.clientY);
+        if (y !== s.hedef) { if (s.hedef) s.hedef.classList.remove("hedef"); if (y) y.classList.add("hedef"); s.hedef = y; }
+      };
+      const birak = m => {
+        if (m.pointerId !== s.id) return;
+        removeEventListener("pointermove", oynat); removeEventListener("pointerup", birak); removeEventListener("pointercancel", birak);
+        surukle = null;
+        if (!s.yuzen) return;
+        s.yuzen.remove(); suruklendi = true; setTimeout(() => { suruklendi = false; }, 60);
+        if (!el(".yazilan")) return; // bu arada başka sayfaya geçildi
+        const i = s.hedef && m.type === "pointerup" ? Number(s.hedef.dataset.kutu) : -1;
+        if (!kutu) { if (i >= 0) koy(i, h); return; }
+        if (m.type === "pointerup" && i < 0) { taslak.kutu[nereden_] = ""; taslak.sira = nereden_; }
+        else if (i >= 0 && i !== nereden_) { taslak.kutu[nereden_] = taslak.kutu[i]; taslak.kutu[i] = h; taslak.sira = siradakiBos(0); }
+        ciz();
+      };
+      addEventListener("pointermove", oynat); addEventListener("pointerup", birak); addEventListener("pointercancel", birak);
+    });
+
+    function sonuc(simdi) {
+      const o = oku(), metin = oyunMetni(w, o), oynandi = o.durum !== "gosterildi";
+      oyunTusu = null;
+      app.innerHTML = `<div class="oyun oyun-son">${back}
+        <h1 tabindex="-1">${o.durum === "bildi" ? (o.t.length === 1 ? "İlk denemede bildin! 🎉" : `${o.t.length} denemede bildin 🎉`) : oynandi ? "Bu sefer olmadı, yarın yine dene" : "Bugünün kelimesi"}</h1>
+        ${o.t.length ? `<div class="izgara kucuk">${o.t.map((t, r) => `<div class="satirk${simdi && r === o.t.length - 1 ? " donen" : ""}">${renkle(t, c).map((x, i) => kutucuk(t[i], x)).join("")}</div>`).join("")}</div>` : ""}
+        <section class="oyun-kart bitti">${kelimeAcik(w)}</section>
+        ${haberSatiri(w.artikkel, w.tittel_tr, "Kelimenin geçtiği haber")}
+        ${oynandi ? `<div class="paylas"><span>Sonucunu gönder. Kelime görünmez, yalnızca renkler gider.</span><a class="btn wa" href="${esc("https://wa.me/?text=" + encodeURIComponent(metin + "\n" + oyunUrl()))}" target="_blank" rel="noopener">WhatsApp</a><button class="btn alt" data-oyunpay>Paylaş</button></div>` : ""}
+        <p class="muted oyun-yarin">Gece yarısından sonra yeni bir kelime gelir.</p></div>`;
+      const p = el("[data-oyunpay]");
+      if (p) p.onclick = async () => {
+        if (navigator.share) {
+          try { await navigator.share({ text: metin, url: oyunUrl() }); return; }
+          catch (err) { if (err.name === "AbortError") return; } // okur vazgeçti
+        }
+        try { await navigator.clipboard.writeText(metin + "\n" + oyunUrl()); toast("Sonuç kopyalandı"); }
+        catch (err) { toast("Kopyalanamadı, WhatsApp düğmesini dene"); }
+      };
+      if (simdi) { window.scrollTo({ top: 0, behavior: "instant" }); el("h1").focus({ preventScroll: true }); }
+    }
+  }
+  document.addEventListener("keydown", e => {
+    if (!oyunTusu || !app.querySelector(".klavye") || e.ctrlKey || e.metaKey || e.altKey || document.querySelector("dialog[open]")) return;
+    const ozel = { Enter: "+", Backspace: "-", Delete: "-", ArrowLeft: "<", ArrowRight: ">" }[e.key];
+    if (e.key === "Enter" && e.target.closest("a, button:not(.kutu)")) return; // odaktaki düğme kendi işini yapsın
+    const h = ozel || (e.key.length === 1 ? e.key.toLocaleUpperCase("nb").replace("İ", "I") : "");
+    if (ozel || /^[A-ZÆØÅ]$/.test(h)) { e.preventDefault(); oyunTusu(h); }
+  });
+
+  // ---------- günün 3 sorusu ----------
+  // Sabah güncellemesinin haberlerinden, her bölgeden bir soru; öğlen ve akşam eklenenler soruları değiştirmez.
+  // Cevaplar yalnızca bu cihazda: { gun, ids: haberler, c: { haber: şık }, i: kaçıncı soruda }.
+  const SORU = "dg-uc-soru";
+  function karma(s) { let h = 2166136261; for (const x of s) h = Math.imul(h ^ x.codePointAt(0), 16777619); return h >>> 0; }
+  function gununSorulari(is) {
+    const hepsi = (is.artikler || []).filter(a => a.quiz), ilk = hepsi.map(a => a.eklendi).sort((a, b) => new Date(a) - new Date(b))[0];
+    const sabah = hepsi.filter(a => a.eklendi === ilk).sort((a, b) => karma(a.id) - karma(b.id));
+    const hafif = sabah.filter(a => !["krig", "krim"].includes(a.tema)), havuz = hafif.length >= 3 ? hafif : sabah;
+    const sec = SECTIONS.map(s => havuz.find(a => a.seksjon === s.key)).filter(Boolean);
+    return [...sec, ...havuz.filter(a => !sec.includes(a))].slice(0, 3);
+  }
+  function soruAl(gun, l) {
+    const s = bellek.al(SORU), ids = l.map(a => a.id);
+    return s.gun === gun && s.c && String(s.ids) === String(ids) ? s : { gun, ids, c: {}, i: 0 };
+  }
+  const soruDogru = (s, l) => l.filter(a => s.c[a.id] === a.quiz.riktig).length;
+  function soruKarti(gun, l) {
+    const s = soruAl(gun, l), bitti = s.i >= l.length;
+    return `<a class="soru-kart" href="#/gunun-sorulari"><small>🎯 Günün ${l.length} sorusu</small><b>${bitti ? `${l.length} sorudan ${soruDogru(s, l)} doğru` : "Haberleri ne kadar biliyorsun?"}</b>
+      <span>${bitti ? "Cevaplarına ve haberlere bak" : s.i || Object.keys(s.c).length ? "Kaldığın yerden devam et" : `${trShort(gun)} haberlerinden, bir dakika sürer`}</span></a>`;
+  }
+  async function renderSorular() {
+    const is = await getIssue((await getIndex()).latest), l = gununSorulari(is), s = soruAl(is.dato, l);
+    if (!l.length) { app.innerHTML = back + `<h1>🎯 Günün soruları</h1><p>Bugünün soruları henüz hazır değil.</p>`; return; }
+    const yaz = () => { try { localStorage.setItem(SORU, JSON.stringify(s)); } catch (e) { /* gizli sekme */ } };
+    const bas = back + `<div class="sechead"><div class="issue-date">${esc(trShort(is.dato))}</div><h1>🎯 Günün ${l.length} sorusu</h1></div>`;
+    function ciz() {
+      if (s.i >= l.length) { bitti(); return; }
+      const a = l[s.i], q = a.quiz, k = s.c[a.id], cevapli = k != null;
+      // Şıkların yeri her soruda sabit ama karışık (dosyalarda doğru cevap çoğunlukla ortada)
+      const sira = q.svar.map((_, i) => i).sort((x, y) => karma(a.id + x) - karma(a.id + y));
+      app.innerHTML = `${bas}<div class="quiz-box"><div class="muted">Soru ${s.i + 1} / ${l.length}</div>
+        <div class="progress"><i style="width:${(s.i + (cevapli ? 1 : 0)) / l.length * 100}%"></i></div>
+        <div class="q" tabindex="-1">${esc(q.q)}</div>
+        <div class="opts">${sira.map(i => `<button class="opt${cevapli && i === q.riktig ? " right" : cevapli && i === k ? " wrong" : ""}" data-k="${i}"${cevapli ? " disabled" : ""}>${esc(q.svar[i])}</button>`).join("")}</div>
+        <div class="feedback" role="status">${cevapli ? `<b class="s-cevap">${k === q.riktig ? "✅ Doğru!" : "Olmadı, doğrusu yeşil olan."}</b>
+          <button class="btn" data-sonraki>${s.i + 1 < l.length ? "Sonraki soru" : "Sonucu gör"}</button>${haberSatiri(a.id, a.tittel_tr, "İlgili haber")}` : ""}</div></div>`;
+      app.querySelectorAll("[data-k]").forEach(b => { b.onclick = () => { s.c[a.id] = Number(b.dataset.k); yaz(); ciz(); app.querySelector("[data-sonraki]").focus({ preventScroll: true }); }; });
+      const git = app.querySelector("[data-sonraki]");
+      if (git) git.onclick = () => { s.i++; yaz(); ciz(); window.scrollTo({ top: 0, behavior: "instant" }); app.querySelector(".q").focus({ preventScroll: true }); };
+    }
+    function bitti() {
+      const d = soruDogru(s, l);
+      app.innerHTML = `${bas}<div class="quiz-box"><div class="q" tabindex="-1">${d === l.length ? "Hepsini bildin! 👏" : d ? `${l.length} sorudan ${d} doğru 👍` : "Bugünküler zordu, haberlere bir bak"}</div>
+        <ul class="s-liste">${l.map(a => { const ok = s.c[a.id] === a.quiz.riktig; return `<li><span aria-label="${ok ? "Doğru" : "Yanlış"}" role="img">class="${ok ? "ok" : ""}">${ok ? "✓" : "✗"}</span><div>${esc(a.quiz.q)}<b>${esc(a.quiz.svar[a.quiz.riktig])}</b><a href="#/haber/${esc(a.id)}">Haberi oku</a></div></li>`; }).join("")}</ul>
+        <p class="muted">Yeni sorular her sabah gelir.</p></div>
+        <div class="cta"><a class="btn alt" href="#/quiz">Haftalık quize geç</a></div>`;
+    }
+    ciz();
+  }
+
   // ---------- weekly quiz ----------
   async function buildQuiz() {
     const idx = await getIndex();
@@ -1103,7 +1373,7 @@
         const fb = app.querySelector(".feedback");
         fb.innerHTML = `${ok ? "✅ Doğru!" : "❌ Yanlış."} ${q.ref ? `<span class="muted">Cümle: ${q.ref}</span>` : ""}<br>
           <button class="btn" id="next">${i + 1 < questions.length ? "Sonraki →" : "Sonucu gör"}</button>
-          <a class="satir s-quiz" href="#/haber/${esc(q.haber.id)}"><span class="s-ikon" aria-hidden="true">📰</span><span class="s-metin"><small>İlgili haber</small><b>${esc(q.haber.tittel_tr)}</b></span><span class="s-ok" aria-hidden="true">›</span></a>`;
+          ${haberSatiri(q.haber.id, q.haber.tittel_tr, "İlgili haber")}`;
         fb.querySelector("#next").onclick = () => { i++; i < questions.length ? ask() : done(); };
       });
     }
@@ -1123,7 +1393,7 @@
     app.innerHTML = back + `<div class="prose"><div class="sechead"><h1>ℹ️ Hakkında</h1></div>
       <p><b>Dagens Gündem</b>, Norveç'te yaşayan Türkçe konuşanlar için yarı Türkçe yarı Norveççe bir haber sitesidir. Amaç: Norveç, Agder (Arendal, Grimstad, Lillesand, Kristiansand, Tvedestrand, Risør ve çevresi) ve dünya gündemini takip etmek, Norveçlilerle bu konularda sohbet edebilmek ve bu arada Norveççeyi geliştirmek.</p>
       <h2>Nasıl kullanılır?</h2>
-      <ul><li><b>Haberler</b>: bütün haberler tek akışta. Son güncellemede eklenenler en üstte, önceki güncellemeler altında. Haberin üstündeki saat, orijinal haberin yayınlandığı saattir. Üstteki düğmelerle Norveç, Agder ya da Dünya haberlerini süzebilirsin.</li><li><b>Habere dokununca</b>: Türkçe özet, arka plan (Bakgrunn), basit Norveççe metin, önemli kelimeler ve orijinal haberin linki açılır. En altta ilgili ya da sıradaki haberler durur. Geri dönünce kaldığın yerden devam edersin.</li><li><b>Günün dosyası</b>: her gün bir haberi uzun ve ayrıntılı anlatırız. Haberlerin arasında ve Öğren sayfasında bulursun.</li><li><b>Bu beni nasıl etkiler?</b>: hak, para ve iş haberlerinde kısa soru ve cevaplar; kimler için geçerli, ne zaman başlıyor, nereye başvurulur. Bilgiler resmi kaynaklardan alınır.</li><li><b>Günün köşe yazısı</b>: her sabah Norveç basınındaki görüş yazılarından birini seçer, Türkçe ve basit Norveççe özetleriz. Yazarın adı ve yazının aslı her zaman verilir. Görüşler yazara aittir, sitenin görüşü değildir. Eskileri Öğren sayfasında, «Köşe yazıları» altında.</li><li><b>Småprat</b> (Norveççede «havadan sudan sohbet»): Norveçlilerle bugün konuşabileceğin konular ve hazır cümleler. Üstteki düğmelerle önceki günlerin konularına ve hiç eskimeyen konulara («Her zaman») geçersin; başlığa dokununca cümleler açılır.</li><li><b>Öğren</b>: haftalık quiz, günün kelimesi, kelime arşivi ve kendi kelime listen.</li><li><b>Keşfet</b>: Haberler sayfasının üstündeki 🔍 düğmesi. Eski yeni bütün haberlerde kelime, konu, yer ya da kişi adıyla ararsın; istersen gün de seçersin.</li><li><b>Paylaş</b>: haberin üstündeki ya da altındaki düğmeyle haberi arkadaşlarına gönderirsin.</li></ul>
+      <ul><li><b>Haberler</b>: bütün haberler tek akışta. Son güncellemede eklenenler en üstte, önceki güncellemeler altında. Haberin üstündeki saat, orijinal haberin yayınlandığı saattir. Üstteki düğmelerle Norveç, Agder ya da Dünya haberlerini süzebilirsin.</li><li><b>Habere dokununca</b>: Türkçe özet, arka plan (Bakgrunn), basit Norveççe metin, önemli kelimeler ve orijinal haberin linki açılır. En altta ilgili ya da sıradaki haberler durur. Geri dönünce kaldığın yerden devam edersin.</li><li><b>Günün dosyası</b>: her gün bir haberi uzun ve ayrıntılı anlatırız. Haberlerin arasında ve Öğren sayfasında bulursun.</li><li><b>Bu beni nasıl etkiler?</b>: hak, para ve iş haberlerinde kısa soru ve cevaplar; kimler için geçerli, ne zaman başlıyor, nereye başvurulur. Bilgiler resmi kaynaklardan alınır.</li><li><b>Günün köşe yazısı</b>: her sabah Norveç basınındaki görüş yazılarından birini seçer, Türkçe ve basit Norveççe özetleriz. Yazarın adı ve yazının aslı her zaman verilir. Görüşler yazara aittir, sitenin görüşü değildir. Eskileri Öğren sayfasında, «Köşe yazıları» altında.</li><li><b>Småprat</b> (Norveççede «havadan sudan sohbet»): Norveçlilerle bugün konuşabileceğin konular ve hazır cümleler. Üstteki düğmelerle önceki günlerin konularına ve hiç eskimeyen konulara («Her zaman») geçersin; başlığa dokununca cümleler açılır.</li><li><b>Günün kelimesi</b>: haberlerimizden seçilen Norveççe kelimeyi 6 denemede bulursun. Yeşil harfin yeri doğrudur, sarı harf kelimede başka yerdedir, gri harf kelimede yoktur. Bir kutuya dokunup harfi oraya yazabilirsin. İpucu alabilir ya da kelimeyi doğrudan gösterebilirsin. Her gece yeni bir kelime gelir.</li><li><b>Günün 3 sorusu</b>: o günün haberlerinden bir dakikalık küçük quiz.</li><li><b>Öğren</b>: günün kelimesi, günün 3 sorusu, haftalık quiz, kelime arşivi ve kendi kelime listen.</li><li><b>Keşfet</b>: Haberler sayfasının üstündeki 🔍 düğmesi. Eski yeni bütün haberlerde kelime, konu, yer ya da kişi adıyla ararsın; istersen gün de seçersin.</li><li><b>Paylaş</b>: haberin üstündeki ya da altındaki düğmeyle haberi arkadaşlarına gönderirsin.</li></ul>
       <h2>Kelimeler</h2>
       <p>İsimlerin artikeli parantez içinde (ör. <i>sluttpakke (en)</i>), fiiller «å» ile yazılır ve arşivde ayrı bölümde durur. Kelimeye dokununca Türkçesi açılır. Kelimenin haberde geçtiği cümlede kelime kalın yazılır.</p>
       <h2>Ne zaman yenilenir?</h2>
@@ -1134,7 +1404,7 @@
       <h2>Bize yaz</h2>
       <p>Bir hata mı gördün, bir önerin mi var? <a href="${esc(yazUrl)}">${esc(POSTA)}</a></p>
       <h2>Sayılar ve gizlilik</h2>
-      <p>Site yalnızca toplamları sayar (tanınan botlar sayılmaz): kaç ziyaret oldu, hangi haber kaç kez okundu, hangi anket şıkkı kaç kez seçildi. Ülke, cihazın saat diliminden kabaca tahmin edilir. İsim, kayıt ve çerez yoktur; kimin ne okuduğu ya da ne seçtiği saklanmaz. Kendi oyun yalnızca bu cihazda hatırlanır. Sayaçlar Google'ın Firebase hizmetinde durur; her internet bağlantısında olduğu gibi Google bağlantı sırasında IP adresini görür, biz görmeyiz. Tarayıcında «Beni izleme» açıksa ziyaretin sayılmaz. <a href="#/sayilar">Site istatistikleri</a></p>
+      <p>Site yalnızca toplamları sayar (tanınan botlar sayılmaz): kaç ziyaret oldu, hangi haber kaç kez okundu, hangi anket şıkkı kaç kez seçildi. Ülke, cihazın saat diliminden kabaca tahmin edilir. İsim, kayıt ve çerez yoktur; kimin ne okuduğu ya da ne seçtiği saklanmaz. Ankette verdiğin oy, günün kelimesi ve soru cevapların yalnızca bu cihazda hatırlanır. Sayaçlar Google'ın Firebase hizmetinde durur; her internet bağlantısında olduğu gibi Google bağlantı sırasında IP adresini görür, biz görmeyiz. Tarayıcında «Beni izleme» açıksa ziyaretin sayılmaz. <a href="#/sayilar">Site istatistikleri</a></p>
       <h2>Telif ve görseller</h2>
       <p>Haber metinleri kopyalanmaz. Özetler kendi sözlerimizle yazılır ve her zaman orijinal habere link verilir. Kelime arşivindeki örnek cümleler ve köşe yazılarındaki alıntılar kısadır, kaynağı yanında yazar. Abonelik gerektiren haberler sadece kısa bilgi ve link olarak verilir. Haber sitelerinin fotoğrafları kullanılmaz; görseller sitenin kendi çizimleri ya da serbest lisanslı Wikimedia Commons fotoğraflarıdır. Fotoğraf olmayan haberlerdeki çizimler yapay zekâ ile hazırlanmıştır; konuyu anlatır, haberdeki olayı ya da kişileri göstermez.</p>
       <h2>Kaynaklar</h2>
@@ -1242,7 +1512,7 @@
   // 2) Menü sekmeleri: başka sekmeden gelince o sekmede en son bakılan sayfa, kaldığı yerden açılır.
   //    Aynı sekmeye tekrar basınca: alt sayfadaysa sekmenin ana sayfasına (kaldığı yere), ana sayfadaysa en başa.
   history.scrollRestoration = "manual";
-  const OGREN = ["ogren", "quiz", "kelimeler", "listem", "koseler", "hakkinda"];
+  const OGREN = ["ogren", "gunun-kelimesi", "gunun-sorulari", "quiz", "kelimeler", "listem", "koseler", "hakkinda"];
   const norm = h => (!h || h === "#" ? "#/" : h);
   const parca = h => norm(h).replace(/^#\/?/, "").split("/");
   const sekmeOf = h => { const r = parca(h)[0]; return r === "sohbet" ? "sohbet" : OGREN.includes(r) ? "ogren" : ""; };
@@ -1352,10 +1622,16 @@
     if (donus && scrollY < 200) basaGetir();
     else if (yeniHaber) yeniDugmesi();
   }
-  const dondu = () => { updateBadge(); kontrol(true, 20e3); };
+  let sonGun = bugunku();
+  function gunDegisti() { // sayfa gece açık kaldıysa yeni günün kelimesi gelsin
+    if (document.hidden || sonGun === bugunku()) return;
+    sonGun = bugunku();
+    if (["ogren", "gunun-kelimesi"].includes(parca(location.hash)[0]) && acik !== null) route();
+  }
+  const dondu = () => { updateBadge(); gunDegisti(); kontrol(true, 20e3); };
   document.addEventListener("visibilitychange", dondu);
   ["pageshow", "focus", "online"].forEach(o => addEventListener(o, dondu)); // iOS bazen yalnızca birini gönderir
-  setInterval(() => kontrol(false, 3 * 60e3), 30e3);
+  setInterval(() => { gunDegisti(); kontrol(false, 3 * 60e3); }, 30e3);
 
   // ---------- router ----------
   let calisiyor = false, tekrar = false;
@@ -1383,12 +1659,13 @@
       a.classList.toggle("on", on);
       if (on) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
     });
-    document.querySelector(".foot").hidden = r === "hakkinda" || (r === "listem" && !!arg);
+    document.querySelector(".foot").hidden = r === "hakkinda" || r === "gunun-kelimesi" || (r === "listem" && !!arg);
     updateBadge(); // gün değişmiş olabilir
     document.querySelectorAll(".yeni").forEach(b => b.remove());
+    document.body.classList.toggle("oyunda", r === "gunun-kelimesi");
     delete app.dataset.shown;
     try {
-      if (yer && yer.dom && !(r === "listem" && !arg)) {
+      if (yer && yer.dom && !(r === "listem" && !arg) && r !== "gunun-sorulari") {
         app.replaceChildren(yer.dom);
         app.querySelectorAll("[data-add]").forEach(isaretle);
       }
@@ -1398,6 +1675,8 @@
       else if (r === "sohbet") await renderSohbet(arg);
       else if (r === "ogren") await renderOgren();
       else if (r === "koseler") await renderKoseler();
+      else if (r === "gunun-kelimesi") await renderKelime();
+      else if (r === "gunun-sorulari") await renderSorular();
       else if (r === "quiz") await renderQuiz();
       else if (r === "kelimeler") await renderWords(arg);
       else if (r === "listem") { if (arg === "kart") renderKart(); else renderListem(); }
@@ -1423,15 +1702,15 @@
       app.innerHTML = `<p>Bir sorun oldu, sayfayı yenilemeyi dene. <span class="muted">(${esc(e.message)})</span></p>`;
     }
     calisiyor = false;
-    ekleBak((bolge && arg) || (r === "listem" && arg) ? "haber" : r); // kart düğmelerinin üstünü kapatmasın
+    ekleBak((bolge && arg) || (r === "listem" && arg) || r === "gunun-kelimesi" ? "haber" : r); // kart düğmelerinin üstünü kapatmasın
     if (tekrar) { tekrar = false; route(); }
   }
   window.addEventListener("hashchange", route);
   updateBadge();
   // Site yeni açıldığında (tarayıcı son sekmeyi hatırlasa bile) haber akışının başından başla.
-  // Sadece tek bir haberin ya da eski bir günün linki olduğu gibi açılır (paylaşılan linkler).
+  // Sadece tek bir haberin, eski bir günün ya da günün kelimesinin linki olduğu gibi açılır (paylaşılan linkler).
   const first = location.hash.replace(/^#\/?/, "");
-  if (!/^(haber|norge|agder|verden)\/.+/.test(first) && !/^sayi\//.test(first)) {
+  if (!/^(haber|norge|agder|verden)\/.+/.test(first) && !/^sayi\//.test(first) && first !== "gunun-kelimesi") {
     history.replaceState(null, "", location.pathname + location.search);
   }
   route();

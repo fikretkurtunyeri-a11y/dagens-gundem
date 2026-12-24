@@ -576,3 +576,89 @@ details.bg{padding-bottom:1px}
 .adres p{flex:1;min-width:0;margin:0}
 .adres small{display:block;font-size:14px;color:var(--muted)}
 @media (max-width:1100px){.adres{margin-left:14px;margin-right:14px}}
+
+/* günün kelimesi ve günün 3 sorusu */
+.gunluk{display:grid;gap:12px;margin-bottom:12px}
+.oyun-kart,.soru-kart{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:18px;outline:0}
+.oyun-kart small,.soru-kart small{display:block;font-size:14px;font-weight:800;color:#0a5a4f}
+.oyun-kart h2{margin:4px 0 14px;font-size:23px}
+.oyun-kart p{margin:14px 0 0}
+.ok-alt{display:flex;flex-wrap:wrap;align-items:center;gap:6px 18px;margin-top:12px}
+.ok-alt .btn{min-width:130px;margin:0;text-align:center}
+.duz{display:inline-flex;align-items:center;min-height:44px;padding:0;border:0;background:none;font:700 15px/1.3 system-ui,sans-serif;color:var(--navy-2);text-decoration:none;cursor:pointer}
+.duz:hover{text-decoration:underline}
+.soru-kart{display:block;color:var(--ink);text-decoration:none}
+.soru-kart small{color:var(--red)}
+.soru-kart b{display:block;margin:4px 0 3px;font:700 20px/1.25 var(--serif)}
+.soru-kart span{font-size:15px;color:var(--muted)}
+.soru-kart:active{background:#f7f4ee}
+.satirk{display:flex;gap:6px;text-decoration:none}
+.kutu{flex:0 1 50px;display:grid;place-items:center;min-width:0;height:50px;padding:0;border:0;border-radius:11px;background:#ece7dc;color:var(--ink);font:700 25px/1 system-ui,sans-serif}
+.kutu.d,.klavye .d{background:var(--ok);color:#fff}
+.kutu.y,.klavye .y{background:#f0bd4a;color:#33260a}
+.kutu.x,.klavye .x{background:#737b84;color:#fff}
+.ka{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 16px;margin-top:4px}
+.ka-no{display:block;font:700 29px/1.2 var(--serif);color:var(--navy)}
+.ka-tr{display:block;margin-top:2px;font-size:17px}
+.add-y{min-height:44px;margin:0;padding:8px 17px}
+.add-y.on{color:var(--ok);box-shadow:inset 0 0 0 2px var(--ok)}
+.ka-cumle{margin:14px 0 0;padding:14px 0 0;border-top:1px solid var(--line);font-size:16.5px;line-height:1.5}
+.oyun-kart.bitti .duz{margin-top:8px}
+.s-oyun{--sr:#0a5a4f}
+
+.oyun{display:flex;flex-direction:column;max-width:480px;margin:0 auto}
+.oyun .backlink{align-self:flex-start}
+.oyun h1{font-size:26px;outline:0;text-wrap:pretty}
+.oyun-ust{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0 12px}
+.oyun-ust + .oyun-ust{margin-bottom:14px}
+.oyun-ust .backlink{margin:0}
+.haklar{display:flex;gap:6px}
+.haklar i{width:10px;height:10px;border-radius:50%;box-shadow:inset 0 0 0 1.5px #b9b09c}
+.haklar i.var{background:var(--navy);box-shadow:none}
+.izgara{display:grid;gap:6px}
+.izgara .satirk{justify-content:center}
+.izgara .satirk:not(.yazilan) .kutu{height:42px;font-size:21px}
+.yazilan .kutu{background:#fff;box-shadow:inset 0 0 0 1.5px #cfc7b5;cursor:pointer;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+.yazilan .kutu.dolu{box-shadow:inset 0 0 0 1.5px #8d8571}
+.yazilan .kutu.sirada{box-shadow:inset 0 0 0 3px var(--navy-2)}
+.yazilan .kutu.hedef{background:#fff2cf;box-shadow:inset 0 0 0 3px #d69a1e}
+.kutu.yuzen{position:fixed;left:0;top:0;z-index:30;width:50px;background:#fff;box-shadow:0 6px 18px rgba(11,42,74,.35);pointer-events:none}
+.lejant{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 11px;margin-top:16px;font-size:13.5px;color:var(--muted)}
+.lejant > span{display:inline-flex;align-items:center;gap:6px}
+.lejant .kutu{flex:none;width:24px;height:24px;border-radius:6px;font-size:14px}
+.oyun-not{min-height:26px;margin:10px 0 0;text-align:center;font-weight:650}
+.oyun-ipucu{margin:2px 0 10px;text-align:center}
+.oyun-ipucu p{margin:0 0 4px;font-size:16px;line-height:1.5}
+.klavye{position:sticky;bottom:0;display:grid;gap:7px;margin-top:auto;padding:8px 0;background:var(--bg);touch-action:manipulation}
+.klavye div{display:flex;justify-content:center;gap:4px}
+.klavye button{flex:1 1 0;min-width:0;max-width:44px;height:50px;padding:0;border:0;border-radius:9px;background:#fff;box-shadow:0 1px 2px rgba(16,24,40,.16);color:var(--ink);font:700 18px/1 system-ui,sans-serif;cursor:pointer;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+.klavye button:active{transform:scale(.94)}
+.klavye .dene,.klavye .sil{flex-grow:1.9;max-width:80px;touch-action:manipulation}
+.klavye .dene{background:var(--navy);color:#fff;font-size:16px}
+.klavye svg{width:24px;height:24px;vertical-align:middle;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.klavye button:focus-visible,.kutu:focus-visible,.duz:focus-visible,.soru-kart:focus-visible{outline:3px solid var(--navy-2);outline-offset:2px}
+.oyun-son h1{margin:6px 0 14px}
+.oyun-son .izgara{margin:0 0 16px}
+.oyun-son .izgara .satirk{justify-content:flex-start}
+.oyun-son .satir{margin-top:16px}
+.oyun-son .paylas{margin-top:0;border-top:0}
+.oyun-yarin{margin:16px 0 0;font-size:15px}
+.s-cevap{display:block;color:var(--ink);font-size:16.5px}
+.quiz-box .q{outline:0}
+.s-liste{list-style:none;margin:0 0 14px;padding:0}
+.s-liste li{display:flex;gap:11px;padding:13px 0;border-top:1px solid var(--line);line-height:1.45}
+.s-liste li > span{font-weight:800;color:var(--muted)}
+.s-liste li > span.ok{color:var(--ok)}
+.s-liste b{display:block;margin-top:2px}
+.s-liste a{display:inline-block;padding:7px 0 4px;font-weight:700;font-size:15px}
+.donen .kutu{animation:kutu-don .45s ease both}
+.donen .kutu:nth-child(2){animation-delay:.08s}.donen .kutu:nth-child(3){animation-delay:.16s}.donen .kutu:nth-child(4){animation-delay:.24s}.donen .kutu:nth-child(5){animation-delay:.32s}.donen .kutu:nth-child(6){animation-delay:.4s}.donen .kutu:nth-child(7){animation-delay:.48s}
+.salla{animation:kutu-salla .35s}
+@keyframes kutu-don{from{transform:rotateX(90deg)}to{transform:none}}
+@keyframes kutu-salla{20%,60%{transform:translateX(-5px)}40%,80%{transform:translateX(5px)}}
+@media (prefers-reduced-motion:reduce){.donen .kutu,.salla{animation:none}}
+@media (max-width:759px){.oyun:not(.oyun-son){min-height:calc(100dvh - 176px - var(--ust) - var(--alt))}.klavye{bottom:calc(60px + var(--alt))}}
+/* alçak telefon ekranında üst başlık yer kaplamasın: kutular, ipucu ve klavye birlikte görünsün */
+@media (max-width:759px) and (max-height:740px){.oyunda .top{display:none}.oyunda main{padding-top:calc(8px + var(--ust))}.oyun:not(.oyun-son){min-height:calc(100dvh - 84px - var(--ust) - var(--alt))}}
+@media (max-width:359px){.klavye div{gap:3px}.klavye button{font-size:16px}.kutu{border-radius:9px}.satirk{gap:4px}}
+@media (min-width:760px){.gunluk{grid-template-columns:3fr 2fr;align-items:start}}
