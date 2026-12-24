@@ -1745,5 +1745,59 @@
    "side": "https://commons.wikimedia.org/wiki/File:Ris%C3%B6r_Altstadt_02.JPG",
    "alt": "Risør'ün eski şehrinde beyaz ahşap evli bir sokak (arşiv)"
   }
+ },
+ {
+  "id": "norwegian-ucak",
+  "yer": [],
+  "uygun": "uçak, Norwegian, seyahat, Gardermoen",
+  "bilde": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Norwegian_Air_Shuttle_Boeing_737_LN-DYR_Oslo_Gardermoen_2024_%2801%29.jpg/960px-Norwegian_Air_Shuttle_Boeing_737_LN-DYR_Oslo_Gardermoen_2024_%2801%29.jpg",
+   "kreditt": "Bahnfrend",
+   "lisens": "CC BY-SA 4.0",
+   "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "side": "https://commons.wikimedia.org/wiki/File:Norwegian_Air_Shuttle_Boeing_737_LN-DYR_Oslo_Gardermoen_2024_(01).jpg",
+   "alt": "Gardermoen'de bir Norwegian uçağı, Boeing 737-800 (arşiv, 2024)"
+  }
+ },
+ {
+  "id": "varebil",
+  "yer": [],
+  "uygun": "kamyonet, taşımacılık, kurye, şoför, iş",
+  "bilde": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Varebiler.jpg/960px-Varebiler.jpg",
+   "kreditt": "Alexanderjoahansen198",
+   "lisens": "CC BY-SA 3.0",
+   "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "side": "https://commons.wikimedia.org/wiki/File:Varebiler.jpg",
+   "alt": "Norveç plakalı iki varebil (arşiv)"
+  }
+ },
+ {
+  "id": "pasaport",
+  "yer": [],
+  "uygun": "pasaport, kimlik, oturum, UDI, UNE",
+  "bilde": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Koh_Lipe%2C_Adang-Rawi_Archipelago%2C_Thailand_2025_-_Stack_of_passports.jpg/960px-Koh_Lipe%2C_Adang-Rawi_Archipelago%2C_Thailand_2025_-_Stack_of_passports.jpg",
+   "kreditt": "Sharon Hahn Darlin",
+   "lisens": "CC BY 2.0",
+   "lisens_url": "https://creativecommons.org/licenses/by/2.0",
+   "side": "https://commons.wikimedia.org/wiki/File:Koh_Lipe,_Adang-Rawi_Archipelago,_Thailand_2025_-_Stack_of_passports.jpg",
+   "alt": "Bir gişede farklı ülkelerin pasaportları (arşiv, Tayland)"
+  }
+ },
+ {
+  "id": "kristiansand-sor-arena",
+  "yer": [
+   "kristiansand"
+  ],
+  "uygun": "Start, futbol, stadyum, spor",
+  "bilde": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/S%C3%B8r-Arena-1.jpg/960px-S%C3%B8r-Arena-1.jpg",
+   "kreditt": "Havstad112",
+   "lisens": "CC BY-SA 4.0",
+   "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "side": "https://commons.wikimedia.org/wiki/File:S%C3%B8r-Arena-1.jpg",
+   "alt": "Start'ın sahası Sør Arena, Kristiansand (arşiv)"
+  }
  }
 ]

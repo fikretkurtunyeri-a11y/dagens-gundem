@@ -1,6 +1,203 @@
 {
- "oppdatert": "2026-12-24T06:34:31+01:00",
+ "oppdatert": "2026-12-24T12:28:01+01:00",
  "haberler": [
+  {
+   "id": "2026-12-24-erik-soler",
+   "seksjon": "agder",
+   "tema": "sport",
+   "tittel_tr": "Start'ın eski sahiplerinden futbolcu Erik Solér 66 yaşında öldü",
+   "tittel_no": "Erik Solér er død",
+   "publisert": "2026-12-24T10:48:23+01:00",
+   "eklendi": "2026-12-24T12:28:01+01:00",
+   "dato": "2026-12-24",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/S%C3%B8r-Arena-1.jpg/960px-S%C3%B8r-Arena-1.jpg",
+    "kreditt": "Havstad112",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:S%C3%B8r-Arena-1.jpg",
+    "alt": "Start'ın sahası Sør Arena, Kristiansand (arşiv)"
+   },
+   "yer": [
+    "kristiansand"
+   ],
+   "ilgili": [
+    "2026-12-22-start-kvinner"
+   ]
+  },
+  {
+   "id": "2026-12-24-julegryte-kristiansand",
+   "seksjon": "agder",
+   "tema": "samfunn",
+   "tittel_tr": "Kristiansand: Frelsesarmeen'in Noel kumbarasında 400.000 kron eksik",
+   "tittel_no": "Frelsesarmeen får inn for lite penger i Kristiansand",
+   "publisert": "2026-12-24T09:17:42+01:00",
+   "eklendi": "2026-12-24T12:28:01+01:00",
+   "dato": "2026-12-24",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Jens_Bj%C3%B8rneboes_plass_ovenfra.jpg/960px-Jens_Bj%C3%B8rneboes_plass_ovenfra.jpg",
+    "kreditt": "EdoAug",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Jens_Bj%C3%B8rneboes_plass_ovenfra.jpg",
+    "alt": "Kristiansand, Jens Bjørneboes plass"
+   },
+   "yer": [
+    "kristiansand"
+   ],
+   "ilgili": [
+    "2026-12-23-matkasser",
+    "2026-12-21-matsentralen"
+   ]
+  },
+  {
+   "id": "2026-12-24-starlink-ukraina",
+   "seksjon": "verden",
+   "tema": "krig",
+   "tittel_tr": "SpaceX kabul etti: Ukrayna'da Starlink'e hız sınırını biz koyduk",
+   "tittel_no": "SpaceX begrenset Starlink i Ukraina",
+   "publisert": "2026-12-24T07:42:27+01:00",
+   "eklendi": "2026-12-24T12:28:01+01:00",
+   "dato": "2026-12-24",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Starlink_Dish_20250111_101122.jpg/960px-Starlink_Dish_20250111_101122.jpg",
+    "kreditt": "Ka23 13",
+    "lisens": "CC BY 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Starlink_Dish_20250111_101122.jpg",
+    "alt": "Bir yolcu gemisindeki Starlink antenleri (arşiv, 2025)"
+   },
+   "ilgili": [
+    "2026-12-23-ukraina-vapenhvile"
+   ]
+  },
+  {
+   "id": "2026-12-24-gris-bruno",
+   "seksjon": "norge",
+   "tema": "jul",
+   "tittel_tr": "Sofraya değil, sofranın başına: Domuz Bruno Noel'i sağ salim atlattı",
+   "tittel_no": "Grisen Bruno blir ikke julemat",
+   "publisert": "2026-12-24T07:41:42+01:00",
+   "eklendi": "2026-12-24T12:28:01+01:00",
+   "dato": "2026-12-24",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Pig_swine_Norway_2017-09-16_02.jpg/960px-Pig_swine_Norway_2017-09-16_02.jpg",
+    "kreditt": "Wolfmann",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Pig_swine_Norway_2017-09-16_02.jpg",
+    "alt": "Norveç'te bir çiftlikte benekli bir domuz (arşiv, Bruno değil)"
+   },
+   "konular": [
+    "eglence"
+   ],
+   "ilgili": [
+    "2026-12-23-emu-sid",
+    "2026-12-24-dyr-julemat"
+   ]
+  },
+  {
+   "id": "2026-12-24-ketsjup-3d",
+   "seksjon": "agder",
+   "tema": "teknologi",
+   "tittel_tr": "Gjerstad: Devrilen ketçap şişesine sinirlendi, çözümü yazıcıdan çıkardı",
+   "tittel_no": "Alexander printer ut julegavene",
+   "publisert": "2026-12-24T05:00:00+01:00",
+   "eklendi": "2026-12-24T12:28:01+01:00",
+   "dato": "2026-12-24",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/3D_printer_working_on_green_model_parts.jpg/960px-3D_printer_working_on_green_model_parts.jpg",
+    "kreditt": "Shixart1985",
+    "lisens": "CC BY 2.0",
+    "lisens_url": "https://creativecommons.org/licenses/by/2.0",
+    "side": "https://commons.wikimedia.org/wiki/File:3D_printer_working_on_green_model_parts.jpg",
+    "alt": "Yeşil parçalar basan bir 3D yazıcı (arşiv)"
+   },
+   "yer": [
+    "gjerstad"
+   ],
+   "konular": [
+    "eglence"
+   ]
+  },
+  {
+   "id": "2026-12-24-fly-gardermoen",
+   "seksjon": "norge",
+   "tema": "trafikk",
+   "tittel_tr": "Gardermoen: Norwegian uçağı saatte 224 kilometrede kalkıştan vazgeçti",
+   "tittel_no": "Fly måtte bremse hardt på Gardermoen",
+   "publisert": "2026-12-23T20:45:27+01:00",
+   "eklendi": "2026-12-24T12:28:01+01:00",
+   "dato": "2026-12-24",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Norwegian_Air_Shuttle_Boeing_737_LN-DYR_Oslo_Gardermoen_2024_%2801%29.jpg/960px-Norwegian_Air_Shuttle_Boeing_737_LN-DYR_Oslo_Gardermoen_2024_%2801%29.jpg",
+    "kreditt": "Bahnfrend",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Norwegian_Air_Shuttle_Boeing_737_LN-DYR_Oslo_Gardermoen_2024_(01).jpg",
+    "alt": "Gardermoen'de bir Norwegian uçağı, Boeing 737-800 (arşiv, 2024)"
+   }
+  },
+  {
+   "id": "2026-12-24-une-identitet",
+   "seksjon": "norge",
+   "tema": "rett",
+   "tittel_tr": "UNE açıkladı: Oturum başvurusunda kimlik nasıl değerlendiriliyor?",
+   "tittel_no": "Slik vurderer UNE hvem du er",
+   "publisert": "2026-12-18T09:00:00+01:00",
+   "eklendi": "2026-12-24T12:28:01+01:00",
+   "dato": "2026-12-24",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Koh_Lipe%2C_Adang-Rawi_Archipelago%2C_Thailand_2025_-_Stack_of_passports.jpg/960px-Koh_Lipe%2C_Adang-Rawi_Archipelago%2C_Thailand_2025_-_Stack_of_passports.jpg",
+    "kreditt": "Sharon Hahn Darlin",
+    "lisens": "CC BY 2.0",
+    "lisens_url": "https://creativecommons.org/licenses/by/2.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Koh_Lipe,_Adang-Rawi_Archipelago,_Thailand_2025_-_Stack_of_passports.jpg",
+    "alt": "Bir gişede farklı ülkelerin pasaportları (arşiv, Tayland)"
+   },
+   "konular": [
+    "hak"
+   ],
+   "ilgili": [
+    "2026-12-24-flyttegrense"
+   ],
+   "etki": true
+  },
+  {
+   "id": "2026-12-24-hms-kort",
+   "seksjon": "norge",
+   "tema": "trafikk",
+   "tittel_tr": "Paket ve eşya taşıyan şoförler: 1 Ocak'ta HMS kartı denetimi sıkılaşıyor",
+   "tittel_no": "Flere skal sjekke at sjåfører har HMS-kort",
+   "publisert": "2026-12-08T09:00:00+01:00",
+   "eklendi": "2026-12-24T12:28:01+01:00",
+   "dato": "2026-12-24",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Varebiler.jpg/960px-Varebiler.jpg",
+    "kreditt": "Alexanderjoahansen198",
+    "lisens": "CC BY-SA 3.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Varebiler.jpg",
+    "alt": "Norveç plakalı iki varebil (arşiv)"
+   },
+   "konular": [
+    "is",
+    "hak"
+   ],
+   "ilgili": [
+    "2026-12-24-jobbsporsmal",
+    "2026-12-23-lonnstyveri"
+   ],
+   "etki": true
+  },
   {
    "id": "2026-12-24-kunsttyveri",
    "seksjon": "agder",

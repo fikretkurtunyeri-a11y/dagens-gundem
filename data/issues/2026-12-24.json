@@ -1,7 +1,7 @@
 {
   "dato": "2026-12-24",
   "nummer": 4,
-  "oppdatert": "2026-12-24T06:34:31+01:00",
+  "oppdatert": "2026-12-24T12:28:01+01:00",
   "leder_tr": "Bakan, mültecilere on yıla kadar taşınma sınırı önerisini savunuyor; NAV kararlarına üst itiraz yolu 1 Ocak'ta değişiyor. Agder'den: bulunan sanat eserleri, bedava kayaklar ve Risør'ün yan yatan Noel ağacı.",
   "leder_no": "Statsråden forsvarer forslaget om flyttegrense, og ankeregelen hos Nav endres 1. januar. I Agder er stjålet kunst funnet.",
   "artikler": [
@@ -1163,6 +1163,671 @@
       },
       "publisert": "2026-12-24T01:05:04+01:00",
       "eklendi": "2026-12-24T06:34:31+01:00"
+    },
+    {
+      "id": "2026-12-24-hms-kort",
+      "seksjon": "norge",
+      "tema": "trafikk",
+      "konular": [
+        "is",
+        "hak"
+      ],
+      "tittel_tr": "Paket ve eşya taşıyan şoförler: 1 Ocak'ta HMS kartı denetimi sıkılaşıyor",
+      "tittel_no": "Flere skal sjekke at sjåfører har HMS-kort",
+      "tr": "Başkalarının eşyasını para karşılığı otomobil ya da küçük kamyonetle taşıyan şoför ve yardımcıların HMS kartı taşıması zaten zorunlu. 1 Ocak 2027'den itibaren taşıma hizmetini satın alan şirketler de bu kartı kontrol etmek zorunda. Arbeidstilsynet'e göre amaç, kuralların etrafından dolaşmayı zorlaştırmak ve sektörü daha düzenli hâle getirmek.",
+      "bakgrunn": "HMS kartı, çalışanın kim olduğunu ve hangi işletme için çalıştığını gösteren resmi bir kimlik kartıdır. Eşya taşımacılığında 1 Ocak 2026'da zorunlu oldu. İnşaat, temizlik, oto yıkama ve lastik değişimi işlerinde de gerekiyor. Kendi durumunuz için Arbeidstilsynet'in sayfasına bakmak gerekir.",
+      "no": "Mange sjåfører kjører varer for andre med bil eller varebil. De må ha et HMS-kort på jobben. Kortet viser hvem de er, og hvilken bedrift de jobber for. Fra 1. januar 2027 må også bedriftene som kjøper transport, sjekke at sjåførene har gyldig kort. Arbeidstilsynet skal kontrollere at reglene blir fulgt.",
+      "ord": [
+        {
+          "no": "sjåfør",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "şoför",
+          "setning": "I dag er det transportvirksomhetene som har ansvar for at sjåfører og medhjelpere innen varetransport har gyldige HMS-kort.",
+          "form": "sjåfører",
+          "setning_tr": "Bugün, eşya taşımacılığındaki şoför ve yardımcıların geçerli HMS kartı olmasından taşıma şirketleri sorumlu."
+        },
+        {
+          "no": "gyldig",
+          "klasse": "adj",
+          "tr": "geçerli",
+          "setning": "Et HMS-kort koster 139,10 kroner + mva. per kort ved bestilling via den offisielle løsningen på hmskort.no, og er gyldig i to år.",
+          "form": "gyldig",
+          "setning_tr": "HMS kartı, resmi hmskort.no sitesinden sipariş edildiğinde kart başına 139,10 kron artı KDV tutuyor ve iki yıl geçerli."
+        },
+        {
+          "no": "kontrollere",
+          "klasse": "verb",
+          "tr": "kontrol etmek, denetlemek",
+          "setning": "Arbeidstilsynet kan kontrollere om arbeidstakerne har gyldige HMS-kort",
+          "form": "kontrollere",
+          "setning_tr": "Arbeidstilsynet, çalışanların geçerli HMS kartı olup olmadığını denetleyebilir."
+        },
+        {
+          "no": "plikt",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "yükümlülük",
+          "setning": "Oppdragsgiverne får egne plikter",
+          "form": "plikter",
+          "setning_tr": "İşi verenlere de kendi yükümlülükleri geliyor."
+        }
+      ],
+      "etki": {
+        "sorular": [
+          {
+            "s": "Kimler için geçerli?",
+            "c": "Başkalarının eşyasını para karşılığı otomobil ya da varebil ile taşıyan işletmeler, bunların şoförleri ve yardımcıları. Bu işi tek başına yapan şahıs şirketi (enkeltpersonforetak) sahipleri de kapsamda. Araç sınırı izin verilen toplam ağırlıkta 3.500 kilo, elektrikli araçta 4.250 kilo. Ağır taşımacılık kapsam dışında."
+          },
+          {
+            "s": "1 Ocak 2027'de ne değişiyor?",
+            "c": "Taşıma hizmeti satın alan şirketler HMS kartı şartını sözleşmeye yazmak, buna uyulduğunu kontrol etmek ve kontrolü belgelemek zorunda. Şoförler için kart zorunluluğu 1 Ocak 2026'dan beri var."
+          },
+          {
+            "s": "Kartı kim sağlamalı?",
+            "c": "Çalıştığınız işletme. Arbeidstilsynet'e göre çalışanların geçerli HMS kartı olmasını işletme sağlamak zorunda. Kural hem Norveçli hem yabancı çalışanlar için geçerli."
+          },
+          {
+            "s": "Kart ne kadar ve ne kadar süre geçerli?",
+            "c": "hmskort.no üzerinden kart başına 139,10 kron artı KDV. Kart iki yıl geçerli."
+          }
+        ],
+        "kaynaklar": [
+          {
+            "navn": "Arbeidstilsynet: Kjøper du transporttjenester?",
+            "url": "https://www.arbeidstilsynet.no/nyheter/kjoper-du-transporttjenester-snart-ma-du-passe-pa-dette/"
+          },
+          {
+            "navn": "Arbeidstilsynet: HMS-kort",
+            "url": "https://www.arbeidstilsynet.no/hms/hms-kort/"
+          }
+        ]
+      },
+      "ilgili": [
+        "2026-12-24-jobbsporsmal",
+        "2026-12-23-lonnstyveri"
+      ],
+      "kilde": {
+        "navn": "Arbeidstilsynet",
+        "url": "https://www.arbeidstilsynet.no/nyheter/kjoper-du-transporttjenester-snart-ma-du-passe-pa-dette/",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "1 Ocak 2027'den itibaren HMS kartını kim de kontrol etmek zorunda?",
+        "svar": [
+          "Taşıma hizmetini satın alan şirketler",
+          "Paketi teslim alan ev sahipleri",
+          "Belediyeler"
+        ],
+        "riktig": 0
+      },
+      "publisert": "2026-12-08T09:00:00+01:00",
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Varebiler.jpg/960px-Varebiler.jpg",
+        "kreditt": "Alexanderjoahansen198",
+        "lisens": "CC BY-SA 3.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Varebiler.jpg",
+        "alt": "Norveç plakalı iki varebil (arşiv)"
+      },
+      "eklendi": "2026-12-24T12:28:01+01:00"
+    },
+    {
+      "id": "2026-12-24-une-identitet",
+      "seksjon": "norge",
+      "tema": "rett",
+      "konular": [
+        "hak"
+      ],
+      "tittel_tr": "UNE açıkladı: Oturum başvurusunda kimlik nasıl değerlendiriliyor?",
+      "tittel_no": "Slik vurderer UNE hvem du er",
+      "tr": "Göçmenlik itirazlarına bakan UNE, kimlik kurallarını anlatan yeni bir not yayımladı. Geçerli pasaport en önemli belge, ama her zaman tek başına yetmiyor; pasaport şartından istisna ise yalnızca çok zor durumlarda yapılıyor. Kimliğini kanıtlama sorumluluğu başvuran kişide: Verilen kimliğin doğru olma ihtimali, yanlış olma ihtimalinden yüksek olmalı.",
+      "bakgrunn": "UNE'ye göre kimlik kanıtlanmış sayılmazsa oturum başvurularının çoğu reddediliyor. Sığınma başvurusunda durum farklı: Kimlik şartı karşılanmasa da başvuru incelenir. Kimlik şüphesine rağmen oturum verilen kişide izin sınırlı olabilir, Norveç seyahat belgesi reddedilebilir; vatandaşlık başvurusu ise reddedilir. UNE'ye göre not yürürlükteki kuralları anlatıyor, yeni kural getirmiyor. Kendi durumunuz için une.no ve udi.no sayfalarına bakmak gerekir.",
+      "no": "UNE behandler klager i utlendingssaker. Nå forklarer UNE reglene om identitet i et nytt notat. Du må vise hvem du er når du søker om opphold i Norge. Et gyldig pass er viktigst, men det er ikke alltid nok. Asylsøkere får saken sin behandlet selv om identiteten ikke er klar.",
+      "ord": [
+        {
+          "no": "pass",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "pasaport",
+          "setning": "Et gyldig pass er viktig, men ikke alltid nok til å avklare en persons identitet.",
+          "form": "pass",
+          "setning_tr": "Geçerli bir pasaport önemli, ama bir kişinin kimliğini netleştirmek için her zaman yeterli değil."
+        },
+        {
+          "no": "bevise",
+          "klasse": "verb",
+          "tr": "kanıtlamak",
+          "setning": "Selv om passet alltid er viktig, er det altså ikke alltid nok til å bevise identiteten.",
+          "form": "bevise",
+          "setning_tr": "Yani pasaport her zaman önemli olsa da kimliği kanıtlamaya her zaman yetmiyor."
+        },
+        {
+          "no": "unntak",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "istisna",
+          "setning": "Det kan gjøres unntak fra passkravet i noen tilfeller, men det er kun når det er umulig for personen å oppfylle det, eller det er sterkt urimelig å kreve det.",
+          "form": "unntak",
+          "setning_tr": "Bazı durumlarda pasaport şartından istisna yapılabilir; ama yalnızca kişinin bunu yerine getirmesi imkânsızsa ya da bunu istemek çok haksızsa."
+        },
+        {
+          "no": "søknad",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "başvuru",
+          "setning": "De fleste søknader om innreise- og oppholdstillatelse, skal avslås hvis identiteten ikke er sannsynliggjort.",
+          "form": "søknader",
+          "setning_tr": "Kimlik yeterince ortaya konmamışsa giriş ve oturum izni başvurularının çoğu reddedilir."
+        }
+      ],
+      "etki": {
+        "sorular": [
+          {
+            "s": "Bu yeni bir kural mı?",
+            "c": "Hayır. UNE'ye göre not yürürlükteki kuralları anlatıyor. Amaç, dosyaya bakan görevlilerin kuralları daha kolay anlaması."
+          },
+          {
+            "s": "Pasaportum yoksa ne oluyor?",
+            "c": "UNE'ye göre pasaport şartından istisna yapılabiliyor, ama yalnızca şartı yerine getirmek imkânsızsa ya da bunu istemek çok haksızsa. Eşik yüksek. İstisna yoksa başka bilgiler pasaportun yerini tutmuyor."
+          },
+          {
+            "s": "Ne kadar kesin kanıt gerekiyor?",
+            "c": "Yüzde 100 kesinlik gerekmiyor. Verilen kimliğin doğru olma ihtimali, yanlış olma ihtimalinden yüksek olmalı. Kanıtlama sorumluluğu başvuran kişide."
+          },
+          {
+            "s": "Sığınma başvurusunda da aynı mı?",
+            "c": "Hayır. Kimlik şartı karşılansın ya da karşılanmasın, sığınmacının başvurusunun incelenmesi hakkı var."
+          },
+          {
+            "s": "Kimlik şüphesiyle oturum alanlar için sonuç ne?",
+            "c": "UNE'ye göre oturum izni sınırlı olabilir, Norveç seyahat belgesi reddedilebilir. Norveç vatandaşlığı başvurusu ise reddedilir."
+          }
+        ],
+        "kaynaklar": [
+          {
+            "navn": "UNE: Hvordan vurderer UNE identitet i utlendingssaker?",
+            "url": "https://www.une.no/aktuelt/arkiv/2026/hvordan-vurderer-une-identitet-i-utlendingssaker/"
+          }
+        ]
+      },
+      "ilgili": [
+        "2026-12-24-flyttegrense"
+      ],
+      "kilde": {
+        "navn": "UNE",
+        "url": "https://www.une.no/aktuelt/arkiv/2026/hvordan-vurderer-une-identitet-i-utlendingssaker/",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "UNE'ye göre kimliği kanıtlama sorumluluğu kimde?",
+        "svar": [
+          "Başvuran kişide",
+          "Poliste",
+          "Belediyede"
+        ],
+        "riktig": 0
+      },
+      "publisert": "2026-12-18T09:00:00+01:00",
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Koh_Lipe%2C_Adang-Rawi_Archipelago%2C_Thailand_2025_-_Stack_of_passports.jpg/960px-Koh_Lipe%2C_Adang-Rawi_Archipelago%2C_Thailand_2025_-_Stack_of_passports.jpg",
+        "kreditt": "Sharon Hahn Darlin",
+        "lisens": "CC BY 2.0",
+        "lisens_url": "https://creativecommons.org/licenses/by/2.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Koh_Lipe,_Adang-Rawi_Archipelago,_Thailand_2025_-_Stack_of_passports.jpg",
+        "alt": "Bir gişede farklı ülkelerin pasaportları (arşiv, Tayland)"
+      },
+      "eklendi": "2026-12-24T12:28:01+01:00"
+    },
+    {
+      "id": "2026-12-24-fly-gardermoen",
+      "seksjon": "norge",
+      "tema": "trafikk",
+      "tittel_tr": "Gardermoen: Norwegian uçağı saatte 224 kilometrede kalkıştan vazgeçti",
+      "tittel_no": "Fly måtte bremse hardt på Gardermoen",
+      "tr": "Alta'ya gitmek üzere Tromsø aktarmalı kalkışa geçen Norwegian uçağı, 23 Aralık akşamı Oslo Gardermoen'de pistte sert fren yaptı. Şirkete göre iki motordan biri devre dışı kaldı. Uçakta 180'den fazla yolcu vardı, kimse yaralanmadı. Yolcular başka bir uçağa alındı.",
+      "bakgrunn": "Bir yolcu büyük bir «bum» sesi duyduğunu anlattı; şirket ise patlama ya da yangın bildirimi almadığını söylüyor. NRK'nın incelediği verilere göre uçak pistte 1,1 kilometre gitmişti ve durduğunda önünde yaklaşık 1,2 kilometre daha vardı. Pilotlar, motor arızası kalkıştan yeterince önce fark edilirse kalkışı iptal eder.",
+      "no": "Et fly fra Norwegian skulle ta av fra Oslo lufthavn onsdag kveld. Plutselig sluttet en av motorene å virke. Pilotene bremset hardt, og flyet stoppet på rullebanen. Det var over 180 passasjerer om bord. Ingen ble skadet, og passasjerene fikk et nytt fly.",
+      "ord": [
+        {
+          "no": "bremse",
+          "klasse": "verb",
+          "tr": "fren yapmak",
+          "setning": "Deretter måtte flyet bremse kraftig ned, forteller Vollsæter.",
+          "form": "bremse",
+          "setning_tr": "Vollsæter, ardından uçağın sert biçimde fren yapmak zorunda kaldığını anlatıyor."
+        },
+        {
+          "no": "rullebane",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "uçak pisti",
+          "setning": "– Vi hadde kommet oss til rullebanen i full fart, og plutselig hører man et stort «boom», sier hun til NRK.",
+          "form": "rullebanen",
+          "setning_tr": "«Tam hızla piste çıkmıştık, birden büyük bir ‹bum› duyuldu» diyor NRK'ya."
+        },
+        {
+          "no": "forsinket",
+          "klasse": "adj",
+          "tr": "gecikmiş, rötarlı",
+          "setning": "– Alle kommer, vel å merke litt forsinka, men i alle fall hjem til jul.",
+          "form": "forsinka",
+          "setning_tr": "«Herkes, biraz gecikmeli de olsa, Noel'e evine yetişiyor.»"
+        },
+        {
+          "no": "skade",
+          "klasse": "verb",
+          "tr": "yaralamak, zarar vermek",
+          "setning": "Ingen ble skadet i hendelsen.",
+          "form": "skadet",
+          "setning_tr": "Olayda kimse yaralanmadı."
+        }
+      ],
+      "kilde": {
+        "navn": "NRK",
+        "url": "https://www.nrk.no/artikkel/fly-matte-brabremse-under-takeoff-horte-et-stort-boom-1536874",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Uçak neden kalkıştan vazgeçti?",
+        "svar": [
+          "Motorlardan biri devre dışı kaldı",
+          "Pistte kar vardı",
+          "Bir yolcu hastalandı"
+        ],
+        "riktig": 0
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Norwegian_Air_Shuttle_Boeing_737_LN-DYR_Oslo_Gardermoen_2024_%2801%29.jpg/960px-Norwegian_Air_Shuttle_Boeing_737_LN-DYR_Oslo_Gardermoen_2024_%2801%29.jpg",
+        "kreditt": "Bahnfrend",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Norwegian_Air_Shuttle_Boeing_737_LN-DYR_Oslo_Gardermoen_2024_(01).jpg",
+        "alt": "Gardermoen'de bir Norwegian uçağı, Boeing 737-800 (arşiv, 2024)"
+      },
+      "publisert": "2026-12-23T20:45:27+01:00",
+      "eklendi": "2026-12-24T12:28:01+01:00"
+    },
+    {
+      "id": "2026-12-24-gris-bruno",
+      "seksjon": "norge",
+      "tema": "jul",
+      "konular": [
+        "eglence"
+      ],
+      "tittel_tr": "Sofraya değil, sofranın başına: Domuz Bruno Noel'i sağ salim atlattı",
+      "tittel_no": "Grisen Bruno blir ikke julemat",
+      "tr": "Norveç'te nisanda doğan bir kesimlik domuz için Noel genelde iyi haber değildir. Lunner'deki Bruno ise zencefilli kurabiyesini yiyor, Kurt Nilsen'in Noel şarkılarını dinliyor. Sahibi Anne Marte Aasby Sollie onu gece nöbetinde Finn'de gezinirken bulmuş; hayat arkadaşına «Gjøvik'e alışverişe gidiyorum» deyip eve bir domuzla dönmüş.",
+      "bakgrunn": "Yalan da sayılmaz, sonuçta alışveriş yapmış. Anne Marte yıllarca Noel'de ribbe yemiş; Bruno'dan sonra domuz eti ağzında büyümüş, artık tavuk ve hindi yiyor. Kendi hindisi Kalle'ye de dokunmak yok: «Kalle sonsuza kadar yaşayacak.» Ribbe, fırında pişen domuz kaburgasıdır ve Norveç'in en yaygın Noel yemeklerinden biridir.",
+      "no": "Bruno er en slaktegris, og han ble født i april. De fleste slike griser blir julemat. Men Bruno bor hos Anne Marte i Lunner, og hun vil ikke spise ham. Han får pepperkaker og hører på julemusikk. «Vi spiser ikke vennene våre», sier hun.",
+      "ord": [
+        {
+          "no": "gris",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "domuz",
+          "setning": "– Når han tror jeg ikke ser det, så godsnakker han med grisen, sier Anne Marte entusiastisk.",
+          "form": "grisen",
+          "setning_tr": "«Benim görmediğimi sandığında domuzla tatlı tatlı konuşuyor» diyor Anne Marte hevesle."
+        },
+        {
+          "no": "overleve",
+          "klasse": "verb",
+          "tr": "hayatta kalmak",
+          "setning": "Hun sier at det i praksis ikke er noen slaktegriser født i april som overlever jula.",
+          "form": "overlever",
+          "setning_tr": "Nisanda doğan kesimlik domuzlardan neredeyse hiçbirinin Noel'i sağ atlatmadığını söylüyor."
+        },
+        {
+          "no": "tilgivelse",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "af, bağışlama",
+          "setning": "– Det er lettere å få tilgivelse enn tillatelse, konstaterer Anne Marte.",
+          "form": "tilgivelse",
+          "setning_tr": "«Af almak, izin almaktan daha kolay» diyor Anne Marte."
+        },
+        {
+          "no": "venn",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "arkadaş, dost",
+          "setning": "Vi spiser ikke vennene våre, vet du, sier Anne Marte.",
+          "form": "vennene",
+          "setning_tr": "«Biz arkadaşlarımızı yemeyiz, biliyorsun» diyor Anne Marte."
+        }
+      ],
+      "ilgili": [
+        "2026-12-23-emu-sid",
+        "2026-12-24-dyr-julemat"
+      ],
+      "kilde": {
+        "navn": "VG",
+        "url": "https://www.vg.no/nyheter/i/3B6p5e/bruno-er-en-slaktegris-som-ikke-skal-spises-til-jul",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Anne Marte domuzu Bruno'yu nerede buldu?",
+        "svar": [
+          "Finn'deki bir ilanda",
+          "Ormanda",
+          "Bir Noel pazarında"
+        ],
+        "riktig": 0
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Pig_swine_Norway_2017-09-16_02.jpg/960px-Pig_swine_Norway_2017-09-16_02.jpg",
+        "kreditt": "Wolfmann",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Pig_swine_Norway_2017-09-16_02.jpg",
+        "alt": "Norveç'te bir çiftlikte benekli bir domuz (arşiv, Bruno değil)"
+      },
+      "publisert": "2026-12-24T07:41:42+01:00",
+      "eklendi": "2026-12-24T12:28:01+01:00"
+    },
+    {
+      "id": "2026-12-24-julegryte-kristiansand",
+      "seksjon": "agder",
+      "tema": "samfunn",
+      "yer": [
+        "kristiansand"
+      ],
+      "tittel_tr": "Kristiansand: Frelsesarmeen'in Noel kumbarasında 400.000 kron eksik",
+      "tittel_no": "Frelsesarmeen får inn for lite penger i Kristiansand",
+      "tr": "Yardım kuruluşu Frelsesarmeen, Kristiansand'daki «julegryte» kampanyasında bu yıl yaklaşık 1,3 milyon kron bekliyor. Yardım işlerini sürdürmek için en az 1,7 milyon gerekiyor. Yönetici Bjørn Edvart Andersen, gıda dağıtımını ve Noel yardımını aynı ölçüde sürdürüp sürdüremeyeceklerini sorguluyor; henüz bir kesinti kararı yok.",
+      "bakgrunn": "Julegryte, aralık ayında sokaklarda görülen bağış kazanıdır. Andersen'e göre halk daha az vermiyor; eksilenler, eskiden bağış yapan şirketler gibi büyük bağışçılar. Ülke genelinde kampanya son yıllarda rekor kırarken Kristiansand'da işler üç yıldır ters gidiyor. Kuruluş şehirdeki yardım işi için devletten para almıyor.",
+      "no": "Frelsesarmeen hjelper folk som har lite penger. I desember samler de inn penger i julegryta. I Kristiansand mangler de 400.000 kroner i år. Vanlige folk gir fortsatt, men noen store givere er borte. Nå er lederen redd for at de må dele ut mindre mat.",
+      "ord": [
+        {
+          "no": "mangle",
+          "klasse": "verb",
+          "tr": "eksik olmak, eksiği olmak",
+          "setning": "Frelsesarmeen mangler 400.000 kroner for å gå i balanse.",
+          "form": "mangler",
+          "setning_tr": "Frelsesarmeen'in gelir ve giderini denkleştirmesi için 400.000 kron eksik."
+        },
+        {
+          "no": "giver",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "bağışçı, veren kişi",
+          "setning": "Det er de store giverne vi har hatt tidligere, sier Andersen.",
+          "form": "giverne",
+          "setning_tr": "«Sorun, eskiden bağış yapan büyük bağışçılar» diyor Andersen."
+        },
+        {
+          "no": "takknemlig",
+          "klasse": "adj",
+          "tr": "minnettar",
+          "setning": "Selv om summene de siste årene har gått ned understreker Andersen at de er takknemlige for alle gaver gitt i gryta.",
+          "form": "takknemlige",
+          "setning_tr": "Andersen, son yıllarda tutarlar düşse de kazana atılan her bağış için minnettar olduklarını vurguluyor."
+        },
+        {
+          "no": "matutdeling",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "gıda dağıtımı",
+          "setning": "Kan vi opprettholde en like stor matutdeling som vi har i dag?",
+          "form": "matutdeling",
+          "setning_tr": "Bugünkü kadar büyük bir gıda dağıtımını sürdürebilir miyiz?"
+        }
+      ],
+      "ilgili": [
+        "2026-12-23-matkasser",
+        "2026-12-21-matsentralen"
+      ],
+      "kilde": {
+        "navn": "NRK Agder",
+        "url": "https://www.nrk.no/artikkel/frelsesarmeen-far-mindre-i-julegryta-1536785",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Andersen'e göre Kristiansand'da bağış neden azaldı?",
+        "svar": [
+          "Büyük bağışçılar gitti",
+          "Halk artık hiç bağış yapmıyor",
+          "Kampanya geç başladı"
+        ],
+        "riktig": 0
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Jens_Bj%C3%B8rneboes_plass_ovenfra.jpg/960px-Jens_Bj%C3%B8rneboes_plass_ovenfra.jpg",
+        "kreditt": "EdoAug",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Jens_Bj%C3%B8rneboes_plass_ovenfra.jpg",
+        "alt": "Kristiansand, Jens Bjørneboes plass"
+      },
+      "publisert": "2026-12-24T09:17:42+01:00",
+      "eklendi": "2026-12-24T12:28:01+01:00"
+    },
+    {
+      "id": "2026-12-24-erik-soler",
+      "seksjon": "agder",
+      "tema": "sport",
+      "yer": [
+        "kristiansand"
+      ],
+      "tittel_tr": "Start'ın eski sahiplerinden futbolcu Erik Solér 66 yaşında öldü",
+      "tittel_no": "Erik Solér er død",
+      "tr": "Eski milli futbolcu Erik Solér, 24 Aralık gecesi uzun süren bir hastalığın ardından ailesinin yanında hayatını kaybetti. Kristiansand kulübü Start'ın 2002–2008 arasında ortak sahibiydi. Kulüp 2005'te lig ikincisi olurken yönetim kurulu başkanıydı; Sør Arena'nın yapılmasında da önemli rol oynadı.",
+      "bakgrunn": "Solér milli takımda 39 maça çıktı, Lillestrøm, Hamburg, Brann ve AGF'de oynadı. Sonra futbolcu menajeri, New York Red Bulls'ta sportif direktör ve televizyon yorumcusu oldu. Sinir hücrelerini etkileyen nadir hastalığı PLS'yi 2023'te VG'ye anlatmıştı.",
+      "no": "Erik Solér døde natt til julaften. Han var 66 år og hadde vært syk lenge. Han spilte 39 kamper for Norge. Senere var han med på å eie fotballklubben Start i Kristiansand. Han var også viktig da Sør Arena ble bygd.",
+      "ord": [
+        {
+          "no": "sykdom",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "hastalık",
+          "setning": "I en melding heter det at at Solér gikk bort etter lang tids sykdom.",
+          "form": "sykdom",
+          "setning_tr": "Açıklamada Solér'in uzun süren bir hastalıktan sonra hayatını kaybettiği belirtiliyor."
+        },
+        {
+          "no": "bekrefte",
+          "klasse": "verb",
+          "tr": "doğrulamak",
+          "setning": "Familien bekrefter dødsfallet overfor NRK.",
+          "form": "bekrefter",
+          "setning_tr": "Aile, ölüm haberini NRK'ya doğruladı."
+        },
+        {
+          "no": "eier",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "sahip",
+          "setning": "Fra 2002 til 2008 var Solér inne som eier i Start, sammen med skatteadvokat Ernst Ravnaas.",
+          "form": "eier",
+          "setning_tr": "Solér, 2002'den 2008'e kadar vergi avukatı Ernst Ravnaas ile birlikte Start'ın sahipleri arasındaydı."
+        },
+        {
+          "no": "landslag",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "milli takım",
+          "setning": "For det norske landslaget ble det 39 kamper og fire mål i perioden 1982 til 1988.",
+          "form": "landslaget",
+          "setning_tr": "Norveç milli takımında 1982–1988 arasında 39 maç ve dört gol kaydetti."
+        }
+      ],
+      "ilgili": [
+        "2026-12-22-start-kvinner"
+      ],
+      "kilde": {
+        "navn": "Fædrelandsvennen",
+        "url": "https://www.fvn.no/sport/n/z0r1Xw/nrk-tidligere-fotballprofil-erik-soler-er-doed",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Erik Solér hangi Kristiansand kulübünün sahipleri arasındaydı?",
+        "svar": [
+          "Start",
+          "Brann",
+          "Lillestrøm"
+        ],
+        "riktig": 0
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/S%C3%B8r-Arena-1.jpg/960px-S%C3%B8r-Arena-1.jpg",
+        "kreditt": "Havstad112",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:S%C3%B8r-Arena-1.jpg",
+        "alt": "Start'ın sahası Sør Arena, Kristiansand (arşiv)"
+      },
+      "publisert": "2026-12-24T10:48:23+01:00",
+      "eklendi": "2026-12-24T12:28:01+01:00"
+    },
+    {
+      "id": "2026-12-24-ketsjup-3d",
+      "seksjon": "agder",
+      "tema": "teknologi",
+      "yer": [
+        "gjerstad"
+      ],
+      "konular": [
+        "eglence"
+      ],
+      "tittel_tr": "Gjerstad: Devrilen ketçap şişesine sinirlendi, çözümü yazıcıdan çıkardı",
+      "tittel_no": "Alexander printer ut julegavene",
+      "tr": "Ketçabın dibi kalınca şişeyi baş aşağı koyarsın, o da devrilir. Gjerstad'ın Sundebru köyünden Alexander Eggar Nilsson (28) bu derde 3D yazıcısıyla çare buldu: şişeyi ayakta tutan bir tutacak. Noel pazarında en az 20 tane sattı; bir müşteri tek başına altı tane aldı.",
+      "bakgrunn": "Alexander yazıcıyı yalnızca yarım yıl önce almış ve kullanmayı kendi kendine öğrenmiş. Pazara katılmasını kayınvalidesi istemiş. Sıradaki projesi, iki çocuklu her evin derdi: oyuncakların kanepenin altına kaçmasını önleyen bir engel. Noel'de istediği hediye mi? Bir yazıcı daha.",
+      "no": "Alexander bor i Gjerstad og har en 3D-printer. Han var lei av at ketsjupflaska alltid falt. Derfor laget han en holder til flaska. Han solgte minst 20 holdere på julemessa. I år får også familien gaver fra printeren.",
+      "ord": [
+        {
+          "no": "lære",
+          "klasse": "verb",
+          "tr": "öğrenmek",
+          "setning": "– Jeg har alltid væt interessert i duppeditter og det tekniske og tenker at kan det læres, så skal det læres.",
+          "form": "læres",
+          "setning_tr": "«Küçük aletlere ve teknik işlere hep ilgi duydum; öğrenilebiliyorsa öğrenilir diye düşünüyorum.»"
+        },
+        {
+          "no": "idé",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "fikir",
+          "setning": "– Ofte er det sånn at ideene kommer, sier han.",
+          "form": "ideene",
+          "setning_tr": "«Fikirler çoğu zaman böyle geliyor» diyor."
+        },
+        {
+          "no": "svigermor",
+          "klasse": "subst",
+          "kjonn": "ei",
+          "tr": "kayınvalide",
+          "setning": "– Det var svigermor som syns juletrærne jeg hadde laget var fine, og som mente at jeg burde bli med på messa.",
+          "form": "svigermor",
+          "setning_tr": "«Yaptığım Noel ağaçlarını beğenen ve pazara katılmam gerektiğini söyleyen kayınvalidemdi.»"
+        },
+        {
+          "no": "selge",
+          "klasse": "verb",
+          "tr": "satmak",
+          "setning": "– Det var ketsjupholderen som jeg har laget, den solgte jeg minst 20 av, og det var en som kjøpte seks stykker.",
+          "form": "solgte",
+          "setning_tr": "«Benim yaptığım ketçap tutacağıydı; ondan en az 20 tane sattım, biri altı tane aldı.»"
+        }
+      ],
+      "kilde": {
+        "navn": "Aust Agder Blad",
+        "url": "https://www.austagderblad.no/alexander-28-lager-jul-i-3d/f/80-6-21628",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Alexander 3D yazıcısıyla en çok ne sattı?",
+        "svar": [
+          "Ketçap şişesi tutacağı",
+          "Telefon kılıfı",
+          "Kayak bağlaması"
+        ],
+        "riktig": 0
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/3D_printer_working_on_green_model_parts.jpg/960px-3D_printer_working_on_green_model_parts.jpg",
+        "kreditt": "Shixart1985",
+        "lisens": "CC BY 2.0",
+        "lisens_url": "https://creativecommons.org/licenses/by/2.0",
+        "side": "https://commons.wikimedia.org/wiki/File:3D_printer_working_on_green_model_parts.jpg",
+        "alt": "Yeşil parçalar basan bir 3D yazıcı (arşiv)"
+      },
+      "publisert": "2026-12-24T05:00:00+01:00",
+      "eklendi": "2026-12-24T12:28:01+01:00"
+    },
+    {
+      "id": "2026-12-24-starlink-ukraina",
+      "seksjon": "verden",
+      "tema": "krig",
+      "tittel_tr": "SpaceX kabul etti: Ukrayna'da Starlink'e hız sınırını biz koyduk",
+      "tittel_no": "SpaceX begrenset Starlink i Ukraina",
+      "tr": "Elon Musk'ın şirketi SpaceX, ekim ayında Ukrayna'daki Starlink cihazlarına hız sınırı koyduğunu doğruladı. Saatte yaklaşık 129 kilometreden hızlı giden dronlar bağlantıyı kaybetti. Şirket, hizmetin izinsiz dron savaşında kullanıldığını söylüyor. Ukrayna ise anlaşmayı ihlal etmediğini ve kendisine haber verilmediğini belirtiyor.",
+      "bakgrunn": "Starlink, uydu üzerinden internet sağlıyor ve 2022'den beri Ukrayna'da hem siviller hem ordu için hayati önemde. SpaceX'e göre sınır Ukrayna'nın kontrolündeki bölgelerde kaldırıldı, Rusya'nın kontrolündeki bölgelerde sürüyor. ABD'li siyasetçiler, SpaceX'in askeri iletişimi hangi yetkiyle sınırladığını soruyor.",
+      "no": "Mange i Ukraina bruker internett fra Starlink. I oktober satte selskapet SpaceX en fartsgrense for tjenesten. Droner som fløy for fort, mistet kontakten. SpaceX sier at Ukraina brukte tjenesten til dronekrig uten lov. Ukraina er ikke enig og sier at de ikke fikk beskjed.",
+      "ord": [
+        {
+          "no": "begrense",
+          "klasse": "verb",
+          "tr": "sınırlamak",
+          "setning": "SpaceX bekrefter at det var selskapet selv som begrenset hastigheten på det ukrainske militærets bruk av Starlink-satellittjenesten.",
+          "form": "begrenset",
+          "setning_tr": "SpaceX, Ukrayna ordusunun Starlink uydu hizmetindeki hızını sınırlayanın şirketin kendisi olduğunu doğruluyor."
+        },
+        {
+          "no": "tillatelse",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "izin",
+          "setning": "Selskapet hevder tjenesten ble brukt til dronekrigføring uten tillatelse.",
+          "form": "tillatelse",
+          "setning_tr": "Şirket, hizmetin izinsiz olarak dron savaşında kullanıldığını öne sürüyor."
+        },
+        {
+          "no": "avtale",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "anlaşma",
+          "setning": "Ukraina avviser at bruken brøt avtalen.",
+          "form": "avtalen",
+          "setning_tr": "Ukrayna, bu kullanımın anlaşmayı ihlal ettiğini reddediyor."
+        },
+        {
+          "no": "miste",
+          "klasse": "verb",
+          "tr": "kaybetmek",
+          "setning": "Droner som fløy raskere enn 129 kilometer i timen, mistet forbindelsen.",
+          "form": "mistet",
+          "setning_tr": "Saatte 129 kilometreden hızlı uçan dronlar bağlantıyı kaybetti."
+        }
+      ],
+      "ilgili": [
+        "2026-12-23-ukraina-vapenhvile"
+      ],
+      "kilde": {
+        "navn": "VG",
+        "url": "https://www.vg.no/nyheter/i/1v7boW/spacex-bekrefter-aa-ha-begrenset-starlink-hastigheten-i-ukraina",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "SpaceX Ukrayna'daki Starlink'e ne yaptı?",
+        "svar": [
+          "Hız sınırı koydu",
+          "Tamamen kapattı",
+          "Fiyatını iki katına çıkardı"
+        ],
+        "riktig": 0
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Starlink_Dish_20250111_101122.jpg/960px-Starlink_Dish_20250111_101122.jpg",
+        "kreditt": "Ka23 13",
+        "lisens": "CC BY 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Starlink_Dish_20250111_101122.jpg",
+        "alt": "Bir yolcu gemisindeki Starlink antenleri (arşiv, 2025)"
+      },
+      "publisert": "2026-12-24T07:42:27+01:00",
+      "eklendi": "2026-12-24T12:28:01+01:00"
     }
   ],
   "prat": [
