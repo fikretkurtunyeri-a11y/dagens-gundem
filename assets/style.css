@@ -662,3 +662,14 @@ details.bg{padding-bottom:1px}
 @media (max-width:759px) and (max-height:740px){.oyunda .top{display:none}.oyunda main{padding-top:calc(8px + var(--ust))}.oyun:not(.oyun-son){min-height:calc(100dvh - 84px - var(--ust) - var(--alt))}}
 @media (max-width:359px){.klavye div{gap:3px}.klavye button{font-size:16px}.kutu{border-radius:9px}.satirk{gap:4px}}
 @media (min-width:760px){.gunluk{grid-template-columns:3fr 2fr;align-items:start}}
+
+/* iPhone ana ekran uygulaması (app.js kabukKur): belge kaymaz, içerik .kabuk içinde kayar, menü altında sabit durur */
+.kabuklu,.kabuklu body{height:100%;overflow:hidden;overscroll-behavior:none}
+.kabuklu body{position:relative;display:flex;flex-direction:column;padding:0}
+.kabuk{flex:1;min-height:0;overflow:hidden auto;scroll-behavior:smooth;scroll-padding-top:calc(60px + var(--ust))}
+.kabuklu .tepe,.kabuklu .toast,.kabuklu .basa,.kabuklu .yeni{position:absolute}
+@media (max-width:759px){
+  .kabuklu .menu{position:relative;flex:none}
+  .kabuklu .fbar,.kabuklu .klavye{bottom:0}
+}
+@media (prefers-reduced-motion:reduce){.kabuk{scroll-behavior:auto}}
