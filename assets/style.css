@@ -510,20 +510,20 @@ details.bg{padding-bottom:1px}
 .tb .prat-sat .tb-yil{flex:none;width:62px;padding-left:4px;font-size:21px;overflow-wrap:anywhere}
 
 /* rakamlarla Norveç: mavi-gri kart, ayrıntı sayfasında grafik ve tablolar; maaş aracı */
-.sec-rakam{--sec:#1f5a7a} .sec-maas{--sec:#1f5c45}
+.sec-rakam{--sec:#1f5a7a}
 .kose-kart.sec-rakam{background:#e6f1f5;border-color:#b9d5e0} .kose-kart.sec-rakam:active{background:#d8e8ee}
-.kose-kart.sec-maas{background:#e8f2ec;border-color:#bfdacb} .kose-kart.sec-maas:active{background:#dbeae1}
 .rk-buyuk{display:block;margin-top:8px;font-size:42px;font-weight:750;line-height:1.05;letter-spacing:-.8px;color:var(--navy)}
 .rk-buyuk em,.rk-ana em{font-size:.5em;font-style:normal;font-weight:700;letter-spacing:0}
-.rk,.maas{max-width:680px}
-.rk{margin:0 auto}
-.rk h1{font-size:30px;margin:6px 0 4px;text-wrap:pretty}
-.rk > p,.rk-blok > p{font-size:17px}
+.maas{max-width:680px}
+.rk-blok > p{font-size:17px}
 .rk-ana{margin:14px 0 18px;padding:20px;border-radius:var(--radius);background:var(--navy);color:#fff}
 .rk-ana strong{display:block;font-size:58px;font-weight:750;line-height:1;letter-spacing:-1.5px}
 .rk-ana span{display:block;margin-top:10px;font-size:17px;font-weight:650;line-height:1.4}
 .rk-ana i{display:block;margin-top:3px;font-size:15px;color:#c9d9ea}
-.rk-blok{margin:22px 0;padding:18px;background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+.rk-blok{margin:22px 0;padding-top:20px;border-top:1px solid var(--line)}
+.fcard .rk-buyuk{margin:4px 0 6px;font-size:36px}
+.rk-kalici{display:block;margin:20px 0;padding:13px 16px;border-radius:13px;background:#e6f1f5;border:1px solid #b9d5e0;font-size:16px;line-height:1.45;color:var(--ink);text-decoration:none}
+.story .maas{margin:20px 0;padding:18px;border-radius:var(--radius);background:var(--bg);border:1px solid var(--line)}
 .rk-blok h2{font-size:22px}
 .rk-blok .rk-alt,.maas .rk-alt{margin:4px 0 14px;font-size:14.5px;line-height:1.4;color:var(--muted)}
 .rk-blok .rk-not{margin:14px 0 0;font-size:14px;line-height:1.5;color:var(--muted)}
@@ -555,7 +555,6 @@ details.bg{padding-bottom:1px}
 .rk-tablo th:first-child{padding-left:0;text-align:left;font-weight:600;line-height:1.35}
 .rk-tablo thead th{font-size:13px;line-height:1.3;color:var(--muted);vertical-align:bottom}
 .rk-tablo tbody tr:last-child > *{border-bottom:0}
-.rk .kose-liste{margin-top:22px}
 .maas-kart{margin:0 0 18px;padding:18px;background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);scroll-margin-top:12px}
 .maas-kart > small{display:block;font-size:18px;font-weight:750;line-height:1.3}
 .maas-kart > i{font-size:15px;color:var(--navy-2)}
