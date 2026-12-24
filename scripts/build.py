@@ -11,6 +11,7 @@ import json
 import pathlib
 import re
 import sys
+import zoneinfo
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 ISSUES = ROOT / "data" / "issues"
@@ -113,6 +114,47 @@ def build_prat(issues):
         (out / f"{m}.json").write_text(json.dumps(days, ensure_ascii=False, indent=0), encoding="utf-8")
 
 
+OYUN_GUN = 3  # hur mange dager framover ordet er bestemt; nytt ord kommer ved midnatt, før morgenoppdateringen
+
+
+def build_word_game(issues, words):
+    """Word of the day for the guessing game: data/oyun/YYYY-MM.json, {date: word}.
+
+    A date that already has a word is never changed, so the word stays the same all day.
+    Picks a 4-7 letter word from the last week's stories, never war, crime or nynorsk, and no word twice.
+    """
+    out = ROOT / "data" / "oyun"
+    out.mkdir(exist_ok=True)
+    plan = {}
+    for f in sorted(out.glob("*.json")):
+        plan.update(json.loads(f.read_text(encoding="utf-8")))
+    tema = {a["id"]: a["tema"] for i in issues for a in with_kose(i) if not a.get("nynorsk")}
+
+    def passer(w):
+        rest = w["setning"].lower().replace(w["form"].lower(), "", 1)
+        return (re.fullmatch(r"[a-zæøå]{4,7}", w["no"]) and w["klasse"] in ("subst", "verb", "adj", "adv")
+                and tema.get(w["artikkel"], "krig") not in ("krig", "krim") and w["no"] not in rest)
+
+    egnet = [w for w in words if passer(w)]
+    idag = datetime.datetime.now(zoneinfo.ZoneInfo("Europe/Oslo")).date()
+    nye = set()
+    for n in range(OYUN_GUN + 1):
+        dag = (idag + datetime.timedelta(days=n)).isoformat()
+        if dag in plan:
+            continue
+        brukt = {w["no"] for w in plan.values()}
+        uke = (idag - datetime.timedelta(days=7)).isoformat()
+        ledig = [w for w in egnet if w["no"] not in brukt]
+        valg = [w for w in ledig if w["dato"] >= uke] or ledig or egnet
+        if not valg:
+            break
+        plan[dag] = min(valg, key=lambda w: hashlib.sha1(f"{dag}{w['no']}".encode()).hexdigest())
+        nye.add(dag)
+    for m in {d[:7] for d in nye}:
+        (out / f"{m}.json").write_text(json.dumps({d: plan[d] for d in sorted(plan) if d.startswith(m)}, ensure_ascii=False, indent=1), encoding="utf-8")
+    print("Günün kelimesi: " + ", ".join(f"{d} «{plan[d]['no']}» ({plan[d]['tr']})" for d in sorted(plan) if d >= idag.isoformat()))
+
+
 def with_kose(issue):
     """The day's articles plus the opinion piece, which has the same words, share page and reading page."""
     return issue.get("artikler", []) + ([issue["kose"]] if issue.get("kose") else [])
@@ -144,6 +186,23 @@ def build_share_pages(issues):
 </head><body><p><a href="{to}">{e(a['tittel_tr'])}</a></p></body></html>
 """, encoding="utf-8")
             keep.add(f"{a['id']}.html")
+    # Delt resultat fra ordspillet: egen tittel og bilde i WhatsApp
+    to, tittel = "../#/gunun-kelimesi", "Günün kelimesini bulabilir misin?"
+    tekst = "Haberlerden seçilen Norveççe kelimeyi 6 denemede bul. Her gün yeni bir kelime."
+    (out / "gunun-kelimesi.html").write_text(f"""<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{tittel} – Dagens Gündem</title>
+<meta name="description" content="{tekst}">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Dagens Gündem">
+<meta property="og:title" content="{tittel}">
+<meta property="og:description" content="{tekst}">
+<meta property="og:url" content="{SITE}h/gunun-kelimesi.html">
+<meta property="og:image" content="{SITE}assets/paylas/gunun-kelimesi.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script>location.replace("{to}")</script>
+</head><body><p><a href="{to}">{tittel}</a></p></body></html>
+""", encoding="utf-8")
+    keep.add("gunun-kelimesi.html")
     for f in out.glob("*.html"):
         if f.name not in keep:
             f.unlink()
@@ -361,6 +420,7 @@ def main():
     (ROOT / "data" / "words.json").write_text(json.dumps(words, ensure_ascii=False, indent=1), encoding="utf-8")
     build_search(issues)
     build_prat(issues)
+    build_word_game(issues, words)
     build_share_pages(issues)
     print(f"OK: {len(issues)} utgave(r), {len(words)} ord, siste {index['latest']}")
     if not issues[0].get("anket"):

@@ -1,0 +1,58 @@
+{
+ "2026-12-24": {
+  "no": "reise",
+  "klasse": "subst",
+  "kjonn": "en",
+  "form": "reisen",
+  "tr": "yolculuk",
+  "setning": "Et havarert lokomotiv påvirker reisen hjem til jul.",
+  "setning_tr": "Arızalanan bir lokomotif Noel için eve dönüş yolculuğunu etkiliyor.",
+  "seksjon": "norge",
+  "dato": "2026-12-22",
+  "artikkel": "2026-12-22-rorosbanen",
+  "tittel_tr": "Noel yolunda tren arızası: Rørosbanen'de seferler durdu",
+  "url": "https://www.nrk.no/artikkel/full-stans-pa-rorosbanen-1536802"
+ },
+ "2026-12-25": {
+  "no": "savne",
+  "klasse": "verb",
+  "kjonn": null,
+  "form": "savnet",
+  "tr": "özlemek",
+  "setning": "– Kanskje han savnet kyllingen vår, sier daglig leder Jia Ling Yang (41) til VG.",
+  "setning_tr": "«Belki tavuğumuzu özlemiştir» diyor işletmeci Jia Ling Yang (41), VG'ye.",
+  "seksjon": "norge",
+  "dato": "2026-12-23",
+  "artikkel": "2026-12-23-haaland-bryne",
+  "tittel_tr": "Haaland Çin lokantasına yemeğe gitti, Noel Baba gibi hediye bıraktı",
+  "url": "https://www.vg.no/sport/i/0v47r2/haaland-overrasket-bryne-restaurant-med-julegaver"
+ },
+ "2026-12-26": {
+  "no": "vegg",
+  "klasse": "subst",
+  "kjonn": "en",
+  "form": "veggen",
+  "tr": "duvar",
+  "setning": "Gavene skal opp på veggen, forteller den overraskede restaurantsjefen.",
+  "setning_tr": "Hediyeler duvara asılacak, diye anlatıyor şaşkın restoran müdürü.",
+  "seksjon": "norge",
+  "dato": "2026-12-23",
+  "artikkel": "2026-12-23-haaland-bryne",
+  "tittel_tr": "Haaland Çin lokantasına yemeğe gitti, Noel Baba gibi hediye bıraktı",
+  "url": "https://www.vg.no/sport/i/0v47r2/haaland-overrasket-bryne-restaurant-med-julegaver"
+ },
+ "2026-12-27": {
+  "no": "håpe",
+  "klasse": "verb",
+  "kjonn": null,
+  "form": "håper",
+  "tr": "ummak",
+  "setning": "Småbarnsforeldre håper på enighet før nyttår.",
+  "setning_tr": "Küçük çocuklu ebeveynler yılbaşından önce anlaşma umuyor.",
+  "seksjon": "norge",
+  "dato": "2026-12-22",
+  "artikkel": "2026-12-22-barnehagestreik",
+  "tittel_tr": "Kreş grevi: Taraflar 29 Aralık'ta yeniden masaya çağrıldı",
+  "url": "https://www.nrk.no/artikkel/foreldre-haper-pa-losning-na-inviterer-nho-til-nytt-mote-1536783"
+ }
+}
