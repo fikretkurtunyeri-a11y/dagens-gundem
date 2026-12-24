@@ -20,6 +20,7 @@ REQUIRED = ["id", "seksjon", "tema", "tittel_tr", "tittel_no", "tr", "bakgrunn",
 SITE = "https://dagensgundem.web.app/"  # paylaşılan adres; eski github.io adresi de aynı siteyi gösterir
 # Keşfet araması; assets/app.js içindeki KONU ve YER ile aynı olmalı.
 KONULAR = {"hak", "is", "suc", "siyaset", "toplum", "saglik", "egitim", "sanat", "spor", "ulasim", "teknoloji", "savas", "eglence"}
+ARACLAR = {"plaka"}  # haberin içinde gösterilen araçlar ("arac"); assets/app.js içindeki ARACLAR ile aynı olmalı
 YERLER = {"agder", "arendal", "grimstad", "lillesand", "kristiansand", "tvedestrand", "risor", "froland",
           "birkenes", "amli", "gjerstad", "vegarshei"}
 # Günün köşe yazısı ("kose", dosyanın en üst düzeyinde); id her zaman <dato>-kose
@@ -60,7 +61,7 @@ def build_feed(issues):
             item = {k: a[k] for k in ("id", "seksjon", "tema", "tittel_tr", "tittel_no", "publisert", "eklendi")}
             item["dato"] = i["dato"]
             item["abonnement"] = bool(a["kilde"].get("abonnement"))
-            for k in ("bilde", "galeri", "oppdatert", "yer", "konular", "ilgili"):
+            for k in ("bilde", "galeri", "oppdatert", "yer", "konular", "ilgili", "arac"):
                 if a.get(k):
                     item[k] = a[k]
             if a.get("dosya"):
@@ -433,6 +434,8 @@ def validate(issue, path):
         for felt, lov in (("yer", YERLER), ("konular", KONULAR)):
             if not isinstance(a.get(felt, []), list) or not set(a.get(felt, [])) <= lov:
                 fail(f"{path.name}: {a['id']} '{felt}' må være en liste med verdier fra: {', '.join(sorted(lov))}")
+        if a.get("arac") and a["arac"] not in ARACLAR:
+            fail(f"{path.name}: {a['id']} ukjent 'arac' {a['arac']}")
         if a["id"] in ids:
             fail(f"{path.name}: dobbel id {a['id']}")
         ids.add(a["id"])
