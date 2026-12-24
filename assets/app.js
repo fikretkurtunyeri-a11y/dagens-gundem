@@ -2,6 +2,33 @@
 (function () {
   "use strict";
 
+  // ---------- iPhone ana ekran uygulaması: alt menü yerinden oynamasın ----------
+  // iOS bazen (klavye, uykudan dönüş) position:fixed ve sticky öğeleri ekranın ortasına kaydırıyor.
+  // Bu yüzden uygulamada belgenin kendisi kaymaz: içerik «.kabuk» kutusunda kayar, menü onun altında durur.
+  // Sayfayı kaydıran her kod window yerine kaydiran, scrollY yerine sayfaY() kullanmalı.
+  const ua = navigator.userAgent;
+  const uygulamada = navigator.standalone === true || matchMedia("(display-mode: standalone)").matches;
+  const ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1); // iPad kendini Mac diye tanıtır
+  const kabuk = ios && uygulamada ? kabukKur() : null;
+  const kaydiran = kabuk || window;
+  const sayfaY = () => (kabuk ? kabuk.scrollTop : window.scrollY);
+  function kabukKur() {
+    const k = document.createElement("div"), ust = document.querySelector(".top"), menu = document.querySelector(".menu");
+    k.className = "kabuk";
+    ust.before(k);
+    k.append(ust, document.getElementById("app"), document.querySelector(".foot"));
+    document.documentElement.classList.add("kabuklu");
+    const genis = matchMedia("(min-width:760px)"); // geniş ekranda menü üstte, başlığın altında
+    const yerlestir = () => (genis.matches ? ust : k).after(menu);
+    yerlestir(); genis.addEventListener("change", yerlestir);
+    // Klavye açılırken iOS belgeyi yine de itebilir: yazı kutusundan çıkınca geri al
+    const duzelt = () => { if (!/^(INPUT|TEXTAREA)$/.test((document.activeElement || {}).tagName) && (window.scrollY || window.scrollX)) window.scrollTo(0, 0); };
+    ["scroll", "resize", "pageshow", "focus"].forEach(o => addEventListener(o, duzelt));
+    document.addEventListener("focusout", () => [50, 400].forEach(t => setTimeout(duzelt, t)));
+    document.addEventListener("visibilitychange", duzelt);
+    return k;
+  }
+
   const SECTIONS = [
     { key: "norge",  route: "norge",  tr: "Norveç",    no: "Norge",  ikon: "🏔️", sub: "Ülke gündemi" },
     { key: "agder",  route: "agder",  tr: "Agder", no: "Arendal · Grimstad · Lillesand · Kristiansand · Tvedestrand · Risør", ikon: "⚓", sub: "Arendal, Grimstad, Lillesand, Kristiansand, Tvedestrand, Risør ve çevresi" },
@@ -980,9 +1007,9 @@
     }; });
     yonGoster();
     app.querySelectorAll("[data-yeniden]").forEach(b => { b.onclick = () => {
-      const w = wordStore[b.dataset.yeniden], y = scrollY;
+      const w = wordStore[b.dataset.yeniden], y = sayfaY();
       listem.tekrarYaz(w, yeniTekrar(w, "tekrar"));
-      renderListem(); window.scrollTo({ top: y, behavior: "instant" });
+      renderListem(); kaydiran.scrollTo({ top: y, behavior: "instant" });
       toast(`«${label(w)}» yeniden sorulacak`);
     }; });
   }
@@ -1040,7 +1067,7 @@
         app.innerHTML = `${ust}<div class="fson"><h1>${kalan ? "Bu tur bitti 👏" : "Bugünlük tamam 🎉"}</h1><div class="ist-ust">${ozet}</div>
           <p>${kalan ? `Bugün ${kalan} kelimen daha var.` : siradakiGun()}</p>
           <div class="ek-alt">${kalan ? `<button class="btn" data-devam>Devam et</button>` : ""}<a class="btn${kalan ? " alt" : ""}" href="#/listem">Listeme dön</a></div></div>`;
-        if (kalan) app.querySelector("[data-devam]").onclick = () => { renderKart(); window.scrollTo({ top: 0, behavior: "instant" }); };
+        if (kalan) app.querySelector("[data-devam]").onclick = () => { renderKart(); kaydiran.scrollTo({ top: 0, behavior: "instant" }); };
       } else {
         const w = sira[0], no = `<div class="fno" lang="nb">${esc(label(w))}</div>`, tr = `<div class="ftr">${esc(w.tr)}</div>`;
         const cumle = w.setning ? `<blockquote><span lang="nb">«${highlight(w.setning, w.form, ters && !acik_)}»</span>${acik_ && w.setning_tr ? `<span class="fceviri">${esc(w.setning_tr)}</span>` : ""}</blockquote>` : "";
@@ -1171,7 +1198,7 @@
       const r = renkle(t, c), d = r.filter(x => x === "d").length, y = r.filter(x => x === "y").length;
       not(d || y ? [d && `${d} harfin yeri doğru`, y && `${y} harf başka yerde`].filter(Boolean).join(", ") + "." : "Bu harfler kelimede yok. Başka harfler dene.");
       const s = el(".yazilan").getBoundingClientRect(), k = el(".klavye").getBoundingClientRect(); // küçük ekranda satır klavyenin altında kalmasın
-      if (s.bottom > k.top - 6) window.scrollBy({ top: s.bottom - k.top + 14, behavior: "instant" });
+      if (s.bottom > k.top - 6) kaydiran.scrollBy({ top: s.bottom - k.top + 14, behavior: "instant" });
     }
     function bas(h) {
       if (h === "+") { dene(); return; }
@@ -1258,7 +1285,7 @@
         try { await navigator.clipboard.writeText(metin + "\n" + oyunUrl()); toast("Sonuç kopyalandı"); }
         catch (err) { toast("Kopyalanamadı, WhatsApp düğmesini dene"); }
       };
-      if (simdi) { window.scrollTo({ top: 0, behavior: "instant" }); el("h1").focus({ preventScroll: true }); }
+      if (simdi) { kaydiran.scrollTo({ top: 0, behavior: "instant" }); el("h1").focus({ preventScroll: true }); }
     }
   }
   document.addEventListener("keydown", e => {
@@ -1309,7 +1336,7 @@
           <button class="btn" data-sonraki>${s.i + 1 < l.length ? "Sonraki soru" : "Sonucu gör"}</button>${haberSatiri(a.id, a.tittel_tr, "İlgili haber")}` : ""}</div></div>`;
       app.querySelectorAll("[data-k]").forEach(b => { b.onclick = () => { s.c[a.id] = Number(b.dataset.k); yaz(); ciz(); app.querySelector("[data-sonraki]").focus({ preventScroll: true }); }; });
       const git = app.querySelector("[data-sonraki]");
-      if (git) git.onclick = () => { s.i++; yaz(); ciz(); window.scrollTo({ top: 0, behavior: "instant" }); app.querySelector(".q").focus({ preventScroll: true }); };
+      if (git) git.onclick = () => { s.i++; yaz(); ciz(); kaydiran.scrollTo({ top: 0, behavior: "instant" }); app.querySelector(".q").focus({ preventScroll: true }); };
     }
     function bitti() {
       const d = soruDogru(s, l);
@@ -1417,9 +1444,7 @@
   // Telefondan giren herkes akışta («Hepsi») 4. haberden sonra bir kart görür. × ile kapatan 60 gün görmez;
   // ekleyen ve ana ekrandan açan hiç görmez. Hakkında sayfasındaki düğme her zaman aynı adımları açar.
   // Alttaki sabit kutu yalnızca eski adreste «Ekle»ye basıp gelene çıkar; o açılışta akıştaki kart çıkmaz.
-  const EKLE = "dg-ekle", ua = navigator.userAgent;
-  const uygulamada = navigator.standalone === true || matchMedia("(display-mode: standalone)").matches;
-  const ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1); // iPad kendini Mac diye tanıtır
+  const EKLE = "dg-ekle";
   const telefon = ios || /Android/.test(ua);
   const icTarayici = /FBAN|FBAV|FB_IAB|Instagram|; wv\)/.test(ua); // Facebook, Instagram gibi uygulamaların içi: buradan eklenemez
   let yukle = null; // Android: tarayıcının hazır ekleme penceresi
@@ -1503,9 +1528,9 @@
   // ---------- başa dön ----------
   const basa = document.createElement("button");
   basa.className = "basa"; basa.type = "button"; basa.innerHTML = "↑"; basa.title = "Başa dön"; basa.setAttribute("aria-label", "Başa dön");
-  basa.onclick = () => window.scrollTo({ top: 0, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth" });
+  basa.onclick = () => kaydiran.scrollTo({ top: 0, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth" });
   document.body.appendChild(basa);
-  addEventListener("scroll", () => basa.classList.toggle("show", scrollY > 700), { passive: true });
+  (kabuk || window).addEventListener("scroll", () => basa.classList.toggle("show", sayfaY() > 700), { passive: true });
 
   // ---------- kaldığın yere dönüş ----------
   // 1) Tarayıcının geri tuşu: linke basılırken sayfadaki yer geçmiş kaydına yazılır, geri gelince okunur.
@@ -1527,7 +1552,7 @@
     const t = sekmeler[sekmeOf(acik)] || (sekmeler[sekmeOf(acik)] = {});
     t.son = acik;
     if (anaSayfaMi(acik)) t.ana = acik;
-    const k = { y: scrollY, n: Number(app.dataset.shown) || 0 };
+    const k = { y: sayfaY(), n: Number(app.dataset.shown) || 0 };
     // Akışta araya yeni haber girse de aynı kart aynı yerde dursun
     const kart = [...app.querySelectorAll("a.fcard")].find(x => x.getBoundingClientRect().bottom > 120);
     if (kart) { k.kart = kart.getAttribute("href"); k.ust = kart.getBoundingClientRect().top; }
@@ -1564,7 +1589,7 @@
     const menude = a.closest(".menu");
     if (!menude && a.getAttribute("href") === simdi) { e.preventDefault(); basa.onclick(); return; }
     if (!menude || sekmeOf(simdi) !== a.dataset.route || !anaSayfaMi(simdi))
-      history.replaceState({ ...st, y: scrollY, n: Number(app.dataset.shown) || 0, href: a.getAttribute("href") }, "");
+      history.replaceState({ ...st, y: sayfaY(), n: Number(app.dataset.shown) || 0, href: a.getAttribute("href") }, "");
     if (menude) { e.preventDefault(); sekmeyeBas(a.dataset.route); return; }
     nereden = simdi;
   });
@@ -1632,7 +1657,7 @@
   function uygula() {
     if (acik === null) { if (!calisiyor) route(); return; } // sayfa çevrimdışı açılamamıştı
     if (mesgul()) return;
-    const donus = Date.now() - sonDonus < 45e3, basta = akista() && scrollY < 200;
+    const donus = Date.now() - sonDonus < 45e3, basta = akista() && sayfaY() < 200;
     if (donus && basta && (yeniHaber || yeniSurum) && !(yeniSurum && yarimQuiz())) basaGetir();
     else if (donus && yeniSurum && anaSayfaMi(acik) && !yarimQuiz()) surumuYukle();
     else if (yeniSurum || (yeniHaber && akista())) yeniDugmesi(); // yalnızca haber varsa akışa dönünce (route) bakılır
@@ -1734,13 +1759,13 @@
       else await renderFeed("", n);
       acik = hash;
       const y = yer ? yer.y : st.y;
-      window.scrollTo({ top: y || 0, behavior: "instant" });
+      kaydiran.scrollTo({ top: y || 0, behavior: "instant" });
       const bul = href => href && [...app.querySelectorAll("a.fcard")].find(x => x.getAttribute("href") === href);
       if (yer && yer.y > 0) {
         const el = bul(yer.kart);
-        if (el) window.scrollBy({ top: el.getBoundingClientRect().top - yer.ust, behavior: "instant" });
+        if (el) kaydiran.scrollBy({ top: el.getBoundingClientRect().top - yer.ust, behavior: "instant" });
       }
-      if (yeniHaber && akista()) { if (scrollY < 200) yeniHaber = false; else yeniDugmesi(); } // eski yerine döndü: yeniler yukarıda
+      if (yeniHaber && akista()) { if (sayfaY() < 200) yeniHaber = false; else yeniDugmesi(); } // eski yerine döndü: yeniler yukarıda
       if (yeniSurum && !mesgul()) yeniDugmesi();
       if (st.y != null) {
         history.replaceState(st.nereden ? { nereden: st.nereden } : null, "");
