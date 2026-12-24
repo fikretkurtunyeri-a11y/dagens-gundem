@@ -490,6 +490,26 @@ details.bg{padding-bottom:1px}
 .kose-kart + .kose-kart{margin-top:12px}
 .feed .kose-kart,.kose-liste .kose-kart{margin-top:0}
 
+/* tarihte bugün: köşe kartının toprak rengi hâli; sayfada olaylar yıl yıl */
+.sec-tarih{--sec:#7a4a12}
+.kose-kart.sec-tarih{background:#f8f0df;border-color:#e2cfa6}
+.kose-kart.sec-tarih:active{background:#f1e5cb}
+.tb{max-width:720px;--prat:#7a4a12}
+.tb-liste{display:grid;gap:14px}
+.tb-olay{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:16px 18px}
+.tb-olay h2{margin:8px 0 2px;font-size:21px;text-wrap:pretty}
+.tb-olay p{margin:8px 0 0;font-size:17px;line-height:1.6}
+.tb-olay .no-title{margin:0;font-size:16px;line-height:1.4}
+.tb .no-box p{margin:0;line-height:1.55}
+.tb-bas{display:flex;align-items:center;gap:10px}
+.tb-yil{font:700 30px/1 var(--serif);color:#7a4a12}
+.tb-ikon{margin-left:auto;font-size:26px;line-height:1}
+.tb-yer{font-size:13px;font-weight:800;color:var(--navy-2)}
+.tb-yer.tb-norge{color:var(--red)}
+.tb-yer.tb-turkiye{color:#0a5a4f}
+.tb-eski{margin:30px 0 0;font-size:22px}
+.tb .prat-sat .tb-yil{flex:none;width:62px;padding-left:4px;font-size:21px;overflow-wrap:anywhere}
+
 /* telefona uygulama gibi ekleme */
 .ekle-kart{grid-column:1 / -1;position:relative;display:flex;gap:14px;padding:16px 18px;background:#e9f3ee;border:1px solid #bfdccf;border-radius:var(--radius)}
 .ekle-kart img{flex:none;border-radius:14px}

@@ -155,6 +155,42 @@ def build_word_game(issues, words):
     print("Günün kelimesi: " + ", ".join(f"{d} «{plan[d]['no']}» ({plan[d]['tr']})" for d in sorted(plan) if d >= idag.isoformat()))
 
 
+TARIHTE_FELT = ("yil", "yer", "tur", "ikon", "tittel_tr", "tittel_no", "tr", "no", "kilde")
+
+
+def build_history():
+    """Check the hand-written data/tarihte/YYYY-MM.json ({date: [events]}) and return all its dates.
+
+    Days are written ahead; the site shows a day from midnight Norwegian time.
+    """
+    gunler = {}
+    for f in sorted((ROOT / "data" / "tarihte").glob("*.json")):
+        for dag, olaylar in json.loads(f.read_text(encoding="utf-8")).items():
+            hvor = f"tarihte/{f.name}: {dag}"
+            try:
+                datetime.date.fromisoformat(dag)
+            except ValueError:
+                fail(f"{hvor} er ikke en gyldig dato")
+            if not dag.startswith(f.stem):
+                fail(f"{hvor} ligger i feil månedsfil")
+            for o in olaylar:
+                mangler = [k for k in TARIHTE_FELT if not o.get(k)]
+                if mangler:
+                    fail(f"{hvor} «{o.get('tittel_tr', '?')}» mangler {', '.join(mangler)}")
+                if o["yer"] not in ("norge", "turkiye", "dunya") or o["tur"] not in ("ciddi", "ilginc", "komik"):
+                    fail(f"{hvor} «{o['tittel_tr']}» har ukjent 'yer' eller 'tur'")
+                if not o["kilde"].get("navn") or not o["kilde"].get("url", "").startswith("https://"):
+                    fail(f"{hvor} «{o['tittel_tr']}»: kilde må ha navn og https-url")
+            if len(olaylar) < 3 or 2 * sum(o["yer"] == "norge" for o in olaylar) < len(olaylar):
+                fail(f"{hvor} må ha minst 3 hendelser, og minst halvparten fra Norge")
+            gunler[dag] = olaylar
+    idag = datetime.datetime.now(zoneinfo.ZoneInfo("Europe/Oslo")).date()
+    eksik = [d for d in ((idag + datetime.timedelta(days=n)).isoformat() for n in range(3)) if d not in gunler]
+    if eksik:
+        print(f"NOT: «Tarihte bugün» yazılmamış günler: {', '.join(eksik)} (sabah güncellemesinde eklenir)")
+    return sorted(gunler, reverse=True)
+
+
 def with_kose(issue):
     """The day's articles plus the opinion piece, which has the same words, share page and reading page."""
     return issue.get("artikler", []) + ([issue["kose"]] if issue.get("kose") else [])
@@ -403,6 +439,7 @@ def main():
                 if i.get("kose") else {})}
             for i in issues
         ],
+        "tarihte": build_history(),
     }
     words, seen = [], set()
     for i in issues:
