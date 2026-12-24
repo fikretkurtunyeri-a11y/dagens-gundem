@@ -310,6 +310,7 @@ details.bg{padding-bottom:1px}
 .story h1{font-size:27px;margin:8px 0 6px;letter-spacing:-.3px;text-wrap:pretty}
 .story .no-title{font-size:16.5px}
 .story .tr-text{font-size:17px}
+.story .tr-text+.tr-text{margin-top:14px}
 .story .photo .cap{white-space:normal}
 .geribar{position:sticky;top:var(--ust);z-index:9;max-width:720px;margin:-18px auto 10px;padding:8px 0;background:var(--bg)}
 .geri{display:inline-flex;align-items:center;min-height:44px;font-weight:800;font-size:16px;text-decoration:none;color:var(--navy)}

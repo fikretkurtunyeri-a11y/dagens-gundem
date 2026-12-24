@@ -502,10 +502,10 @@
         <div class="fmeta"><span class="bolge">${esc(sec.tr)}</span>${timeTag(a.publisert)}<span>${esc(a.kilde.navn)}</span>${a.oppdatert ? `<span class="updated-badge">Güncellendi ${esc(a.oppdatert)}</span>` : ""}${a.dosya ? dosyaPill : ""}</div>
         <h1>${esc(a.tittel_tr)}</h1>
         <p class="no-title" lang="nb">${esc(a.tittel_no)}</p>
-        <p class="tr-text">${esc(a.tr)}</p>
+        ${a.tr.split(/\n+/).map(p => `<p class="tr-text">${esc(p)}</p>`).join("")}
         ${a.dosya ? dosyaView(a.dosya) : ""}
         ${a.etki ? etkiView(a.etki) : ""}
-        ${a.bakgrunn ? `<details class="bg"><summary>Bakgrunn – arka plan ve neden önemli</summary><p>${esc(a.bakgrunn)}</p></details>` : ""}
+        ${a.bakgrunn ? `<details class="bg"><summary>Bakgrunn – arka plan ve neden önemli</summary>${paragraf(a.bakgrunn)}</details>` : ""}
         ${a.no ? `<div class="no-box"><span class="lbl">Lett norsk · A2–B1</span><div lang="nb">${paragraf(a.dosya ? a.dosya.no : a.no)}</div></div>` : ""}
         ${kelimeKutusu(a, dato)}
         <div class="src"><a href="${esc(safeUrl(a.kilde.url))}" target="_blank" rel="noopener">Orijinal haber: ${esc(a.kilde.navn)} ↗</a>${a.kilde.abonnement ? plusPill : ""}${nyn}</div>
