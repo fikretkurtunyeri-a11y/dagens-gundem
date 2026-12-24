@@ -1523,8 +1523,7 @@
   let donulecek = null;  // sekmeyle dönülen hash: depodaki yerinden açılır
   let nereden = null;    // linke basılan sayfa
 
-  function sakla() {
-    if (!acik) return;
+  function yerYaz() { // açık sayfanın yerini depoya yazar
     const t = sekmeler[sekmeOf(acik)] || (sekmeler[sekmeOf(acik)] = {});
     t.son = acik;
     if (anaSayfaMi(acik)) t.ana = acik;
@@ -1532,9 +1531,13 @@
     // Akışta araya yeni haber girse de aynı kart aynı yerde dursun
     const kart = [...app.querySelectorAll("a.fcard")].find(x => x.getBoundingClientRect().bottom > 120);
     if (kart) { k.kart = kart.getAttribute("href"); k.ust = kart.getBoundingClientRect().top; }
+    return (depo[acik] = k);
+  }
+  function sakla() {
+    if (!acik) return;
+    const k = yerYaz();
     // Yarım kalan quiz, açılmış kelimeler, arama gibi şeyler olduğu gibi saklanır
     if (app.querySelector(".story, .quiz-box, .search, .flash, .fson, .prat-sat")) { k.dom = document.createDocumentFragment(); k.dom.append(...app.childNodes); }
-    depo[acik] = k;
     const tut = Object.values(sekmeler).flatMap(x => [x.son, x.ana]);
     Object.keys(depo).forEach(h => { if (!tut.includes(h)) delete depo[h]; });
     acik = null;
@@ -1545,7 +1548,8 @@
     if (sekmeOf(simdi) !== t) return don(k.son || kok);
     if (!anaSayfaMi(simdi)) return don(k.ana || kok);
     basa.onclick();
-    if (t === "") kontrol(true, 5e3); // en baştayken Haberler'e basmak yeniler
+    if (t !== "") return;
+    if (yeniHaber || yeniSurum) basaGetir(); else { sonDonus = Date.now(); kontrol(5e3); } // en baştayken Haberler'e basmak yeniler
   }
   document.addEventListener("click", e => {
     const a = e.target.closest('a[href^="#/"]');
@@ -1571,6 +1575,7 @@
   let sonKontrol = Date.now(), kontrolde = false;
   let yeniHaber = false; // yeni liste indi ama okur henüz akışın başını görmedi
   let yeniSurum = "";    // sitenin yeni sürümü yayında, sayfa henüz eski
+  let sonDonus = 0;      // okurun uygulamaya son dönüşü
   async function tazeJSON(yol) {
     const dur = new AbortController(), t = setTimeout(() => dur.abort(), 10e3); // uykuda kopan istek asılı kalmasın
     try {
@@ -1579,27 +1584,60 @@
       return await r.json();
     } finally { clearTimeout(t); }
   }
-  function surumuYukle() {
+  // Yayın sırasında sunucu bir süre eski sayfayı verebilir: bir dakika arayla, en çok üç kez denenir (döngü olmasın).
+  function surumDenemesi(v) {
+    let d = {}; try { d = JSON.parse(sessionStorage.getItem("dg-surum")) || {}; } catch (e) { return null; }
+    if (d.v !== v) return { v, n: 1, t: Date.now() };
+    return d.n < 3 && Date.now() - d.t > 60e3 ? { v, n: d.n + 1, t: Date.now() } : null;
+  }
+  // Sayfayı yeni sürümle açar; okur aynı sayfada, aynı yerde kalır (açılışta yeriAl okur).
+  function surumuYukle(basa) {
+    const d = surumDenemesi(yeniSurum), hash = norm(location.hash);
+    if (!d) { yeniSurum = ""; return false; }
     try {
-      if (sessionStorage.getItem("dg-reload") === yeniSurum) return false; // bir kez denendi; döngüye girme
-      sessionStorage.setItem("dg-reload", yeniSurum);
+      if (acik) { const k = yerYaz(); if (basa) { k.y = 0; delete k.kart; } }
+      const yerler = {}; Object.keys(depo).forEach(h => { const { dom, ...k } = depo[h]; yerler[h] = k; });
+      sessionStorage.setItem("dg-yer", JSON.stringify({ t: Date.now(), hash, sekmeler, yerler, suzgec, yeniHaber: yeniHaber && !basa }));
+      sessionStorage.setItem("dg-surum", JSON.stringify(d));
+      sessionStorage.setItem("dg-reload", yeniSurum); // index.html'deki script ikinci kez yenilemesin
       sessionStorage.setItem("dg-sayma", "1"); // kendiliğinden yenileme yeni ziyaret değildir
-    } catch (e) { return false; }
-    location.replace(`${location.pathname}?v=${yeniSurum}${location.hash}`);
+    } catch (e) { yeniSurum = ""; return false; }
+    location.replace(`${location.pathname}?v=${yeniSurum}${d.n > 1 ? "&t=" + d.t : ""}${location.hash}`);
     return true;
   }
-  const akista = () => acik !== null && !!app.querySelector(".chips");
-  function basaGetir() { if (!(yeniSurum && surumuYukle())) { yeniHaber = false; route(); } }
-  function yeniDugmesi() {
-    if (document.querySelector(".yeni")) return;
-    const b = document.createElement("button");
-    b.className = "yeni"; b.textContent = "↑ Yeni haberler var";
-    b.onclick = () => { b.remove(); basaGetir(); };
-    document.body.appendChild(b);
+  function yeriAl() {
+    try {
+      const k = JSON.parse(sessionStorage.getItem("dg-yer"));
+      sessionStorage.removeItem("dg-yer");
+      if (!k || Date.now() - k.t > 60e3 || k.hash !== norm(location.hash)) return false;
+      Object.assign(sekmeler, k.sekmeler); Object.assign(depo, k.yerler);
+      suzgec = k.suzgec; yeniHaber = k.yeniHaber; donulecek = k.hash;
+      return true;
+    } catch (e) { return false; }
   }
-  // donus: okur uygulamaya yeni döndü (akışın başındaysa liste kendiliğinden yenilenir);
-  // değilse ekrana bakıyor olabilir, kartlar elinin altından kaymasın diye düğme çıkar.
-  async function kontrol(donus, enAz, deneme = 0) {
+  const akista = () => acik !== null && !!app.querySelector(".chips");
+  // Yarım kalan iş (oyun, quiz, kart, yazı yazma) bölünmez; düğme bir sonraki sayfada çıkar.
+  const mesgul = () => /^#\/(gunun-kelimesi|gunun-sorulari|quiz|listem\/)/.test(norm(location.hash)) || /^(INPUT|TEXTAREA)$/.test((document.activeElement || {}).tagName);
+  const yarimQuiz = () => Object.values(depo).some(k => k.dom && k.dom.querySelector(".quiz-box"));
+  function basaGetir() { if (!(yeniSurum && surumuYukle(true))) { yeniHaber = false; route(); } }
+  function yeniDugmesi() {
+    const haber = yeniHaber && akista();
+    let b = document.querySelector(".yeni");
+    if (!b) { b = document.createElement("button"); b.className = "yeni"; document.body.appendChild(b); }
+    b.textContent = haber ? "↑ Yeni haberler var" : "↻ Site yenilendi, dokun";
+    b.onclick = () => { b.remove(); if (haber) basaGetir(); else surumuYukle(); };
+  }
+  // Okur uygulamaya yeni döndüyse akış ve sürüm kendiliğinden yenilenir; aşağılardaysa yeri korunur.
+  // Ekrana bakıyorsa ya da haber okuyorsa sayfa elinin altından kaymasın diye düğme çıkar.
+  function uygula() {
+    if (acik === null) { if (!calisiyor) route(); return; } // sayfa çevrimdışı açılamamıştı
+    if (mesgul()) return;
+    const donus = Date.now() - sonDonus < 45e3, basta = akista() && scrollY < 200;
+    if (donus && basta && (yeniHaber || yeniSurum) && !(yeniSurum && yarimQuiz())) basaGetir();
+    else if (donus && yeniSurum && anaSayfaMi(acik) && !yarimQuiz()) surumuYukle();
+    else if (yeniSurum || (yeniHaber && akista())) yeniDugmesi(); // yalnızca haber varsa akışa dönünce (route) bakılır
+  }
+  async function kontrol(enAz, deneme = 0) {
     if (kontrolde || document.hidden || Date.now() - sonKontrol < enAz) return;
     kontrolde = true;
     let oldu = false;
@@ -1608,7 +1646,7 @@
       const surum = await tazeJSON("version.json").catch(() => null), eski = cache["data/feed.json"];
       const yeni = surum && surum.o && eski && surum.o === eski.oppdatert ? eski : await tazeJSON("data/feed.json");
       oldu = true; sonKontrol = Date.now();
-      if (surum && surum.v && surum.v !== window.DG_V) yeniSurum = surum.v;
+      if (surum && surum.v) yeniSurum = surum.v !== window.DG_V && surumDenemesi(surum.v) ? surum.v : "";
       if (!eski || yeni.oppdatert !== eski.oppdatert) {
         Object.keys(cache).forEach(k => delete cache[k]);
         cache["data/feed.json"] = yeni;
@@ -1616,11 +1654,8 @@
       }
     } catch (e) { /* çevrimdışı: eski liste kalsın */ }
     kontrolde = false;
-    if (!oldu) { if (deneme < 3) setTimeout(() => kontrol(donus, 0, deneme + 1), [2e3, 5e3, 15e3][deneme]); return; }
-    if (acik === null && !calisiyor) { route(); return; } // sayfa çevrimdışı açılamamıştı
-    if (!akista() || !(yeniHaber || yeniSurum)) return;   // başka sayfadaysa akışa dönünce (route) bakılır
-    if (donus && scrollY < 200) basaGetir();
-    else if (yeniHaber) yeniDugmesi();
+    if (oldu) uygula();
+    else if (deneme < 3) setTimeout(() => kontrol(0, deneme + 1), [2e3, 5e3, 15e3][deneme]);
   }
   let sonGun = bugunku();
   function gunDegisti() { // sayfa gece açık kaldıysa yeni günün kelimesi gelsin
@@ -1628,10 +1663,23 @@
     sonGun = bugunku();
     if (["ogren", "gunun-kelimesi"].includes(parca(location.hash)[0]) && acik !== null) route();
   }
-  const dondu = () => { updateBadge(); gunDegisti(); kontrol(true, 20e3); };
+  let gizlendi = 0, sonTik = Date.now();
+  function dondu() {
+    if (document.hidden) { gizlendi = gizlendi || Date.now(); return; }
+    // Kısa bir bakıp dönme (bildirim, klavye) ya da peş peşe gelen olaylar yeni dönüş sayılmaz
+    if (gizlendi && Date.now() - gizlendi > 15e3) sonDonus = Date.now();
+    gizlendi = 0;
+    updateBadge(); gunDegisti(); kontrol(20e3);
+  }
   document.addEventListener("visibilitychange", dondu);
   ["pageshow", "focus", "online"].forEach(o => addEventListener(o, dondu)); // iOS bazen yalnızca birini gönderir
-  setInterval(() => { gunDegisti(); kontrol(false, 3 * 60e3); }, 30e3);
+  setInterval(() => {
+    // iOS uykuda zamanlayıcıyı durdurur: uzun boşluk, okurun yeni döndüğünü gösterir (bu bazen olaylardan önce çalışır)
+    const uyandi = Date.now() - sonTik > 90e3; sonTik = Date.now();
+    if (document.hidden) return;
+    if (uyandi) { sonDonus = Date.now(); gizlendi = 0; }
+    gunDegisti(); kontrol(uyandi ? 20e3 : 3 * 60e3);
+  }, 30e3);
 
   // ---------- router ----------
   let calisiyor = false, tekrar = false;
@@ -1693,6 +1741,7 @@
         if (el) window.scrollBy({ top: el.getBoundingClientRect().top - yer.ust, behavior: "instant" });
       }
       if (yeniHaber && akista()) { if (scrollY < 200) yeniHaber = false; else yeniDugmesi(); } // eski yerine döndü: yeniler yukarıda
+      if (yeniSurum && !mesgul()) yeniDugmesi();
       if (st.y != null) {
         history.replaceState(st.nereden ? { nereden: st.nereden } : null, "");
         const el = !yer && bul(st.href);
@@ -1710,7 +1759,7 @@
   // Site yeni açıldığında (tarayıcı son sekmeyi hatırlasa bile) haber akışının başından başla.
   // Sadece tek bir haberin, eski bir günün ya da günün kelimesinin linki olduğu gibi açılır (paylaşılan linkler).
   const first = location.hash.replace(/^#\/?/, "");
-  if (!/^(haber|norge|agder|verden)\/.+/.test(first) && !/^sayi\//.test(first) && first !== "gunun-kelimesi") {
+  if (!yeriAl() && !/^(haber|norge|agder|verden)\/.+/.test(first) && !/^sayi\//.test(first) && first !== "gunun-kelimesi") {
     history.replaceState(null, "", location.pathname + location.search);
   }
   route();
