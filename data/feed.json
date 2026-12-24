@@ -1,6 +1,344 @@
 {
- "oppdatert": "2026-12-23T18:55:03+01:00",
+ "oppdatert": "2026-12-24T06:34:31+01:00",
  "haberler": [
+  {
+   "id": "2026-12-24-kunsttyveri",
+   "seksjon": "agder",
+   "tema": "krim",
+   "tittel_tr": "Kristiansand: Çalınan altı sanat eseri bulundu, bir kişi suçunu kabul etti",
+   "tittel_no": "Politiet fant den stjålne kunsten",
+   "publisert": "2026-12-24T05:14:59+01:00",
+   "eklendi": "2026-12-24T06:34:31+01:00",
+   "dato": "2026-12-24",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Ny-Hellesund_2024.jpg/960px-Ny-Hellesund_2024.jpg",
+    "kreditt": "Even Harbo",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Ny-Hellesund_2024.jpg",
+    "alt": "Kristiansand açıklarındaki Ny-Hellesund (2024)"
+   },
+   "yer": [
+    "kristiansand"
+   ]
+  },
+  {
+   "id": "2026-12-24-usa-kina-toll",
+   "seksjon": "verden",
+   "tema": "okonomi",
+   "tittel_tr": "ABD ile Çin ticaret savaşına ara vermeyi altı ay daha uzattı",
+   "tittel_no": "USA og Kina forlenger pausen i handelskrigen",
+   "publisert": "2026-12-24T01:05:04+01:00",
+   "eklendi": "2026-12-24T06:34:31+01:00",
+   "dato": "2026-12-24",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Container_Ship_at_the_Port_of_Oakland4.jpg/960px-Container_Ship_at_the_Port_of_Oakland4.jpg",
+    "kreditt": "Minette Lontsie",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Container_Ship_at_the_Port_of_Oakland4.jpg",
+    "alt": "ABD'de Oakland limanında bir konteyner gemisi (arşiv)"
+   },
+   "ilgili": [
+    "2026-12-22-databrikker"
+   ]
+  },
+  {
+   "id": "2026-12-24-coop-data",
+   "seksjon": "norge",
+   "tema": "teknologi",
+   "tittel_tr": "Obs ve Obs Bygg müşterileri dikkat: 1 milyon kişinin bilgileri çalınmış olabilir",
+   "tittel_no": "En million Coop-kunder rammet av datainnbrudd",
+   "publisert": "2026-12-23T22:03:34+01:00",
+   "eklendi": "2026-12-24T06:34:31+01:00",
+   "dato": "2026-12-24",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Coop_Mega%2C_Oppdal.jpg/960px-Coop_Mega%2C_Oppdal.jpg",
+    "kreditt": "Ssu",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Coop_Mega,_Oppdal.jpg",
+    "alt": "Oppdal'da bir Coop mağazası, kışın (arşiv)"
+   },
+   "ilgili": [
+    "2026-12-21-ikea",
+    "2026-12-22-nsm-angrep"
+   ]
+  },
+  {
+   "id": "2026-12-24-dyr-julemat",
+   "seksjon": "norge",
+   "tema": "natur",
+   "tittel_tr": "Kedi Noel ağacının kablosunu yedi: Veterinerlerin en yoğun haftası",
+   "tittel_no": "Katten spiste ledningen fra juletreet",
+   "publisert": "2026-12-23T20:55:28+01:00",
+   "eklendi": "2026-12-24T06:34:31+01:00",
+   "dato": "2026-12-24",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Cat_hiding_inside_a_Christmas_tree.jpg/960px-Cat_hiding_inside_a_Christmas_tree.jpg",
+    "kreditt": "Saturae",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Cat_hiding_inside_a_Christmas_tree.jpg",
+    "alt": "Işıklı Noel ağacının içine saklanmış siyah bir kedi (haberdeki kedi değil)"
+   },
+   "konular": [
+    "eglence"
+   ],
+   "ilgili": [
+    "2026-12-23-emu-sid",
+    "2026-12-23-ollie"
+   ]
+  },
+  {
+   "id": "2026-12-24-somaliere-usa",
+   "seksjon": "verden",
+   "tema": "rett",
+   "tittel_tr": "ABD'de mahkeme, Somalili mültecilerin toplu sınır dışı edilmesini durdurdu",
+   "tittel_no": "Dommer stopper utsending av somaliere fra USA",
+   "publisert": "2026-12-23T18:37:23+01:00",
+   "eklendi": "2026-12-24T06:34:31+01:00",
+   "dato": "2026-12-24",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/2017_Moakley_US_Courthouse_from_Boston_Harbor.jpg/960px-2017_Moakley_US_Courthouse_from_Boston_Harbor.jpg",
+    "kreditt": "Beyond My Ken",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:2017_Moakley_US_Courthouse_from_Boston_Harbor.jpg",
+    "alt": "Boston'daki federal mahkeme binası (2017)"
+   }
+  },
+  {
+   "id": "2026-12-24-ryanair-torp",
+   "seksjon": "norge",
+   "tema": "trafikk",
+   "tittel_tr": "Ryanair Oslo Gardermoen'den ayrılıyor, bazı uçuşlar Torp'a taşınıyor",
+   "tittel_no": "Ryanair slutter å fly fra Gardermoen",
+   "publisert": "2026-12-23T16:24:11+01:00",
+   "eklendi": "2026-12-24T06:34:31+01:00",
+   "dato": "2026-12-24",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Torp_Airport_Sandefjord.jpg/960px-Torp_Airport_Sandefjord.jpg",
+    "kreditt": "Christoffer Enge",
+    "lisens": "CC BY-SA 3.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Torp_Airport_Sandefjord.jpg",
+    "alt": "Sandefjord'daki Torp havalimanı, havadan (arşiv)"
+   }
+  },
+  {
+   "id": "2026-12-24-flyttegrense",
+   "seksjon": "norge",
+   "tema": "samfunn",
+   "tittel_tr": "Mültecilere 10 yıla kadar taşınma sınırı önerisi: Bakan eleştirilere cevap verdi",
+   "tittel_no": "Statsråden forsvarer flyttegrense for flyktninger",
+   "publisert": "2026-12-23T13:20:48+01:00",
+   "eklendi": "2026-12-24T06:34:31+01:00",
+   "dato": "2026-12-24",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Moving-boxes.jpg/960px-Moving-boxes.jpg",
+    "kreditt": "MoveON moving",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Moving-boxes.jpg",
+    "alt": "Bir evde açık taşınma kolileri"
+   },
+   "konular": [
+    "hak"
+   ],
+   "ilgili": [
+    "2026-12-22-flyktninger-grimstad",
+    "2026-12-23-innvandrerkvinner-jobb"
+   ],
+   "dosya": 5
+  },
+  {
+   "id": "2026-12-24-helsejobb-arendal",
+   "seksjon": "agder",
+   "tema": "helse",
+   "tittel_tr": "Arendal: Sağlık çalışanları sokakta meslektaş aradı, 90'dan fazla başvuru geldi",
+   "tittel_no": "Over 90 søkte jobb i Arendal",
+   "publisert": "2026-12-22T12:52:17+01:00",
+   "eklendi": "2026-12-24T06:34:31+01:00",
+   "dato": "2026-12-24",
+   "abonnement": true,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Doctors_stethoscope_2.jpg/960px-Doctors_stethoscope_2.jpg",
+    "kreditt": "Stethoscopes",
+    "lisens": "CC BY-SA 3.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Doctors_stethoscope_2.jpg",
+    "alt": "Stetoskop"
+   },
+   "yer": [
+    "arendal"
+   ],
+   "konular": [
+    "is"
+   ],
+   "ilgili": [
+    "2026-12-23-ledighet",
+    "2026-12-22-arendal-refs"
+   ]
+  },
+  {
+   "id": "2026-12-24-skjevt-juletre",
+   "seksjon": "agder",
+   "tema": "jul",
+   "tittel_tr": "Risør'ün Pisa Kulesi var artık: Meydandaki Noel ağacı yan yattı",
+   "tittel_no": "Risør har fått et skjevt juletre",
+   "publisert": "2026-12-19T23:53:30+01:00",
+   "eklendi": "2026-12-24T06:34:31+01:00",
+   "dato": "2026-12-24",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Ris%C3%B6r_Altstadt_02.JPG/960px-Ris%C3%B6r_Altstadt_02.JPG",
+    "kreditt": "Zairon",
+    "lisens": "CC BY-SA 3.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Ris%C3%B6r_Altstadt_02.JPG",
+    "alt": "Risør'ün eski şehrinde beyaz ahşap evli bir sokak (arşiv)"
+   },
+   "yer": [
+    "risor"
+   ],
+   "konular": [
+    "eglence"
+   ]
+  },
+  {
+   "id": "2026-12-24-apningstider-romjul",
+   "seksjon": "agder",
+   "tema": "samfunn",
+   "tittel_tr": "Lillesand ve Tvedestrand: Noel ile yılbaşı arasında belediye ve NAV ne zaman açık?",
+   "tittel_no": "Når er kommunen og Nav åpne i romjulen?",
+   "publisert": "2026-12-18T09:00:00+01:00",
+   "eklendi": "2026-12-24T06:34:31+01:00",
+   "dato": "2026-12-24",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Lillesand_-_panoramio.jpg/960px-Lillesand_-_panoramio.jpg",
+    "kreditt": "Espen Skibbuvollen",
+    "lisens": "CC BY 3.0",
+    "lisens_url": "https://creativecommons.org/licenses/by/3.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Lillesand_-_panoramio.jpg",
+    "alt": "Lillesand kıyısı"
+   },
+   "yer": [
+    "lillesand",
+    "tvedestrand"
+   ],
+   "ilgili": [
+    "2026-12-23-julehandel-arendal"
+   ]
+  },
+  {
+   "id": "2026-12-24-nav-anke",
+   "seksjon": "norge",
+   "tema": "rett",
+   "tittel_tr": "NAV kararına üst itirazda yeni adres: 1 Ocak'tan sonra doğrudan Trygderetten",
+   "tittel_no": "Ny regel når du anker et vedtak fra Nav",
+   "publisert": "2026-12-14T09:00:00+01:00",
+   "eklendi": "2026-12-24T06:34:31+01:00",
+   "dato": "2026-12-24",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/H%C3%B8yblokken_%282026%29.jpg/960px-H%C3%B8yblokken_%282026%29.jpg",
+    "kreditt": "Jan-Tore Egge",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:H%C3%B8yblokken_(2026).jpg",
+    "alt": "Oslo'daki hükümet mahallesi, Høyblokken (2026)"
+   },
+   "konular": [
+    "hak"
+   ],
+   "ilgili": [
+    "2026-12-23-nav-satser",
+    "2026-12-22-barnetillegg-arendal"
+   ],
+   "etki": true
+  },
+  {
+   "id": "2026-12-24-svipp-grimstad",
+   "seksjon": "agder",
+   "tema": "trafikk",
+   "tittel_tr": "Grimstad: Kapıdan kapıya minibüs artık daha geniş bir bölgede",
+   "tittel_no": "Flere i Grimstad kan bruke AKT Svipp",
+   "publisert": "2026-12-11T12:16:00+01:00",
+   "eklendi": "2026-12-24T06:34:31+01:00",
+   "dato": "2026-12-24",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Grimstad_41.JPG/960px-Grimstad_41.JPG",
+    "kreditt": "Colliekar",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Grimstad_41.JPG",
+    "alt": "Grimstad, tepeden"
+   },
+   "yer": [
+    "grimstad"
+   ]
+  },
+  {
+   "id": "2026-12-24-bua-ski",
+   "seksjon": "agder",
+   "tema": "sport",
+   "tittel_tr": "Grimstad'da bedava kayak: BUA'da 200'den fazla kayak ve snowboard hazır",
+   "tittel_no": "Lån ski gratis i Grimstad",
+   "publisert": "2026-12-11T09:20:00+01:00",
+   "eklendi": "2026-12-24T06:34:31+01:00",
+   "dato": "2026-12-24",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Snowborad_and_ski.jpeg/960px-Snowborad_and_ski.jpeg",
+    "kreditt": "User:nafoooo",
+    "lisens": "CC BY-SA 3.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Snowborad_and_ski.jpeg",
+    "alt": "Karda bir snowboard, kayaklar ve batonlar"
+   },
+   "yer": [
+    "grimstad"
+   ]
+  },
+  {
+   "id": "2026-12-24-jobbsporsmal",
+   "seksjon": "norge",
+   "tema": "okonomi",
+   "tittel_tr": "Çalışanların 2026'da en çok sorduğu sorular: Maaşım yatmadı, saatlerim eksik, hastayım",
+   "tittel_no": "Dette spurte folk Arbeidstilsynet om i 2026",
+   "publisert": "2026-12-10T09:00:00+01:00",
+   "eklendi": "2026-12-24T06:34:31+01:00",
+   "dato": "2026-12-24",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Suburban_construction_at_Garder%C3%A5sen_near_Oslo-2.JPG/960px-Suburban_construction_at_Garder%C3%A5sen_near_Oslo-2.JPG",
+    "kreditt": "Øyvind Holmstad",
+    "lisens": "CC0",
+    "lisens_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "side": "https://commons.wikimedia.org/wiki/File:Suburban_construction_at_Garder%C3%A5sen_near_Oslo-2.JPG",
+    "alt": "Oslo yakınında konut inşaatı"
+   },
+   "konular": [
+    "hak",
+    "is"
+   ],
+   "ilgili": [
+    "2026-12-23-lonnstyveri",
+    "2026-12-23-minstelonn",
+    "2026-12-23-humana"
+   ],
+   "etki": true
+  },
   {
    "id": "2026-12-23-kniv-lillesand",
    "seksjon": "agder",
@@ -338,8 +676,8 @@
    "id": "2026-12-23-ukraina-vapenhvile",
    "seksjon": "verden",
    "tema": "krig",
-   "tittel_tr": "Ukrayna: Noel ateşkesi 23 Aralık akşamı başlıyor, öncesinde en az 10 kişi öldü",
-   "tittel_no": "Angrep i Ukraina før våpenhvilen",
+   "tittel_tr": "Ukrayna: Noel ateşkesi başladı, öncesindeki saldırılarda en az 16 kişi öldü",
+   "tittel_no": "Våpenhvilen i Ukraina har startet",
    "publisert": "2026-12-23T08:02:05+01:00",
    "eklendi": "2026-12-23T12:32:11+01:00",
    "dato": "2026-12-23",
@@ -352,6 +690,7 @@
     "side": "https://commons.wikimedia.org/wiki/File:2017-05-13_Maidan_Nezalezhnosti.jpg",
     "alt": "Kiev'de Bağımsızlık Meydanı (arşiv, 2017)"
    },
+   "oppdatert": "06:34",
    "ilgili": [
     "2026-12-21-ukraina"
    ]

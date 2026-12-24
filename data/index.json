@@ -1,6 +1,41 @@
 {
- "latest": "2026-12-23",
+ "latest": "2026-12-24",
  "issues": [
+  {
+   "dato": "2026-12-24",
+   "nummer": 4,
+   "leder_tr": "Bakan, mültecilere on yıla kadar taşınma sınırı önerisini savunuyor; NAV kararlarına üst itiraz yolu 1 Ocak'ta değişiyor. Agder'den: bulunan sanat eserleri, bedava kayaklar ve Risør'ün yan yatan Noel ağacı.",
+   "anket": {
+    "soru": "Kayak, paten gibi spor malzemesini nasıl edinirsin?",
+    "soru_no": "Hvordan skaffer du ski, skøyter og annet sportsutstyr?",
+    "secenekler": [
+     {
+      "tr": "Ödünç alırım",
+      "no": "Jeg låner"
+     },
+     {
+      "tr": "İkinci el alırım",
+      "no": "Jeg kjøper brukt"
+     },
+     {
+      "tr": "Yenisini alırım",
+      "no": "Jeg kjøper nytt"
+     },
+     {
+      "tr": "Kış sporu yapmam",
+      "no": "Jeg driver ikke med vintersport"
+     }
+    ],
+    "haber": "2026-12-24-bua-ski"
+   },
+   "kose": {
+    "id": "2026-12-24-kose",
+    "tittel_tr": "ABD'de her şey daha büyük, romjul hariç",
+    "tittel_no": "Alt er større i USA – bortsett fra romjula",
+    "yazar": "Anders Tvegård",
+    "gazete": "NRK"
+   }
+  },
   {
    "dato": "2026-12-23",
    "nummer": 3,

@@ -1663,5 +1663,87 @@
    "side": "https://commons.wikimedia.org/wiki/File:Finnish_Air_Force_F-A-18_Hornet_at_Atlantic_Trident_25_(9124238).jpg",
    "alt": "Finlandiya Hava Kuvvetleri'ne ait bir F/A-18 Hornet (arşiv, 2025 tatbikatı)"
   }
+ },
+ {
+  "id": "tasinma-kolileri",
+  "yer": [],
+  "uygun": "taşınma, kira, ev, belediye",
+  "bilde": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Moving-boxes.jpg/960px-Moving-boxes.jpg",
+   "kreditt": "MoveON moving",
+   "lisens": "CC BY-SA 4.0",
+   "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "side": "https://commons.wikimedia.org/wiki/File:Moving-boxes.jpg",
+   "alt": "Bir evde açık taşınma kolileri"
+  }
+ },
+ {
+  "id": "coop-market",
+  "yer": [],
+  "uygun": "market, alışveriş, fiyat, gıda",
+  "bilde": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Coop_Mega%2C_Oppdal.jpg/960px-Coop_Mega%2C_Oppdal.jpg",
+   "kreditt": "Ssu",
+   "lisens": "CC BY-SA 4.0",
+   "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "side": "https://commons.wikimedia.org/wiki/File:Coop_Mega,_Oppdal.jpg",
+   "alt": "Oppdal'da bir Coop mağazası, kışın (arşiv)"
+  }
+ },
+ {
+  "id": "torp-havaalani",
+  "yer": [],
+  "uygun": "havaalanı, uçak, seyahat, Sandefjord",
+  "bilde": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Torp_Airport_Sandefjord.jpg/960px-Torp_Airport_Sandefjord.jpg",
+   "kreditt": "Christoffer Enge",
+   "lisens": "CC BY-SA 3.0",
+   "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "side": "https://commons.wikimedia.org/wiki/File:Torp_Airport_Sandefjord.jpg",
+   "alt": "Sandefjord'daki Torp havalimanı, havadan (arşiv)"
+  }
+ },
+ {
+  "id": "kayak-snowboard",
+  "yer": [],
+  "uygun": "kayak, kış, spor, BUA",
+  "bilde": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Snowborad_and_ski.jpeg/960px-Snowborad_and_ski.jpeg",
+   "kreditt": "User:nafoooo",
+   "lisens": "CC BY-SA 3.0",
+   "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "side": "https://commons.wikimedia.org/wiki/File:Snowborad_and_ski.jpeg",
+   "alt": "Karda bir snowboard, kayaklar ve batonlar"
+  }
+ },
+ {
+  "id": "ny-hellesund",
+  "yer": [
+   "kristiansand"
+  ],
+  "uygun": "deniz, Søgne, sahil, sanat",
+  "bilde": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Ny-Hellesund_2024.jpg/960px-Ny-Hellesund_2024.jpg",
+   "kreditt": "Even Harbo",
+   "lisens": "CC BY-SA 4.0",
+   "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "side": "https://commons.wikimedia.org/wiki/File:Ny-Hellesund_2024.jpg",
+   "alt": "Kristiansand açıklarındaki Ny-Hellesund (2024)"
+  }
+ },
+ {
+  "id": "risor-sokak",
+  "yer": [
+   "risor"
+  ],
+  "uygun": "sokak, merkez, Risør",
+  "bilde": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Ris%C3%B6r_Altstadt_02.JPG/960px-Ris%C3%B6r_Altstadt_02.JPG",
+   "kreditt": "Zairon",
+   "lisens": "CC BY-SA 3.0",
+   "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "side": "https://commons.wikimedia.org/wiki/File:Ris%C3%B6r_Altstadt_02.JPG",
+   "alt": "Risør'ün eski şehrinde beyaz ahşap evli bir sokak (arşiv)"
+  }
  }
 ]

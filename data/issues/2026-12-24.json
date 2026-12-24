@@ -1,0 +1,1356 @@
+{
+  "dato": "2026-12-24",
+  "nummer": 4,
+  "oppdatert": "2026-12-24T06:34:31+01:00",
+  "leder_tr": "Bakan, mültecilere on yıla kadar taşınma sınırı önerisini savunuyor; NAV kararlarına üst itiraz yolu 1 Ocak'ta değişiyor. Agder'den: bulunan sanat eserleri, bedava kayaklar ve Risør'ün yan yatan Noel ağacı.",
+  "leder_no": "Statsråden forsvarer forslaget om flyttegrense, og ankeregelen hos Nav endres 1. januar. I Agder er stjålet kunst funnet.",
+  "artikler": [
+    {
+      "id": "2026-12-24-flyttegrense",
+      "seksjon": "norge",
+      "tema": "samfunn",
+      "konular": [
+        "hak"
+      ],
+      "tittel_tr": "Mültecilere 10 yıla kadar taşınma sınırı önerisi: Bakan eleştirilere cevap verdi",
+      "tittel_no": "Statsråden forsvarer flyttegrense for flyktninger",
+      "tr": "Hükümet, mültecilerin yerleştirildikleri belediyeden taşınmasını on yıla kadar sınırlamayı öneriyor. Çalışma ve Entegrasyon Bakanı Kjersti Stenseng, VG'deki yazısında öneriyi savundu: Geçimini sağlayacak işi olan taşınabilecek, yalnızca istemek ise yetmeyecek. Bu henüz bir kural değil; öneri görüşe açıldı ve Meclis'ten geçmesi gerekiyor.",
+      "bakgrunn": "Norveç'te mülteciler ülkenin her yerine planlı olarak yerleştiriliyor. Bakana göre çok kişi kısa sürede taşınınca eski belediyenin emeği boşa gidiyor, yeni belediyenin de hesapta olmayan masrafı çıkıyor. VG yorumcusu Shazia Majid ise önerinin ikiye bölünmüş bir toplum yaratabileceğini yazmıştı. Kendi durumunuz için bugün geçerli kuralları belediyenize ya da NAV'a sorabilirsiniz.",
+      "no": "Regjeringen vil gjøre det vanskeligere for flyktninger å flytte til en ny kommune. Grensen kan vare i opptil ti år. Statsråd Kjersti Stenseng sier at folk med jobb fortsatt kan flytte. Men det er ikke nok bare å ønske det. Dette er et forslag og ikke en lov ennå.",
+      "ord": [
+        {
+          "no": "flytte",
+          "klasse": "verb",
+          "tr": "taşınmak",
+          "setning": "De som har en jobb å leve av, kan flytte, noe også mange gjør i dag.",
+          "form": "flytte",
+          "setning_tr": "Geçinebileceği bir işi olanlar taşınabilir; bugün de birçok kişi bunu yapıyor."
+        },
+        {
+          "no": "krav",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "şart, talep",
+          "setning": "Det er ikke krav om å forsørge seg selv, som deler oss.",
+          "form": "krav",
+          "setning_tr": "Bizi bölen şey, kendi geçimini sağlama şartı değil."
+        },
+        {
+          "no": "forsørge",
+          "klasse": "verb",
+          "tr": "geçindirmek, geçimini sağlamak",
+          "setning": "Det er ikke krav om å forsørge seg selv, som deler oss.",
+          "form": "forsørge",
+          "setning_tr": "Bizi bölen şey, kendi geçimini sağlama şartı değil."
+        },
+        {
+          "no": "fellesskap",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "topluluk, birlik",
+          "setning": "Målet vårt er at flere skal ha en jobb å gå til og et fellesskap å høre til i.",
+          "form": "fellesskap",
+          "setning_tr": "Hedefimiz, daha çok kişinin gidecek bir işi ve ait olduğu bir topluluğu olması."
+        },
+        {
+          "no": "statsborger",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "vatandaş",
+          "setning": "Begrensningene vil også falle bort for de som blir norske statsborgere.",
+          "form": "statsborgere",
+          "setning_tr": "Sınırlamalar Norveç vatandaşı olanlar için de kalkacak."
+        }
+      ],
+      "kilde": {
+        "navn": "VG",
+        "url": "https://www.vg.no/nyheter/i/dJmBzw/integrering-det-er-for-aa-unngaa-et-todelt-samfunn",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Öneriye göre taşınma sınırı en çok ne kadar sürebilir?",
+        "svar": [
+          "Beş yıl",
+          "On yıl",
+          "Ömür boyu"
+        ],
+        "riktig": 1
+      },
+      "ilgili": [
+        "2026-12-22-flyktninger-grimstad",
+        "2026-12-23-innvandrerkvinner-jobb"
+      ],
+      "dosya": {
+        "bolumler": [
+          {
+            "baslik": "Ne öneriliyor?",
+            "metin": "Norveç'te bir mülteci önce bir belediyeye yerleştiriliyor. Oradan başka bir belediyeye geçmesine «sekundærflytting», yani ikincil taşınma deniyor. Hükümet bunu azaltmak istiyor ve aralık ortasında iki seçeneği görüşe açtı.\nBirinci seçenekte mülteci, belirli şartları taşımıyorsa yerleştirildiği belediyeden ayrılamıyor. Bakanlık bunun için bir başvuru ya da karar sistemi kurulması gerektiğini düşünüyor. İkinci seçenekte yasak, gidilen yere bakıyor: Mülteci, taşınarak gelenlerin zaten çok olduğu belirli belediyelere geçemiyor.\nİki seçenekte de süre, oturum izninin verildiği tarihten başlayarak on yıl. Kişi Norveç vatandaşı olursa sınır kalkıyor. Vatandaşlık on yıldan önce de alınabiliyor."
+          },
+          {
+            "baslik": "Hangi belediyeler listede?",
+            "metin": "NRK'nın yayımladığı listede 34 belediye var. Çoğu Oslo çevresinde ve Doğu Norveç'te: Oslo, Drammen, Sarpsborg, Fredrikstad, Moss, Lillestrøm, Lørenskog, Ullensaker, Hamar, Sandefjord, Tønsberg ve Larvik bunlardan bazıları. Güneyden Skien, batıdan Sola da listede.\nAgder'den hiçbir belediye yok. Yani ikinci seçenek kabul edilirse, bugünkü listeye göre Arendal'a, Grimstad'a ya da Kristiansand'a taşınmak yasaklanmıyor. Ama birinci seçenek bütün ülkeyi kapsadığı için Agder'e yerleştirilenleri de etkiler. Öneride listenin zamanla değişebileceği de yazıyor."
+          },
+          {
+            "baslik": "Kim yine de taşınabilir?",
+            "metin": "Kendi geçimini sağlayan taşınabilecek. Ancak şart kolay değil: Hanenin ana kişisinin yılda en az 382.337 kron çalışma geliri olduğunu belgelemesi isteniyor. Bu, sosyal güvenlikte kullanılan temel tutarın (G) 2,8 katı. Yarı zamanlı ya da mevsimlik iş yeterli sayılmıyor.\nBakanlık başka istisnalar da sayıyor. Şiddet ya da tehdit gören kişiler, ciddi sağlık sorunu olanlar ve çocuğun yararı için taşınması gereken aileler bunların arasında. Uzun süren ağır zorbalık ya da çocuğun yerleştirildiği yerde karşılanamayan özel ihtiyaçları örnek veriliyor."
+          },
+          {
+            "baslik": "Bugün kural ne?",
+            "metin": "Taşınmak bugün yasak değil. Entegrasyon kurumu IMDi'ye göre mülteciler, ülkede yaşayan herkes gibi başka belediyeye taşınma hakkına sahip. Ama kendi geçimini sağlayamayanlar için bu hak ilk beş yıl uygulamada sınırlı. Başka belediyeye taşınan kişi, introduksjonsprogram ve desteği ya da sosyal yardım hakkını kaybedebiliyor.\nİki belediye aralarında anlaşırsa haklar korunabiliyor. Fafo'nun IMDi için hazırladığı ekim raporuna göre bu anlaşmalar çok az yapılıyor. Kişinin kalması zor ya da tehlikeli olduğunda bile durum böyle. Araştırmacılar istisnaların belediyeden belediyeye değiştiğini ve tesadüfe bağlı göründüğünü yazıyor."
+          },
+          {
+            "baslik": "Hükümet neden istiyor?",
+            "metin": "Bakan Stenseng'e göre çok sayıda kişi aynı yerlere işsiz ve evsiz gidince belediye hizmetleri zorlanıyor, sorunlar aynı mahallelerde birikiyor. 2025'te 20–66 yaş arasındaki mültecilerin yüzde 55,8'i çalışıyordu; nüfusun geri kalanında bu oran yüzde 79,5.\nNRK'nın bakanlıktan aldığı rakamlar da hareketin büyüklüğünü gösteriyor. 2014–2016 arasında yerleştirilen 31.980 mültecinin yüzde 47'si 2026'da başka bir belediyede yaşıyordu. 107 belediyede ise mültecilerin en az yüzde 80'i on yıl içinde gitmişti. Tersine örnek de var: NRK'ya göre Nordre Land'da ayrılanların oranı yüzde 90'ın üzerinden yüzde 11–12'ye düştü. Belediye bunu iş, eğitim ve Norveççe kursuna bağlıyor.\nBakan, iş bulduğu için taşınanı sorun olarak görmüyor. NRK'ya konuşan Suriyeli bir mülteci buna örnek: Nordland'daki küçük Beiarn'a yerleştirilmiş, 2023'te Østfold'a taşınmış, önce yarı zamanlı, şimdi kalıcı bir market işi var. Taşınmasının nedenini, orada daha çok iş olmasıyla açıklıyor."
+          },
+          {
+            "baslik": "Karşı çıkanlar ne diyor?",
+            "metin": "Mültecilere hukuki destek veren Noas, iki seçeneğin de Mülteci Sözleşmesi'ne aykırı olduğunu savunuyor. Kuruluşa göre böyle bir yasak, insanlara diğerleriyle aynı haklara sahip olmadıkları duygusunu verir.\nFafo araştırmacısı Ida Kjeøy, on yılın bazı insanları güvende olmadıkları ya da iş bulamadıkları bir yere kilitleyebileceğini söylüyor. Ona göre asıl sorun yerleştirmede: İnsanlar bazen mesleklerine uygun iş olmayan, hastaneye ya da liseye uzak yerlere gönderiliyor. 2010–2016 arasında yerleştirilenlere bakan araştırmasında, her üç mülteciden ikisi yedi yıl sonra hâlâ ilk belediyesindeydi. Taşınanların çoğunun geliri de ertesi yıl aynı kalmış ya da artmıştı. Sarpsborg'un belediye başkanı ise bu rakamların eski olduğunu, asıl zorluğun daha sonra gelenlerle başladığını söylüyor.\nFrp ise öneriyi yetersiz buluyor. Parti, yıl sayısının değil, kişinin kendini geçindirip geçindirmediğinin belirleyici olmasını istiyor."
+          },
+          {
+            "baslik": "Şimdi ne olacak?",
+            "metin": "Öneri «høring» aşamasında. Bu, belediyelerin, kuruluşların ve isteyen herkesin görüş bildirebildiği dönem. Hükümet görüşleri değerlendirdikten sonra Meclis'e yasa önerisi götürecek; son sözü Meclis söyleyecek. İki seçenekten hangisinin seçileceği belli değil.\nOkuduğumuz kaynaklarda yürürlük tarihi yazmıyor. Kuralın bugün Norveç'te yaşayan mültecileri kapsayıp kapsamayacağı da açıkça belirtilmiyor. Şu an taşınmayı düşünenler için geçerli olan, bugünkü kurallar."
+          }
+        ],
+        "no": "Regjeringen vil ha nye regler for flyktninger som vil flytte. I dag blir flyktninger bosatt i en kommune. Mange flytter senere til en annen kommune. Regjeringen har to forslag. Det første forslaget er at flyktninger må bli i den første kommunen. Det andre forslaget er at de ikke kan flytte til 34 bestemte kommuner. Ingen av disse kommunene ligger i Agder. Grensen skal vare i ti år. Den som tjener minst 382.337 kroner i året, kan likevel flytte. Det finnes også unntak for folk som er utsatt for vold, eller som har alvorlige helseproblemer. Noen organisasjoner er sterkt imot forslaget. De mener at flyktninger må få velge hvor de vil bo. Stortinget må bestemme før det blir en lov.",
+        "kaynaklar": [
+          {
+            "navn": "NRK: Slik vil regjeringen nekte flyktninger å flytte",
+            "url": "https://www.nrk.no/artikkel/slik-vil-regjeringen-nekte-flyktninger-a-flytte-1535460"
+          },
+          {
+            "navn": "VG: Kjersti Stensengs innlegg",
+            "url": "https://www.vg.no/nyheter/i/dJmBzw/integrering-det-er-for-aa-unngaa-et-todelt-samfunn"
+          },
+          {
+            "navn": "IMDi: Flyttebegrensninger i dag",
+            "url": "https://www.imdi.no/aktuelt/nyheter/hvordan-fungerer-flyttebegrensninger-for-flykninger-i-dag/"
+          },
+          {
+            "navn": "NRK: 4 av 5 flyktninger flytter fra småkommuner",
+            "url": "https://www.nrk.no/artikkel/nye-tall-4-av-5-flyktninger-flytter-fra-smakommuner-1530576"
+          },
+          {
+            "navn": "NRK: Regjeringen vil ha ti års flyttenekt",
+            "url": "https://www.nrk.no/norge/regjeringen-vil-ha-ti-ars-flyttenekt-for-flyktninger-1.17921869"
+          }
+        ]
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Moving-boxes.jpg/960px-Moving-boxes.jpg",
+        "kreditt": "MoveON moving",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Moving-boxes.jpg",
+        "alt": "Bir evde açık taşınma kolileri"
+      },
+      "publisert": "2026-12-23T13:20:48+01:00",
+      "eklendi": "2026-12-24T06:34:31+01:00"
+    },
+    {
+      "id": "2026-12-24-nav-anke",
+      "seksjon": "norge",
+      "tema": "rett",
+      "konular": [
+        "hak"
+      ],
+      "tittel_tr": "NAV kararına üst itirazda yeni adres: 1 Ocak'tan sonra doğrudan Trygderetten",
+      "tittel_no": "Ny regel når du anker et vedtak fra Nav",
+      "tr": "NAV'ın itiraz biriminin (Navs klageinstans) kararına karşı üst itiraz, yani «anke» yolu değişiyor. 1 Ocak 2027 ya da daha sonra tarihli kararlarda anke doğrudan Trygderetten'e gönderilecek. 31 Aralık 2026 ya da daha önce tarihli kararlarda ise eskisi gibi önce Navs klageinstans'a gidiyor.",
+      "bakgrunn": "Trygderetten, sosyal güvenlik kararlarına yapılan üst itirazlara bakan bağımsız kurum. NAV'a göre amaç süreci sadeleştirmek ve bekleme süresini kısaltmak. İki adım karıştırılmamalı: Önce NAV kararına «klage» yapılır; oradan gelen cevaba da katılmayan «anke» yoluna gidebilir. Kendi durumunuz için NAV'ın ve Trygderetten'in sayfasına bakmanız gerekir.",
+      "no": "Noen er uenige i et svar fra Nav. Da kan de klage, og senere kan de anke. Fra 1. januar 2027 kommer det en ny regel. Nye anker skal sendes rett til Trygderetten. Datoen på vedtaket bestemmer hvor du skal sende anken.",
+      "ord": [
+        {
+          "no": "anke",
+          "klasse": "verb",
+          "tr": "üst itirazda bulunmak, temyize gitmek",
+          "setning": "Hvor du skal sende anken din, avhenger av datoen på vedtaket du ønsker å anke.",
+          "form": "anke",
+          "setning_tr": "Üst itirazını nereye göndereceğin, itiraz etmek istediğin kararın tarihine bağlı."
+        },
+        {
+          "no": "vedtak",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "karar (resmi)",
+          "setning": "Hvor anken skal sendes, avhenger av datoen på vedtaket du har fått.",
+          "form": "vedtaket",
+          "setning_tr": "Üst itirazın nereye gönderileceği, aldığın kararın tarihine bağlı."
+        },
+        {
+          "no": "uenig",
+          "klasse": "adj",
+          "tr": "aynı fikirde olmayan",
+          "setning": "Hvis du har klaget på et vedtak fra Nav, og er uenig i svaret du har fått fra Navs klageinstans, kan du med noen unntak anke saken for å få en ny vurdering.",
+          "form": "uenig",
+          "setning_tr": "NAV'ın bir kararına itiraz ettiysen ve itiraz biriminden aldığın cevaba katılmıyorsan, bazı istisnalar dışında yeni bir değerlendirme için üst itirazda bulunabilirsin."
+        },
+        {
+          "no": "saksbehandlingstid",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "dosyanın sonuçlanma süresi",
+          "setning": "Målet et å gjøre det enklere og mer oversiktlig for deg som skal anke, og effektivisere prosessen slik at saksbehandlingstiden blir kortere.",
+          "form": "saksbehandlingstiden",
+          "setning_tr": "Amaç, üst itirazda bulunacaklar için işi kolaylaştırmak ve anlaşılır kılmak, süreci de dosyalar daha kısa sürede sonuçlanacak şekilde hızlandırmak."
+        }
+      ],
+      "kilde": {
+        "navn": "NAV",
+        "url": "https://www.nav.no/endring-i-hvordan-du-anker",
+        "abonnement": false
+      },
+      "publisert": "2026-12-14T09:00:00+01:00",
+      "quiz": {
+        "q": "Üst itirazın nereye gönderileceğini ne belirliyor?",
+        "svar": [
+          "Kişinin yaşadığı şehir",
+          "Alınan kararın tarihi",
+          "İstenen yardımın türü"
+        ],
+        "riktig": 1
+      },
+      "ilgili": [
+        "2026-12-23-nav-satser",
+        "2026-12-22-barnetillegg-arendal"
+      ],
+      "etki": {
+        "sorular": [
+          {
+            "s": "Kimleri ilgilendiriyor?",
+            "c": "NAV kararına itiraz etmiş, Navs klageinstans'tan gelen cevaba da katılmayan ve anke yoluna gitmek isteyenleri. NAV, bazı istisnalar olduğunu da belirtiyor."
+          },
+          {
+            "s": "Kararım 1 Ocak 2027 ya da sonrası tarihliyse?",
+            "c": "Anke doğrudan Trygderetten'e gönderiliyor. Bütün süreci baştan sona Trygderetten yürütüyor. Nasıl yapılacağı trygderetten.no adresinde anlatılıyor."
+          },
+          {
+            "s": "Kararım 31 Aralık 2026 ya da öncesi tarihliyse?",
+            "c": "Eski yol geçerli: Anke önce Navs klageinstans'a gönderiliyor. Formlar nav.no/klage adresinde."
+          },
+          {
+            "s": "Cevap ne kadar sürede geliyor?",
+            "c": "NAV'a göre Trygderetten ankeyi kural olarak altı ay içinde sonuçlandırmalı."
+          },
+          {
+            "s": "Anke için son gün ne zaman?",
+            "c": "Bu duyuruda süre yazmıyor. Süre için aldığınız karara ve NAV'ın itiraz sayfasına bakmanız gerekir."
+          }
+        ],
+        "kaynaklar": [
+          {
+            "navn": "NAV: Endring i hvordan du anker",
+            "url": "https://www.nav.no/endring-i-hvordan-du-anker"
+          },
+          {
+            "navn": "NAV: Regelendringer 2027",
+            "url": "https://www.nav.no/regelendringer-2027"
+          }
+        ]
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/H%C3%B8yblokken_%282026%29.jpg/960px-H%C3%B8yblokken_%282026%29.jpg",
+        "kreditt": "Jan-Tore Egge",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:H%C3%B8yblokken_(2026).jpg",
+        "alt": "Oslo'daki hükümet mahallesi, Høyblokken (2026)"
+      },
+      "eklendi": "2026-12-24T06:34:31+01:00"
+    },
+    {
+      "id": "2026-12-24-jobbsporsmal",
+      "seksjon": "norge",
+      "tema": "okonomi",
+      "konular": [
+        "hak",
+        "is"
+      ],
+      "tittel_tr": "Çalışanların 2026'da en çok sorduğu sorular: Maaşım yatmadı, saatlerim eksik, hastayım",
+      "tittel_no": "Dette spurte folk Arbeidstilsynet om i 2026",
+      "tr": "İş denetimi kurumu Arbeidstilsynet, bu yıl kendisine en çok sorulan soruları ve cevaplarını yayımladı. Listenin başında maaş var: Ödenmeyen ücret, sözleşmede yazandan az çalıştırılma ve asgari ücret. Kuruma göre Norveç'te yasayla belirlenmiş asgari ücret yalnızca on sektörde bulunuyor.",
+      "bakgrunn": "Norveç'te bütün işler için geçerli tek bir asgari ücret yok; diğer sektörlerde ücret, işverenle ya da toplu sözleşmeyle belirleniyor. Arbeidstilsynet kural olarak çalışan adına maaş tahsil edemiyor, ama ihbarları kabul ediyor ve kimin bildirdiğini gizli tutuyor. Cevaplar genel bilgi; her olay ayrıca değerlendiriliyor. Kendi durumunuz için kurumun sayfasına bakmanız gerekir.",
+      "no": "Mange har spørsmål om jobben sin. De spør Arbeidstilsynet om lønn, arbeidstid og sykdom. I ti bransjer i Norge er det en lov om minstelønn. I andre bransjer avtaler du lønnen med arbeidsgiveren. Får du ikke lønn, bør du først skrive til arbeidsgiveren.",
+      "ord": [
+        {
+          "no": "lønn",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "maaş, ücret",
+          "setning": "Vi kan som hovedregel ikke kreve inn lønn eller feriepenger for deg.",
+          "form": "lønn",
+          "setning_tr": "Kural olarak senin adına maaş ya da tatil parası tahsil edemeyiz."
+        },
+        {
+          "no": "arbeidsavtale",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "iş sözleşmesi",
+          "setning": "Lønnen din skal fremgå av arbeidsavtalen.",
+          "form": "arbeidsavtalen",
+          "setning_tr": "Maaşın iş sözleşmende yazmalı."
+        },
+        {
+          "no": "sykmeldt",
+          "klasse": "adj",
+          "tr": "raporlu (hastalık izninde)",
+          "setning": "Kan jeg bli sagt opp når jeg er sykmeldt?",
+          "form": "sykmeldt",
+          "setning_tr": "Raporluyken işten çıkarılabilir miyim?"
+        },
+        {
+          "no": "bransje",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "sektör, iş kolu",
+          "setning": "Det er kun lovfestet minstelønn i ti bransjer i Norge.",
+          "form": "bransjer",
+          "setning_tr": "Norveç'te yasal asgari ücret yalnızca on sektörde var."
+        },
+        {
+          "no": "kreve",
+          "klasse": "verb",
+          "tr": "talep etmek",
+          "setning": "Du kan kreve tre uker sammenhengende hovedferie i perioden 1. juni til 30. september.",
+          "form": "kreve",
+          "setning_tr": "1 Haziran–30 Eylül arasında üç hafta kesintisiz ana tatil talep edebilirsin."
+        }
+      ],
+      "kilde": {
+        "navn": "Arbeidstilsynet",
+        "url": "https://www.arbeidstilsynet.no/nyheter/de-mest-stilte-sporsmalene-til-arbeidstilsynet-i-2026/",
+        "abonnement": false
+      },
+      "publisert": "2026-12-10T09:00:00+01:00",
+      "quiz": {
+        "q": "Norveç'te yasal asgari ücret kaç sektörde var?",
+        "svar": [
+          "Bütün sektörlerde",
+          "On sektörde",
+          "Hiçbirinde"
+        ],
+        "riktig": 1
+      },
+      "ilgili": [
+        "2026-12-23-lonnstyveri",
+        "2026-12-23-minstelonn",
+        "2026-12-23-humana"
+      ],
+      "etki": {
+        "sorular": [
+          {
+            "s": "Maaşım yatmadıysa ne yapılabiliyor?",
+            "c": "Arbeidstilsynet önce işverene yazılı başvurmayı söylüyor. Çözülmezse iki hafta süre veren yazılı bir ödeme talebi (kravbrev) gönderiliyor. Yine ödenmezse konu namsfogden'e ya da forliksrådet'e taşınabiliyor. Sendika da çoğu zaman yardım edebiliyor."
+          },
+          {
+            "s": "Sözleşmem yüzde 100 ama daha az çalıştırılıyorum. Bu olur mu?",
+            "c": "Ana kural, sözleşmede yazan saat kadar iş hakkı olması. Daha az saat verilmesi sözleşme ihlali sayılıyor. Çalışan, sözleşmedeki saatlerin ücretini isteyebiliyor."
+          },
+          {
+            "s": "Raporluyken işten çıkarılabilir miyim?",
+            "c": "Tamamen ya da kısmen raporlu olunan ilk 12 ayda, hastalık nedeniyle işten çıkarma yapılamıyor. 12 aydan sonra da haklı bir neden gerekiyor. Bir çıkarmanın yasal olup olmadığına mahkeme karar veriyor."
+          },
+          {
+            "s": "Fazla mesai ne zaman başlıyor?",
+            "c": "Normalde günde 9, haftada 40 saatin üzerindeki çalışma fazla mesai sayılıyor. İşveren bunu yalnızca özel ve geçici bir ihtiyaç varsa kullanabiliyor."
+          },
+          {
+            "s": "Kötü koşulları nasıl bildirebilirim?",
+            "c": "Önce iş yerinde söylemek şart değil; doğrudan Arbeidstilsynet'e de bildirilebiliyor. Kurumun, bildirenin kimliğini gizli tutma yükümlülüğü var."
+          }
+        ],
+        "kaynaklar": [
+          {
+            "navn": "Arbeidstilsynet: De mest stilte spørsmålene 2026",
+            "url": "https://www.arbeidstilsynet.no/nyheter/de-mest-stilte-sporsmalene-til-arbeidstilsynet-i-2026/"
+          },
+          {
+            "navn": "Arbeidstilsynet: Når du ikke får lønn",
+            "url": "https://www.arbeidstilsynet.no/lonn-og-ansettelse/manglende-betaling-av-lonn-og-feriepenger/"
+          }
+        ]
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Suburban_construction_at_Garder%C3%A5sen_near_Oslo-2.JPG/960px-Suburban_construction_at_Garder%C3%A5sen_near_Oslo-2.JPG",
+        "kreditt": "Øyvind Holmstad",
+        "lisens": "CC0",
+        "lisens_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "side": "https://commons.wikimedia.org/wiki/File:Suburban_construction_at_Garder%C3%A5sen_near_Oslo-2.JPG",
+        "alt": "Oslo yakınında konut inşaatı"
+      },
+      "eklendi": "2026-12-24T06:34:31+01:00"
+    },
+    {
+      "id": "2026-12-24-coop-data",
+      "seksjon": "norge",
+      "tema": "teknologi",
+      "tittel_tr": "Obs ve Obs Bygg müşterileri dikkat: 1 milyon kişinin bilgileri çalınmış olabilir",
+      "tittel_no": "En million Coop-kunder rammet av datainnbrudd",
+      "tr": "Market zinciri Coop, 1 milyon müşterisine veri hırsızlığı uyarısı gönderdi. Hackerlar, Coop'un değil, ona hizmet veren Yotpo şirketinin sistemine girdi. Obs ve Obs Bygg müşterilerinin müşteri ve sipariş bilgileri alındı. Zemin ve karo mağazası Megaflis'in müşterileri de etkilendi.",
+      "bakgrunn": "Coop, sipariş, teslimat, para iadesi ya da hediye kartı hakkında beklenmedik e-posta ve SMS'lere şüpheyle yaklaşılmasını istiyor. Şüpheli mesajlardaki linklere tıklamayın, ekleri açmayın. Olay Veri Koruma Kurumu'na (Datatilsynet) bildirildi. Yotpo'daki sızıntı kısa süre önce IKEA müşterilerini de etkilemişti; aynı olay olup olmadığı henüz bilinmiyor.",
+      "no": "Coop har sendt melding til én million kunder. Hackere har stjålet informasjon fra et firma som jobber for Coop. Det gjelder kunder hos Obs og Obs Bygg. Du kan få falske meldinger om pakker eller gavekort. Ikke trykk på lenker i rare e-poster.",
+      "ord": [
+        {
+          "no": "datainnbrudd",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "veri hırsızlığı, bilgisayar sistemine sızma",
+          "setning": "I meldingen, som NTB har sett, viser Coop til at det er deres underleverandør Yotpo som har hatt et datainnbrudd.",
+          "form": "datainnbrudd",
+          "setning_tr": "Coop, NTB'nin gördüğü mesajda, sistemine sızılanın alt yüklenicisi Yotpo olduğunu belirtiyor."
+        },
+        {
+          "no": "kunde",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "müşteri",
+          "setning": "21. desember fikk Coop bekreftet at kunder hos Obs og Obs Bygg er berørt av hendelsen.",
+          "form": "kunder",
+          "setning_tr": "Coop, Obs ve Obs Bygg müşterilerinin olaydan etkilendiğini 21 Aralık'ta doğruladı."
+        },
+        {
+          "no": "unngå",
+          "klasse": "verb",
+          "tr": "kaçınmak",
+          "setning": "Kunder bes også om å unngå å klikke på lenker eller åpne vedlegg i mistenkelige meldinger.",
+          "form": "unngå",
+          "setning_tr": "Müşterilerden ayrıca şüpheli mesajlardaki linklere tıklamaktan ve ekleri açmaktan kaçınmaları isteniyor."
+        },
+        {
+          "no": "mistenkelig",
+          "klasse": "adj",
+          "tr": "şüpheli",
+          "setning": "Kunder bes også om å unngå å klikke på lenker eller åpne vedlegg i mistenkelige meldinger.",
+          "form": "mistenkelige",
+          "setning_tr": "Müşterilerden ayrıca şüpheli mesajlardaki linklere tıklamaktan ve ekleri açmaktan kaçınmaları isteniyor."
+        }
+      ],
+      "kilde": {
+        "navn": "Agderposten (NTB)",
+        "url": "https://www.agderposten.no/nyheter/n/yz7rAx/coop-rammet-av-dataangrep",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Hackerlar Coop müşterilerinin bilgilerine nasıl ulaştı?",
+        "svar": [
+          "Mağazalardaki kasalardan",
+          "Coop'a hizmet veren bir şirketten",
+          "Müşterilerin telefonlarından"
+        ],
+        "riktig": 1
+      },
+      "ilgili": [
+        "2026-12-21-ikea",
+        "2026-12-22-nsm-angrep"
+      ],
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Coop_Mega%2C_Oppdal.jpg/960px-Coop_Mega%2C_Oppdal.jpg",
+        "kreditt": "Ssu",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Coop_Mega,_Oppdal.jpg",
+        "alt": "Oppdal'da bir Coop mağazası, kışın (arşiv)"
+      },
+      "publisert": "2026-12-23T22:03:34+01:00",
+      "eklendi": "2026-12-24T06:34:31+01:00"
+    },
+    {
+      "id": "2026-12-24-ryanair-torp",
+      "seksjon": "norge",
+      "tema": "trafikk",
+      "tittel_tr": "Ryanair Oslo Gardermoen'den ayrılıyor, bazı uçuşlar Torp'a taşınıyor",
+      "tittel_no": "Ryanair slutter å fly fra Gardermoen",
+      "tr": "Ryanair, mart sonundan itibaren Oslo Gardermoen havalimanından uçmayacak. Katowice, Londra Stansted ve Vilnius uçuşları oradan kalkıyor. Şirket gerekçe olarak artan havalimanı ücretlerini gösteriyor. Sandefjord'daki Torp havalimanı ise Vilnius ve Katowice hatlarının oraya geldiğini, Londra uçuşlarının da günde ikiye çıkacağını açıkladı.",
+      "bakgrunn": "Gardermoen'i devlet şirketi Avinor işletiyor. Avinor, Ryanair'in orada yılda yaklaşık 350.000 yolcusu olduğunu ve küçük bir oyuncu sayıldığını söylüyor. Torp, Oslo'nun güneyinde, Agder'e Gardermoen'den daha yakın bir havalimanı. Baharda Ryanair ile Gardermoen'den uçmak için bilet alanlar, uçuşlarının durumunu şirketten kontrol edebilir.",
+      "no": "Ryanair flyr ikke fra Gardermoen etter mars neste år. Selskapet sier at avgiftene på flyplassen er for høye. I stedet blir det flere fly fra Torp i Sandefjord. Derfra kan man reise til Vilnius og Katowice. Det blir også to fly til London hver dag.",
+      "ord": [
+        {
+          "no": "avgang",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "kalkış, sefer",
+          "setning": "I tillegg varsler de en dobling av antall avganger til London, slik at det blir to daglige avganger.",
+          "form": "avganger",
+          "setning_tr": "Ayrıca Londra seferlerinin iki katına çıkacağını, böylece günde iki sefer olacağını duyuruyorlar."
+        },
+        {
+          "no": "avgift",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "ücret, vergi",
+          "setning": "– Ryanair beklager å måtte kunngjøre innstillingen av alle sine flygninger fra Oslo Gardermoen fra slutten av mars 2027, men vi har ikke noe annet alternativ etter Avinors tåpelige beslutning om å nok en gang øke sine allerede høye avgifter neste år, sier Ryanairs kommersielle direktør Jason McGuinness i pressemeldingen.",
+          "form": "avgifter",
+          "setning_tr": "«Ryanair, Mart 2027 sonundan itibaren Oslo Gardermoen'den bütün uçuşlarını durdurduğunu duyurmaktan üzgün; ama Avinor'un zaten yüksek olan ücretlerini gelecek yıl bir kez daha artırma yönündeki akılsızca kararından sonra başka seçeneğimiz yok» diyor Ryanair'in ticari direktörü Jason McGuinness basın açıklamasında."
+        },
+        {
+          "no": "forsvinne",
+          "klasse": "verb",
+          "tr": "ortadan kalkmak, kaybolmak",
+          "setning": "Nedleggelsen vil føre til at tre ruter forsvinner: Katowice, London Stansted og Vilnius, opplyser det irske flyselskapet i en pressemelding lille julaften.",
+          "form": "forsvinner",
+          "setning_tr": "İrlandalı havayolu şirketi 23 Aralık'ta yaptığı açıklamada, kapanmayla üç hattın kalkacağını bildiriyor: Katowice, Londra Stansted ve Vilnius."
+        }
+      ],
+      "kilde": {
+        "navn": "Agderposten (NTB)",
+        "url": "https://www.agderposten.no/nyheter/n/0v473o/ryanair-kutter-alle-flygninger-fra-oslo-lufthavn-fra-neste-vaar",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Ryanair bazı uçuşlarını hangi havalimanına taşıyor?",
+        "svar": [
+          "Kjevik",
+          "Flesland",
+          "Torp"
+        ],
+        "riktig": 2
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Torp_Airport_Sandefjord.jpg/960px-Torp_Airport_Sandefjord.jpg",
+        "kreditt": "Christoffer Enge",
+        "lisens": "CC BY-SA 3.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Torp_Airport_Sandefjord.jpg",
+        "alt": "Sandefjord'daki Torp havalimanı, havadan (arşiv)"
+      },
+      "publisert": "2026-12-23T16:24:11+01:00",
+      "eklendi": "2026-12-24T06:34:31+01:00"
+    },
+    {
+      "id": "2026-12-24-dyr-julemat",
+      "seksjon": "norge",
+      "tema": "natur",
+      "konular": [
+        "eglence"
+      ],
+      "tittel_tr": "Kedi Noel ağacının kablosunu yedi: Veterinerlerin en yoğun haftası",
+      "tittel_no": "Katten spiste ledningen fra juletreet",
+      "tr": "Haugesund'da Eevee adlı kedi, Noel ağacının ışık kablosunu afiyetle mideye indirdi. Sahibi gece uyandığında Eevee ağaca takılı kalmıştı; röntgende midesinin kablo parçalarıyla dolu olduğu görüldü. Köpeklerin gözü ise mutfakta: hamur, çikolata, sosis ve tabii pinnekjøtt. If Dyrehjelp, geçen Noel'de evcil hayvanların yanlış şey yeme olaylarının normal bir haftaya göre yüzde 600 arttığını kaydetti.",
+      "bakgrunn": "Pinnekjøtt, tuzlanıp kurutulmuş koyun kaburgası ve Norveç'in en sevilen Noel yemeklerinden. İnsana iyi gelen köpeğe gelmiyor: Bir köpek sahibi, çaldığı pinnekjøtt'ten sonra köpeğinin midesinin fena bozulduğunu anlatıyor. Veteriner Roy Solbakken'in önerisi basit: Çikolata kâselerini ortada bırakmayın, paketlere dikkat edin, kediniz varsa ağacın çevresine küçük bir çit koyun.",
+      "no": "Katten Eevee i Haugesund likte juletreet litt for godt. Hun spiste ledningen til julelysene! Magen hennes var full av ledningsbiter. Hunder spiser også mye rart i jula, for eksempel deig og sjokolade. Veterinæren sier at du ikke må la sjokoladen stå framme.",
+      "ord": [
+        {
+          "no": "ledning",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "kablo",
+          "setning": "Hun hadde spist en ledning fra juletreet.",
+          "form": "ledning",
+          "setning_tr": "Noel ağacından bir kablo yemişti."
+        },
+        {
+          "no": "våkne",
+          "klasse": "verb",
+          "tr": "uyanmak",
+          "setning": "– Jeg våknet på natta til at hun hang fast i juletreet vårt, og ble jo egentlig satt ut av at hun hadde spist så mye, sier katteeieren.",
+          "form": "våknet",
+          "setning_tr": "«Gece uyandım, bizim Noel ağacına takılı kalmıştı; bu kadar çok yemiş olmasına doğrusu şaştım kaldım» diyor kedinin sahibi."
+        },
+        {
+          "no": "skål",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "kâse",
+          "setning": "Han råder folk til å ikke sette frem skåler med sjokolade der dyrene kan nå dem, og til å passe godt på under julebaksten.",
+          "form": "skåler",
+          "setning_tr": "İnsanlara, hayvanların ulaşabileceği yerlere çikolata kâsesi koymamalarını ve Noel pastaları yapılırken dikkatli olmalarını öneriyor."
+        },
+        {
+          "no": "kjæledyr",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "evcil hayvan",
+          "setning": "Eevee er langt fra det eneste kjæledyret som fikk i seg noe det ikke tåler.",
+          "form": "kjæledyret",
+          "setning_tr": "Eevee, kendisine dokunan bir şeyi yiyen tek evcil hayvan olmaktan çok uzak."
+        }
+      ],
+      "kilde": {
+        "navn": "NRK Rogaland",
+        "url": "https://www.nrk.no/rogaland/julerush-hos-dyrlegene_-_-magen-var-full-av-ledninger-1.18098198",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Kedi Eevee ne yedi?",
+        "svar": [
+          "Noel ağacının kablosunu",
+          "Bir tabak pinnekjøtt",
+          "Hediye paketini"
+        ],
+        "riktig": 0
+      },
+      "ilgili": [
+        "2026-12-23-emu-sid",
+        "2026-12-23-ollie"
+      ],
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Cat_hiding_inside_a_Christmas_tree.jpg/960px-Cat_hiding_inside_a_Christmas_tree.jpg",
+        "kreditt": "Saturae",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Cat_hiding_inside_a_Christmas_tree.jpg",
+        "alt": "Işıklı Noel ağacının içine saklanmış siyah bir kedi (haberdeki kedi değil)"
+      },
+      "publisert": "2026-12-23T20:55:28+01:00",
+      "eklendi": "2026-12-24T06:34:31+01:00"
+    },
+    {
+      "id": "2026-12-24-kunsttyveri",
+      "seksjon": "agder",
+      "tema": "krim",
+      "yer": [
+        "kristiansand"
+      ],
+      "tittel_tr": "Kristiansand: Çalınan altı sanat eseri bulundu, bir kişi suçunu kabul etti",
+      "tittel_no": "Politiet fant den stjålne kunsten",
+      "tr": "Kristiansand açıklarındaki Ny-Hellesund'da bir restorandan çalınan altı sanat eseri bulundu. Polis 23 Aralık'ta şehirdeki birkaç adresi aradı ve bir kişiyi yakaladı; şüpheli hırsızlığı kabul etti. Sanatçı Per Fronth'a göre eserlerin toplam değeri yaklaşık 850.000 kron.",
+      "bakgrunn": "Hırsızlık 3 Aralık'ta Café Verftet'te fark edilmişti. Beş eser Fronth'un tabloları, altıncısı ise 2009'da Barack Obama için hazırladığı Nobel Barış Ödülü diplomasının bir nüshası. Restorandan değeri 100.000 kronu aşan elektronik eşya da çalınmıştı. Ny-Hellesund, Kristiansand kıyısındaki adalar arasında, koruma altında eski bir limandır.",
+      "no": "I desember stjal noen seks kunstverk fra en restaurant i Ny-Hellesund. Stedet ligger ved havet utenfor Kristiansand. Nå har politiet funnet all kunsten. En person er pågrepet og har sagt at han eller hun gjorde det. Kunsten er verdt omtrent 850.000 kroner.",
+      "ord": [
+        {
+          "no": "pågripe",
+          "klasse": "verb",
+          "tr": "yakalamak, gözaltına almak",
+          "setning": "En person er pågrepet og siktet etter et kunsttyveri ved Café Verftet i Ny-Hellesund tidligere i desember.",
+          "form": "pågrepet",
+          "setning_tr": "Aralık başında Ny-Hellesund'daki Café Verftet'te yapılan sanat eseri hırsızlığı nedeniyle bir kişi yakalandı ve şüpheli sayıldı."
+        },
+        {
+          "no": "tyveri",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "hırsızlık",
+          "setning": "– Vi er kjent med at tyveriet har vært en belastning for de berørte, og det er derfor spesielt positivt at gjenstandene nå er kommet til rette, sier jourhavende jurist i Agder politidistrikt, Bernt Olav Bryge, i pressemeldingen.",
+          "form": "tyveriet",
+          "setning_tr": "«Hırsızlığın, etkilenenler için ağır bir yük olduğunu biliyoruz; bu yüzden eşyaların şimdi bulunması özellikle sevindirici» diyor Agder polisinin nöbetçi hukukçusu Bernt Olav Bryge basın açıklamasında."
+        },
+        {
+          "no": "kunstner",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "sanatçı",
+          "setning": "Kunstner Per Fronth utlovet etter innbruddet en dusør på 10.000 kroner til de som fikk fakket tyvene.",
+          "form": "Kunstner",
+          "setning_tr": "Sanatçı Per Fronth, hırsızlıktan sonra hırsızları yakalatanlara 10.000 kron ödül vadetmişti."
+        },
+        {
+          "no": "verdi",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "değer",
+          "setning": "Kunsten har en samlet verdi på rundt 850.000 kroner, og kunstneren utlovet en dusør etter tyveriet.",
+          "form": "verdi",
+          "setning_tr": "Eserlerin toplam değeri yaklaşık 850.000 kron; sanatçı hırsızlıktan sonra ödül vadetti."
+        }
+      ],
+      "kilde": {
+        "navn": "NRK Agder",
+        "url": "https://www.nrk.no/artikkel/kunsttyveri-oppklart-lille-julaften-en-pagrepet-1536880",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Kristiansand yakınında çalınan ve bulunan şey neydi?",
+        "svar": [
+          "Altı sanat eseri",
+          "Bir tekne",
+          "Eski paralar"
+        ],
+        "riktig": 0
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Ny-Hellesund_2024.jpg/960px-Ny-Hellesund_2024.jpg",
+        "kreditt": "Even Harbo",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Ny-Hellesund_2024.jpg",
+        "alt": "Kristiansand açıklarındaki Ny-Hellesund (2024)"
+      },
+      "publisert": "2026-12-24T05:14:59+01:00",
+      "eklendi": "2026-12-24T06:34:31+01:00"
+    },
+    {
+      "id": "2026-12-24-svipp-grimstad",
+      "seksjon": "agder",
+      "tema": "trafikk",
+      "yer": [
+        "grimstad"
+      ],
+      "tittel_tr": "Grimstad: Kapıdan kapıya minibüs artık daha geniş bir bölgede",
+      "tittel_no": "Flere i Grimstad kan bruke AKT Svipp",
+      "tr": "Grimstad'da 67 yaş üstünün ve honnørkort sahiplerinin kullanabildiği AKT Svipp minibüsünün merkez bölgesi 21 Aralık'tan beri daha geniş. Araç telefonla çağrılıyor ve belirli bölge içinde kapıdan kapıya götürüyor. Ücreti normal otobüs bileti kadar. Belediyeye göre hizmet 24 ve 31 Aralık'ta da açık.",
+      "bakgrunn": "Hafta içi 9–13, cumartesi 10–16 arasında çalışıyor; pazar ve resmi tatillerde yok. Çağırmak için numara 90 71 68 15. Ne zaman, nereden alınacağınızı ve tekerlekli sandalye yeri gerekip gerekmediğini söylüyorsunuz; araç yaklaşınca SMS geliyor. Yeni bölgenin haritası belediyenin sayfasında. Honnørkort, yaşlıların ve bazı sosyal yardımları alanların indirimli yolculuk için kullandığı kart.",
+      "no": "I Grimstad finnes det en liten buss som heter AKT Svipp. Den henter deg hjemme og kjører deg dit du skal i sentrum. Tilbudet er for folk over 67 år og folk med honnørkort. Nå kan flere bruke bussen, fordi området er større. Du må ringe og bestille først.",
+      "ord": [
+        {
+          "no": "bestille",
+          "klasse": "verb",
+          "tr": "sipariş etmek, önceden çağırmak",
+          "setning": "AKT Svipp er et bestillingsbasert transporttilbud som kjører innenfor et definert område fra dør til dør.",
+          "form": "bestillingsbasert",
+          "setning_tr": "AKT Svipp, belirli bir bölge içinde kapıdan kapıya çalışan, çağrıyla gelen bir ulaşım hizmeti."
+        },
+        {
+          "no": "innbygger",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "bir yerde yaşayan, sakin",
+          "setning": "Det betyr at enda flere innbyggere over 67 år og de med honnørkort får tilgang til den fleksible transporttjenesten.",
+          "form": "innbyggere",
+          "setning_tr": "Bu, 67 yaş üstü daha çok kişinin ve honnørkort sahiplerinin bu esnek ulaşım hizmetinden yararlanabileceği anlamına geliyor."
+        },
+        {
+          "no": "hente",
+          "klasse": "verb",
+          "tr": "gelip almak",
+          "setning": "Oppgi tidspunkt for når og hvor du vil bli hentet, og om du har behov for rullestolplass.",
+          "form": "hentet",
+          "setning_tr": "Ne zaman ve nereden alınmak istediğini ve tekerlekli sandalye yerine ihtiyacın olup olmadığını bildir."
+        },
+        {
+          "no": "rullestol",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "tekerlekli sandalye",
+          "setning": "Oppgi tidspunkt for når og hvor du vil bli hentet, og om du har behov for rullestolplass.",
+          "form": "rullestolplass",
+          "setning_tr": "Ne zaman ve nereden alınmak istediğini ve tekerlekli sandalye yerine ihtiyacın olup olmadığını bildir."
+        }
+      ],
+      "kilde": {
+        "navn": "Grimstad kommune",
+        "url": "https://www.grimstad.kommune.no/nyheter/akt-svipp-utvider-sentrumssonen-fra-21-desember.51705.aspx",
+        "abonnement": false
+      },
+      "publisert": "2026-12-11T12:16:00+01:00",
+      "quiz": {
+        "q": "AKT Svipp nasıl kullanılıyor?",
+        "svar": [
+          "Durakta beklenerek",
+          "Telefonla çağrılarak",
+          "Yalnızca gece"
+        ],
+        "riktig": 1
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Grimstad_41.JPG/960px-Grimstad_41.JPG",
+        "kreditt": "Colliekar",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Grimstad_41.JPG",
+        "alt": "Grimstad, tepeden"
+      },
+      "eklendi": "2026-12-24T06:34:31+01:00"
+    },
+    {
+      "id": "2026-12-24-bua-ski",
+      "seksjon": "agder",
+      "tema": "sport",
+      "yer": [
+        "grimstad"
+      ],
+      "tittel_tr": "Grimstad'da bedava kayak: BUA'da 200'den fazla kayak ve snowboard hazır",
+      "tittel_no": "Lån ski gratis i Grimstad",
+      "tr": "Kayak denemek için servet harcamak şart değil. Grimstad'daki BUA'da 200'den fazla kayak ve snowboard bakımı yapılmış hâlde ödünç alınmayı bekliyor. Paten, kask, kızak ve çivili lastikli bisiklet de var. Belediyeye göre herkes ödünç alabiliyor ve tamamen ücretsiz; bunun için bua.no'da bir profil açmak yeterli.",
+      "bakgrunn": "BUA, Norveç'te birçok belediyede bulunan ücretsiz spor malzemesi ödünç alma yeri. Grimstad'daki BUA, Odden 8 adresinde; normalde salı ve perşembe 15.30–19.00, cumartesi 11.00–15.00 arası açık. Noel haftasında gitmeden önce açık olup olmadığını kontrol edin. Önceden ayırtma yok, ilk gelen alıyor. Malzemenin zamanında, temiz ve kuru geri getirilmesi isteniyor.",
+      "no": "Vil du prøve å gå på ski, men har ikke utstyr? Hos BUA i Grimstad kan alle låne gratis. De har over 200 par ski og snøbrett. Du kan også låne skøyter, hjelm og pulk. Husk å levere utstyret tilbake rent og tørt.",
+      "ord": [
+        {
+          "no": "låne",
+          "klasse": "verb",
+          "tr": "ödünç almak",
+          "setning": "– Det er utrolig hyggelig å se at så mange benytter seg av tilbudet, og at stadig flere velger å låne fremfor å kjøpe.",
+          "form": "låne",
+          "setning_tr": "«Bu kadar çok kişinin bu imkândan yararlandığını ve satın almak yerine ödünç almayı seçenlerin giderek arttığını görmek inanılmaz güzel.»"
+        },
+        {
+          "no": "utstyr",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "malzeme, donanım",
+          "setning": "Når snøen og isen kommer, øker etterspørselen etter utstyr betraktelig.",
+          "form": "utstyr",
+          "setning_tr": "Kar ve buz gelince malzemeye olan talep epeyce artıyor."
+        },
+        {
+          "no": "kø",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "kuyruk, sıra",
+          "setning": "Hun minner også om at det kan bli kø utenfor BUA på travle dager, og oppfordrer besøkende til å kle seg godt.",
+          "form": "kø",
+          "setning_tr": "Yoğun günlerde BUA'nın önünde kuyruk olabileceğini de hatırlatıyor ve gelenlere sıkı giyinmelerini öneriyor."
+        },
+        {
+          "no": "lommebok",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "cüzdan",
+          "setning": "Det er bra både for lommeboka, fellesskapet og miljøet.",
+          "form": "lommeboka",
+          "setning_tr": "Bu hem cüzdan hem toplum hem de çevre için iyi."
+        }
+      ],
+      "kilde": {
+        "navn": "Grimstad kommune",
+        "url": "https://www.grimstad.kommune.no/nyheter/over-200-par-ski-og-snobrett-klare-for-utlan.51703.aspx",
+        "abonnement": false
+      },
+      "publisert": "2026-12-11T09:20:00+01:00",
+      "quiz": {
+        "q": "BUA Grimstad'da kayak ödünç almak ne kadar?",
+        "svar": [
+          "Ücretsiz",
+          "Günde 200 kron",
+          "Yalnızca üyelere açık"
+        ],
+        "riktig": 0
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Snowborad_and_ski.jpeg/960px-Snowborad_and_ski.jpeg",
+        "kreditt": "User:nafoooo",
+        "lisens": "CC BY-SA 3.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Snowborad_and_ski.jpeg",
+        "alt": "Karda bir snowboard, kayaklar ve batonlar"
+      },
+      "eklendi": "2026-12-24T06:34:31+01:00"
+    },
+    {
+      "id": "2026-12-24-skjevt-juletre",
+      "seksjon": "agder",
+      "tema": "jul",
+      "yer": [
+        "risor"
+      ],
+      "konular": [
+        "eglence"
+      ],
+      "tittel_tr": "Risør'ün Pisa Kulesi var artık: Meydandaki Noel ağacı yan yattı",
+      "tittel_no": "Risør har fått et skjevt juletre",
+      "tr": "Risør meydanındaki Noel ağacı, fırtınalı havadan sonra gözle görülür biçimde yan yattı. Meraklılar durup baktı, endişelenenler gazeteyi aradı: «Devrilecek mi?» Belediyenin nöbetçi görevlisi Haakon Brøndelsbo gidip kontrol etti. Sonuç: Ağacın dibi sağlam, gergi halleri de yerinde. Yani ağaç eğri, ama kararlı.",
+      "bakgrunn": "Yerel gazete Aust Agder Blad olayı 57 metrelik Pisa Kulesi'ne benzetti, ama arada küçük bir fark var: Pisa'da kulenin altındaki zemin çökmüştü, Risør'de suçlu yalnızca rüzgâr. Gazeteye göre ağacın hâli biraz da yerel gurur konusu oldu. Belediye önümüzdeki günlerde ağaca göz kulak olacağını söyledi.",
+      "no": "Juletreet på torvet i Risør står ikke rett. Det har blåst mye, og nå er treet skjevt. Mange lurte på om det kunne falle. Kommunen har sjekket treet, og det er trygt. Nå kaller noen Risør for byen med det skjeve juletreet.",
+      "ord": [
+        {
+          "no": "skjev",
+          "klasse": "adj",
+          "tr": "eğri, yamuk",
+          "setning": "Kanskje er det nettopp slik Risør kan skrive seg inn i historiebøkene – som byen med det skjeve juletreet.",
+          "form": "skjeve",
+          "setning_tr": "Belki de Risør tarih kitaplarına tam böyle geçer: eğri Noel ağaçlı şehir olarak."
+        },
+        {
+          "no": "torv",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "meydan",
+          "setning": "Ruskeværet de siste dagene har tydeligvis fått godt tak i juletreet på torvet.",
+          "form": "torvet",
+          "setning_tr": "Son günlerin kötü havası belli ki meydandaki Noel ağacını iyice yakalamış."
+        },
+        {
+          "no": "falle",
+          "klasse": "verb",
+          "tr": "düşmek, devrilmek",
+          "setning": "Mange spør seg, er det i ferd med å falle?",
+          "form": "falle",
+          "setning_tr": "Birçok kişi soruyor: Devrilmek üzere mi?"
+        },
+        {
+          "no": "trygg",
+          "klasse": "adj",
+          "tr": "güvenli",
+          "setning": "Spørsmålet som henger i lufta, er om det er trygt å oppholde seg i nærheten – særlig med tanke på søndagens juletrefest på torvet, der både små og store skal samles til et hyggelig førjulsarrangement.",
+          "form": "trygt",
+          "setning_tr": "Akıllardaki soru, yakınında durmanın güvenli olup olmadığı; özellikle de küçük büyük herkesin Noel öncesi güzel bir etkinlik için toplanacağı pazar günkü meydan şenliği düşünülünce."
+        }
+      ],
+      "kilde": {
+        "navn": "Aust Agder Blad",
+        "url": "https://www.austagderblad.no/byen-med-det-skjeve-juletreet-er-det-trygt/s/80-6-22806",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Risør'deki Noel ağacı neden konuşuluyor?",
+        "svar": [
+          "Çok küçük olduğu için",
+          "Yan yattığı için",
+          "Çalındığı için"
+        ],
+        "riktig": 1
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Ris%C3%B6r_Altstadt_02.JPG/960px-Ris%C3%B6r_Altstadt_02.JPG",
+        "kreditt": "Zairon",
+        "lisens": "CC BY-SA 3.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Ris%C3%B6r_Altstadt_02.JPG",
+        "alt": "Risør'ün eski şehrinde beyaz ahşap evli bir sokak (arşiv)"
+      },
+      "publisert": "2026-12-19T23:53:30+01:00",
+      "eklendi": "2026-12-24T06:34:31+01:00"
+    },
+    {
+      "id": "2026-12-24-apningstider-romjul",
+      "seksjon": "agder",
+      "tema": "samfunn",
+      "yer": [
+        "lillesand",
+        "tvedestrand"
+      ],
+      "tittel_tr": "Lillesand ve Tvedestrand: Noel ile yılbaşı arasında belediye ve NAV ne zaman açık?",
+      "tittel_no": "Når er kommunen og Nav åpne i romjulen?",
+      "tr": "Lillesand'da belediyenin danışma noktası ve santrali 24 Aralık'tan 4 Ocak'a kadar (4 Ocak dahil) kapalı. NAV Lillesand, 28 Aralık Pazartesi 10–12 arasında randevusuz açık; diğer günler randevuyla. Sağlık ocağı (helsestasjon) 28–30 Aralık'ta 9–13 arası hizmet veriyor. Tvedestrand'da ise belediye binası 23 Aralık'tan 4 Ocak'a kadar kapalı.",
+      "bakgrunn": "NAV'ın genel telefonu 55 55 33 33. Tvedestrand belediyesi acil durumlar için 37 16 31 18 numaralı nöbet telefonunu veriyor. Tvedestrand kütüphanesinde personel yok, ama «meråpent» denen personelsiz kullanım bütün bu dönemde sürüyor. Noel ile yılbaşı arasındaki günlere Norveççede «romjul» deniyor ve birçok kurum bu günlerde kısa çalışıyor.",
+      "no": "Mange kontorer er stengt mellom jul og nyttår. I Lillesand åpner kommunen igjen etter 4. januar. Nav Lillesand har åpent mandag 28. desember fra klokken 10 til 12. Da kan du komme uten avtale. Kommunehuset i Tvedestrand er også stengt i romjulen.",
+      "ord": [
+        {
+          "no": "åpningstid",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "açılış saatleri",
+          "setning": "Lillesand kommune informerer om åpningstider for kommunens tjenester i tidsrommet rundt jul og nyttår 2026.",
+          "form": "åpningstider",
+          "setning_tr": "Lillesand belediyesi, 2026 Noel ve yılbaşı döneminde belediye hizmetlerinin açılış saatlerini duyuruyor."
+        },
+        {
+          "no": "avtale",
+          "klasse": "verb",
+          "tr": "kararlaştırmak, randevulaşmak",
+          "setning": "Eventuelle møter med saksbehandlere må avtales på forhånd via telefon.",
+          "form": "avtales",
+          "setning_tr": "Görevlilerle yapılacak görüşmeler önceden telefonla kararlaştırılmalı."
+        },
+        {
+          "no": "på forhånd",
+          "klasse": "uttrykk",
+          "tr": "önceden",
+          "setning": "Eventuelle møter med saksbehandlere må avtales på forhånd via telefon.",
+          "form": "på forhånd",
+          "setning_tr": "Görevlilerle yapılacak görüşmeler önceden telefonla kararlaştırılmalı."
+        },
+        {
+          "no": "innbygger",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "bir yerde yaşayan, sakin",
+          "setning": "Vi ønsker alle innbyggere en riktig god jul og et godt nytt år.",
+          "form": "innbyggere",
+          "setning_tr": "Bütün sakinlerimize mutlu Noeller ve iyi yıllar dileriz."
+        }
+      ],
+      "kilde": {
+        "navn": "Lillesand kommune",
+        "url": "https://www.lillesand.kommune.no/2658.html",
+        "abonnement": false
+      },
+      "publisert": "2026-12-18T09:00:00+01:00",
+      "quiz": {
+        "q": "Noel ile yılbaşı arasındaki günlere Norveççede ne denir?",
+        "svar": [
+          "Helg",
+          "Romjul",
+          "Advent"
+        ],
+        "riktig": 1
+      },
+      "ilgili": [
+        "2026-12-23-julehandel-arendal"
+      ],
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Lillesand_-_panoramio.jpg/960px-Lillesand_-_panoramio.jpg",
+        "kreditt": "Espen Skibbuvollen",
+        "lisens": "CC BY 3.0",
+        "lisens_url": "https://creativecommons.org/licenses/by/3.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Lillesand_-_panoramio.jpg",
+        "alt": "Lillesand kıyısı"
+      },
+      "eklendi": "2026-12-24T06:34:31+01:00"
+    },
+    {
+      "id": "2026-12-24-helsejobb-arendal",
+      "seksjon": "agder",
+      "tema": "helse",
+      "yer": [
+        "arendal"
+      ],
+      "konular": [
+        "is"
+      ],
+      "tittel_tr": "Arendal: Sağlık çalışanları sokakta meslektaş aradı, 90'dan fazla başvuru geldi",
+      "tittel_no": "Over 90 søkte jobb i Arendal",
+      "tr": "Kasımda hemşireler, sağlık çalışanları ve kariyer danışmanları Arendal sokaklarına çıkıp yeni meslektaş aradı. Agderposten'e göre sonuç, 90'dan fazla başvuru. Haberin ayrıntıları abonelere açık.",
+      "bakgrunn": "Norveç'te sağlık ve bakım, en çok eleman aranan alan. NAV'ın aralık rakamlarına göre ülkede ilana çıkan 24.200 işten 6.600'ü sağlık ve bakımdaydı. Helsefagarbeider, bakım ve hastanede çalışan, mesleki eğitim almış sağlık görevlisi demek. Bu haberin tamamı abonelere özel olduğu için burada yalnızca herkese açık bilgi var.",
+      "no": "Arendal trenger flere folk som kan jobbe med helse. I november gikk sykepleiere og andre ansatte ut i gatene. De snakket med folk om jobbene. Etterpå kom det over 90 søknader.",
+      "ord": [
+        {
+          "no": "sykepleier",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "hemşire",
+          "setning": "I november gikk sykepleiere, karriereveiledere og helsefagarbeidere rundt i Arendal for å rekruttere nye kollegaer.",
+          "form": "sykepleiere",
+          "setning_tr": "Kasımda hemşireler, kariyer danışmanları ve sağlık çalışanları yeni meslektaşlar bulmak için Arendal'ı dolaştı."
+        },
+        {
+          "no": "rekruttere",
+          "klasse": "verb",
+          "tr": "işe eleman kazandırmak",
+          "setning": "I november gikk sykepleiere, karriereveiledere og helsefagarbeidere rundt i Arendal for å rekruttere nye kollegaer.",
+          "form": "rekruttere",
+          "setning_tr": "Kasımda hemşireler, kariyer danışmanları ve sağlık çalışanları yeni meslektaşlar bulmak için Arendal'ı dolaştı."
+        },
+        {
+          "no": "kollega",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "iş arkadaşı, meslektaş",
+          "setning": "I november gikk sykepleiere, karriereveiledere og helsefagarbeidere rundt i Arendal for å rekruttere nye kollegaer.",
+          "form": "kollegaer",
+          "setning_tr": "Kasımda hemşireler, kariyer danışmanları ve sağlık çalışanları yeni meslektaşlar bulmak için Arendal'ı dolaştı."
+        }
+      ],
+      "kilde": {
+        "navn": "Agderposten",
+        "url": "https://www.agderposten.no/nyheter/n/Br3e4l/tok-til-gatene-naa-har-naermere-100-soekt",
+        "abonnement": true
+      },
+      "quiz": {
+        "q": "Arendal'daki sağlık çalışanları yeni meslektaşları nasıl aradı?",
+        "svar": [
+          "Televizyon reklamıyla",
+          "Sokağa çıkarak",
+          "Okullara mektup yazarak"
+        ],
+        "riktig": 1
+      },
+      "ilgili": [
+        "2026-12-23-ledighet",
+        "2026-12-22-arendal-refs"
+      ],
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Doctors_stethoscope_2.jpg/960px-Doctors_stethoscope_2.jpg",
+        "kreditt": "Stethoscopes",
+        "lisens": "CC BY-SA 3.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Doctors_stethoscope_2.jpg",
+        "alt": "Stetoskop"
+      },
+      "publisert": "2026-12-22T12:52:17+01:00",
+      "eklendi": "2026-12-24T06:34:31+01:00"
+    },
+    {
+      "id": "2026-12-24-somaliere-usa",
+      "seksjon": "verden",
+      "tema": "rett",
+      "tittel_tr": "ABD'de mahkeme, Somalili mültecilerin toplu sınır dışı edilmesini durdurdu",
+      "tittel_no": "Dommer stopper utsending av somaliere fra USA",
+      "tr": "Bir ABD mahkemesi, Trump yönetiminin Somalili mültecileri toplu olarak sınır dışı etme girişimini geçici olarak durdurdu. Spokesman-Review gazetesine göre karar Massachusetts'teki federal mahkemeden Yargıç Myong J. Joun'a ait ve en az 8 Ocak'a kadar geçerli. Beyaz Saray, planın yaklaşık 4.440 kişiyi kapsadığını söylüyor.",
+      "bakgrunn": "Plan, mülteci statüsü olan ama henüz kalıcı oturum kartı (green card) almamış Somalileri hedef alıyordu. Davayı açan göçmen ve yardım kuruluşları, insanların yalnızca geldikleri ülke nedeniyle seçildiğini ve bunun anayasaya aykırı olduğunu savunuyor. Karar geçici; dava sürüyor. Bu karar ABD için geçerli, Norveç'teki kuralları etkilemiyor.",
+      "no": "I USA vil regjeringen sende mange somaliske flyktninger ut av landet. En domstol har stoppet planen for en periode. Stansen varer i hvert fall til 8. januar. Flere organisasjoner mener at planen er urettferdig. Saken er ikke ferdig ennå.",
+      "ord": [
+        {
+          "no": "domstol",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "mahkeme",
+          "setning": "En amerikansk domstol har midlertidig stanset Trump-administrasjonens forsøk på å massedeportere somaliske flyktninger fra USA.",
+          "form": "domstol",
+          "setning_tr": "Bir ABD mahkemesi, Trump yönetiminin Somalili mültecileri ABD'den toplu olarak sınır dışı etme girişimini geçici olarak durdurdu."
+        },
+        {
+          "no": "midlertidig",
+          "klasse": "adj",
+          "tr": "geçici",
+          "setning": "En amerikansk domstol har midlertidig stanset Trump-administrasjonens forsøk på å massedeportere somaliske flyktninger fra USA.",
+          "form": "midlertidig",
+          "setning_tr": "Bir ABD mahkemesi, Trump yönetiminin Somalili mültecileri ABD'den toplu olarak sınır dışı etme girişimini geçici olarak durdurdu."
+        },
+        {
+          "no": "stanse",
+          "klasse": "verb",
+          "tr": "durdurmak",
+          "setning": "En amerikansk domstol har midlertidig stanset Trump-administrasjonens forsøk på å massedeportere somaliske flyktninger fra USA.",
+          "form": "stanset",
+          "setning_tr": "Bir ABD mahkemesi, Trump yönetiminin Somalili mültecileri ABD'den toplu olarak sınır dışı etme girişimini geçici olarak durdurdu."
+        }
+      ],
+      "kilde": {
+        "navn": "NRK",
+        "url": "https://www.nrk.no/nyheter/usa_-dommer-stanser-deportering-av-somaliere-1.18098210",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "ABD'deki mahkeme kararı hangi ülkeden mültecilerle ilgili?",
+        "svar": [
+          "Suriye",
+          "Somali",
+          "Ukrayna"
+        ],
+        "riktig": 1
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/2017_Moakley_US_Courthouse_from_Boston_Harbor.jpg/960px-2017_Moakley_US_Courthouse_from_Boston_Harbor.jpg",
+        "kreditt": "Beyond My Ken",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:2017_Moakley_US_Courthouse_from_Boston_Harbor.jpg",
+        "alt": "Boston'daki federal mahkeme binası (2017)"
+      },
+      "publisert": "2026-12-23T18:37:23+01:00",
+      "eklendi": "2026-12-24T06:34:31+01:00"
+    },
+    {
+      "id": "2026-12-24-usa-kina-toll",
+      "seksjon": "verden",
+      "tema": "okonomi",
+      "tittel_tr": "ABD ile Çin ticaret savaşına ara vermeyi altı ay daha uzattı",
+      "tittel_no": "USA og Kina forlenger pausen i handelskrigen",
+      "tr": "ABD ve Çin, ticaret savaşındaki ateşkesi altı ay uzatarak 10 Temmuz 2027'ye taşıdı. Anlaşmayı ABD Hazine Bakanı Scott Bessent X'te duyurdu. Aynı gece Çin yayımladığı bir raporda ABD'yi Dünya Ticaret Örgütü'ne verdiği sözleri tutmamakla suçladı.",
+      "bakgrunn": "Ticaret savaşı 2025'te büyümüştü: Trump Çin mallarına gümrük vergisini artırdı, Çin aynı şekilde karşılık verdi. İki büyük ekonominin gerilimi dünyada fiyatları ve ticareti etkiliyor. ABD'nin temmuzda açıkladığı yeni oranlarda Norveç malları için vergi yüzde 12,5, AB için yüzde 10.",
+      "no": "USA og Kina har lenge kranglet om handel. Begge landene har hatt høy toll på varer fra det andre landet. Nå er de enige om å fortsette pausen i seks måneder. Pausen varer til 10. juli 2027. Men Kina er fortsatt kritisk til USA.",
+      "ord": [
+        {
+          "no": "toll",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "gümrük vergisi",
+          "setning": "Handelskrigen med Kina ble trappet opp i 2025 da USAs president Trump økte tollsatsene på importerte varer fra Kina, og Bejing besvarte med samme mynt.",
+          "form": "tollsatsene",
+          "setning_tr": "Çin'le ticaret savaşı 2025'te, ABD Başkanı Trump'ın Çin'den ithal mallara gümrük oranlarını artırması ve Pekin'in aynı şekilde karşılık vermesiyle büyüdü."
+        },
+        {
+          "no": "forlenge",
+          "klasse": "verb",
+          "tr": "uzatmak",
+          "setning": "USA og Kina har blitt enige om å forlenge våpenhvilen i handelskrigen med seks måneder – frem til 10. juli 2027 – opplyser USAs finansminister Scott Bessent på X.",
+          "form": "forlenge",
+          "setning_tr": "ABD ve Çin, ticaret savaşındaki ateşkesi altı ay, yani 10 Temmuz 2027'ye kadar uzatmakta anlaştı; bunu ABD Hazine Bakanı Scott Bessent X'te bildirdi."
+        },
+        {
+          "no": "vare",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "mal, ürün",
+          "setning": "Tollsatsen på norske varer øker til 12,5 prosent, mens EU beholder tollsatsen på 10 prosent.",
+          "form": "varer",
+          "setning_tr": "Norveç mallarına uygulanan gümrük oranı yüzde 12,5'e çıkıyor, AB'nin oranı ise yüzde 10'da kalıyor."
+        }
+      ],
+      "kilde": {
+        "navn": "NRK",
+        "url": "https://www.nrk.no/nyheter/usa-og-kina-forlenger-toll-1.18098231",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "ABD ile Çin neyi altı ay uzattı?",
+        "svar": [
+          "Ticaret savaşındaki arayı",
+          "Ortak uzay görevini",
+          "Öğrenci değişim programını"
+        ],
+        "riktig": 0
+      },
+      "ilgili": [
+        "2026-12-22-databrikker"
+      ],
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Container_Ship_at_the_Port_of_Oakland4.jpg/960px-Container_Ship_at_the_Port_of_Oakland4.jpg",
+        "kreditt": "Minette Lontsie",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Container_Ship_at_the_Port_of_Oakland4.jpg",
+        "alt": "ABD'de Oakland limanında bir konteyner gemisi (arşiv)"
+      },
+      "publisert": "2026-12-24T01:05:04+01:00",
+      "eklendi": "2026-12-24T06:34:31+01:00"
+    }
+  ],
+  "prat": [
+    {
+      "ikon": "⛪",
+      "tema_tr": "Bugün kiliseye gidiyor musunuz?",
+      "tema_no": "Kirke på julaften",
+      "forklaring": "Norveç Kilisesi için yapılan ankete göre halkın yüzde 16'sı bu Noel'de kiliseye gitmeyi planlıyor; çoğu da bugün, yani 24 Aralık'ta. Yüzde 8 ise ayini televizyondan izleyecek. Normalde kiliseye gitmeyen birçok aile için bu, inançtan çok gelenek. Kapılar herkese açık.",
+      "setninger": [
+        {
+          "no": "Pleier dere å gå i kirken på julaften?",
+          "tr": "Noel arifesinde genelde kiliseye gider misiniz?"
+        },
+        {
+          "no": "Vi feirer ikke jul, men jeg liker julesangene.",
+          "tr": "Biz Noel kutlamıyoruz ama Noel şarkılarını seviyorum."
+        },
+        {
+          "no": "Hva gjør familien din i kveld?",
+          "tr": "Ailen bu akşam ne yapıyor?"
+        }
+      ],
+      "kilde": {
+        "navn": "Agderposten (NTB)",
+        "url": "https://www.agderposten.no/nyheter/n/QrxAy4/en-av-seks-planlegger-aa-gaa-i-kirken-i-julen"
+      }
+    },
+    {
+      "ikon": "🥶",
+      "tema_tr": "Romjul soğuk geçecek mi?",
+      "tema_no": "Kaldere vær i romjulen",
+      "forklaring": "Bugün çoğu yerde kar yok, ama meteorolog Johanne Ordahl'a göre 26 Aralık'tan itibaren sıcaklık düşüyor. Güneyin kıyılarında ve Kristiansand'da pek kar beklenmiyor. Yılbaşına doğru ülkenin büyük kısmında don var. «Romjul», Noel ile yılbaşı arasındaki tembellik günleri demek; «Romjulda ne yapıyorsun?» sorusu bu hafta her yerde işe yarar.",
+      "setninger": [
+        {
+          "no": "Har du planer i romjulen?",
+          "tr": "Noel ile yılbaşı arasında planın var mı?"
+        },
+        {
+          "no": "Jeg skal bare slappe av og spise rester.",
+          "tr": "Sadece dinlenip kalan yemekleri yiyeceğim."
+        },
+        {
+          "no": "Det blir kaldere, så husk varme klær!",
+          "tr": "Hava soğuyacak, kalın giyinmeyi unutma!"
+        }
+      ],
+      "kilde": {
+        "navn": "Agderposten (NTB)",
+        "url": "https://www.agderposten.no/nyheter/n/qORM3m/graa-jul-men-romjula-kan-bli-hvit"
+      }
+    },
+    {
+      "ikon": "🍬",
+      "tema_tr": "Altı karamele 800 kron!",
+      "tema_no": "Dyrt julemarked i Tromsø",
+      "forklaring": "Tromsø'deki Noel pazarında turistler altı karamele 800 kron ödemiş. Yerel üretici Birger Bull pazarda kuzey Norveç yemeği yerine churros ve corn dog satılmasından yakınıyor ve buraya «turistfelle» (turist tuzağı) diyor. Pazarı düzenleyen eleştiriyi kabul etmiyor. Pahalılıktan yakınmak Norveç'te her zaman tutan bir sohbet konusu.",
+      "setninger": [
+        {
+          "no": "800 kroner for seks karameller? Det er jo helt sprøtt!",
+          "tr": "Altı karamele 800 kron mu? Bu tamamen çılgınlık!"
+        },
+        {
+          "no": "Det lukter turistfelle.",
+          "tr": "Bu turist tuzağı kokuyor."
+        },
+        {
+          "no": "Har du vært på et julemarked i år?",
+          "tr": "Bu yıl bir Noel pazarına gittin mi?"
+        }
+      ],
+      "kilde": {
+        "navn": "VG",
+        "url": "https://www.vg.no/nyheter/i/2v3l94/julemarked-i-tromsoe-faar-kritikk"
+      }
+    },
+    {
+      "ikon": "🏃‍♀️",
+      "tema_tr": "Yılın antrenörü: Dokuz aday, hepsi erkek",
+      "tema_no": "Bare menn nominert til årets trener",
+      "forklaring": "Spor ödül gecesi Idrettsgallaen'de yılın antrenörü için dokuz erkek aday var, kadın yok. Eski koşu yıldızı Ingrid Kristiansen, Avrupa 400 metre şampiyonu Henriette Jæger'in annesi ve antrenörü Unn Merete Lie Jæger'in de aday olması gerektiğini söylüyor. Jüri ise cinsiyetin rol oynamadığını, rekabetin çok sert olduğunu belirtiyor.",
+      "setninger": [
+        {
+          "no": "Synes du det er rart at ingen kvinner er nominert?",
+          "tr": "Hiç kadın aday olmaması sence garip mi?"
+        },
+        {
+          "no": "Moren til Henriette Jæger har gjort en kjempejobb.",
+          "tr": "Henriette Jæger'in annesi harika bir iş çıkardı."
+        },
+        {
+          "no": "Hvem synes du bør vinne?",
+          "tr": "Sence kim kazanmalı?"
+        }
+      ],
+      "kilde": {
+        "navn": "VG",
+        "url": "https://www.vg.no/sport/i/6Pk0yW/reagerer-paa-kvinnevraking-til-idrettsgallaen-herrene-backer-herrene"
+      }
+    }
+  ],
+  "anket": {
+    "soru": "Kayak, paten gibi spor malzemesini nasıl edinirsin?",
+    "soru_no": "Hvordan skaffer du ski, skøyter og annet sportsutstyr?",
+    "secenekler": [
+      {
+        "tr": "Ödünç alırım",
+        "no": "Jeg låner"
+      },
+      {
+        "tr": "İkinci el alırım",
+        "no": "Jeg kjøper brukt"
+      },
+      {
+        "tr": "Yenisini alırım",
+        "no": "Jeg kjøper nytt"
+      },
+      {
+        "tr": "Kış sporu yapmam",
+        "no": "Jeg driver ikke med vintersport"
+      }
+    ],
+    "haber": "2026-12-24-bua-ski"
+  },
+  "kose": {
+    "id": "2026-12-24-kose",
+    "tur": "Korrespondentbrev",
+    "tema": "jul",
+    "yazar": "Anders Tvegård",
+    "yazar_kim": "NRK'nın ABD muhabiri",
+    "tittel_tr": "ABD'de her şey daha büyük, romjul hariç",
+    "tittel_no": "Alt er større i USA – bortsett fra romjula",
+    "tr": "Yaklaşık dokuz yılını ABD'de geçiren Anders Tvegård eve dönmeye hazırlanıyor. Veda mektubunda iki ülkenin Noel'ini karşılaştırıyor. Amerikalılarda en sevdiği şey misafirperverlik: Soyadını bile öğrenmeden seni eve çağırıyorlar, davetsiz gelene de bir sandalye daha buluyorlar. Kendisi ise eskiden olsa önce patatesin yetip yetmeyeceğini düşünürmüş.\n\nYazara göre Amerikalılar internette birbirine çok sert davranabiliyor. Ama kışın bir sabah uyanıyorsun ve komşu senin kapının önündeki karı da küremiş oluyor. İnsanın hiç görmediği biriyle kavga etmesi daha kolay, diyor.\n\nAmerikalıların anlamadığı bir şey de var: Noel'in ne kadar sürmesi gerektiği. 26 Aralık orada tatil değil, birçok kişi hemen işe dönüyor. Norveç'te ise o gün romjul daha yeni başlıyor. Tvegård bunun kendisi için ne kadar önemli olduğunu ancak uzaktayken anlamış. Ona göre mesele yalnızca izin günleri değil; herkesin, bir şey olmasına gerek olmadığı konusunda anlaşması. Önerdiği takas şöyle: Norveçliler biraz Amerikan misafirperverliği alsın, karşılığında 26 Aralık'ı ihraç etsin.",
+    "alinti": {
+      "no": "Hadde jeg selv invitert seks til middag, og det kom ni, ville jeg nok først ha tenkt på om jeg hadde kjøpt nok poteter.",
+      "tr": "Ben altı kişiyi yemeğe çağırsaydım ve dokuz kişi gelseydi, herhâlde önce yeterince patates alıp almadığımı düşünürdüm."
+    },
+    "bakgrunn": "Yazı bir «korrespondentbrev»: Yurt dışındaki muhabirin yaşadıklarını kişisel bir dille anlattığı mektup. Tvegård iki ülkeye de içeriden baktığı için şakaları iki tarafa da gidiyor. Romjul, Noel ile yılbaşı arasındaki sakin günlerdir; Norveç'te 25 ve 26 Aralık resmi tatildir. Yeni gelenler bu sessizliği garip bulabilir, ama çoğu Norveçli için yılın en sevilen günleridir.",
+    "no": "Anders Tvegård har bodd lenge i USA. Han liker at amerikanere er gjestfrie. De inviterer folk hjem selv om de ikke kjenner dem godt. Men han savner den norske romjula. I USA går mange på jobb igjen rett etter jul. I Norge kan man slappe av i mange dager, og det synes han er fint.",
+    "ord": [
+      {
+        "no": "gjestfrihet",
+        "klasse": "subst",
+        "kjonn": "en",
+        "tr": "misafirperverlik",
+        "setning": "Skulle vi utvekslet noen julegaver, kunne vi nordmenn kanskje hatt godt av litt mer amerikansk gjestfrihet.",
+        "form": "gjestfrihet",
+        "setning_tr": "Birbirimize Noel hediyesi verecek olsaydık, biz Norveçlilere biraz daha Amerikan misafirperverliği iyi gelebilirdi."
+      },
+      {
+        "no": "fridag",
+        "klasse": "subst",
+        "kjonn": "en",
+        "tr": "izin günü, tatil günü",
+        "setning": "Det handler ikke bare om fridagene, men om den felles forståelsen av at det ikke trenger å skje så mye.",
+        "form": "fridagene",
+        "setning_tr": "Mesele yalnızca tatil günleri değil; çok bir şey olmasına gerek olmadığı konusundaki ortak anlayış."
+      },
+      {
+        "no": "måke",
+        "klasse": "verb",
+        "tr": "(kar) küremek",
+        "setning": "Men så våkner du en vintermorgen og oppdager at naboen har måkt snøen foran huset ditt også.",
+        "form": "måkt",
+        "setning_tr": "Ama sonra bir kış sabahı uyanıyorsun ve komşunun senin evinin önündeki karı da kürediğini görüyorsun."
+      },
+      {
+        "no": "uvenn",
+        "klasse": "subst",
+        "kjonn": "en",
+        "tr": "küs, dost olmayan kişi",
+        "setning": "Det er tross alt lettere å være uvenner med noen man aldri har møtt.",
+        "form": "uvenner",
+        "setning_tr": "Ne de olsa hiç görmediğin biriyle küs olmak daha kolay."
+      }
+    ],
+    "kilde": {
+      "navn": "NRK",
+      "url": "https://www.nrk.no/artikkel/alt-er-storre-i-usa-bortsett-fra-romjula-1536404",
+      "abonnement": false
+    },
+    "publisert": "2026-12-20T18:45:14+01:00",
+    "bilde": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/2024-White-House-Christmas-Tree.jpg/960px-2024-White-House-Christmas-Tree.jpg",
+      "kreditt": "The White House",
+      "lisens": "Public domain",
+      "lisens_url": "https://commons.wikimedia.org/wiki/File:2024-White-House-Christmas-Tree.jpg",
+      "side": "https://commons.wikimedia.org/wiki/File:2024-White-House-Christmas-Tree.jpg",
+      "alt": "Beyaz Saray'da Noel süslemeleri (2024)"
+    }
+  }
+}

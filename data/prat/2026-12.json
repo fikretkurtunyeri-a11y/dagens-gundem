@@ -1,4 +1,102 @@
 {
+"2026-12-24": [
+{
+"ikon": "⛪",
+"tema_tr": "Bugün kiliseye gidiyor musunuz?",
+"tema_no": "Kirke på julaften",
+"forklaring": "Norveç Kilisesi için yapılan ankete göre halkın yüzde 16'sı bu Noel'de kiliseye gitmeyi planlıyor; çoğu da bugün, yani 24 Aralık'ta. Yüzde 8 ise ayini televizyondan izleyecek. Normalde kiliseye gitmeyen birçok aile için bu, inançtan çok gelenek. Kapılar herkese açık.",
+"setninger": [
+{
+"no": "Pleier dere å gå i kirken på julaften?",
+"tr": "Noel arifesinde genelde kiliseye gider misiniz?"
+},
+{
+"no": "Vi feirer ikke jul, men jeg liker julesangene.",
+"tr": "Biz Noel kutlamıyoruz ama Noel şarkılarını seviyorum."
+},
+{
+"no": "Hva gjør familien din i kveld?",
+"tr": "Ailen bu akşam ne yapıyor?"
+}
+],
+"kilde": {
+"navn": "Agderposten (NTB)",
+"url": "https://www.agderposten.no/nyheter/n/QrxAy4/en-av-seks-planlegger-aa-gaa-i-kirken-i-julen"
+}
+},
+{
+"ikon": "🥶",
+"tema_tr": "Romjul soğuk geçecek mi?",
+"tema_no": "Kaldere vær i romjulen",
+"forklaring": "Bugün çoğu yerde kar yok, ama meteorolog Johanne Ordahl'a göre 26 Aralık'tan itibaren sıcaklık düşüyor. Güneyin kıyılarında ve Kristiansand'da pek kar beklenmiyor. Yılbaşına doğru ülkenin büyük kısmında don var. «Romjul», Noel ile yılbaşı arasındaki tembellik günleri demek; «Romjulda ne yapıyorsun?» sorusu bu hafta her yerde işe yarar.",
+"setninger": [
+{
+"no": "Har du planer i romjulen?",
+"tr": "Noel ile yılbaşı arasında planın var mı?"
+},
+{
+"no": "Jeg skal bare slappe av og spise rester.",
+"tr": "Sadece dinlenip kalan yemekleri yiyeceğim."
+},
+{
+"no": "Det blir kaldere, så husk varme klær!",
+"tr": "Hava soğuyacak, kalın giyinmeyi unutma!"
+}
+],
+"kilde": {
+"navn": "Agderposten (NTB)",
+"url": "https://www.agderposten.no/nyheter/n/qORM3m/graa-jul-men-romjula-kan-bli-hvit"
+}
+},
+{
+"ikon": "🍬",
+"tema_tr": "Altı karamele 800 kron!",
+"tema_no": "Dyrt julemarked i Tromsø",
+"forklaring": "Tromsø'deki Noel pazarında turistler altı karamele 800 kron ödemiş. Yerel üretici Birger Bull pazarda kuzey Norveç yemeği yerine churros ve corn dog satılmasından yakınıyor ve buraya «turistfelle» (turist tuzağı) diyor. Pazarı düzenleyen eleştiriyi kabul etmiyor. Pahalılıktan yakınmak Norveç'te her zaman tutan bir sohbet konusu.",
+"setninger": [
+{
+"no": "800 kroner for seks karameller? Det er jo helt sprøtt!",
+"tr": "Altı karamele 800 kron mu? Bu tamamen çılgınlık!"
+},
+{
+"no": "Det lukter turistfelle.",
+"tr": "Bu turist tuzağı kokuyor."
+},
+{
+"no": "Har du vært på et julemarked i år?",
+"tr": "Bu yıl bir Noel pazarına gittin mi?"
+}
+],
+"kilde": {
+"navn": "VG",
+"url": "https://www.vg.no/nyheter/i/2v3l94/julemarked-i-tromsoe-faar-kritikk"
+}
+},
+{
+"ikon": "🏃‍♀️",
+"tema_tr": "Yılın antrenörü: Dokuz aday, hepsi erkek",
+"tema_no": "Bare menn nominert til årets trener",
+"forklaring": "Spor ödül gecesi Idrettsgallaen'de yılın antrenörü için dokuz erkek aday var, kadın yok. Eski koşu yıldızı Ingrid Kristiansen, Avrupa 400 metre şampiyonu Henriette Jæger'in annesi ve antrenörü Unn Merete Lie Jæger'in de aday olması gerektiğini söylüyor. Jüri ise cinsiyetin rol oynamadığını, rekabetin çok sert olduğunu belirtiyor.",
+"setninger": [
+{
+"no": "Synes du det er rart at ingen kvinner er nominert?",
+"tr": "Hiç kadın aday olmaması sence garip mi?"
+},
+{
+"no": "Moren til Henriette Jæger har gjort en kjempejobb.",
+"tr": "Henriette Jæger'in annesi harika bir iş çıkardı."
+},
+{
+"no": "Hvem synes du bør vinne?",
+"tr": "Sence kim kazanmalı?"
+}
+],
+"kilde": {
+"navn": "VG",
+"url": "https://www.vg.no/sport/i/6Pk0yW/reagerer-paa-kvinnevraking-til-idrettsgallaen-herrene-backer-herrene"
+}
+}
+],
 "2026-12-23": [
 {
 "tema_tr": "Kral Haakon: «Onu kaybetmekten korktum»",
