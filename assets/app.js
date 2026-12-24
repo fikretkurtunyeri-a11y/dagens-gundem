@@ -1314,7 +1314,7 @@
     function bitti() {
       const d = soruDogru(s, l);
       app.innerHTML = `${bas}<div class="quiz-box"><div class="q" tabindex="-1">${d === l.length ? "Hepsini bildin! 👏" : d ? `${l.length} sorudan ${d} doğru 👍` : "Bugünküler zordu, haberlere bir bak"}</div>
-        <ul class="s-liste">${l.map(a => { const ok = s.c[a.id] === a.quiz.riktig; return `<li><span aria-label="${ok ? "Doğru" : "Yanlış"}" role="img">class="${ok ? "ok" : ""}">${ok ? "✓" : "✗"}</span><div>${esc(a.quiz.q)}<b>${esc(a.quiz.svar[a.quiz.riktig])}</b><a href="#/haber/${esc(a.id)}">Haberi oku</a></div></li>`; }).join("")}</ul>
+        <ul class="s-liste">${l.map(a => { const ok = s.c[a.id] === a.quiz.riktig; return `<li><span aria-label="${ok ? "Doğru" : "Yanlış"}" role="img" class="${ok ? "ok" : ""}">${ok ? "✓" : "✗"}</span><div>${esc(a.quiz.q)}<b>${esc(a.quiz.svar[a.quiz.riktig])}</b><a href="#/haber/${esc(a.id)}">Haberi oku</a></div></li>`; }).join("")}</ul>
         <p class="muted">Yeni sorular her sabah gelir.</p></div>
         <div class="cta"><a class="btn alt" href="#/quiz">Haftalık quize geç</a></div>`;
     }
