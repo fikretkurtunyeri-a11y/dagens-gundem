@@ -832,7 +832,7 @@
   // Haberdeki "arac" alanı, aracı haber metninin altında gösterir (izinli adlar scripts/build.py içinde).
   const ARACLAR = { plaka: { html: plakaKutu, kur: plakaKur } };
   const aracView = a => ARACLAR[a.arac] ? ARACLAR[a.arac].html() : "";
-  async function aracKur(a) { if (ARACLAR[a.arac]) await ARACLAR[a.arac].kur(); }
+  async function aracKur(a) { try { if (ARACLAR[a.arac]) await ARACLAR[a.arac].kur(); } catch (e) { toast("Araç yüklenemedi, sayfayı yenilemeyi dene"); } } // araç açılmasa da haber okunur
 
   // Plaka aracı: iki harften arabanın ilk kaydedildiği yer. Harfler yalnızca sayfada kalır, hiçbir yere yazılmaz.
   let plakaHarf = "";
@@ -875,6 +875,7 @@
     kutu.querySelector(".pl-liste").innerHTML = iller.map(il => `<h3>${esc(il)}</h3>${v.yerler.filter(y => y.il === il).map(y => `<div><b>${esc(y.ad)}</b><span>${y.kod.map(plakaCipi).join("")}</span></div>`).join("")}`).join("")
       + `<h3>Yer göstermeyenler</h3>${v.ozel.map(o => `<div><b>${esc(o.ad)}</b><span>${o.kod.map(plakaCipi).join("")}</span></div>`).join("")}`;
     kutu.querySelector(".pl-kaynak").innerHTML = kaynakSatiri(v.kaynaklar);
+    giris.value = plakaHarf = plakaTemiz(giris.value); // liste inerken yazılmış olabilir
     goster();
   }
   async function renderPlaka() {
