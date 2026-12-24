@@ -20,6 +20,7 @@ REQUIRED = ["id", "seksjon", "tema", "tittel_tr", "tittel_no", "tr", "bakgrunn",
 SITE = "https://dagensgundem.web.app/"  # paylaşılan adres; eski github.io adresi de aynı siteyi gösterir
 # Keşfet araması; assets/app.js içindeki KONU ve YER ile aynı olmalı.
 KONULAR = {"hak", "is", "suc", "siyaset", "toplum", "saglik", "egitim", "sanat", "spor", "ulasim", "teknoloji", "savas", "eglence"}
+ARACLAR = {"isim", "plaka"}  # haberin içinde gösterilen araçlar ("arac"); assets/app.js içindeki ARACLAR ile aynı olmalı
 YERLER = {"agder", "arendal", "grimstad", "lillesand", "kristiansand", "tvedestrand", "risor", "froland",
           "birkenes", "amli", "gjerstad", "vegarshei"}
 # Günün köşe yazısı ("kose", dosyanın en üst düzeyinde); id her zaman <dato>-kose
@@ -60,7 +61,7 @@ def build_feed(issues):
             item = {k: a[k] for k in ("id", "seksjon", "tema", "tittel_tr", "tittel_no", "publisert", "eklendi")}
             item["dato"] = i["dato"]
             item["abonnement"] = bool(a["kilde"].get("abonnement"))
-            for k in ("bilde", "galeri", "oppdatert", "yer", "konular", "ilgili"):
+            for k in ("bilde", "galeri", "oppdatert", "yer", "konular", "ilgili", "arac"):
                 if a.get(k):
                     item[k] = a[k]
             if a.get("dosya"):
@@ -177,8 +178,10 @@ def build_history():
                 mangler = [k for k in TARIHTE_FELT if not o.get(k)]
                 if mangler:
                     fail(f"{hvor} «{o.get('tittel_tr', '?')}» mangler {', '.join(mangler)}")
-                if o["yer"] not in ("norge", "turkiye", "dunya") or o["tur"] not in ("ciddi", "ilginc", "komik"):
+                if o["yer"] not in ("norge", "dunya") or o["tur"] not in ("ciddi", "ilginc", "komik"):
                     fail(f"{hvor} «{o['tittel_tr']}» har ukjent 'yer' eller 'tur'")
+                if not re.search(r"\d", str(o["yil"])):
+                    fail(f"{hvor} «{o['tittel_tr']}»: 'yil' må ha et årstall (rekkefølgen kommer av det)")
                 if not o["kilde"].get("navn") or not o["kilde"].get("url", "").startswith("https://"):
                     fail(f"{hvor} «{o['tittel_tr']}»: kilde må ha navn og https-url")
             if len(olaylar) < 3 or 2 * sum(o["yer"] == "norge" for o in olaylar) < len(olaylar):
@@ -191,12 +194,52 @@ def build_history():
     return sorted(gunler, reverse=True)
 
 
+RAKAM_FELT = ("gun", "ikon", "konu", "tittel_tr", "tittel_no", "sayi", "birim", "sayi_tr", "sayi_no", "tr", "bloklar", "no", "kaynaklar")
+
+
+def build_numbers():
+    """Check the weekly «Rakamlarla Norveç» topics (data/rakamlar/<Friday>.json) and return their cards, newest first.
+
+    Topics may be written ahead; the site shows one from midnight on its date.
+    """
+    konular = []
+    for f in sorted((ROOT / "data" / "rakamlar").glob("*.json"), reverse=True):
+        hvor, r = f"rakamlar/{f.name}", json.loads(f.read_text(encoding="utf-8"))
+        mangler = [k for k in RAKAM_FELT if not r.get(k)]
+        if mangler:
+            fail(f"{hvor} mangler {', '.join(mangler)}")
+        if r["gun"] != f.stem or datetime.date.fromisoformat(f.stem).weekday() != 4:
+            fail(f"{hvor}: 'gun' må være lik filnavnet, og dagen må være en fredag")
+        tall = lambda x: isinstance(x, (int, float)) and not isinstance(x, bool)
+        if not tall(r["sayi"]):
+            fail(f"{hvor}: 'sayi' må være et tall uten punktum")
+        validate_sources(r["kaynaklar"], hvor)
+        for b in r["bloklar"]:
+            navn, tip = f"{hvor} «{b.get('baslik', '?')}»", b.get("tip")
+            ok = bool(b.get("baslik")) and (
+                (tip == "metin" and bool(b.get("metin")))
+                or (tip == "cubuk" and len(b.get("veri", [])) > 1 and all(v.get("ad") and tall(v.get("deger")) and v["deger"] >= 0 for v in b["veri"]))
+                or (tip == "cizgi" and len(b.get("x", [])) > 1 and 1 <= len(b.get("seriler", [])) <= 2
+                    and all(s.get("ad") and len(s["deger"]) == len(b["x"]) and all(map(tall, s["deger"])) for s in b["seriler"]))
+                or (tip == "tablo" and bool(b.get("satirlar")) and all(len(s) == len(b.get("basliklar", [])) for s in b["satirlar"])))
+            if not ok:
+                fail(f"{navn}: ugyldig blokk (tip: cubuk, cizgi, tablo eller metin; se siste fil)")
+        if not any(b["tip"] in ("cubuk", "cizgi") for b in r["bloklar"]) or not any(b["tip"] == "tablo" for b in r["bloklar"]):
+            fail(f"{hvor} må ha minst én grafikk og én tabell")
+        konular.append({k: r[k] for k in ("gun", "ikon", "konu", "tittel_tr", "tittel_no", "sayi", "birim", "sayi_tr")})
+    idag = datetime.datetime.now(zoneinfo.ZoneInfo("Europe/Oslo")).date()
+    fredag = (idag - datetime.timedelta(days=(idag.weekday() - 4) % 7)).isoformat()
+    if fredag not in {k["gun"] for k in konular}:
+        print(f"NOT: «Rakamlarla Norveç» {fredag} yazılmamış (cuma sabahı eklenir, bkz. planlar/rakamlar-konular.md)")
+    return konular
+
+
 def with_kose(issue):
     """The day's articles plus the opinion piece, which has the same words, share page and reading page."""
     return issue.get("artikler", []) + ([issue["kose"]] if issue.get("kose") else [])
 
 
-def build_share_pages(issues):
+def build_share_pages(issues, rakamlar):
     """h/<id>.html: title and picture for WhatsApp/Facebook previews; people are sent on to the story."""
     out = ROOT / "h"
     out.mkdir(exist_ok=True)
@@ -242,6 +285,23 @@ def build_share_pages(issues):
 </head><body><p><a href="{to}">{tittel}</a></p></body></html>
 """, encoding="utf-8")
         keep.add(f"{side}.html")
+    for r in rakamlar:
+        ad, to = f"rakam-{r['gun']}.html", f"../#/rakamlar/{r['gun']}"
+        ozet = f"{r['sayi']:,} {r['birim']}: ".translate(str.maketrans(",.", ".,")) + f"{r['sayi_tr']}. Grafikler ve tablolarla."
+        (out / ad).write_text(f"""<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{e(r['tittel_tr'])} – Dagens Gündem</title>
+<meta name="description" content="{e(ozet)}">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Dagens Gündem">
+<meta property="og:title" content="{e(r['tittel_tr'])}">
+<meta property="og:description" content="{e(ozet)}">
+<meta property="og:url" content="{SITE}h/{ad}">
+<meta property="og:image" content="{SITE}assets/paylas/rakamlar.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script>location.replace("{to}")</script>
+</head><body><p><a href="{to}">{e(r['tittel_tr'])}</a></p></body></html>
+""", encoding="utf-8")
+        keep.add(ad)
     for f in out.glob("*.html"):
         if f.name not in keep:
             f.unlink()
@@ -370,8 +430,6 @@ def validate(issue, path):
                 fail(f"{path.name}: artikkel {a.get('id')} mangler '{k}'")
         if a["seksjon"] not in SECTIONS:
             fail(f"{path.name}: ukjent seksjon {a['seksjon']}")
-        if a.get("arac") not in (None, "isim"):
-            fail(f"{path.name}: {a['id']} arac: bare «isim» finnes")
         if not re.fullmatch(r"[a-z0-9-]+", a["id"]):
             fail(f"{path.name}: id {a['id']} kan bare ha a-z, 0-9 og -")
         if a["seksjon"] == "agder" and not a.get("yer"):
@@ -379,6 +437,8 @@ def validate(issue, path):
         for felt, lov in (("yer", YERLER), ("konular", KONULAR)):
             if not isinstance(a.get(felt, []), list) or not set(a.get(felt, [])) <= lov:
                 fail(f"{path.name}: {a['id']} '{felt}' må være en liste med verdier fra: {', '.join(sorted(lov))}")
+        if a.get("arac") and a["arac"] not in ARACLAR:
+            fail(f"{path.name}: {a['id']} ukjent 'arac' {a['arac']}")
         if a["id"] in ids:
             fail(f"{path.name}: dobbel id {a['id']}")
         ids.add(a["id"])
@@ -440,6 +500,7 @@ def main():
             for i in issues
         ],
         "tarihte": build_history(),
+        "rakamlar": build_numbers(),
     }
     words, seen = [], set()
     for i in issues:
@@ -463,7 +524,7 @@ def main():
     build_search(issues)
     build_prat(issues)
     build_word_game(issues, words)
-    build_share_pages(issues)
+    build_share_pages(issues, index["rakamlar"])
     print(f"OK: {len(issues)} utgave(r), {len(words)} ord, siste {index['latest']}")
     if not issues[0].get("anket"):
         print("NOT: günün anketi yok (sabah güncellemesinde eklenir)")

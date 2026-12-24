@@ -1,0 +1,361 @@
+0110|Subay|asker ordu
+0210|Astsubay (çavuş)|asker ordu
+0310|Er|asker ordu
+1111|Politikacı|siyasetçi milletvekili ordfører
+1112|Kamuda üst düzey yönetici|müdür
+1114|Sivil toplum kuruluşu yöneticisi|dernek örgüt müdür
+1120|Genel müdür|ceo daglig leder şirket yöneticisi
+1211|Finans ve ekonomi müdürü|muhasebe müdürü
+1212|Personel müdürü|insan kaynakları müdürü ik
+1213|Strateji ve planlama müdürü|yönetici
+1219|Diğer idari yöneticiler|müdür
+1221|Satış ve pazarlama müdürü|yönetici
+1222|Halkla ilişkiler ve iletişim müdürü|yönetici
+1223|Araştırma ve geliştirme yöneticisi|ar-ge müdür
+1311|Orman ve bahçecilik yöneticisi|tarım sera
+1312|Balık çiftliği yöneticisi|havbruk laks somon
+1321|Sanayi üretim müdürü|fabrika müdürü
+1322|Petrol ve gaz üretimi yöneticisi|olje müdür
+1323|İnşaat yöneticisi|şantiye müdürü byggeleder
+1324|Lojistik ve ulaşım yöneticisi|depo müdürü nakliye
+1330|Bilişim (IT) yöneticisi|ikt bilgi işlem müdürü
+1341|Kreş müdürü|anaokulu barnehagestyrer
+1342|Sağlık hizmetleri yöneticisi|hastane müdürü
+1343|Yaşlı bakımı yöneticisi|huzurevi sykehjem müdürü
+1344|Sosyal hizmetler yöneticisi|nav müdür
+1345|Okul müdürü ve eğitim yöneticisi|rektor
+1346|Sigorta ve finans yöneticisi|banka müdürü
+1349|Diğer üretim ve hizmet yöneticileri|müdür
+1411|Otel müdürü|
+1412|Restoran müdürü|lokanta işletmecisi
+1420|Mağaza müdürü|market müdürü butikksjef
+1431|Spor ve kültür merkezi yöneticisi|spor salonu
+1439|Diğer hizmet işletmesi yöneticileri|müdür
+2111|Fizikçi ve astronom|
+2112|Meteorolog|hava durumu
+2113|Kimyager|
+2114|Jeolog ve jeofizikçi|yerbilimci
+2120|Matematikçi ve istatistikçi|aktüer
+2131|Biyolog, botanikçi, zoolog|
+2132|Ziraat yüksek mühendisi|tarım
+2133|Çevre danışmanı|
+2141|Yüksek mühendis (sanayi ve üretim)|endüstri mühendisi
+2142|Yüksek mühendis (inşaat)|inşaat mühendisi
+2143|Yüksek mühendis (çevre teknolojisi)|çevre mühendisi
+2144|Yüksek mühendis (makine ve gemi)|makine mühendisi
+2145|Yüksek mühendis (kimya)|kimya mühendisi
+2146|Yüksek mühendis (petrol, jeoloji, metalurji)|maden mühendisi
+2149|Diğer yüksek mühendisler|
+2151|Yüksek mühendis (elektrik)|elektrik mühendisi
+2152|Yüksek mühendis (elektronik)|elektronik mühendisi
+2153|Yüksek mühendis (telekomünikasyon)|haberleşme mühendisi
+2161|Mimar|
+2162|Peyzaj mimarı|bahçe
+2163|Ürün ve moda tasarımcısı|kıyafet designer
+2164|Şehir plancısı|arazi planlama
+2165|Haritacı, kadastrocu|harita mühendisi
+2166|Grafik ve multimedya tasarımcısı|grafiker designer
+2211|Pratisyen hekim|doktor aile hekimi fastlege
+2212|Uzman doktor|hekim cerrah
+2221|Uzman hemşire|yoğun bakım ameliyat hemşiresi
+2222|Ebe|
+2223|Hemşire|
+2224|Engelli bakım uzmanı (vernepleier)|bakıcı sosyal hizmet
+2250|Veteriner|hayvan doktoru
+2261|Diş hekimi|dişçi doktor
+2262|Eczacı|apotek farmasøyt
+2263|Sağlık ve çevre danışmanı|iş güvenliği hms
+2264|Fizyoterapist|
+2265|Beslenme uzmanı|diyetisyen
+2266|Odyolog ve konuşma terapisti|logoped işitme
+2267|Ergoterapist|
+2269|Kiropraktör ve benzerleri|
+2310|Üniversite öğretim görevlisi|akademisyen hoca profesör
+2320|Meslek dersi öğretmeni|meslek lisesi
+2330|Lise öğretmeni|videregående lektor
+2341|İlkokul ve ortaokul öğretmeni|öğretmen grunnskole
+2342|Kreş öğretmeni|anaokulu öğretmeni okul öncesi barnehage
+2351|Eğitim uzmanı|pedagog
+2352|Özel eğitim öğretmeni|spesialpedagog
+2353|Dil öğretmeni (okul dışı)|dil kursu norveççe
+2354|Müzik öğretmeni (okul dışı)|
+2355|Sanat dersi öğretmeni (okul dışı)|resim dans
+2359|Diğer öğretmenler|
+2411|Denetçi ve muhasebe danışmanı|mali müşavir revisor
+2412|Finans ve yatırım danışmanı|banka
+2413|Finans analisti|
+2421|Organizasyon danışmanı|konsulent
+2422|Uzman memur (kamu ve özel)|saksbehandler rådgiver danışman
+2423|Personel ve kariyer danışmanı|insan kaynakları ik
+2424|Mesleki eğitim danışmanı|kurs
+2431|Reklam ve pazarlama danışmanı|markedsføring
+2432|İletişim danışmanı|basın halkla ilişkiler
+2433|Teknik ve tıbbi ürün satış danışmanı|satıcı
+2434|Bilişim ürünleri satış danışmanı|it satıcı
+2511|Sistem analisti|it bilişim
+2512|Yazılım geliştirici|yazılımcı programcı it bilgisayar mühendisi
+2513|Web ve multimedya geliştirici|yazılımcı internet it
+2514|Uygulama programcısı|yazılımcı it
+2519|Diğer yazılım geliştiriciler|yazılımcı it
+2521|Veri tabanı uzmanı|it database
+2522|Sistem yöneticisi|it bilgi işlem
+2529|Bilgi güvenliği uzmanı|siber güvenlik it
+2611|Avukat ve hukukçu|jurist
+2612|Hâkim|hakim yargıç
+2619|Diğer hukuk meslekleri|
+2621|Arşivci ve küratör|müze
+2622|Kütüphaneci|bibliotek
+2631|Ekonomist|iktisatçı araştırmacı
+2632|Sosyal bilimler araştırmacısı|sosyolog
+2633|Beşeri bilimler araştırmacısı|tarihçi filozof
+2634|Psikolog|
+2635|Sosyal danışman|sosyal hizmet uzmanı sosionom barnevern
+2636|Din görevlisi (papaz vb.)|imam rahip prest
+2641|Yazar|
+2642|Gazeteci|muhabir
+2643|Çevirmen ve tercüman|tolk mütercim
+2651|Ressam, heykeltıraş|sanatçı
+2652|Müzisyen, şarkıcı, besteci|
+2653|Koreograf ve dansçı|
+2654|Yönetmen|film tiyatro
+2655|Oyuncu|aktör tiyatro
+2656|Televizyon ve radyo sunucusu|spiker
+2659|Diğer sahne sanatçıları|
+3112|İnşaat mühendisi (bygningsingeniør)|yapı
+3113|Elektrik mühendisi (elkraftingeniør)|
+3114|Elektronik mühendisi (elektronikkingeniør)|
+3115|Makine mühendisi (maskiningeniør)|
+3116|Kimya mühendisi (kjemiingeniør)|
+3117|Petrol, maden ve metalurji mühendisi|
+3118|Teknik ressam|
+3119|Diğer mühendisler|
+3121|Maden işlerinde şef|ustabaşı formen
+3122|Sanayide şef|fabrika ustabaşı formen
+3123|İnşaatta şef|ustabaşı formen bas
+3131|Enerji santrali operatörü|elektrik
+3133|Kimya tesisi kontrol operatörü|
+3134|Petrol ve gaz rafinerisi operatörü|
+3135|Metal üretimi kontrol operatörü|
+3141|Biyoteknik teknisyeni|laborant laboratuvar
+3142|Tarım teknisyeni|
+3143|Orman teknisyeni|
+3151|Gemi makinisti|denizci
+3152|Gemi zabiti ve kılavuz kaptan|kaptan denizci
+3153|Pilot|uçak
+3154|Hava trafik kontrolörü|uçak
+3155|Havacılık güvenliği teknisyeni|havalimanı
+3211|Radyoloji teknikeri|röntgen
+3212|Tıbbi laboratuvar uzmanı (bioingeniør)|laborant kan tahlil
+3213|Eczane teknikeri (reseptar)|apotek
+3214|Protez ve diş teknisyeni|
+3230|Alternatif tıp çalışanı|akupunktur masaj
+3240|Veteriner hemşiresi|hayvan
+3251|Diş sağlığı teknikeri (tannpleier)|diş
+3254|Optisyen|gözlükçü
+3256|Tıbbi sekreter|helsesekretær doktor sekreteri
+3257|Sağlık ve çevre denetçisi|gıda denetçisi
+3258|Ambulans görevlisi|paramedik
+3259|Diğer sağlık meslekleri|
+3311|Finans aracısı (broker)|borsa
+3312|Kredi danışmanı|banka
+3313|Muhasebeci|regnskap
+3315|Eksper (bilirkişi)|takst ev
+3321|Sigorta satıcısı|
+3322|Toptan satış temsilcisi|satıcı pazarlamacı
+3323|Satın alma sorumlusu|
+3324|Ticaret ve gemi aracısı|broker
+3331|Nakliye organizatörü|spedisyon lojistik
+3332|Konferans ve etkinlik organizatörü|
+3333|İş bulma danışmanı|bemanning nav
+3334|Emlakçı|eiendomsmegler
+3339|Diğer iş hizmetleri|
+3341|Büro şefi|ofis
+3342|Avukat sekreteri|
+3343|Yönetici sekreteri|asistan
+3351|Gümrük memuru|toll
+3352|Vergi memuru|skatt
+3353|Sosyal yardım memuru|nav saksbehandler
+3355|Polis memuru|
+3359|Diğer kamu görevlileri|memur
+3412|Sosyal çevre çalışanı (miljøarbeider)|miljøterapeut bakım
+3413|Dini hizmet çalışanı|kilise cami
+3421|Sporcu|futbolcu
+3422|Antrenör ve hakem|spor
+3423|Spor eğitmeni|fitness instruktør
+3431|Fotoğrafçı ve kameraman|
+3432|İç mimar ve dekoratör|
+3433|Müze ve restorasyon teknisyeni|
+3434|Şef aşçı|baş aşçı mutfak şefi kokk
+3439|Diğer sanat ve kültür meslekleri|
+3511|Bilişim işletim teknisyeni|it bilgisayar
+3512|Bilişim destek uzmanı|it teknik destek bilgisayar
+3513|Ağ ve sistem teknisyeni|it bilgisayar
+3514|İnternet teknisyeni|it web
+3521|Radyo ve TV teknisyeni|ses ışık
+3522|Telekom teknisyeni|telefon
+4110|Büro çalışanı|ofis sekreter memur
+4132|Veri giriş elemanı|
+4211|Banka ve postane gişe görevlisi|bankacı
+4212|Bahis ve bingo görevlisi|
+4214|Tahsilat görevlisi|inkasso borç
+4221|Seyahat acentesi çalışanı|turizm
+4222|Müşteri hizmetleri çalışanı|çağrı merkezi kundeservice
+4223|Santral görevlisi|telefon
+4224|Otel resepsiyonisti|resepsiyon
+4225|Danışma görevlisi|
+4226|Resepsiyonist (otel dışı)|resepsiyon sekreter
+4227|Anketör|
+4229|Diğer danışma görevlileri|
+4311|Muhasebe elemanı|
+4312|Sigorta ve finans büro elemanı|
+4313|Maaş ve bordro elemanı|
+4321|Depo çalışanı|depocu ambar lager
+4322|Lojistik elemanı|
+4323|Ulaştırma görevlisi|trafik planlama
+4411|Kütüphane asistanı|
+4412|Postacı|post kargo
+4415|Arşiv asistanı|
+4416|Personel bürosu elemanı|insan kaynakları
+5111|Kabin ve gemi görevlisi|hostes uçak feribot
+5112|Tren kondüktörü|biletçi
+5113|Tur rehberi|turizm
+5120|Aşçı|kokk mutfak restoran
+5131|Garson|servitør restoran
+5132|Barmen|bar bartender
+5141|Kuaför ve berber|frisør saç
+5142|Güzellik uzmanı|kozmetik cilt tırnak
+5151|Temizlik şefi|renhold
+5152|Ev idarecisi (husholder)|kâhya
+5153|Bina görevlisi (vaktmester)|kapıcı hademe bakım
+5163|Cenaze hizmetleri çalışanı|
+5164|Hayvan bakıcısı|
+5165|Sürücü kursu öğretmeni|ehliyet direksiyon kjøreskole
+5169|Diğer kişisel hizmetler|
+5211|Pazar satıcısı|tezgâh
+5221|Büfe ve küçük dükkân sahibi|kiosk bakkal esnaf
+5222|Mağaza reyon şefi|market
+5223|Mağaza çalışanı|market kasiyer tezgâhtar satış butikk
+5230|Bilet satıcısı|gişe
+5241|Manken ve model|
+5243|Kapıdan satış elemanı|satıcı
+5244|Telefon ve internet satıcısı|telemarketing
+5245|Benzin istasyonu çalışanı|benzinci
+5246|Büfe, fast food ve kafe çalışanı|kafe gatekjøkken pizza hamburger kebap
+5249|Diğer satış elemanları|
+5311|Kreş ve SFO asistanı|anaokulu barnehage yardımcı çocuk bakıcısı
+5312|Okul asistanı|skoleassistent yardımcı
+5321|Sağlık çalışanı (helsefagarbeider)|hasta bakıcı hemşire yardımcısı yaşlı bakım
+5322|Evde bakım yardımcısı (hjemmehjelper)|yaşlı bakım hasta
+5329|Diğer bakım çalışanları|hasta bakıcı pleieassistent yaşlı bakım
+5411|İtfaiyeci|brann
+5413|Gardiyan (infaz koruma memuru)|cezaevi hapishane
+5414|Güvenlik görevlisi|vekter
+5419|Diğer güvenlik çalışanları|
+6111|Tahıl ve sebze üreticisi|çiftçi tarım
+6113|Bahçıvan|gartner sera
+6121|Süt ve besi hayvanı üreticisi|çiftçi hayvancılık
+6122|Yumurta ve kümes hayvanı üreticisi|çiftçi tavuk
+6130|Karma çiftlik üreticisi|çiftçi tarım bonde
+6210|Orman işçisi|skog
+6221|Balık çiftliği çalışanı|havbruk somon laks oppdrett
+6222|Balıkçı|fisker
+7112|Duvarcı ustası|inşaat murer
+7113|Taş ustası|
+7114|Betoncu|inşaat kalıpçı demirci
+7115|Marangoz ve doğramacı|inşaat snekker tømrer
+7119|Diğer inşaat ustaları|
+7121|Çatı ustası|inşaat
+7122|Zemin ve fayans ustası|inşaat parke
+7124|Yalıtım ustası|izolasyon inşaat
+7125|Camcı|
+7126|Tesisatçı|su rørlegger
+7127|Soğutma ve klima ustası|
+7131|Boyacı|inşaat maler badana
+7132|Yüzey boya ve cila ustası|oto boya
+7133|Baca temizleyici ve cephe temizleyici|
+7211|Dökümcü|metal
+7212|Kaynakçı|sveiser
+7213|Sac ve teneke ustası|blikkenslager
+7214|Metal levha ustası|gemi
+7215|Donanım ve halat ustası|rigger
+7221|Demirci|smed
+7222|Kalıpçı ve çilingir|anahtarcı
+7223|Tornacı|cnc metal
+7231|Araba tamircisi|oto tamirci mekaniker
+7232|Uçak teknisyeni|
+7233|İş ve sanayi makinesi tamircisi|mekaniker bakım
+7234|Bisiklet tamircisi|
+7311|Hassas alet yapımcısı ve tamircisi|saatçi
+7313|Kuyumcu|altın gümüş
+7318|Dokumacı ve örgücü|
+7319|Diğer zanaatkârlar|
+7321|Baskı öncesi hazırlık elemanı|matbaa
+7322|Matbaacı|baskı
+7323|Ciltçi|matbaa kitap
+7411|Elektrikçi|
+7412|Otomasyon teknisyeni|
+7413|Enerji hattı montajcısı|elektrik
+7421|Elektronik servis teknisyeni|tamirci
+7422|Telekom ve ağ montajcısı|telefon internet
+7511|Kasap ve balık satıcısı|
+7512|Fırıncı ve pastacı|baker ekmek
+7522|Mobilya ustası|marangoz
+7531|Terzi|dikiş
+7534|Mobilya döşemecisi|
+7541|Dalgıç|
+7542|Patlatma ustası|dinamit
+7544|İlaçlama görevlisi|haşere böcek
+7549|Diğer zanaat ustaları|
+8111|Maden işçisi|tünel
+8112|Cevher işleme operatörü|maden
+8113|Sondaj operatörü|petrol boring
+8114|Beton ürünleri operatörü|fabrika
+8121|Metal işleme operatörü|fabrika
+8131|Kimya sanayisi operatörü|fabrika işçisi
+8141|Kauçuk ürünleri operatörü|fabrika işçisi
+8142|Plastik ürünleri operatörü|fabrika işçisi
+8143|Kâğıt ürünleri operatörü|fabrika işçisi
+8151|İplik makinesi operatörü|tekstil fabrika işçisi
+8152|Tekstil üretimi operatörü|fabrika işçisi
+8153|Dikiş makinesi operatörü|tekstil terzi fabrika
+8157|Çamaşırhane ve kuru temizleme çalışanı|vaskeri
+8160|Gıda üretimi operatörü|fabrika işçisi balık et
+8171|Selüloz ve kâğıt hamuru operatörü|fabrika işçisi
+8172|Kereste üretimi operatörü|fabrika işçisi
+8181|Cam ve seramik operatörü|fabrika işçisi
+8182|Kazan ve türbin operatörü|
+8183|Paketleme ve dolum makinesi operatörü|fabrika işçisi
+8211|Mekanik ürün montajcısı|fabrika işçisi
+8212|Elektronik ürün montajcısı|fabrika işçisi
+8311|Tren ve metro sürücüsü|makinist
+8322|Taksi ve kamyonet şoförü|taksici sürücü drosje kurye
+8331|Otobüs ve tramvay şoförü|sürücü
+8332|Kamyon ve TIR şoförü|sürücü lastebil
+8341|Tarım ve orman makinesi operatörü|traktör
+8342|İş makinesi operatörü|kepçe dozer gravemaskin
+8343|Vinç operatörü|kran
+8344|Forklift operatörü|truck depo
+8350|Gemi güverte ve makine mürettebatı|denizci tayfa
+9111|Ev temizlikçisi|temizlik renhold
+9112|Temizlik görevlisi (iş yeri)|temizlikçi renhold
+9122|Araba yıkama çalışanı|oto yıkama bilvask
+9211|Bitkisel üretim işçisi|tarım işçisi mevsimlik
+9212|Hayvancılık işçisi|çiftlik tarım
+9213|Karma çiftlik işçisi|tarım işçisi
+9214|Bahçe ve sera işçisi|gartneri mevsimlik
+9215|Orman işlerinde yardımcı işçi|
+9216|Balık çiftliğinde yardımcı işçi|somon
+9312|Yol ve altyapı inşaatı işçisi|
+9313|Bina inşaatı işçisi|amele inşaat
+9321|Elle paketleme işçisi|fabrika
+9329|Diğer fabrika yardımcı işçileri|sanayi
+9333|Yükleme boşaltma işçisi|hamal liman
+9334|Raf dizme görevlisi|market reyon
+9412|Mutfak yardımcısı|bulaşıkçı komi restoran
+9510|Broşür dağıtıcısı|reklam
+9611|Çöp toplama görevlisi|çöpçü belediye
+9612|Geri dönüşüm işçisi|çöp atık
+9621|Kurye ve dağıtıcı|bud foodora wolt gazete
+9622|Genel bakım ve tamir elemanı|altmuligmann
+9623|Sayaç okuyucu|
+9629|Diğer yardımcı işçiler|vasıfsız

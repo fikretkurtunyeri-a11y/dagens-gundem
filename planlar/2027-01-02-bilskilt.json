@@ -1,0 +1,73 @@
+{
+ "id": "2027-01-02-bilskilt",
+ "seksjon": "norge",
+ "tema": "trafikk",
+ "konular": [
+  "eglence",
+  "ulasim"
+ ],
+ "arac": "plaka",
+ "tittel_tr": "PD’li araba nereden geliyor? Norveç plakasının şifresi",
+ "tittel_no": "Hva betyr bokstavene på bilskiltet?",
+ "tr": "Norveç plakasındaki iki harf rastgele değil: çoğu zaman arabanın ilk kez hangi bölgede kaydedildiğini gösteriyor. Aşağıya harfleri yaz, yerini gör.\n\nMesela PC, PD, PE, PF, PH, PJ ve PK Arendal’dan. PN’den PW’ye kadar olan harflerin çoğu Kristiansand’dan. D ile başlayanlar ise genellikle Oslo’dan. Ama Türkiye’deki 34 ya da 06 gibi düşünme: harf kommuneyi değil, plakayı veren trafik istasyonunun bölgesini anlatıyor. Listede Grimstad’ın ya da Lillesand’ın ayrı harfi yok.\n\nBir de sürprizi var: araba satılsa da, başka şehre gitse de plakası değişmiyor. Yani komşunun DK’li arabası Oslo’da doğmuş, Arendal’a sonradan taşınmış olabilir. Tıpkı çoğumuz gibi.\n\nE harfi ise bambaşka: EL, EK, EV gibi harfler yeri değil, arabanın elektrikli olduğunu söylüyor. HY hidrojenli araç, CD diplomat aracı demek. Uzun yolda çocuklarla oynamak için de hazır oyun: karşıdan gelen araba nereden?",
+ "bakgrunn": "İki harf ve beş rakamlı bugünkü düzen 1 Nisan 1971’de başladı. Norveç’te kaydedilen ilk araç ise 1900’de Daimler marka bir kamyondu. 2025’ten beri yeni kaydedilen elektrikli arabalar isterse bölge harfli plaka da alabiliyor; yani her elektrikli araba E ile başlamıyor.\n\n2017’den beri kişiye özel plaka da var. Statens vegvesen’e göre fiyatı 9.000 kron ve hak 10 yıl sürüyor. Normal boy araba plakasına boşluklar dahil en çok 7 harf ya da rakam sığıyor. Kaba ya da başkasını rahatsız edebilecek kelimeler kabul edilmiyor.",
+ "no": "Et norsk bilskilt har to bokstaver og fem tall. Bokstavene viser ofte hvor bilen ble registrert første gang. PD betyr Arendal, og PN betyr Kristiansand. Mange skilt fra Oslo begynner med D. Bilen beholder skiltet når den får en ny eier. Derfor kan du se mange Oslo-skilt i Arendal. EL, EK og EV betyr at bilen er elektrisk. Prøv selv: Hvor kommer naboens bil fra?",
+ "ord": [
+  {
+   "no": "registrere",
+   "klasse": "verb",
+   "tr": "kaydetmek",
+   "setning": "Bokstavkombinasjonen på bilens nummerskilt viser i de fleste tilfeller i hvilket distrikt bilen opprinnelig er registrert.",
+   "setning_tr": "Arabanın plakasındaki harfler çoğu durumda arabanın ilk olarak hangi bölgede kaydedildiğini gösterir.",
+   "form": "registrert"
+  },
+  {
+   "no": "følge",
+   "klasse": "verb",
+   "tr": "takip etmek, birlikte gitmek",
+   "setning": "Skiltene følger bilen ved salg eller overdragelse til andre distrikter.",
+   "setning_tr": "Araba satılınca ya da başka bölgeye geçince plakalar arabayla birlikte gider.",
+   "form": "følger"
+  },
+  {
+   "no": "kjennemerke",
+   "klasse": "subst",
+   "kjonn": "et",
+   "tr": "plaka, plaka numarası (resmi kelime)",
+   "setning": "Siden 15. juni 2017 har det vært mulig å søke om personlig kjennemerke for eget kjøretøy.",
+   "setning_tr": "15 Haziran 2017’den beri kendi aracın için kişisel plakaya başvurmak mümkün.",
+   "form": "kjennemerke"
+  },
+  {
+   "no": "lastebil",
+   "klasse": "subst",
+   "kjonn": "en",
+   "tr": "kamyon",
+   "setning": "Den første bilen som ble registrert i Norge og fikk kjennemerker var en Daimler lastebil i 1900.",
+   "setning_tr": "Norveç’te kaydedilen ve plaka alan ilk araç 1900’de bir Daimler kamyondu.",
+   "form": "lastebil"
+  }
+ ],
+ "kilde": {
+  "navn": "Store norske leksikon",
+  "url": "https://snl.no/norske_bilkjennetegn",
+  "abonnement": false
+ },
+ "quiz": {
+  "q": "Norveç’te EL, EK ve EV ile başlayan plakalar ne anlatır?",
+  "svar": [
+   "Arabanın Oslo’dan geldiğini",
+   "Arabanın elektrikli olduğunu",
+   "Arabanın kiralık olduğunu"
+  ],
+  "riktig": 1
+ },
+ "bilde": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Alle_skilttyper_samlet.jpg/960px-Alle_skilttyper_samlet.jpg",
+  "kreditt": "Alexanderjoahansen198",
+  "lisens": "CC BY-SA 3.0",
+  "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "side": "https://commons.wikimedia.org/wiki/File:Alle_skilttyper_samlet.jpg",
+  "alt": "Norveç’teki plaka türlerinden örnekler: beyaz, yeşil, mavi, kırmızı, siyah ve sarı"
+ }
+}

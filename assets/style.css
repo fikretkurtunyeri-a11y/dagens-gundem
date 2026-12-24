@@ -506,9 +506,89 @@ details.bg{padding-bottom:1px}
 .tb-ikon{margin-left:auto;font-size:26px;line-height:1}
 .tb-yer{font-size:13px;font-weight:800;color:var(--navy-2)}
 .tb-yer.tb-norge{color:var(--red)}
-.tb-yer.tb-turkiye{color:#0a5a4f}
 .tb-eski{margin:30px 0 0;font-size:22px}
 .tb .prat-sat .tb-yil{flex:none;width:62px;padding-left:4px;font-size:21px;overflow-wrap:anywhere}
+
+/* rakamlarla Norveç: mavi-gri kart, ayrıntı sayfasında grafik ve tablolar; maaş aracı */
+.sec-rakam{--sec:#1f5a7a} .sec-maas{--sec:#1f5c45}
+.kose-kart.sec-rakam{background:#e6f1f5;border-color:#b9d5e0} .kose-kart.sec-rakam:active{background:#d8e8ee}
+.kose-kart.sec-maas{background:#e8f2ec;border-color:#bfdacb} .kose-kart.sec-maas:active{background:#dbeae1}
+.rk-buyuk{display:block;margin-top:8px;font-size:42px;font-weight:750;line-height:1.05;letter-spacing:-.8px;color:var(--navy)}
+.rk-buyuk em,.rk-ana em{font-size:.5em;font-style:normal;font-weight:700;letter-spacing:0}
+.rk,.maas{max-width:680px}
+.rk{margin:0 auto}
+.rk h1{font-size:30px;margin:6px 0 4px;text-wrap:pretty}
+.rk > p,.rk-blok > p{font-size:17px}
+.rk-ana{margin:14px 0 18px;padding:20px;border-radius:var(--radius);background:var(--navy);color:#fff}
+.rk-ana strong{display:block;font-size:58px;font-weight:750;line-height:1;letter-spacing:-1.5px}
+.rk-ana span{display:block;margin-top:10px;font-size:17px;font-weight:650;line-height:1.4}
+.rk-ana i{display:block;margin-top:3px;font-size:15px;color:#c9d9ea}
+.rk-blok{margin:22px 0;padding:18px;background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+.rk-blok h2{font-size:22px}
+.rk-blok .rk-alt,.maas .rk-alt{margin:4px 0 14px;font-size:14.5px;line-height:1.4;color:var(--muted)}
+.rk-blok .rk-not{margin:14px 0 0;font-size:14px;line-height:1.5;color:var(--muted)}
+.rk-cubuk{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.rk-ad{display:block;font-size:15px;line-height:1.35}
+.rk-ad small{display:block;font-size:13px;color:var(--muted)}
+.rk-yol{display:flex;align-items:center;gap:8px;margin-top:4px;padding-right:62px}
+.rk-yol i{flex:none;height:18px;border-radius:0 4px 4px 0;background:#8fb0cf}
+.rk-yol b{flex:none;margin-right:-62px;font-size:15px;font-variant-numeric:tabular-nums}
+.rk-cubuk .on i{background:#2a62a0} .rk-cubuk .on .rk-ad{font-weight:750}
+.rk-blok > p:last-child{margin-bottom:0}
+.rk-blok .rk-renk{display:flex;flex-wrap:wrap;gap:4px 16px;margin:0 0 6px;font-size:14px;line-height:1.4}
+.rk-renk i{display:inline-block;width:16px;height:3px;margin-right:6px;vertical-align:middle}
+.rk-renk .r0{background:#2a62a0} .rk-renk .r1{background:#c2571a}
+.rk-svg{display:block;width:100%;height:auto;touch-action:pan-y;cursor:crosshair;outline:0}
+.rk-svg:focus-visible{outline:3px solid var(--navy-2);outline-offset:3px;border-radius:4px}
+.rk-svg text{font-size:11.5px;fill:var(--muted)}
+.rk-svg .rk-son{font-weight:750;fill:var(--ink)}
+.rk-svg polyline{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.rk-svg polyline.r0{stroke:#2a62a0} .rk-svg polyline.r1{stroke:#c2571a}
+.rk-svg circle{stroke:var(--paper);stroke-width:2} .rk-svg circle.r0{fill:#2a62a0} .rk-svg circle.r1{fill:#c2571a}
+.rk-izgara{stroke:var(--line)} .rk-imlec{stroke:#a8a294}
+.rk-blok .rk-oku{display:flex;flex-wrap:wrap;gap:2px 14px;margin:8px 0 0;font-size:15px}
+.rk-ac{margin-top:12px;font-size:16px}
+.rk-ac summary{padding:8px 0;font-size:15px;font-weight:700;color:var(--navy-2);cursor:pointer}
+.rk-tablo{overflow-x:auto;margin:0 -18px;padding:0 18px}
+.rk-tablo table{width:100%;border-collapse:collapse;font-size:14.5px;font-variant-numeric:tabular-nums}
+.rk-tablo th,.rk-tablo td{padding:9px 4px;text-align:right;vertical-align:top;border-bottom:1px solid var(--line)}
+.rk-tablo th:first-child{padding-left:0;text-align:left;font-weight:600;line-height:1.35}
+.rk-tablo thead th{font-size:13px;line-height:1.3;color:var(--muted);vertical-align:bottom}
+.rk-tablo tbody tr:last-child > *{border-bottom:0}
+.rk .kose-liste{margin-top:22px}
+.maas-kart{margin:0 0 18px;padding:18px;background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);scroll-margin-top:12px}
+.maas-kart > small{display:block;font-size:18px;font-weight:750;line-height:1.3}
+.maas-kart > i{font-size:15px;color:var(--navy-2)}
+.maas-kart > p{margin:10px 0 14px} .maas-kart > p:last-child{margin-bottom:0}
+.maas-liste{display:grid;gap:8px}
+.maas-liste button{display:flex;align-items:center;gap:12px;width:100%;min-height:56px;padding:10px 14px;font:inherit;text-align:left;color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:13px;cursor:pointer}
+.maas-liste button[aria-pressed]{border-color:var(--navy-2);box-shadow:inset 0 0 0 1px var(--navy-2)}
+.maas-liste span{flex:1;min-width:0;line-height:1.35} .maas-liste b,.maas-liste i{display:block}
+.maas-liste i{font-size:14px;color:var(--muted)}
+.maas-liste em{flex:none;font-style:normal;font-weight:700;font-variant-numeric:tabular-nums}
+
+/* plaka aracı: haberin içinde ve #/plaka sayfasında */
+.plaka-kutu{max-width:640px;margin:20px 0;padding:18px;border-radius:var(--radius);background:var(--no);border:1px solid #cfdeef;scroll-margin-top:12px}
+.plaka-kutu h2{font-size:23px;color:var(--navy)}
+.plaka-kutu > p{margin:4px 0 14px}
+.plaka{display:flex;align-items:stretch;max-width:360px;height:76px;overflow:hidden;background:#fff;border:3px solid #16191d;border-radius:9px;cursor:text}
+.plaka:focus-within{outline:3px solid var(--navy-2);outline-offset:3px}
+.pl-n{flex:none;display:flex;flex-direction:column;align-items:center;justify-content:space-evenly;width:38px;background:#1546a0;color:#fff;font-size:18px;font-weight:800;line-height:1}
+.pl-n i{width:24px;height:17px;background:linear-gradient(#00205b,#00205b) 8px 0/3px 100% no-repeat,linear-gradient(#00205b,#00205b) 0 7px/100% 3px no-repeat,linear-gradient(#fff,#fff) 6px 0/7px 100% no-repeat,linear-gradient(#fff,#fff) 0 5px/100% 7px no-repeat,#c8102e}
+.plaka input,.pl-r{font:700 clamp(34px,10.7vw,42px)/1 "DIN Alternate","Roboto Condensed","Arial Narrow",Arial,sans-serif;letter-spacing:.04em}
+.plaka input{flex:none;width:2.05em;min-width:0;padding:0;border:0;border-radius:0;background:none;color:#16191d;text-align:center;text-transform:uppercase;outline:0}
+.plaka input::placeholder{color:#b4bac1;opacity:1}
+.pl-r{flex:1;align-self:center;color:#b4bac1;white-space:nowrap}
+.pl-sonuc{margin-top:14px}
+.pl-sonuc.var{padding:14px 16px;background:var(--paper);border:1px solid var(--line);border-radius:13px}
+.pl-sonuc p{margin:0} .pl-sonuc.var p{margin-top:6px}
+.pl-sonuc strong{display:block;font:700 25px/1.25 var(--serif)}
+.pl-sonuc i{color:var(--navy-2)}
+.plaka-kutu [data-plaka]{min-width:44px;min-height:40px;padding:4px 9px;font:inherit;font-size:15px;font-weight:700;color:var(--ink);background:#fff;border:1px solid #b9c6d6;border-radius:8px;cursor:pointer}
+.pl-liste h3{margin:18px 0 6px;font-size:18px;color:var(--navy)}
+.pl-liste div{padding:8px 0;border-top:1px solid #cfdeef}
+.pl-liste b{display:block;margin-bottom:5px;font-size:15px}
+.pl-liste span{display:flex;flex-wrap:wrap;gap:6px}
 
 /* telefona uygulama gibi ekleme */
 .ekle-kart{grid-column:1 / -1;position:relative;display:flex;gap:14px;padding:16px 18px;background:#e9f3ee;border:1px solid #bfdccf;border-radius:var(--radius)}

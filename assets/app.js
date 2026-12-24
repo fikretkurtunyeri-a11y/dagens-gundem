@@ -512,7 +512,7 @@
         <h1>${esc(a.tittel_tr)}</h1>
         <p class="no-title" lang="nb">${esc(a.tittel_no)}</p>
         ${a.tr.split(/\n+/).map(p => `<p class="tr-text">${esc(p)}</p>`).join("")}
-        ${a.arac === "isim" ? `<div class="isim" data-isim></div>` : ""}
+        ${aracView(a)}
         ${a.dosya ? dosyaView(a.dosya) : ""}
         ${a.etki ? etkiView(a.etki) : ""}
         ${a.bakgrunn ? `<details class="bg"><summary>Bakgrunn – arka plan ve neden önemli</summary>${paragraf(a.bakgrunn)}</details>` : ""}
@@ -577,10 +577,11 @@
     const dosya = key ? null : feed.haberler.find(a => a.dosya && a.dato === gunun.dato);
     const kose = gunun && gunun.kose ? koseKart(gunun.kose) : ""; // ilk ince satırın yerine geçer
     const tarih = key ? "" : await tbKart(); // 12. haberden sonra, oradaki ince satırın yerine
+    const rakam = key ? "" : await rkSonKart(); // 15. haberden sonra
     const kartlar = (from, to) => list.slice(from, to).map((a, i) => {
       const sira = from + i + 1;
       const onceki = list[sira - 2]; // yeni güncelleme grubunun başı: ince ayraç
-      return (onceki && onceki.eklendi !== a.eklendi ? `<p class="ayrac">Önceki güncelleme: <b>${esc(when(a.eklendi))}</b></p>` : "") + feedCard(a) + (sira === Math.min(3, list.length) ? anket + oyun : "") + (!key && sira === Math.min(4, list.length) ? ekleKarti() : "") + (dosya && sira === Math.min(9, list.length) ? dosyaKart(dosya) : "") + (kose && sira === Math.min(ARA, list.length) ? kose : tarih && sira === 2 * ARA ? tarih : satir && sira % ARA === 0 && sira < list.length ? satir(sira / ARA - (kose ? 2 : 1) - (tarih && sira > 2 * ARA ? 1 : 0)) : "");
+      return (onceki && onceki.eklendi !== a.eklendi ? `<p class="ayrac">Önceki güncelleme: <b>${esc(when(a.eklendi))}</b></p>` : "") + feedCard(a) + (sira === Math.min(3, list.length) ? anket + oyun : "") + (!key && sira === Math.min(4, list.length) ? ekleKarti() : "") + (dosya && sira === Math.min(9, list.length) ? dosyaKart(dosya) : "") + (rakam && sira === 15 ? rakam : "") + (kose && sira === Math.min(ARA, list.length) ? kose : tarih && sira === 2 * ARA ? tarih : satir && sira % ARA === 0 && sira < list.length ? satir(sira / ARA - (kose ? 2 : 1) - (tarih && sira > 2 * ARA ? 1 : 0)) : "");
     }).join("");
     app.innerHTML = `<h1 class="sr">${key ? SECTIONS.find(s => s.key === key).tr + " haberleri" : "Haberler"}</h1>
       <p class="guncel">Son güncelleme: <b>${esc(when(feed.oppdatert))}</b></p>
@@ -606,7 +607,7 @@
   const sorudan = () => parca((history.state || {}).nereden)[0] === "gunun-sorulari";
   const oyundan = () => parca((history.state || {}).nereden)[0] === "gunun-kelimesi";
   const ogrenden = () => sekmeOf((history.state || {}).nereden) === "ogren";
-  const geriBar = a => `<div class="geribar"><a class="geri" data-geri href="#/">← ${kesfetten() ? "Keşfet'e" : parca((history.state || {}).nereden)[0] === "koseler" ? "Köşe yazılarına" : quizden() ? "Quize" : sorudan() ? "Sorulara" : oyundan() ? "Günün kelimesine" : ogrenden() ? "Öğren'e" : "Haberlere"} dön</a>${a ? `<button class="payb" data-paylas="${esc(a.id)}" data-baslik="${esc(a.tittel_tr)}">Paylaş</button>` : ""}</div>`;
+  const geriBar = a => `<div class="geribar"><a class="geri" data-geri href="#/">← ${kesfetten() ? "Keşfet'e" : parca((history.state || {}).nereden)[0] === "koseler" ? "Köşe yazılarına" : parca((history.state || {}).nereden)[0] === "rakamlar" ? "Rakamlara" : quizden() ? "Quize" : sorudan() ? "Sorulara" : oyundan() ? "Günün kelimesine" : ogrenden() ? "Öğren'e" : "Haberlere"} dön</a>${a ? `<button class="payb" data-paylas="${esc(a.id)}" data-baslik="${esc(a.tittel_tr)}">Paylaş</button>` : ""}</div>`;
   async function renderArticle(id) {
     const dato = String(id).slice(0, 10); // haber id'si her zaman günün tarihiyle başlar
     const is = /^\d{4}-\d\d-\d\d$/.test(dato) ? await getIssue(dato) : {};
@@ -620,9 +621,8 @@
     if (eskiler.length) app.insertAdjacentHTML("beforeend", `<section class="kose-eski"><h2>Önceki köşe yazıları</h2><ul>${eskiler.map(i => `<li><a href="#/haber/${esc(i.kose.id)}">${esc(i.kose.tittel_tr)}</a> <span class="muted">${esc(i.kose.yazar)}, ${esc(trShort(i.dato))}</span></li>`).join("")}</ul></section>`);
     if (g) app.insertAdjacentHTML("beforeend", anketKart(g.dato, g.anket, true));
     app.insertAdjacentHTML("beforeend", devamView(a, (await getFeed()).haberler));
-    const isim = app.querySelector("[data-isim]");
-    if (isim) isimKur(isim);
     anketKur(); tepkiKur(id); okunduSay(id);
+    await aracKur(a);
   }
 
   async function renderDay(d) {
@@ -688,9 +688,10 @@
 
   // ---------- Tarihte bugün ----------
   // Olaylar data/tarihte/YYYY-MM.json içinde güne bağlıdır ve önceden yazılır; yeni gün gece yarısı kendiliğinden açılır.
-  const TB_YER = { norge: "Norveç", turkiye: "Türkiye", dunya: "Dünya" }, TB_GUN = 7; // bir seferde gösterilen eski gün
+  const TB_YER = { norge: "Norveç", dunya: "Dünya" }, TB_GUN = 7; // bir seferde gösterilen eski gün
   const tbGunleri = async () => ((await getIndex()).tarihte || []).filter(g => g <= bugunku()); // yeniden eskiye, yarınınki görünmez
-  const tbOlaylar = async gun => (await getJSON(`data/tarihte/${gun.slice(0, 7)}.json`))[gun] || [];
+  const tbYil = o => (/^MÖ/.test(o.yil) ? -1 : 1) * Number((String(o.yil).match(/\d+/) || [0])[0]); // «900'ler» → 900
+  const tbOlaylar = async gun => ((await getJSON(`data/tarihte/${gun.slice(0, 7)}.json`))[gun] || []).slice().sort((a, b) => tbYil(a) - tbYil(b)); // eskiden yeniye
   const tbYer = o => `<span class="tb-yer tb-${esc(o.yer)}">${esc(TB_YER[o.yer])}</span>`;
   const tbIc = o => `<p>${esc(o.tr)}</p>
         <div class="no-box"><span class="lbl">Lett norsk · A2–B1</span><p lang="nb">${esc(o.no)}</p></div>
@@ -700,7 +701,7 @@
   async function tbKart() {
     try {
       const gun = bugunku(), l = (await tbGunleri())[0] === gun ? await tbOlaylar(gun) : [];
-      return l.length ? `<a class="kose-kart sec-tarih" href="#/tarihte-bugun"><small>📜 Tarihte bugün · ${esc(trShort(gun))}</small><b>${esc(l[0].yil)}: ${esc(l[0].tittel_tr)}</b><i lang="nb">${esc(l[0].tittel_no)}</i><span>${l.length} olay: Norveç, Türkiye ve dünyadan</span></a>` : "";
+      return l.length ? `<a class="kose-kart sec-tarih" href="#/tarihte-bugun"><small>📜 Tarihte bugün · ${esc(trShort(gun))}</small><b>${esc(l[0].yil)}: ${esc(l[0].tittel_tr)}</b><i lang="nb">${esc(l[0].tittel_no)}</i><span>${l.length} olay: Norveç'ten ve dünyadan</span></a>` : "";
     } catch (e) { return ""; }
   }
   async function renderTarihte() {
@@ -708,7 +709,7 @@
     if (!gun) { app.innerHTML = back + `<h1>📜 Tarihte bugün</h1><p class="muted">Henüz bir şey yok. Biraz sonra yeniden bak.</p>`; return; }
     const eski = gunler.slice(1), olaylar = await tbOlaylar(gun);
     const eskiHtml = async l => (await Promise.all(l.map(async g => `<section class="prat-gun"><h3>${esc(trDate(g))}</h3>${(await tbOlaylar(g)).map(tbSatir).join("")}</section>`))).join("");
-    app.innerHTML = `<div class="tb" data-tb="${esc(bugunku())}">${back}<div class="sechead"><div class="issue-date">${esc(trShort(gun))}</div><h1>📜 ${gun === bugunku() ? "Tarihte bugün" : "Tarihte o gün"}</h1><p class="muted">Bu tarihte Norveç'te, Türkiye'de ve dünyada neler oldu?</p></div>
+    app.innerHTML = `<div class="tb" data-tb="${esc(bugunku())}">${back}<div class="sechead"><div class="issue-date">${esc(trShort(gun))}</div><h1>📜 ${gun === bugunku() ? "Tarihte bugün" : "Tarihte o gün"}</h1><p class="muted">Bu tarihte Norveç'te ve dünyada neler oldu?</p></div>
       <div class="tb-liste">${olaylar.map(o => `<article class="tb-olay"><div class="tb-bas"><span class="tb-yil">${esc(o.yil)}</span>${tbYer(o)}<span class="tb-ikon" aria-hidden="true">${esc(o.ikon)}</span></div>
         <h2>${esc(o.tittel_tr)}</h2><p class="no-title" lang="nb">${esc(o.tittel_no)}</p>${tbIc(o)}</article>`).join("")}</div>
       ${eski.length ? `<h2 class="tb-eski">Önceki günler</h2><p class="muted">Bir olaya dokun, ayrıntısı açılsın.</p><div class="tb-gunler">${await eskiHtml(eski.slice(0, TB_GUN))}</div>
@@ -725,24 +726,196 @@
     };
   }
 
+  // ---------- Rakamlarla Norveç: haftalık köşe ve maaş aracı ----------
+  // Konular data/rakamlar/<cuma>.json; önceden yazılabilir, günü gelmeden görünmez. Kart akışta ve Öğren'de, grafikler ayrıntı sayfasında.
+  const sayi = n => { const [t, k] = String(Math.round(n * 10) / 10).split("."); return t.replace(/\B(?=(\d{3})+$)/g, ".") + (k ? "," + k : ""); }; // 12370 → 12.370, 3.5 → 3,5
+  const rkListe = async () => ((await getIndex()).rakamlar || []).filter(r => r.gun <= bugunku()); // yeniden eskiye
+  const rkKart = r => `<a class="kose-kart sec-rakam" href="#/rakamlar/${esc(r.gun)}"><small>${esc(r.ikon)} Rakamlarla Norveç · ${esc(r.konu)}</small><strong class="rk-buyuk">${esc(sayi(r.sayi))} <em>${esc(r.birim)}</em></strong><b>${esc(r.tittel_tr)}</b><i lang="nb">${esc(r.tittel_no)}</i><span>Grafikler ve tablolar ›</span></a>`;
+  async function rkSonKart() {
+    try { const l = await rkListe(); return l.length ? rkKart(l[0]) : ""; } catch (e) { return ""; }
+  }
+  const maasKart = `<a class="kose-kart sec-maas" href="#/maas"><small>💼 Maaş aracı</small><b>Kim ne kadar kazanıyor?</b><i lang="nb">Hva tjener folk i ulike yrker?</i><span>Mesleğini seç, maaşı gör ›</span></a>`;
+  const rkBas = b => `<h2>${esc(b.baslik)}</h2>${b.alt ? `<p class="rk-alt">${esc(b.alt)}</p>` : ""}`;
+  const rkNot = b => b.not ? `<p class="rk-not">${esc(b.not)}</p>` : "";
+  const hucre = x => esc(typeof x === "number" ? sayi(x) : x);
+  const rkTablo = (bas, satirlar) => `<div class="rk-tablo" tabindex="0" role="region" aria-label="Tablo"><table><thead><tr>${bas.map(x => `<th scope="col">${esc(x)}</th>`).join("")}</tr></thead><tbody>${satirlar.map(s => `<tr>${s.map((x, i) => i ? `<td>${hucre(x)}</td>` : `<th scope="row">${hucre(x)}</th>`).join("")}</tr>`).join("")}</tbody></table></div>`;
+  function rkCubuk(veri) { // yatay çubuklar; her değerin rakamı yazılı
+    const enb = Math.max(...veri.map(v => v.deger));
+    return `<ul class="rk-cubuk">${veri.map(v => `<li${v.vurgu ? ' class="on"' : ""}><span class="rk-ad">${esc(v.ad)}${v.ek ? `<small>${esc(v.ek)}</small>` : ""}</span><span class="rk-yol"><i style="width:${(v.deger / enb * 100).toFixed(1)}%"></i><b>${sayi(v.deger)}</b></span></li>`).join("")}</ul>`;
+  }
+  const RK_W = 340, RK_H = 210, RK_SOL = 46, RK_SAG = 46, RK_UST = 14, RK_ALT = 26;
+  function rkCizgi(b, no) { // en çok iki çizgi; dokunulan yılın rakamları altta yazar
+    const hepsi = b.seriler.flatMap(s => s.deger), enk = Math.min(...hepsi), enb = Math.max(...hepsi);
+    const ham = (enb - enk) / 3 || 1, us = 10 ** Math.floor(Math.log10(ham)), adim = [1, 2, 5, 10].find(k => k * us >= ham) * us;
+    const alt = Math.floor(enk / adim) * adim, ust = Math.ceil(enb / adim) * adim, n = b.x.length;
+    const x = i => RK_SOL + i / (n - 1) * (RK_W - RK_SOL - RK_SAG), y = v => RK_UST + (ust - v) / (ust - alt) * (RK_H - RK_UST - RK_ALT);
+    const cizgiler = Array.from({ length: Math.round((ust - alt) / adim) + 1 }, (_, i) => alt + i * adim);
+    const atla = Math.ceil(n / 7);
+    return `<p class="rk-renk">${b.seriler.map((s, i) => `<span><i class="r${i}"></i>${esc(s.ad)}</span>`).join("")}</p>
+      <svg class="rk-svg" data-cizgi="${no}" viewBox="0 0 ${RK_W} ${RK_H}" tabindex="0" role="img" aria-label="${esc(b.baslik + ". Rakamlar grafiğin altındaki tabloda.")}">
+        ${cizgiler.map(v => `<line class="rk-izgara" x1="${RK_SOL}" x2="${RK_W - RK_SAG}" y1="${y(v)}" y2="${y(v)}"/><text x="${RK_SOL - 7}" y="${y(v) + 4}" text-anchor="end">${sayi(v)}</text>`).join("")}
+        ${b.x.map((t, i) => (n - 1 - i) % atla ? "" : `<text x="${x(i)}" y="${RK_H - 6}" text-anchor="middle">${esc(t)}</text>`).join("")}
+        <line class="rk-imlec" x1="0" x2="0" y1="${RK_UST}" y2="${RK_H - RK_ALT}"/>
+        ${b.seriler.map((s, k) => `<polyline class="r${k}" points="${s.deger.map((v, i) => `${x(i).toFixed(1)},${y(v).toFixed(1)}`).join(" ")}"/><circle class="r${k}" r="4.5" cx="${x(n - 1)}" cy="${y(s.deger[n - 1])}"/><text class="rk-son" x="${RK_W - RK_SAG + 8}" y="${y(s.deger[n - 1]) + 4}">${sayi(s.deger[n - 1])}</text>`).join("")}
+      </svg>
+      <p class="rk-oku" aria-live="polite"></p>
+      <details class="rk-ac"><summary>Rakamları tablo olarak göster</summary>${rkTablo(["Yıl", ...b.seriler.map(s => s.ad)], b.x.map((t, i) => [t, ...b.seriler.map(s => s.deger[i])]))}</details>`;
+  }
+  function rkCizgiKur(svg, b) {
+    const n = b.x.length, oku = svg.nextElementSibling, imlec = svg.querySelector(".rk-imlec"), nokta = svg.querySelectorAll("circle");
+    const cizgi = [...svg.querySelectorAll("polyline")].map(p => p.getAttribute("points").split(" ").map(s => s.split(",")));
+    let i = n - 1;
+    const goster = yeni => {
+      i = Math.max(0, Math.min(n - 1, yeni));
+      nokta.forEach((c, k) => { c.setAttribute("cx", cizgi[k][i][0]); c.setAttribute("cy", cizgi[k][i][1]); });
+      imlec.setAttribute("x1", cizgi[0][i][0]); imlec.setAttribute("x2", cizgi[0][i][0]);
+      oku.innerHTML = `<b>${esc(b.x[i])}</b>${b.seriler.map(s => `<span>${esc(s.ad)}: <b>${sayi(s.deger[i])}</b></span>`).join("")}`;
+    };
+    const yer = e => { const k = svg.getBoundingClientRect(), px = (e.clientX - k.left) / k.width * RK_W; goster(Math.round((px - RK_SOL) / (RK_W - RK_SOL - RK_SAG) * (n - 1))); };
+    svg.addEventListener("pointermove", yer); svg.addEventListener("pointerdown", yer);
+    svg.addEventListener("keydown", e => { const d = { ArrowLeft: -1, ArrowRight: 1 }[e.key]; if (d) { e.preventDefault(); goster(i + d); } });
+    goster(i);
+  }
+  const rkBlok = (b, no) => `<section class="rk-blok">${rkBas(b)}${b.tip === "cubuk" ? rkCubuk(b.veri) : b.tip === "cizgi" ? rkCizgi(b, no) : b.tip === "tablo" ? rkTablo(b.basliklar, b.satirlar) : paragraf(b.metin)}${rkNot(b)}</section>`;
+
+  async function renderRakam(gun) {
+    const liste = await rkListe(), r = liste.find(x => x.gun === gun);
+    if (!r) { app.innerHTML = back + `<p>Bu konu bulunamadı. <a href="#/rakamlar">Bütün konular</a></p>`; return; }
+    const d = await getJSON(`data/rakamlar/${gun}.json`), pay = { id: "rakam-" + gun, tittel_tr: d.tittel_tr }, diger = liste.filter(x => x !== r).slice(0, 3);
+    app.innerHTML = `${geriBar(pay)}<article class="rk">
+      <div class="issue-date">${esc(d.ikon)} Rakamlarla Norveç · ${esc(trShort(gun))}</div><h1>${esc(d.tittel_tr)}</h1><p class="no-title" lang="nb">${esc(d.tittel_no)}</p>
+      <div class="rk-ana"><strong>${sayi(d.sayi)} <em>${esc(d.birim)}</em></strong><span>${esc(d.sayi_tr)}</span><i lang="nb">${esc(d.sayi_no)}</i></div>
+      ${paragraf(d.tr)}
+      ${d.bloklar.map(rkBlok).join("")}
+      <div class="no-box"><span class="lbl">Lett norsk · A2–B1</span><p lang="nb">${esc(d.no)}</p></div>
+      ${kaynakSatiri(d.kaynaklar)}
+      ${paylasKutusu(pay, "sayfayı")}
+      <div class="kose-liste">${maasKart}${diger.map(rkKart).join("")}</div></article>`;
+    app.querySelectorAll("[data-cizgi]").forEach(s => rkCizgiKur(s, d.bloklar[s.dataset.cizgi]));
+  }
+  async function renderRakamlar() {
+    const l = await rkListe();
+    app.innerHTML = back + `<div class="sechead"><h1>🔢 Rakamlarla Norveç</h1><p class="muted">Her cuma bir konu: büyük bir sayı, grafikler ve tablolar. Rakamlar Norveç İstatistik Kurumu’ndan (SSB).</p></div>
+      <div class="kose-liste">${l.slice(0, 1).map(rkKart).join("")}${maasKart}${l.slice(1).map(rkKart).join("")}</div>`;
+  }
+
+  // Maaş aracı: okur mesleğini seçer. Seçim yalnızca sayfada kalır, hiçbir yere yazılmaz.
+  const maas = { q: "", kod: "" }, MAAS_ONCE = ["9112", "5223", "5321", "5311", "4321", "8332", "5120", "7115", "2223", "2341"]; // arama boşken çıkanlar
+  async function renderMaas() {
+    const v = await getJSON("data/maaslar.json"), meslek = kod => v.meslekler.find(m => m.kod === kod);
+    const ara = v.meslekler.map(m => { const t = [m.tr, m.no, m.ara].join(" "); return { m, ad: sade(m.tr), metin: { tam: kucuk(t), buyuk: " " + t.toLocaleLowerCase("tr"), sade: sade(t) } }; });
+    app.innerHTML = `<div class="maas">${back}<div class="sechead"><h1>💼 Kim ne kadar kazanıyor?</h1><p class="muted">Mesleğini yaz ya da listeden seç. Norveç’teki ${v.meslekler.length} meslek, ${esc(v.yil)} rakamları.</p></div>
+      <div id="maas-sonuc" aria-live="polite"></div>
+      <label class="sr" for="maas-ara">Meslek ara</label><input class="search" id="maas-ara" type="search" placeholder="Meslek ara: garson, elektrikçi, sykepleier…" autocomplete="off" value="${esc(maas.q)}">
+      <p class="rk-alt" id="maas-bilgi"></p><div class="maas-liste"></div>
+      <details class="rk-ac"><summary>Bu rakamlar ne anlatıyor?</summary>
+        <p><b>Ortadaki maaş</b> (medianlønn): Herkesi maaşına göre sıraya dizsek tam ortadaki kişinin maaşı. Yarısı daha az, yarısı daha çok kazanır. Çok yüksek maaşlar ortalamayı yukarı çektiği için «normal maaş»ı bu sayı daha iyi gösterir.</p>
+        <p>Rakamlar vergiden önce, aylık ve tam zamanlı işe göre hesaplanmış. Yarı zamanlı çalışanların maaşı da tam zamanlıya çevrilmiş. Vardiya ekleri ve bonus dahil, fazla mesai değil.</p>
+        <p>Bu, yasal asgari ücret değildir. Yaş, deneyim, eğitim ve iş yeri maaşı değiştirir.</p></details>
+      ${kaynakSatiri([{ navn: "SSB tablo 11418", url: "https://www.ssb.no/statbank/table/11418" }, { navn: "SSB: Hva er vanlig lønn i Norge?", url: "https://www.ssb.no/arbeid-og-lonn/lonn-og-arbeidskraftkostnader/artikler/hva-er-vanlig-lonn-i-norge" }])}</div>`;
+    const el = s => app.querySelector(s), kutu = el("#maas-ara");
+    function sonuc() {
+      const m = meslek(maas.kod), fark = m && Math.round((m.orta / v.hepsi.orta - 1) * 100);
+      el("#maas-sonuc").innerHTML = m ? `<section class="maas-kart"><small>${esc(m.tr)}</small><i lang="nb">${esc(m.no)}</i>
+        <strong class="rk-buyuk">${sayi(m.orta)} <em>kron</em></strong><p>Ortadaki aylık maaş, vergiden önce, ${esc(v.yil)}. ${fark ? `Bütün mesleklerin ortasından %${Math.abs(fark)} ${fark > 0 ? "yüksek" : "düşük"}.` : "Bütün mesleklerin ortasıyla hemen hemen aynı."}</p>
+        ${rkCubuk([{ ad: m.tr, deger: m.orta, vurgu: true }, { ad: "Bütün meslekler", deger: v.hepsi.orta }])}
+        <p>Bu işi yapanların yarısı <b>${sayi(m.alt)}</b> ile <b>${sayi(m.ust)}</b> kron arasında kazanıyor. Ortalama: ${sayi(m.ort)} kron.</p></section>` : "";
+    }
+    function liste() {
+      const q = maas.q.trim(), s = sade(q);
+      const l = q ? ara.filter(x => eslesir(x.metin, q)).sort((a, b) => b.ad.startsWith(s.trimEnd()) - a.ad.startsWith(s.trimEnd())).map(x => x.m) : MAAS_ONCE.map(meslek).filter(Boolean);
+      el("#maas-bilgi").textContent = !q ? "Örnekler:" : l.length ? `${l.length} meslek bulundu` : "Bulunamadı. Başka bir kelime dene ya da Norveççesini yaz.";
+      el(".maas-liste").innerHTML = l.slice(0, 40).map(m => `<button data-kod="${esc(m.kod)}"${m.kod === maas.kod ? ' aria-pressed="true"' : ""}><span><b>${esc(m.tr)}</b><i lang="nb">${esc(m.no)}</i></span><em>${sayi(m.orta)}</em></button>`).join("");
+    }
+    kutu.oninput = () => { maas.q = kutu.value; liste(); };
+    el(".maas-liste").onclick = e => {
+      const b = e.target.closest("[data-kod]");
+      if (!b) return;
+      maas.kod = b.dataset.kod; kutu.blur(); sonuc(); liste();
+      el(".maas-kart").scrollIntoView({ block: "start" });
+    };
+    sonuc(); liste();
+  }
+
+  // ---------- Haberin içindeki küçük araçlar ----------
+  // Haberdeki "arac" alanı, aracı haber metninin altında gösterir (izinli adlar scripts/build.py içinde).
+  const ARACLAR = { plaka: { html: plakaKutu, kur: plakaKur }, isim: { html: () => `<div class="isim"></div>`, kur: () => isimKur(app.querySelector(".isim")) } };
+  const aracView = a => ARACLAR[a.arac] ? ARACLAR[a.arac].html() : "";
+  async function aracKur(a) { try { if (ARACLAR[a.arac]) await ARACLAR[a.arac].kur(); } catch (e) { toast("Araç yüklenemedi, sayfayı yenilemeyi dene"); } } // araç açılmasa da haber okunur
+
+  // Plaka aracı: iki harften arabanın ilk kaydedildiği yer. Harfler yalnızca sayfada kalır, hiçbir yere yazılmaz.
+  let plakaHarf = "";
+  const plakaTemiz = s => s.toUpperCase().replace(/[^A-Z]/g, "").slice(0, 2);
+  const plakaCipi = k => `<button data-plaka="${esc(k)}">${esc(k)}</button>`;
+  function plakaKutu() {
+    return `<section class="plaka-kutu" aria-label="Plaka aracı"><h2>Bu araba nereden?</h2><p>Plakanın ilk iki harfini yaz. Rakamlar gerekmez.</p>
+      <label class="plaka"><span class="pl-n" aria-hidden="true"><i></i>N</span><input value="${esc(plakaHarf)}" placeholder="PD" aria-label="Plakanın ilk iki harfi" autocomplete="off" autocapitalize="characters" autocorrect="off" spellcheck="false" enterkeyhint="done"><span class="pl-r" aria-hidden="true">12345</span></label>
+      <div class="pl-sonuc" role="status"></div>
+      <details class="rk-ac"><summary>Bütün harfler, yer yer</summary><div class="pl-liste"></div></details><div class="pl-kaynak"></div></section>`;
+  }
+  async function plakaKur() {
+    const kutu = app.querySelector(".plaka-kutu"), giris = kutu.querySelector("input"), sonuc = kutu.querySelector(".pl-sonuc");
+    const v = await getJSON("data/plakalar.json");
+    function goster() {
+      const k = plakaHarf, yerler = v.yerler.filter(y => y.kod.includes(k)), ozel = v.ozel.find(o => o.kod.includes(k));
+      const kart = (ikon, ad, alt, metin) => `<strong>${ikon} ${esc(ad)}</strong>${alt}<p>${metin}</p>`;
+      sonuc.className = "pl-sonuc" + (k.length === 2 && (yerler.length || ozel) ? " var" : "");
+      if (k.length < 2) sonuc.innerHTML = `<p>Örnek: ${["PD", "PN", "DK", "EL"].map(plakaCipi).join(" ")}</p>`;
+      else if (ozel) sonuc.innerHTML = kart(esc(ozel.ikon), ozel.ad, `<i lang="nb">${esc(ozel.no)}</i>`, esc(ozel.aciklama) + (v.eskiyer[k] ? ` Az sayıda eski arabada ise ${esc(v.eskiyer[k])} anlamına gelir.` : ""));
+      else if (yerler.length) {
+        const iller = [...new Set(yerler.map(y => y.il))].join(", "), ad = yerler.map(y => y.ad).join(" ya da ");
+        sonuc.innerHTML = kart("📍", ad, iller === ad ? "" : `<i>${esc(iller)}</i>`, `Araba büyük olasılıkla ilk kez ${yerler.length > 1 ? "bu iki yerden birinde" : "burada"} kaydedilmiş. Şimdiki sahibi başka yerde yaşıyor olabilir.`);
+      } else sonuc.innerHTML = `<p><b>${esc(k)}</b> listede yok. Harfleri kontrol et. Kişiye özel ya da yabancı bir plaka da olabilir.</p>`;
+    }
+    giris.oninput = () => {
+      const t = plakaTemiz(giris.value);
+      if (giris.value !== t) giris.value = t;
+      if (t !== plakaHarf) { plakaHarf = t; goster(); }
+    };
+    giris.onfocus = () => giris.select();
+    giris.onkeydown = e => { if (e.key === "Enter") giris.blur(); };
+    kutu.addEventListener("click", e => {
+      const b = e.target.closest("[data-plaka]");
+      if (!b) return;
+      giris.value = plakaHarf = b.dataset.plaka; goster();
+      if (b.closest(".pl-liste")) kutu.scrollIntoView({ block: "start" });
+    });
+    const iller = [...new Set(v.yerler.map(y => y.il))].sort((a, b) => (b === "Agder") - (a === "Agder")); // Agder önce, gerisi güneyden kuzeye
+    kutu.querySelector(".pl-liste").innerHTML = iller.map(il => `<h3>${esc(il)}</h3>${v.yerler.filter(y => y.il === il).map(y => `<div><b>${esc(y.ad)}</b><span>${y.kod.map(plakaCipi).join("")}</span></div>`).join("")}`).join("")
+      + `<h3>Yer göstermeyenler</h3>${v.ozel.map(o => `<div><b>${esc(o.ad)}</b><span>${o.kod.map(plakaCipi).join("")}</span></div>`).join("")}`;
+    kutu.querySelector(".pl-kaynak").innerHTML = kaynakSatiri(v.kaynaklar);
+    giris.value = plakaHarf = plakaTemiz(giris.value); // liste inerken yazılmış olabilir
+    goster();
+  }
+  async function renderPlaka() {
+    const haber = (await getFeed()).haberler.find(a => a.arac === "plaka");
+    app.innerHTML = back + `<div class="sechead"><h1>🚗 Plaka nereden?</h1><p class="muted">Norveç plakasındaki iki harf çoğu zaman arabanın ilk kaydedildiği yeri anlatır. Yolda çocuklarla oynamak için de güzel.</p></div>${plakaKutu()}
+      ${haber ? `<p><a href="#/haber/${esc(haber.id)}">Haberi oku: ${esc(haber.tittel_tr)}</a></p>` : ""}`;
+    await plakaKur();
+  }
+
   async function renderOgren() {
     const n = listem.all().length, bugunN = bugunSorulacak().length;
     const idx = await getIndex(), is = await getIssue(idx.latest);
     const kelime = await gununKelimesi(), sorular = gununSorulari(is);
     const [dosya, ...eskiler] = (await getFeed()).haberler.filter(a => a.dosya).sort((a, b) => b.dato.localeCompare(a.dato));
-    const koseler = idx.issues.filter(i => i.kose);
+    const koseler = idx.issues.filter(i => i.kose), plaka = (await getFeed()).haberler.some(a => a.arac === "plaka"); // plaka kutusu haberiyle birlikte çıkar
     app.innerHTML = `<div class="sechead"><h1>🎓 Öğren</h1><p class="muted">Haberlerden Norveççe öğrenmek için araçlar.</p></div>
       <div class="gunluk">${kelime ? oyunKarti(kelime) : ""}${sorular.length ? soruKarti(is.dato, sorular) : ""}</div>
       ${await tbKart()}
+      ${await rkSonKart()}
       ${dosya ? dosyaKart(dosya) : ""}
       ${koseler.length ? koseKart(koseler[0].kose) : ""}
       <div class="hub">
         <a href="#/quiz"><span class="ti">🎯</span><b>Haftalık quiz</b><span>Bu haftanın haberleri ve kelimeleri</span></a>
         <a href="#/kelimeler"><span class="ti">📚</span><b>Kelime arşivi</b><span>Bütün kelimeler, orijinal cümleleriyle</span></a>
         <a href="#/listem"><span class="ti">⭐</span><b>Kelime listem</b><span>${bugunN ? `<strong>Bugün ${bugunN} kelimen var</strong>` : n ? n + " kelime · bugünlük tamam ✓" : "+ ile eklediğin kelimeler"}</span></a>
-        <a href="#/isim"><span class="ti">👤</span><b>Kaç adaşın var?</b><span>Adını yaz, Norveç'te kaç kişide olduğunu gör</span></a>
         ${koseler.length ? `<a href="#/koseler"><span class="ti">✍️</span><b>Köşe yazıları</b><span>Bütün köşe yazıları, Türkçe ve basit Norveççe</span></a>` : ""}
         <a href="#/tarihte-bugun"><span class="ti">📜</span><b>Tarihte bugün</b><span>Bugünün ve önceki günlerin olayları</span></a>
+        <a href="#/rakamlar"><span class="ti">🔢</span><b>Rakamlarla Norveç</b><span>Kira, maaş, nüfus: grafiklerle</span></a>
+        <a href="#/maas"><span class="ti">💼</span><b>Kim ne kadar kazanıyor?</b><span>Mesleğini seç, maaşı gör</span></a>
+        <a href="#/isim"><span class="ti">👤</span><b>Kaç adaşın var?</b><span>Adını yaz, Norveç'te kaç kişide olduğunu gör</span></a>
+        ${plaka ? `<a href="#/plaka"><span class="ti">🚗</span><b>Plaka nereden?</b><span>İki harfi yaz, yerini gör</span></a>` : ""}
       </div>
       ${eskiler.length ? `<section class="kose-eski"><h2>Önceki dosyalar</h2><ul>${eskiler.slice(0, 7).map(a => `<li><a href="#/haber/${esc(a.id)}">${esc(a.tittel_tr)}</a> <span class="muted">${esc(trShort(a.dato))}, ${a.dosya} dakika</span></li>`).join("")}</ul></section>` : ""}`;
     const goster = app.querySelector("[data-goster]");
@@ -1346,9 +1519,7 @@
 
   // ---------- isim araması: «Kaç adaşın var?» ----------
   // data/isim.json: SSB'nin sayıları (scripts/isim.py). Arama cihazda yapılır; yazılan isim adrese, sayaca ya da başka bir yere yazılmaz.
-  // Haberde "arac": "isim" varsa aynı kutu haberin içinde de çıkar.
   const isimUrl = () => new URL("h/isim.html", DG_SITE).href;
-  const sayi = n => n.toLocaleString("tr-TR");
   const TR_HARF = { "ç": "c", "ş": "s", "ğ": "g", "ı": "i", "ü": "u" };
   // SSB'nin yazışı. ö orada ø ya da o olur; ø, æ, å olduğu gibi kalır.
   const ssbYaz = (s, o) => s.replace(/[İI]/g, "i").toLowerCase().normalize("NFC").replace(/[çşğıü]/g, c => TR_HARF[c]).replace(/ö/g, o).replace(/ä/g, "æ")
@@ -1539,7 +1710,7 @@
     app.innerHTML = back + `<div class="prose"><div class="sechead"><h1>ℹ️ Hakkında</h1></div>
       <p><b>Dagens Gündem</b>, Norveç'te yaşayan Türkçe konuşanlar için yarı Türkçe yarı Norveççe bir haber sitesidir. Amaç: Norveç, Agder (Arendal, Grimstad, Lillesand, Kristiansand, Tvedestrand, Risør ve çevresi) ve dünya gündemini takip etmek, Norveçlilerle bu konularda sohbet edebilmek ve bu arada Norveççeyi geliştirmek.</p>
       <h2>Nasıl kullanılır?</h2>
-      <ul><li><b>Haberler</b>: bütün haberler tek akışta. Son güncellemede eklenenler en üstte, önceki güncellemeler altında. Haberin üstündeki saat, orijinal haberin yayınlandığı saattir. Üstteki düğmelerle Norveç, Agder ya da Dünya haberlerini süzebilirsin.</li><li><b>Habere dokununca</b>: Türkçe özet, arka plan (Bakgrunn), basit Norveççe metin, önemli kelimeler ve orijinal haberin linki açılır. En altta ilgili ya da sıradaki haberler durur. Geri dönünce kaldığın yerden devam edersin.</li><li><b>Günün dosyası</b>: her gün bir haberi uzun ve ayrıntılı anlatırız. Haberlerin arasında ve Öğren sayfasında bulursun.</li><li><b>Bu beni nasıl etkiler?</b>: hak, para ve iş haberlerinde kısa soru ve cevaplar; kimler için geçerli, ne zaman başlıyor, nereye başvurulur. Bilgiler resmi kaynaklardan alınır.</li><li><b>Günün köşe yazısı</b>: her sabah Norveç basınındaki görüş yazılarından birini seçer, Türkçe ve basit Norveççe özetleriz. Yazarın adı ve yazının aslı her zaman verilir. Görüşler yazara aittir, sitenin görüşü değildir. Eskileri Öğren sayfasında, «Köşe yazıları» altında.</li><li><b>Småprat</b> (Norveççede «havadan sudan sohbet»): Norveçlilerle bugün konuşabileceğin konular ve hazır cümleler. Üstteki düğmelerle önceki günlerin konularına ve hiç eskimeyen konulara («Her zaman») geçersin; başlığa dokununca cümleler açılır.</li><li><b>Günün kelimesi</b>: haberlerimizden seçilen Norveççe kelimeyi 6 denemede bulursun. Yeşil harfin yeri doğrudur, sarı harf kelimede başka yerdedir, gri harf kelimede yoktur. Bir kutuya dokunup harfi oraya yazabilirsin. İpucu alabilir ya da kelimeyi doğrudan gösterebilirsin. Her gece yeni bir kelime gelir.</li><li><b>Günün 3 sorusu</b>: o günün haberlerinden bir dakikalık küçük quiz.</li><li><b>Tarihte bugün</b>: aynı tarihte geçmişte neler olmuş? Her gün çoğu Norveç'ten birkaç olay, Türkçe ve basit Norveççe. Haberlerin arasında ve Öğren sayfasında; önceki günler de orada.</li><li><b>Öğren</b>: günün kelimesi, günün 3 sorusu, tarihte bugün, haftalık quiz, kelime arşivi ve kendi kelime listen.</li><li><b>Kaç adaşın var?</b>: Öğren sayfasında. Bir ad ya da soyadı yazarsın, Norveç'te kaç kişide olduğunu görürsün. Sayılar Norveç istatistik kurumu SSB'den, yılda bir yenilenir. Yazdığın isim cihazından çıkmaz, saklanmaz.</li><li><b>Keşfet</b>: Haberler sayfasının üstündeki 🔍 düğmesi. Eski yeni bütün haberlerde kelime, konu, yer ya da kişi adıyla ararsın; istersen gün de seçersin.</li><li><b>Paylaş</b>: haberin üstündeki ya da altındaki düğmeyle haberi arkadaşlarına gönderirsin.</li></ul>
+      <ul><li><b>Haberler</b>: bütün haberler tek akışta. Son güncellemede eklenenler en üstte, önceki güncellemeler altında. Haberin üstündeki saat, orijinal haberin yayınlandığı saattir. Üstteki düğmelerle Norveç, Agder ya da Dünya haberlerini süzebilirsin.</li><li><b>Habere dokununca</b>: Türkçe özet, arka plan (Bakgrunn), basit Norveççe metin, önemli kelimeler ve orijinal haberin linki açılır. En altta ilgili ya da sıradaki haberler durur. Geri dönünce kaldığın yerden devam edersin.</li><li><b>Günün dosyası</b>: her gün bir haberi uzun ve ayrıntılı anlatırız. Haberlerin arasında ve Öğren sayfasında bulursun.</li><li><b>Bu beni nasıl etkiler?</b>: hak, para ve iş haberlerinde kısa soru ve cevaplar; kimler için geçerli, ne zaman başlıyor, nereye başvurulur. Bilgiler resmi kaynaklardan alınır.</li><li><b>Günün köşe yazısı</b>: her sabah Norveç basınındaki görüş yazılarından birini seçer, Türkçe ve basit Norveççe özetleriz. Yazarın adı ve yazının aslı her zaman verilir. Görüşler yazara aittir, sitenin görüşü değildir. Eskileri Öğren sayfasında, «Köşe yazıları» altında.</li><li><b>Småprat</b> (Norveççede «havadan sudan sohbet»): Norveçlilerle bugün konuşabileceğin konular ve hazır cümleler. Üstteki düğmelerle önceki günlerin konularına ve hiç eskimeyen konulara («Her zaman») geçersin; başlığa dokununca cümleler açılır.</li><li><b>Günün kelimesi</b>: haberlerimizden seçilen Norveççe kelimeyi 6 denemede bulursun. Yeşil harfin yeri doğrudur, sarı harf kelimede başka yerdedir, gri harf kelimede yoktur. Bir kutuya dokunup harfi oraya yazabilirsin. İpucu alabilir ya da kelimeyi doğrudan gösterebilirsin. Her gece yeni bir kelime gelir.</li><li><b>Günün 3 sorusu</b>: o günün haberlerinden bir dakikalık küçük quiz.</li><li><b>Tarihte bugün</b>: aynı tarihte geçmişte neler olmuş? Her gün çoğu Norveç'ten birkaç olay, Türkçe ve basit Norveççe. Haberlerin arasında ve Öğren sayfasında; önceki günler de orada.</li><li><b>Rakamlarla Norveç</b>: her cuma bir konu; kira, maaş, nüfus gibi. Büyük bir sayı, grafikler ve tablolar, hepsi Norveç İstatistik Kurumu’nun (SSB) rakamlarıyla. «Kim ne kadar kazanıyor?» sayfasında mesleğini seçip ortadaki maaşı görürsün; seçimin hiçbir yere kaydedilmez.</li><li><b>Öğren</b>: günün kelimesi, günün 3 sorusu, tarihte bugün, rakamlarla Norveç, haftalık quiz, kelime arşivi ve kendi kelime listen.</li><li><b>Kaç adaşın var?</b>: Öğren sayfasında. Bir ad ya da soyadı yazarsın, Norveç'te kaç kişide olduğunu görürsün. Sayılar Norveç istatistik kurumu SSB'den, yılda bir yenilenir. Yazdığın isim cihazından çıkmaz, saklanmaz.</li><li><b>Keşfet</b>: Haberler sayfasının üstündeki 🔍 düğmesi. Eski yeni bütün haberlerde kelime, konu, yer ya da kişi adıyla ararsın; istersen gün de seçersin.</li><li><b>Paylaş</b>: haberin üstündeki ya da altındaki düğmeyle haberi arkadaşlarına gönderirsin.</li></ul>
       <h2>Kelimeler</h2>
       <p>İsimlerin artikeli parantez içinde (ör. <i>sluttpakke (en)</i>), fiiller «å» ile yazılır ve arşivde ayrı bölümde durur. Kelimeye dokununca Türkçesi açılır. Kelimenin haberde geçtiği cümlede kelime kalın yazılır.</p>
       <h2>Ne zaman yenilenir?</h2>
@@ -1656,7 +1827,7 @@
   // 2) Menü sekmeleri: başka sekmeden gelince o sekmede en son bakılan sayfa, kaldığı yerden açılır.
   //    Aynı sekmeye tekrar basınca: alt sayfadaysa sekmenin ana sayfasına (kaldığı yere), ana sayfadaysa en başa.
   history.scrollRestoration = "manual";
-  const OGREN = ["ogren", "gunun-kelimesi", "gunun-sorulari", "quiz", "kelimeler", "listem", "koseler", "tarihte-bugun", "isim", "hakkinda"];
+  const OGREN = ["ogren", "gunun-kelimesi", "gunun-sorulari", "quiz", "kelimeler", "listem", "koseler", "tarihte-bugun", "rakamlar", "maas", "plaka", "isim", "hakkinda"];
   const norm = h => (!h || h === "#" ? "#/" : h);
   const parca = h => norm(h).replace(/^#\/?/, "").split("/");
   const sekmeOf = h => { const r = parca(h)[0]; return r === "sohbet" ? "sohbet" : OGREN.includes(r) ? "ogren" : ""; };
@@ -1872,6 +2043,9 @@
       else if (r === "ogren") await renderOgren();
       else if (r === "koseler") await renderKoseler();
       else if (r === "tarihte-bugun") await renderTarihte();
+      else if (r === "rakamlar") await (arg ? renderRakam(arg) : renderRakamlar());
+      else if (r === "maas") await renderMaas();
+      else if (r === "plaka") await renderPlaka();
       else if (r === "gunun-kelimesi") await renderKelime();
       else if (r === "gunun-sorulari") await renderSorular();
       else if (r === "isim") renderIsim();
@@ -1907,9 +2081,9 @@
   window.addEventListener("hashchange", route);
   updateBadge();
   // Site yeni açıldığında (tarayıcı son sekmeyi hatırlasa bile) haber akışının başından başla.
-  // Sadece tek bir haberin, eski bir günün günün kelimesinin ya da isim aramasının linki olduğu gibi açılır (paylaşılan linkler).
+  // Sadece tek bir haberin, eski bir günün, günün kelimesinin, bir rakam konusunun; isim, maaş ya da plaka aracının linki olduğu gibi açılır (paylaşılan linkler).
   const first = location.hash.replace(/^#\/?/, "");
-  if (!yeriAl() && !/^(haber|norge|agder|verden)\/.+/.test(first) && !/^sayi\//.test(first) && !["gunun-kelimesi", "isim"].includes(first)) {
+  if (!yeriAl() && !/^(haber|norge|agder|verden)\/.+/.test(first) && !/^(sayi|rakamlar)\//.test(first) && !["gunun-kelimesi", "isim", "maas", "plaka"].includes(first)) {
     history.replaceState(null, "", location.pathname + location.search);
   }
   route();
