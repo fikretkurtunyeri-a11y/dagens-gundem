@@ -1,4 +1,4 @@
-# Özel konular: 25 Aralık 2026 – 2 Ocak 2027
+# Özel konular: 25 Aralık 2026'dan başlayarak (son konu 16 Şubat 2027)
 
 Fikret bu konuları onayladı ve **günlere yayılmasını** istedi (24 Aralık 2026): «hepsini yarın verirsen bir sonraki güne bir şey kalmayacak».
 
@@ -110,3 +110,20 @@ Fikret 24 Aralık 2026'da onayladı; gün 31 Aralık'tan buraya alındı, 31 Ara
 - Haberin `"arac": "plaka"` alanı kalsın: plaka aracını haberin içinde bu gösterir. Haber «Rakamlarla Norveç» türünde görünür ve Öğren'deki aynı adlı klasöre kendiliğinden düşer. Araç o güne kadar yalnızca `#/plaka` adresinden açılır.
 - Kaynaklar 24 Aralık'ta okundu (curl ile değil, WebFetch ile): [SNL](https://snl.no/norske_bilkjennetegn), [Statens vegvesen: harfler](https://www.vegvesen.no/kjoretoy/eie-og-vedlikeholde/skilt/skiltserier/), [kişisel plaka](https://www.vegvesen.no/kjoretoy/eie-og-vedlikeholde/skilt/personlig-skilt/). Yayından önce yalnızca kişisel plaka fiyatını (9.000 kron) son sayfadan yeniden kontrol et (yılbaşında değişmiş olabilir); açılmazsa fiyat cümlesini çıkar.
 - Eğlenceli haber sayılır (`eglence`), o sabahın eğlence payı budur.
+
+## 12 Ocak 2027 Salı – Günün dosyası: Yetişkinken liseye dönmek
+Fikret eğitim konularından birkaçının günün dosyası olmasını istedi (25 Aralık 2026). `dosya` alanıyla, tema `utdanning`, `"konular": ["hak"]`. Rakamlar 8 Ocak haberinde (Rakamlarla Norveç); burada tekrarlama, `ilgili` ile bağla. Burası «hakkım ne, nasıl başvurulur» yazısı. Aşağıdakiler 25 Aralık'ta WebFetch ile okundu, yazmadan önce yeniden aç.
+- [Karriere Agder, göçmenler için sayfa](https://agderfk.no/vare-tjenester/skole-og-opplaring/opplaring-for-voksne/karriere-agder/information-for-immigrants): ücretsiz danışmanlık, başvuru ve realkompetanse değerlendirmesi. Yetişkin lisesi için 25 yaş ve üstü, oturum izni, Agder'de kayıtlı adres, ilkokul-ortaokul (ya da dengi) belgesi ve İngilizce gerekiyor. Dersler Norveççe; önerilen seviye meslek için A2, genel lise için B1. Ofisler: Arendal, Kristiansand, Lyngdal. Son başvuru tarihi yazmıyordu: aynı sitedeki yetişkin eğitimi sayfasında ara, bulamazsan «sayfada yazmıyor» de.
+- 25 yaşından küçükler normal lise başvurusuna bakar (tarihler: `rakamlar-konular.md`, 15 Ocak).
+Bölüm önerisi: Kimler başvurabilir? / Hangi belgeler? / Norveççe ne kadar olmalı? / Genel lise mi meslek mi? / Realkompetanse nedir? / Arendal'da nereye gidilir? / Para nereden? (16 Şubat dosyasına kısa işaret)
+
+## 2 Şubat 2027 Salı – Günün dosyası: 23 yaşından sonra üniversiteye hangi yollardan girilir?
+`dosya` alanıyla, tema `utdanning`, `"konular": ["hak"]`. Rakamlar 29 Ocak haberinde; `ilgili` ile bağla. Realkompetanse için son gün 1 Mart, bu yüzden gecikmesin.
+- 2027 alımında 23/5 yerine 23/6: beş yıllık şart kalkıyor, o yıl en az 23 yaşını doldurmak ve altı temel ders gerekiyor. 2028 alımında yaş puanı ve başka ek puanlar kalkıyor. [Samordna opptak](https://www.samordnaopptak.no/universitet-og-hogskole/aktuelt/nye-regler-for-opptak-til-hoyere-utdanning.html)
+- Realkompetanse: 25 yaş ve üstü, genel lise yeterliliği olmayanlar. Başvuru 1 Şubat'ta açılıyor, realkompetanse 1 Mart, normal ve yurt dışı eğitimli başvuru 15 Nisan. [NTNU](https://www.ntnu.no/studier/opptak/grunnstudier) (sayfada yıl yazmıyordu, 2027 tarihlerini Samordna opptak'tan doğrula)
+- Türkiye'den lise ya da üniversite diploması olanlar için ayrı bölüm: şartları Samordna opptak ve HK-dir sayfasından oku; bulamadığını yazma.
+
+## 16 Şubat 2027 Salı – Günün dosyası: Okurken para: Lånekassen kimlere ne veriyor?
+`dosya` alanıyla, tema `okonomi`, `"konular": ["hak"]`. Tutarları o gün yeniden oku; aşağıdakiler 2026 rakamı.
+- 21 yaşından büyük mülteciler için özel kural: yetişkin ilkokulu-ortaokulu ya da lise okuyanda temel kredi bursa dönüşüyor, en çok üç yıl ve koruma kararından sonraki altı yıl içinde (çocuklularda süre sekiz yıla kadar uzayabiliyor). UDI'de mülteci statüsü gerekiyor, introduksjonsstønad ile aynı anda alınmıyor. **Bütün göçmenler için değil**, bunu açık yaz. [Lånekassen: flyktning over 21](https://lanekassen.no/nb-NO/stipend-og-lan/norge/videregaende-skole/videregaende-skole-med-studielan/flyktning-over-21/)
+- Öteki oturum türleri ve genel bilgi: [Ny i Norge](https://lanekassen.no/nb-NO/laresteder/veiledning/ny-i-norge/), [birkaç dilde sunumlar](https://lanekassen.no/nb-NO/laresteder/veiledning/ny-i-norge/brosjyrer-pa-flere-sprak/) (Türkçesi var mı bak), [2026–2027 için üç şey](https://lanekassen.no/nb-NO/hjelp-og-kontakt/tre-ting-du-ma-vite-om-stipend-og-lan-for-2026-2027/). Bu üçü henüz okunmadı.
