@@ -503,6 +503,7 @@
         <h1>${esc(a.tittel_tr)}</h1>
         <p class="no-title" lang="nb">${esc(a.tittel_no)}</p>
         ${a.tr.split(/\n+/).map(p => `<p class="tr-text">${esc(p)}</p>`).join("")}
+        ${aracView(a)}
         ${a.dosya ? dosyaView(a.dosya) : ""}
         ${a.etki ? etkiView(a.etki) : ""}
         ${a.bakgrunn ? `<details class="bg"><summary>Bakgrunn – arka plan ve neden önemli</summary>${paragraf(a.bakgrunn)}</details>` : ""}
@@ -612,6 +613,7 @@
     if (g) app.insertAdjacentHTML("beforeend", anketKart(g.dato, g.anket, true));
     app.insertAdjacentHTML("beforeend", devamView(a, (await getFeed()).haberler));
     anketKur(); tepkiKur(id); okunduSay(id);
+    await aracKur(a);
   }
 
   async function renderDay(d) {
@@ -826,12 +828,68 @@
     sonuc(); liste();
   }
 
+  // ---------- Haberin içindeki küçük araçlar ----------
+  // Haberdeki "arac" alanı, aracı haber metninin altında gösterir (izinli adlar scripts/build.py içinde).
+  const ARACLAR = { plaka: { html: plakaKutu, kur: plakaKur } };
+  const aracView = a => ARACLAR[a.arac] ? ARACLAR[a.arac].html() : "";
+  async function aracKur(a) { if (ARACLAR[a.arac]) await ARACLAR[a.arac].kur(); }
+
+  // Plaka aracı: iki harften arabanın ilk kaydedildiği yer. Harfler yalnızca sayfada kalır, hiçbir yere yazılmaz.
+  let plakaHarf = "";
+  const plakaTemiz = s => s.toUpperCase().replace(/[^A-Z]/g, "").slice(0, 2);
+  const plakaCipi = k => `<button data-plaka="${esc(k)}">${esc(k)}</button>`;
+  function plakaKutu() {
+    return `<section class="plaka-kutu" aria-label="Plaka aracı"><h2>Bu araba nereden?</h2><p>Plakanın ilk iki harfini yaz. Rakamlar gerekmez.</p>
+      <label class="plaka"><span class="pl-n" aria-hidden="true"><i></i>N</span><input value="${esc(plakaHarf)}" placeholder="PD" aria-label="Plakanın ilk iki harfi" autocomplete="off" autocapitalize="characters" autocorrect="off" spellcheck="false" enterkeyhint="done"><span class="pl-r" aria-hidden="true">12345</span></label>
+      <div class="pl-sonuc" role="status"></div>
+      <details class="rk-ac"><summary>Bütün harfler, yer yer</summary><div class="pl-liste"></div></details><div class="pl-kaynak"></div></section>`;
+  }
+  async function plakaKur() {
+    const kutu = app.querySelector(".plaka-kutu"), giris = kutu.querySelector("input"), sonuc = kutu.querySelector(".pl-sonuc");
+    const v = await getJSON("data/plakalar.json");
+    function goster() {
+      const k = plakaHarf, yerler = v.yerler.filter(y => y.kod.includes(k)), ozel = v.ozel.find(o => o.kod.includes(k));
+      const kart = (ikon, ad, alt, metin) => `<strong>${ikon} ${esc(ad)}</strong>${alt}<p>${metin}</p>`;
+      sonuc.className = "pl-sonuc" + (k.length === 2 && (yerler.length || ozel) ? " var" : "");
+      if (k.length < 2) sonuc.innerHTML = `<p>Örnek: ${["PD", "PN", "DK", "EL"].map(plakaCipi).join(" ")}</p>`;
+      else if (ozel) sonuc.innerHTML = kart(esc(ozel.ikon), ozel.ad, `<i lang="nb">${esc(ozel.no)}</i>`, esc(ozel.aciklama) + (v.eskiyer[k] ? ` Az sayıda eski arabada ise ${esc(v.eskiyer[k])} anlamına gelir.` : ""));
+      else if (yerler.length) {
+        const iller = [...new Set(yerler.map(y => y.il))].join(", "), ad = yerler.map(y => y.ad).join(" ya da ");
+        sonuc.innerHTML = kart("📍", ad, iller === ad ? "" : `<i>${esc(iller)}</i>`, `Araba büyük olasılıkla ilk kez ${yerler.length > 1 ? "bu iki yerden birinde" : "burada"} kaydedilmiş. Şimdiki sahibi başka yerde yaşıyor olabilir.`);
+      } else sonuc.innerHTML = `<p><b>${esc(k)}</b> listede yok. Harfleri kontrol et. Kişiye özel ya da yabancı bir plaka da olabilir.</p>`;
+    }
+    giris.oninput = () => {
+      const t = plakaTemiz(giris.value);
+      if (giris.value !== t) giris.value = t;
+      if (t !== plakaHarf) { plakaHarf = t; goster(); }
+    };
+    giris.onfocus = () => giris.select();
+    giris.onkeydown = e => { if (e.key === "Enter") giris.blur(); };
+    kutu.addEventListener("click", e => {
+      const b = e.target.closest("[data-plaka]");
+      if (!b) return;
+      giris.value = plakaHarf = b.dataset.plaka; goster();
+      if (b.closest(".pl-liste")) kutu.scrollIntoView({ block: "start" });
+    });
+    const iller = [...new Set(v.yerler.map(y => y.il))].sort((a, b) => (b === "Agder") - (a === "Agder")); // Agder önce, gerisi güneyden kuzeye
+    kutu.querySelector(".pl-liste").innerHTML = iller.map(il => `<h3>${esc(il)}</h3>${v.yerler.filter(y => y.il === il).map(y => `<div><b>${esc(y.ad)}</b><span>${y.kod.map(plakaCipi).join("")}</span></div>`).join("")}`).join("")
+      + `<h3>Yer göstermeyenler</h3>${v.ozel.map(o => `<div><b>${esc(o.ad)}</b><span>${o.kod.map(plakaCipi).join("")}</span></div>`).join("")}`;
+    kutu.querySelector(".pl-kaynak").innerHTML = kaynakSatiri(v.kaynaklar);
+    goster();
+  }
+  async function renderPlaka() {
+    const haber = (await getFeed()).haberler.find(a => a.arac === "plaka");
+    app.innerHTML = back + `<div class="sechead"><h1>🚗 Plaka nereden?</h1><p class="muted">Norveç plakasındaki iki harf çoğu zaman arabanın ilk kaydedildiği yeri anlatır. Yolda çocuklarla oynamak için de güzel.</p></div>${plakaKutu()}
+      ${haber ? `<p><a href="#/haber/${esc(haber.id)}">Haberi oku: ${esc(haber.tittel_tr)}</a></p>` : ""}`;
+    await plakaKur();
+  }
+
   async function renderOgren() {
     const n = listem.all().length, bugunN = bugunSorulacak().length;
     const idx = await getIndex(), is = await getIssue(idx.latest);
     const kelime = await gununKelimesi(), sorular = gununSorulari(is);
     const [dosya, ...eskiler] = (await getFeed()).haberler.filter(a => a.dosya).sort((a, b) => b.dato.localeCompare(a.dato));
-    const koseler = idx.issues.filter(i => i.kose);
+    const koseler = idx.issues.filter(i => i.kose), plaka = (await getFeed()).haberler.some(a => a.arac === "plaka"); // plaka kutusu haberiyle birlikte çıkar
     app.innerHTML = `<div class="sechead"><h1>🎓 Öğren</h1><p class="muted">Haberlerden Norveççe öğrenmek için araçlar.</p></div>
       <div class="gunluk">${kelime ? oyunKarti(kelime) : ""}${sorular.length ? soruKarti(is.dato, sorular) : ""}</div>
       ${await tbKart()}
@@ -846,6 +904,7 @@
         <a href="#/tarihte-bugun"><span class="ti">📜</span><b>Tarihte bugün</b><span>Bugünün ve önceki günlerin olayları</span></a>
         <a href="#/rakamlar"><span class="ti">🔢</span><b>Rakamlarla Norveç</b><span>Kira, maaş, nüfus: grafiklerle</span></a>
         <a href="#/maas"><span class="ti">💼</span><b>Kim ne kadar kazanıyor?</b><span>Mesleğini seç, maaşı gör</span></a>
+        ${plaka ? `<a href="#/plaka"><span class="ti">🚗</span><b>Plaka nereden?</b><span>İki harfi yaz, yerini gör</span></a>` : ""}
       </div>
       ${eskiler.length ? `<section class="kose-eski"><h2>Önceki dosyalar</h2><ul>${eskiler.slice(0, 7).map(a => `<li><a href="#/haber/${esc(a.id)}">${esc(a.tittel_tr)}</a> <span class="muted">${esc(trShort(a.dato))}, ${a.dosya} dakika</span></li>`).join("")}</ul></section>` : ""}`;
     const goster = app.querySelector("[data-goster]");
@@ -1695,7 +1754,7 @@
   // 2) Menü sekmeleri: başka sekmeden gelince o sekmede en son bakılan sayfa, kaldığı yerden açılır.
   //    Aynı sekmeye tekrar basınca: alt sayfadaysa sekmenin ana sayfasına (kaldığı yere), ana sayfadaysa en başa.
   history.scrollRestoration = "manual";
-  const OGREN = ["ogren", "gunun-kelimesi", "gunun-sorulari", "quiz", "kelimeler", "listem", "koseler", "tarihte-bugun", "rakamlar", "maas", "hakkinda"];
+  const OGREN = ["ogren", "gunun-kelimesi", "gunun-sorulari", "quiz", "kelimeler", "listem", "koseler", "tarihte-bugun", "rakamlar", "maas", "plaka", "hakkinda"];
   const norm = h => (!h || h === "#" ? "#/" : h);
   const parca = h => norm(h).replace(/^#\/?/, "").split("/");
   const sekmeOf = h => { const r = parca(h)[0]; return r === "sohbet" ? "sohbet" : OGREN.includes(r) ? "ogren" : ""; };
@@ -1913,6 +1972,7 @@
       else if (r === "tarihte-bugun") await renderTarihte();
       else if (r === "rakamlar") await (arg ? renderRakam(arg) : renderRakamlar());
       else if (r === "maas") await renderMaas();
+      else if (r === "plaka") await renderPlaka();
       else if (r === "gunun-kelimesi") await renderKelime();
       else if (r === "gunun-sorulari") await renderSorular();
       else if (r === "quiz") await renderQuiz();
@@ -1947,9 +2007,9 @@
   window.addEventListener("hashchange", route);
   updateBadge();
   // Site yeni açıldığında (tarayıcı son sekmeyi hatırlasa bile) haber akışının başından başla.
-  // Sadece tek bir haberin, eski bir günün günün kelimesinin, bir rakam konusunun ya da maaş aracının linki olduğu gibi açılır (paylaşılan linkler).
+  // Sadece tek bir haberin, eski bir günün günün kelimesinin, bir rakam konusunun maaş ya da plaka aracının linki olduğu gibi açılır (paylaşılan linkler).
   const first = location.hash.replace(/^#\/?/, "");
-  if (!yeriAl() && !/^(haber|norge|agder|verden)\/.+/.test(first) && !/^(sayi|rakamlar)\//.test(first) && first !== "gunun-kelimesi" && first !== "maas") {
+  if (!yeriAl() && !/^(haber|norge|agder|verden)\/.+/.test(first) && !/^(sayi|rakamlar)\//.test(first) && first !== "gunun-kelimesi" && first !== "maas" && first !== "plaka") {
     history.replaceState(null, "", location.pathname + location.search);
   }
   route();

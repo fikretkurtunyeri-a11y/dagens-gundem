@@ -1,4 +1,4 @@
-# Özel konular: 25–29 Aralık 2026
+# Özel konular: 25–31 Aralık 2026
 
 Fikret bu konuları onayladı ve **günlere yayılmasını** istedi (24 Aralık 2026): «hepsini yarın verirsen bir sonraki güne bir şey kalmayacak».
 
@@ -89,3 +89,9 @@ Henüz yazılmamış olanlar (24 Aralık'ta kaynaktan okundu):
 - 1 Şubat 2027 (ocak değil, tarihi ayrı ver): refakatsiz çocuklarda aile birleşimi (yukarıda, 26 Aralık) ve giriş vizesinin 90 gün yerine bir yıla kadar geçerli olabilmesi. Vizenin geçerliliği, Norveç'te kalma süresi demek değildir; sayfada ne yazıyorsa o kadarını yaz.
 
 Sitede zaten yazılanlar (yalnızca kısa hatırlatma): NAV tutarları `2026-12-23-nav-satser`, NAV üst itiraz `2026-12-24-nav-anke`, tercüman kuralı `2026-12-23-tolk`, Norgespris `2026-12-23-norgespris` (sipariş 5–20 Ocak), HMS kartı `2026-12-24-hms-kort`.
+
+## 31 Aralık Perşembe – Plakadaki harfler ne anlatıyor?
+Fikret 24 Aralık 2026'da onayladı. **Haber hazır**: `planlar/2026-12-31-bilskilt.json`. Sabah güncellemesinde nesneyi olduğu gibi bugünün `artikler` listesine kopyala, yalnızca `publisert`i ekle (o sabahın saati; build `eklendi`yi kendisi yazar).
+- Haberin `"arac": "plaka"` alanı kalsın: plaka aracını haberin içinde bu gösterir ve Öğren'deki «Plaka nereden?» kutusu da bu haberle birlikte ortaya çıkar. Araç o güne kadar yalnızca `#/plaka` adresinden açılır.
+- Kaynaklar 24 Aralık'ta okundu (curl ile değil, WebFetch ile): [SNL](https://snl.no/norske_bilkjennetegn), [Statens vegvesen: harfler](https://www.vegvesen.no/kjoretoy/eie-og-vedlikeholde/skilt/skiltserier/), [kişisel plaka](https://www.vegvesen.no/kjoretoy/eie-og-vedlikeholde/skilt/personlig-skilt/). Yayından önce yalnızca kişisel plaka fiyatını (9.000 kron) son sayfadan yeniden kontrol et; açılmazsa fiyat cümlesini çıkar.
+- Eğlenceli haber sayılır (`eglence`), o sabahın eğlence payı budur.
