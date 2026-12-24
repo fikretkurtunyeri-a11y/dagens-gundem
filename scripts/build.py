@@ -20,7 +20,7 @@ REQUIRED = ["id", "seksjon", "tema", "tittel_tr", "tittel_no", "tr", "bakgrunn",
 SITE = "https://dagensgundem.web.app/"  # paylaşılan adres; eski github.io adresi de aynı siteyi gösterir
 # Keşfet araması; assets/app.js içindeki KONU ve YER ile aynı olmalı.
 KONULAR = {"hak", "is", "suc", "siyaset", "toplum", "saglik", "egitim", "sanat", "spor", "ulasim", "teknoloji", "savas", "eglence"}
-ARACLAR = {"plaka"}  # haberin içinde gösterilen araçlar ("arac"); assets/app.js içindeki ARACLAR ile aynı olmalı
+ARACLAR = {"isim", "plaka"}  # haberin içinde gösterilen araçlar ("arac"); assets/app.js içindeki ARACLAR ile aynı olmalı
 YERLER = {"agder", "arendal", "grimstad", "lillesand", "kristiansand", "tvedestrand", "risor", "froland",
           "birkenes", "amli", "gjerstad", "vegarshei"}
 # Günün köşe yazısı ("kose", dosyanın en üst düzeyinde); id her zaman <dato>-kose
@@ -265,23 +265,26 @@ def build_share_pages(issues, rakamlar):
 </head><body><p><a href="{to}">{e(a['tittel_tr'])}</a></p></body></html>
 """, encoding="utf-8")
             keep.add(f"{a['id']}.html")
-    # Delt resultat fra ordspillet: egen tittel og bilde i WhatsApp
-    to, tittel = "../#/gunun-kelimesi", "Günün kelimesini bulabilir misin?"
-    tekst = "Haberlerden seçilen Norveççe kelimeyi 6 denemede bul. Her gün yeni bir kelime."
-    (out / "gunun-kelimesi.html").write_text(f"""<!DOCTYPE html>
+    # Delt resultat fra ordspillet og navnesøket: egen tittel og bilde i WhatsApp
+    for side, tittel, tekst in [
+        ("gunun-kelimesi", "Günün kelimesini bulabilir misin?", "Haberlerden seçilen Norveççe kelimeyi 6 denemede bul. Her gün yeni bir kelime."),
+        ("isim", "Norveç'te kaç adaşın var?", "Adını yaz, Norveç'te kaç kişide olduğunu gör."),
+    ]:
+        to = f"../#/{side}"
+        (out / f"{side}.html").write_text(f"""<!DOCTYPE html>
 <html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{tittel} – Dagens Gündem</title>
 <meta name="description" content="{tekst}">
 <meta property="og:type" content="website"><meta property="og:site_name" content="Dagens Gündem">
 <meta property="og:title" content="{tittel}">
 <meta property="og:description" content="{tekst}">
-<meta property="og:url" content="{SITE}h/gunun-kelimesi.html">
-<meta property="og:image" content="{SITE}assets/paylas/gunun-kelimesi.jpg">
+<meta property="og:url" content="{SITE}h/{side}.html">
+<meta property="og:image" content="{SITE}assets/paylas/{side}.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <script>location.replace("{to}")</script>
 </head><body><p><a href="{to}">{tittel}</a></p></body></html>
 """, encoding="utf-8")
-    keep.add("gunun-kelimesi.html")
+        keep.add(f"{side}.html")
     for r in rakamlar:
         ad, to = f"rakam-{r['gun']}.html", f"../#/rakamlar/{r['gun']}"
         ozet = f"{r['sayi']:,} {r['birim']}: ".translate(str.maketrans(",.", ".,")) + f"{r['sayi_tr']}. Grafikler ve tablolarla."

@@ -450,6 +450,15 @@
     catch (err) { prompt("Haberin linki:", url); }
   });
 
+  async function metinPaylas(metin, url) { // oyun ve isim araması sonucu
+    if (navigator.share) {
+      try { await navigator.share({ text: metin, url }); return; }
+      catch (err) { if (err.name === "AbortError") return; } // okur vazgeçti
+    }
+    try { await navigator.clipboard.writeText(metin + "\n" + url); toast("Sonuç kopyalandı"); }
+    catch (err) { toast("Kopyalanamadı, WhatsApp düğmesini dene"); }
+  }
+
   // ---------- derin içerik: günün dosyası, «Bu beni nasıl etkiler?», ilgili haberler ----------
   const kaynakSatiri = l => `<p class="d-kaynak">Kaynak: ${l.map(k => `<a href="${esc(safeUrl(k.url))}" target="_blank" rel="noopener">${esc(k.navn)} ↗</a>`).join(", ")}</p>`;
   const paragraf = s => String(s).split("\n").filter(x => x.trim()).map(x => `<p>${esc(x)}</p>`).join("");
@@ -830,7 +839,7 @@
 
   // ---------- Haberin içindeki küçük araçlar ----------
   // Haberdeki "arac" alanı, aracı haber metninin altında gösterir (izinli adlar scripts/build.py içinde).
-  const ARACLAR = { plaka: { html: plakaKutu, kur: plakaKur } };
+  const ARACLAR = { plaka: { html: plakaKutu, kur: plakaKur }, isim: { html: () => `<div class="isim"></div>`, kur: () => isimKur(app.querySelector(".isim")) } };
   const aracView = a => ARACLAR[a.arac] ? ARACLAR[a.arac].html() : "";
   async function aracKur(a) { try { if (ARACLAR[a.arac]) await ARACLAR[a.arac].kur(); } catch (e) { toast("Araç yüklenemedi, sayfayı yenilemeyi dene"); } } // araç açılmasa da haber okunur
 
@@ -905,6 +914,7 @@
         <a href="#/tarihte-bugun"><span class="ti">📜</span><b>Tarihte bugün</b><span>Bugünün ve önceki günlerin olayları</span></a>
         <a href="#/rakamlar"><span class="ti">🔢</span><b>Rakamlarla Norveç</b><span>Kira, maaş, nüfus: grafiklerle</span></a>
         <a href="#/maas"><span class="ti">💼</span><b>Kim ne kadar kazanıyor?</b><span>Mesleğini seç, maaşı gör</span></a>
+        <a href="#/isim"><span class="ti">👤</span><b>Kaç adaşın var?</b><span>Adını yaz, Norveç'te kaç kişide olduğunu gör</span></a>
         ${plaka ? `<a href="#/plaka"><span class="ti">🚗</span><b>Plaka nereden?</b><span>İki harfi yaz, yerini gör</span></a>` : ""}
       </div>
       ${eskiler.length ? `<section class="kose-eski"><h2>Önceki dosyalar</h2><ul>${eskiler.slice(0, 7).map(a => `<li><a href="#/haber/${esc(a.id)}">${esc(a.tittel_tr)}</a> <span class="muted">${esc(trShort(a.dato))}, ${a.dosya} dakika</span></li>`).join("")}</ul></section>` : ""}`;
@@ -1495,14 +1505,7 @@
         ${oynandi ? `<div class="paylas"><span>Sonucunu gönder. Kelime görünmez, yalnızca renkler gider.</span><a class="btn wa" href="${esc("https://wa.me/?text=" + encodeURIComponent(metin + "\n" + oyunUrl()))}" target="_blank" rel="noopener">WhatsApp</a><button class="btn alt" data-oyunpay>Paylaş</button></div>` : ""}
         <p class="muted oyun-yarin">Gece yarısından sonra yeni bir kelime gelir.</p></div>`;
       const p = el("[data-oyunpay]");
-      if (p) p.onclick = async () => {
-        if (navigator.share) {
-          try { await navigator.share({ text: metin, url: oyunUrl() }); return; }
-          catch (err) { if (err.name === "AbortError") return; } // okur vazgeçti
-        }
-        try { await navigator.clipboard.writeText(metin + "\n" + oyunUrl()); toast("Sonuç kopyalandı"); }
-        catch (err) { toast("Kopyalanamadı, WhatsApp düğmesini dene"); }
-      };
+      if (p) p.onclick = () => metinPaylas(metin, oyunUrl());
       if (simdi) { kaydiran.scrollTo({ top: 0, behavior: "instant" }); el("h1").focus({ preventScroll: true }); }
     }
   }
@@ -1513,6 +1516,75 @@
     const h = ozel || (e.key.length === 1 ? e.key.toLocaleUpperCase("nb").replace("İ", "I") : "");
     if (ozel || /^[A-ZÆØÅ]$/.test(h)) { e.preventDefault(); oyunTusu(h); }
   });
+
+  // ---------- isim araması: «Kaç adaşın var?» ----------
+  // data/isim.json: SSB'nin sayıları (scripts/isim.py). Arama cihazda yapılır; yazılan isim adrese, sayaca ya da başka bir yere yazılmaz.
+  const isimUrl = () => new URL("h/isim.html", DG_SITE).href;
+  const TR_HARF = { "ç": "c", "ş": "s", "ğ": "g", "ı": "i", "ü": "u" };
+  // SSB'nin yazışı. ö orada ø ya da o olur; ø, æ, å olduğu gibi kalır.
+  const ssbYaz = (s, o) => s.replace(/[İI]/g, "i").toLowerCase().normalize("NFC").replace(/[çşğıü]/g, c => TR_HARF[c]).replace(/ö/g, o).replace(/ä/g, "æ")
+    .replace(/[^æøå]/g, c => c.normalize("NFD").replace(/\p{M}/gu, "")).toUpperCase();
+  const basHarf = (s, dil) => s.toLocaleLowerCase(dil).replace(/(^|[\s-])(\p{L})/gu, (_, a, b) => a + b.toLocaleUpperCase(dil));
+  const isimToplam = v => (v[0] || 0) + (v[1] || 0) + (v[2] || 0);
+  function isimBul(veri, yazilan) { // { ad, kayit, v, benzer } ya da { ad, yok }
+    if (!veri.grup) { // aynı adın değişik yazılışları: Ozlem, Øzlem
+      veri.grup = new Map();
+      for (const k in veri.adlar) { const g = sade(k).trim(); veri.grup.set(g, [...(veri.grup.get(g) || []), k]); }
+    }
+    const ad = basHarf(yazilan, /[çşğıöüİ]/i.test(yazilan) ? "tr" : "nb");
+    const tam = [...new Set([ssbYaz(yazilan, "ø"), ssbYaz(yazilan, "o")])];
+    const cok = l => l.sort((a, b) => isimToplam(veri.adlar[b]) - isimToplam(veri.adlar[a]));
+    const grup = cok((veri.grup.get(sade(yazilan).trim()) || []).slice()), k = cok(tam.filter(x => veri.adlar[x]))[0] || grup[0];
+    if (!k) return { ad, yok: tam.every(x => veri.yok.includes(x)) };
+    return { ad, k, v: veri.adlar[k], benzer: grup.filter(x => x !== k) };
+  }
+  // Çoktan aza: [[sayı, "erkeğin adı", önceki sayı, önceki yıl], …]
+  const isimSatirlari = (veri, v) => ["kadının adı", "erkeğin adı", "kişinin soyadı"].map((ne, i) => [v[i] || 0, ne, v[i + 3] || 0, i < 2 ? veri.once.ad : veri.once.soyad]).filter(x => x[0]).sort((a, b) => b[0] - a[0]);
+  function isimSonucu(veri, x) {
+    if (!x.k) return `<section class="isim-sonuc"><h2>${esc(x.ad)}</h2>${x.yok
+      ? `<p><b>Norveç'te çok nadir bir isim.</b> SSB'nin aramasında çıkmıyor; bu, onu en fazla 3 kişinin taşıdığı anlamına gelir.</p>`
+      : `<p>Bu isim listemizde yok. Yazılışını bir kontrol et. Doğruysa Norveç'te büyük ihtimalle 200'den az kişide var.</p>`}</section>`;
+    const [ilk, ...diger] = isimSatirlari(veri, x.v), kayit = basHarf(x.k, "nb");
+    const once = s => s[2] ? ` <span class="muted">${s[3]} sonunda ${sayi(s[2])} kişiydi.</span>` : "";
+    return `<section class="isim-sonuc"><p class="isim-buyuk"><b>${sayi(ilk[0])}</b> ${ilk[1]} <strong>${esc(x.ad)}</strong></p>
+      ${ilk[2] ? `<p>${once(ilk)}</p>` : ""}
+      ${diger.length ? `<ul>${diger.map(s => `<li><b>${sayi(s[0])}</b> ${s[1]} ${esc(x.ad)}.${once(s)}</li>`).join("")}</ul>` : ""}
+      ${kayit !== x.ad ? `<p class="muted">SSB'nin listesinde «${esc(kayit)}» diye geçiyor.</p>` : ""}
+      ${x.benzer.length ? `<p><span class="muted">Başka yazılışlar:</span> ${x.benzer.slice(0, 4).map(b => { const s = isimSatirlari(veri, veri.adlar[b])[0]; return `${sayi(s[0])} ${s[1]} ${esc(basHarf(b, "nb"))}`; }).join(", ")}.</p>` : ""}</section>`;
+  }
+  function isimKur(kutu) {
+    kutu.innerHTML = `<form class="isim-form"><label for="isim-ad">Bir ad ya da soyadı yaz</label><div><input id="isim-ad" type="text" maxlength="60" autocomplete="off" autocapitalize="words" autocorrect="off" spellcheck="false" enterkeyhint="search"><button class="btn">Bul</button></div></form>
+      <div class="isim-ornek" role="group" aria-label="Örnek isimler">${["Mehmet", "Ayşe", "Özlem", "Yılmaz"].map(a => `<button type="button" class="chip" data-ornek>${a}</button>`).join("")}</div>
+      <div class="isim-cevap" role="status"></div>
+      <p class="muted isim-not">Sen paylaşmadıkça yazdığın isim cihazından çıkmaz, saklanmaz.</p>`;
+    const el = s => kutu.querySelector(s), giris = el("input"), cevap = el(".isim-cevap");
+    const indir = () => getJSON("data/isim.json");
+    indir().catch(() => {}); // önceden insin, cevap hemen gelsin
+    let paylasilan = "";
+    async function bul() {
+      const yazilan = giris.value.replace(/[^\p{L}\p{M}\s'-]/gu, " ").replace(/\s+/g, " ").trim();
+      if (!yazilan) { giris.focus(); return; }
+      let veri;
+      try { veri = await indir(); } catch (e) { cevap.innerHTML = `<p>İsim listesi yüklenemedi. İnternetini kontrol edip yeniden dene.</p>`; return; }
+      const butun = isimBul(veri, yazilan), parcalar = yazilan.split(/[\s-]+/).filter(Boolean);
+      const l = butun.k || parcalar.length < 2 ? [butun] : [...new Set(parcalar)].slice(0, 4).map(p => isimBul(veri, p));
+      const bulunan = l.filter(x => x.k);
+      paylasilan = bulunan.length ? `Norveç'te ${bulunan.map(x => { const s = isimSatirlari(veri, x.v)[0]; return `${sayi(s[0])} ${s[1]} ${x.ad}`; }).join(", ")}. Senin kaç adaşın var?` : "Norveç'te kaç adaşın var? Adını yaz, gör.";
+      cevap.innerHTML = l.map(x => isimSonucu(veri, x)).join("") +
+        `<p class="muted isim-not">${veri.yil} sonu. Kaynak: <a href="https://www.ssb.no/navn" target="_blank" rel="noopener">SSB ↗</a> (CC BY 4.0). Birden fazla adı olanların yalnızca ilk adı sayılır.</p>
+        <div class="paylas"><span>Arkadaşın da kendi adına baksın</span><a class="btn wa" href="${esc("https://wa.me/?text=" + encodeURIComponent(paylasilan + "\n" + isimUrl()))}" target="_blank" rel="noopener">WhatsApp</a><button type="button" class="btn alt" data-isimpay>Paylaş</button></div>`;
+    }
+    el("form").onsubmit = e => { e.preventDefault(); giris.blur(); bul(); }; // klavye kapansın, sonuç görünsün
+    kutu.addEventListener("click", e => {
+      const o = e.target.closest("[data-ornek]");
+      if (o) { giris.value = o.textContent; bul(); }
+      if (e.target.closest("[data-isimpay]")) metinPaylas(paylasilan, isimUrl());
+    });
+  }
+  function renderIsim() {
+    app.innerHTML = back + `<div class="sechead"><h1>👤 Norveç'te kaç adaşın var?</h1><p class="muted">Kendi adını, soyadını ya da bir arkadaşının adını ara.</p></div><div class="isim"></div>`;
+    isimKur(app.querySelector(".isim"));
+  }
 
   // ---------- günün 3 sorusu ----------
   // Sabah güncellemesinin haberlerinden, her bölgeden bir soru; öğlen ve akşam eklenenler soruları değiştirmez.
@@ -1638,7 +1710,7 @@
     app.innerHTML = back + `<div class="prose"><div class="sechead"><h1>ℹ️ Hakkında</h1></div>
       <p><b>Dagens Gündem</b>, Norveç'te yaşayan Türkçe konuşanlar için yarı Türkçe yarı Norveççe bir haber sitesidir. Amaç: Norveç, Agder (Arendal, Grimstad, Lillesand, Kristiansand, Tvedestrand, Risør ve çevresi) ve dünya gündemini takip etmek, Norveçlilerle bu konularda sohbet edebilmek ve bu arada Norveççeyi geliştirmek.</p>
       <h2>Nasıl kullanılır?</h2>
-      <ul><li><b>Haberler</b>: bütün haberler tek akışta. Son güncellemede eklenenler en üstte, önceki güncellemeler altında. Haberin üstündeki saat, orijinal haberin yayınlandığı saattir. Üstteki düğmelerle Norveç, Agder ya da Dünya haberlerini süzebilirsin.</li><li><b>Habere dokununca</b>: Türkçe özet, arka plan (Bakgrunn), basit Norveççe metin, önemli kelimeler ve orijinal haberin linki açılır. En altta ilgili ya da sıradaki haberler durur. Geri dönünce kaldığın yerden devam edersin.</li><li><b>Günün dosyası</b>: her gün bir haberi uzun ve ayrıntılı anlatırız. Haberlerin arasında ve Öğren sayfasında bulursun.</li><li><b>Bu beni nasıl etkiler?</b>: hak, para ve iş haberlerinde kısa soru ve cevaplar; kimler için geçerli, ne zaman başlıyor, nereye başvurulur. Bilgiler resmi kaynaklardan alınır.</li><li><b>Günün köşe yazısı</b>: her sabah Norveç basınındaki görüş yazılarından birini seçer, Türkçe ve basit Norveççe özetleriz. Yazarın adı ve yazının aslı her zaman verilir. Görüşler yazara aittir, sitenin görüşü değildir. Eskileri Öğren sayfasında, «Köşe yazıları» altında.</li><li><b>Småprat</b> (Norveççede «havadan sudan sohbet»): Norveçlilerle bugün konuşabileceğin konular ve hazır cümleler. Üstteki düğmelerle önceki günlerin konularına ve hiç eskimeyen konulara («Her zaman») geçersin; başlığa dokununca cümleler açılır.</li><li><b>Günün kelimesi</b>: haberlerimizden seçilen Norveççe kelimeyi 6 denemede bulursun. Yeşil harfin yeri doğrudur, sarı harf kelimede başka yerdedir, gri harf kelimede yoktur. Bir kutuya dokunup harfi oraya yazabilirsin. İpucu alabilir ya da kelimeyi doğrudan gösterebilirsin. Her gece yeni bir kelime gelir.</li><li><b>Günün 3 sorusu</b>: o günün haberlerinden bir dakikalık küçük quiz.</li><li><b>Tarihte bugün</b>: aynı tarihte geçmişte neler olmuş? Her gün çoğu Norveç'ten birkaç olay, Türkçe ve basit Norveççe. Haberlerin arasında ve Öğren sayfasında; önceki günler de orada.</li><li><b>Rakamlarla Norveç</b>: her cuma bir konu; kira, maaş, nüfus gibi. Büyük bir sayı, grafikler ve tablolar, hepsi Norveç İstatistik Kurumu’nun (SSB) rakamlarıyla. «Kim ne kadar kazanıyor?» sayfasında mesleğini seçip ortadaki maaşı görürsün; seçimin hiçbir yere kaydedilmez.</li><li><b>Öğren</b>: günün kelimesi, günün 3 sorusu, tarihte bugün, rakamlarla Norveç, haftalık quiz, kelime arşivi ve kendi kelime listen.</li><li><b>Keşfet</b>: Haberler sayfasının üstündeki 🔍 düğmesi. Eski yeni bütün haberlerde kelime, konu, yer ya da kişi adıyla ararsın; istersen gün de seçersin.</li><li><b>Paylaş</b>: haberin üstündeki ya da altındaki düğmeyle haberi arkadaşlarına gönderirsin.</li></ul>
+      <ul><li><b>Haberler</b>: bütün haberler tek akışta. Son güncellemede eklenenler en üstte, önceki güncellemeler altında. Haberin üstündeki saat, orijinal haberin yayınlandığı saattir. Üstteki düğmelerle Norveç, Agder ya da Dünya haberlerini süzebilirsin.</li><li><b>Habere dokununca</b>: Türkçe özet, arka plan (Bakgrunn), basit Norveççe metin, önemli kelimeler ve orijinal haberin linki açılır. En altta ilgili ya da sıradaki haberler durur. Geri dönünce kaldığın yerden devam edersin.</li><li><b>Günün dosyası</b>: her gün bir haberi uzun ve ayrıntılı anlatırız. Haberlerin arasında ve Öğren sayfasında bulursun.</li><li><b>Bu beni nasıl etkiler?</b>: hak, para ve iş haberlerinde kısa soru ve cevaplar; kimler için geçerli, ne zaman başlıyor, nereye başvurulur. Bilgiler resmi kaynaklardan alınır.</li><li><b>Günün köşe yazısı</b>: her sabah Norveç basınındaki görüş yazılarından birini seçer, Türkçe ve basit Norveççe özetleriz. Yazarın adı ve yazının aslı her zaman verilir. Görüşler yazara aittir, sitenin görüşü değildir. Eskileri Öğren sayfasında, «Köşe yazıları» altında.</li><li><b>Småprat</b> (Norveççede «havadan sudan sohbet»): Norveçlilerle bugün konuşabileceğin konular ve hazır cümleler. Üstteki düğmelerle önceki günlerin konularına ve hiç eskimeyen konulara («Her zaman») geçersin; başlığa dokununca cümleler açılır.</li><li><b>Günün kelimesi</b>: haberlerimizden seçilen Norveççe kelimeyi 6 denemede bulursun. Yeşil harfin yeri doğrudur, sarı harf kelimede başka yerdedir, gri harf kelimede yoktur. Bir kutuya dokunup harfi oraya yazabilirsin. İpucu alabilir ya da kelimeyi doğrudan gösterebilirsin. Her gece yeni bir kelime gelir.</li><li><b>Günün 3 sorusu</b>: o günün haberlerinden bir dakikalık küçük quiz.</li><li><b>Tarihte bugün</b>: aynı tarihte geçmişte neler olmuş? Her gün çoğu Norveç'ten birkaç olay, Türkçe ve basit Norveççe. Haberlerin arasında ve Öğren sayfasında; önceki günler de orada.</li><li><b>Rakamlarla Norveç</b>: her cuma bir konu; kira, maaş, nüfus gibi. Büyük bir sayı, grafikler ve tablolar, hepsi Norveç İstatistik Kurumu’nun (SSB) rakamlarıyla. «Kim ne kadar kazanıyor?» sayfasında mesleğini seçip ortadaki maaşı görürsün; seçimin hiçbir yere kaydedilmez.</li><li><b>Öğren</b>: günün kelimesi, günün 3 sorusu, tarihte bugün, rakamlarla Norveç, haftalık quiz, kelime arşivi ve kendi kelime listen.</li><li><b>Kaç adaşın var?</b>: Öğren sayfasında. Bir ad ya da soyadı yazarsın, Norveç'te kaç kişide olduğunu görürsün. Sayılar Norveç istatistik kurumu SSB'den, yılda bir yenilenir. Yazdığın isim cihazından çıkmaz, saklanmaz.</li><li><b>Keşfet</b>: Haberler sayfasının üstündeki 🔍 düğmesi. Eski yeni bütün haberlerde kelime, konu, yer ya da kişi adıyla ararsın; istersen gün de seçersin.</li><li><b>Paylaş</b>: haberin üstündeki ya da altındaki düğmeyle haberi arkadaşlarına gönderirsin.</li></ul>
       <h2>Kelimeler</h2>
       <p>İsimlerin artikeli parantez içinde (ör. <i>sluttpakke (en)</i>), fiiller «å» ile yazılır ve arşivde ayrı bölümde durur. Kelimeye dokununca Türkçesi açılır. Kelimenin haberde geçtiği cümlede kelime kalın yazılır.</p>
       <h2>Ne zaman yenilenir?</h2>
@@ -1755,7 +1827,7 @@
   // 2) Menü sekmeleri: başka sekmeden gelince o sekmede en son bakılan sayfa, kaldığı yerden açılır.
   //    Aynı sekmeye tekrar basınca: alt sayfadaysa sekmenin ana sayfasına (kaldığı yere), ana sayfadaysa en başa.
   history.scrollRestoration = "manual";
-  const OGREN = ["ogren", "gunun-kelimesi", "gunun-sorulari", "quiz", "kelimeler", "listem", "koseler", "tarihte-bugun", "rakamlar", "maas", "plaka", "hakkinda"];
+  const OGREN = ["ogren", "gunun-kelimesi", "gunun-sorulari", "quiz", "kelimeler", "listem", "koseler", "tarihte-bugun", "rakamlar", "maas", "plaka", "isim", "hakkinda"];
   const norm = h => (!h || h === "#" ? "#/" : h);
   const parca = h => norm(h).replace(/^#\/?/, "").split("/");
   const sekmeOf = h => { const r = parca(h)[0]; return r === "sohbet" ? "sohbet" : OGREN.includes(r) ? "ogren" : ""; };
@@ -1780,7 +1852,7 @@
     if (!acik) return;
     const k = yerYaz();
     // Yarım kalan quiz, açılmış kelimeler, arama gibi şeyler olduğu gibi saklanır
-    if (app.querySelector(".story, .quiz-box, .search, .flash, .fson, .prat-sat")) { k.dom = document.createDocumentFragment(); k.dom.append(...app.childNodes); }
+    if (app.querySelector(".story, .quiz-box, .search, .isim, .flash, .fson, .prat-sat")) { k.dom = document.createDocumentFragment(); k.dom.append(...app.childNodes); }
     const tut = Object.values(sekmeler).flatMap(x => [x.son, x.ana]);
     Object.keys(depo).forEach(h => { if (!tut.includes(h)) delete depo[h]; });
     acik = null;
@@ -1976,6 +2048,7 @@
       else if (r === "plaka") await renderPlaka();
       else if (r === "gunun-kelimesi") await renderKelime();
       else if (r === "gunun-sorulari") await renderSorular();
+      else if (r === "isim") renderIsim();
       else if (r === "quiz") await renderQuiz();
       else if (r === "kelimeler") await renderWords(arg);
       else if (r === "listem") { if (arg === "kart") renderKart(); else renderListem(); }
@@ -2008,9 +2081,9 @@
   window.addEventListener("hashchange", route);
   updateBadge();
   // Site yeni açıldığında (tarayıcı son sekmeyi hatırlasa bile) haber akışının başından başla.
-  // Sadece tek bir haberin, eski bir günün günün kelimesinin, bir rakam konusunun maaş ya da plaka aracının linki olduğu gibi açılır (paylaşılan linkler).
+  // Sadece tek bir haberin, eski bir günün, günün kelimesinin, bir rakam konusunun; isim, maaş ya da plaka aracının linki olduğu gibi açılır (paylaşılan linkler).
   const first = location.hash.replace(/^#\/?/, "");
-  if (!yeriAl() && !/^(haber|norge|agder|verden)\/.+/.test(first) && !/^(sayi|rakamlar)\//.test(first) && first !== "gunun-kelimesi" && first !== "maas" && first !== "plaka") {
+  if (!yeriAl() && !/^(haber|norge|agder|verden)\/.+/.test(first) && !/^(sayi|rakamlar)\//.test(first) && !["gunun-kelimesi", "isim", "maas", "plaka"].includes(first)) {
     history.replaceState(null, "", location.pathname + location.search);
   }
   route();
