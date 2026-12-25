@@ -2,6 +2,7 @@
  "gun": "2026-12-28",
  "sira": 2,
  "ikon": "📋",
+ "seksjon": "norge",
  "tema": "rett",
  "tittel_tr": "Bizi ilgilendirenler: 2026’da değişen 10 kural",
  "tittel_no": "Ti nye regler i 2026",
@@ -17,6 +18,7 @@
  "olaylar": [
   {
    "tarih": "1 Ocak",
+   "ne_zaman": "2026-01-01",
    "tema": "rett",
    "tittel_tr": "Çocukların oturum başvurusuna ücret geldi",
    "tittel_no": "Gebyr for barn som søker opphold",
@@ -38,6 +40,7 @@
   },
   {
    "tarih": "1 Ocak",
+   "ne_zaman": "2026-01-01",
    "tema": "utdanning",
    "tittel_tr": "Introduksjonsprogram daha çok işe dönük oldu",
    "tittel_no": "Mer arbeid i introduksjonsprogrammet",
@@ -59,6 +62,7 @@
   },
   {
    "tarih": "22 Ocak",
+   "ne_zaman": "2026-01-22",
    "tema": "rett",
    "tittel_tr": "Suriyelilerin dosyaları yeniden açıldı",
    "tittel_no": "UDI behandler syriske søknader igjen",
@@ -80,6 +84,7 @@
   },
   {
    "tarih": "1 Şubat",
+   "ne_zaman": "2026-02-01",
    "tema": "okonomi",
    "tittel_tr": "Çocuk parası arttı",
    "tittel_no": "Barnetrygden gikk opp",
@@ -101,6 +106,7 @@
   },
   {
    "tarih": "12 Haziran",
+   "ne_zaman": "2026-06-12",
    "tema": "rett",
    "tittel_tr": "Avrupa’nın yeni iltica kuralları başladı",
    "tittel_no": "Nye europeiske asylregler",
@@ -122,6 +128,7 @@
   },
   {
    "tarih": "15 Haziran",
+   "ne_zaman": "2026-06-15",
    "tema": "okonomi",
    "tittel_tr": "Oto sektörüne asgari ücret geldi",
    "tittel_no": "Minstelønn i bilbransjen",
@@ -143,6 +150,7 @@
   },
   {
    "tarih": "1 Temmuz",
+   "ne_zaman": "2026-07-01",
    "tema": "rett",
    "tittel_tr": "Tek başına çocuk büyütenlerin desteği daraldı",
    "tittel_no": "Færre får overgangsstønad",
@@ -164,6 +172,7 @@
   },
   {
    "tarih": "1 Temmuz",
+   "ne_zaman": "2026-07-01",
    "tema": "rett",
    "tittel_tr": "Ukraynalılar için kurallar değişti",
    "tittel_no": "Nye regler for flyktninger fra Ukraina",
@@ -185,6 +194,7 @@
   },
   {
    "tarih": "1 Ağustos",
+   "ne_zaman": "2026-08-01",
    "tema": "helse",
    "tittel_tr": "16 ve 17 yaşındakiler doktora para ödemiyor",
    "tittel_no": "Gratis lege til du er 18 år",
@@ -206,6 +216,7 @@
   },
   {
    "tarih": "1 Ağustos",
+   "ne_zaman": "2026-08-01",
    "tema": "utdanning",
    "tittel_tr": "Haftada 12 saat ücretsiz SFO artık yasal hak",
    "tittel_no": "Rett til 12 timer gratis SFO",
@@ -226,5 +237,6 @@
    }
   }
  ],
- "not": "Genel bilgidir, kurallar yeniden değişebilir. Kendi durumun için resmi sayfaya bak. Fotoğrafların bir kısmı olayın kendisini değil, o yeri ya da konuyu gösterir."
+ "not": "Genel bilgidir, kurallar yeniden değişebilir. Kendi durumun için resmi sayfaya bak. Fotoğrafların bir kısmı olayın kendisini değil, o yeri ya da konuyu gösterir.",
+ "kisa_ad": "📋 Kurallar"
 }

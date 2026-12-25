@@ -2,6 +2,7 @@
  "gun": "2026-12-29",
  "sira": 3,
  "ikon": "⚓",
+ "seksjon": "agder",
  "tema": "samfunn",
  "tittel_tr": "Agder’de 2026: Aslan yavruları, pembe ıstakoz ve 10.000 kişilik maç",
  "tittel_no": "Agder i 2026: Løveunger, rosa hummer og fotballfest",
@@ -17,6 +18,7 @@
  "olaylar": [
   {
    "tarih": "1 Ocak",
+   "ne_zaman": "2026-01-01",
    "tema": "samfunn",
    "tittel_tr": "Lillesand ve Birkenes büyüyor",
    "tittel_no": "Flere bor i Lillesand og Birkenes",
@@ -37,6 +39,7 @@
   },
   {
    "tarih": "29 Nisan",
+   "ne_zaman": "2026-04-29",
    "tema": "natur",
    "tittel_tr": "Dyreparken’de dört aslan yavrusu",
    "tittel_no": "Fire løveunger i Dyreparken",
@@ -57,6 +60,7 @@
   },
   {
    "tarih": "Mayıs",
+   "ne_zaman": "2026-05-11",
    "tema": "okonomi",
    "tittel_tr": "Arendal’ın pil fabrikası Morrow iflas etti",
    "tittel_no": "Morrow gikk konkurs",
@@ -77,6 +81,7 @@
   },
   {
    "tarih": "23 Haziran",
+   "ne_zaman": "2026-06-23",
    "tema": "teknologi",
    "tittel_tr": "Arendal arsasını 600 milyona satıyor",
    "tittel_no": "Arendal selger tomt for 600 millioner",
@@ -97,6 +102,7 @@
   },
   {
    "tarih": "25 Haziran",
+   "ne_zaman": "2026-06-25",
    "tema": "kultur",
    "tittel_tr": "Dyreparken 60 yaşında",
    "tittel_no": "Dyreparken fylte 60 år",
@@ -116,7 +122,8 @@
    }
   },
   {
-   "tarih": "Temmuz",
+   "tarih": "5 Temmuz",
+   "ne_zaman": "2026-07-05",
    "tema": "sport",
    "tittel_tr": "Kristiansand maçı hep birlikte izledi",
    "tittel_no": "Kristiansand så VM sammen",
@@ -137,6 +144,7 @@
   },
   {
    "tarih": "21 Temmuz",
+   "ne_zaman": "2026-07-21",
    "tema": "vaer",
    "tittel_tr": "Kurak yaz, büyük orman yangınları",
    "tittel_no": "Tørr sommer og store skogbranner",
@@ -157,6 +165,7 @@
   },
   {
    "tarih": "27 Temmuz",
+   "ne_zaman": "2026-07-27",
    "tema": "kultur",
    "tittel_tr": "Kraliyet gemisi Kunstsilo’ya yanaştı",
    "tittel_no": "Kongefamilien besøkte Kunstsilo",
@@ -177,6 +186,7 @@
   },
   {
    "tarih": "10–14 Ağustos",
+   "ne_zaman": "2026-08-10",
    "tema": "politikk",
    "tittel_tr": "Arendalsuka: Bir haftada 2.247 etkinlik",
    "tittel_no": "2247 arrangementer på Arendalsuka",
@@ -197,6 +207,7 @@
   },
   {
    "tarih": "1 Eylül",
+   "ne_zaman": "2026-09-01",
    "tema": "krim",
    "tittel_tr": "Tvedestrand’ın eski merkezinde yangın",
    "tittel_no": "Brann i gamle Tvedestrand",
@@ -217,6 +228,7 @@
   },
   {
    "tarih": "5 Ekim",
+   "ne_zaman": "2026-10-05",
    "tema": "natur",
    "tittel_tr": "Risør’ün pembe ıstakozu",
    "tittel_no": "Rosa hummer i Risør",
@@ -237,6 +249,7 @@
   },
   {
    "tarih": "29 Ekim",
+   "ne_zaman": "2026-10-29",
    "tema": "trafikk",
    "tittel_tr": "Grimstad tünelden vazgeçmiyor",
    "tittel_no": "Grimstad vil ha tunnel",
@@ -257,6 +270,7 @@
   },
   {
    "tarih": "6 Aralık",
+   "ne_zaman": "2026-12-06",
    "tema": "sport",
    "tittel_tr": "Start bir yıl sonra küme düştü",
    "tittel_no": "Start rykket ned",
@@ -276,5 +290,6 @@
    }
   }
  ],
- "not": "Fotoğrafların bir kısmı olayın kendisini değil, o yeri ya da konuyu gösterir."
+ "not": "Fotoğrafların bir kısmı olayın kendisini değil, o yeri ya da konuyu gösterir.",
+ "kisa_ad": "⚓ Agder"
 }
