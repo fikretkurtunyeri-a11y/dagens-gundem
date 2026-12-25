@@ -1,7 +1,7 @@
 {
   "dato": "2026-12-25",
   "nummer": 5,
-  "oppdatert": "2026-12-25T06:37:00+01:00",
+  "oppdatert": "2026-12-25T12:33:20+01:00",
   "leder_tr": "Bugün kırmızı gün: Çalışanın hakkı yasada değil, sözleşmede yazıyor. Vegårshei'deki sığınmacı merkezi yıl sonunda kapanıyor, Ukrayna'daki Noel ateşkesi bu akşam bitiyor.",
   "leder_no": "I dag er en rød dag, men loven gir ikke alle ekstra lønn. Mottaket på Vegårshei stenger ved nyttår.",
   "prat": [
@@ -1295,6 +1295,590 @@
       },
       "publisert": "2026-12-25T05:44:02+01:00",
       "eklendi": "2026-12-25T06:37:00+01:00"
+    },
+    {
+      "id": "2026-12-25-nodradio",
+      "seksjon": "norge",
+      "tema": "samfunn",
+      "tittel_tr": "Acil durum radyosu aldıysan kutuya bak: Üzerinde «DAB+» yazmıyorsa işe yaramayabilir",
+      "tittel_no": "Sjekk om nødradioen din har DAB+",
+      "tr": "Noel'de hediye olarak acil durum radyosu (nødradio) alan ya da verenlere uyarı var. Tüketici kurumu Forbrukertilsynet, bazı satıcıların gerekli teknolojisi olmayan radyoları «nødradio» diye sattığını söylüyor. Kurum bu satıcılara mektup gönderdi ve yasayı çiğnediklerini bildirdi. Kural ihlali sürerse tepki daha sert olabilir.\n\nSivil savunma kurumu DSB'ye göre radyoda üç şey olmalı: DAB+ teknolojisi, CE işareti ve pille çalışma. Yalnızca FM çeken radyolar ile «artı» işareti olmayan eski DAB radyolar NRK P1'i alamıyor. Krizde duyuruları yapan kanal ise NRK P1. Güneş paneli ya da çevirme kolu da artı sayılıyor; yedek pil hep evde bulunmalı.\n\nHerkesin kendi radyosunu alması şart değil. DSB, arabadaki radyonun kullanılabileceğini ya da bir «kriz arkadaşıyla» tek radyonun paylaşılabileceğini söylüyor.",
+      "bakgrunn": "Büyük bir elektrik ya da internet kesintisinde telefon ve televizyon çalışmayabilir; o zaman yetkililer halka radyodan ulaşır. Norveç'te bu yıl evde kriz hazırlığına ilgi arttı, Noel'den önce bazı dükkânlarda bu radyolar geldiği gün tükendi. Norveç'te ulusal kanallar DAB+ üzerinden yayın yapıyor; bu yüzden eski bir FM radyo boş bir güven verebilir.",
+      "no": "Mange har kjøpt nødradio i år. Men noen radioer virker ikke i en krise. Forbrukertilsynet sier at flere butikker bryter loven. En nødradio må ha DAB+, gå på batterier og være CE-merket. Da kan du høre NRK P1 når noe alvorlig skjer. Du kan også bruke radioen i bilen.",
+      "ord": [
+        {
+          "no": "batteri",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "pil",
+          "setning": "Velg en radio som går på batterier.",
+          "form": "batterier",
+          "setning_tr": "Pille çalışan bir radyo seçin."
+        },
+        {
+          "no": "fungere",
+          "klasse": "verb",
+          "tr": "çalışmak, işlemek",
+          "setning": "Da bør du sjekke at den fungerer som den skal.",
+          "form": "fungerer",
+          "setning_tr": "O zaman olması gerektiği gibi çalıştığını kontrol etmelisiniz."
+        },
+        {
+          "no": "trygghet",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "güven, güvenlik duygusu",
+          "setning": "En slik radio kan gi en falsk trygghet, fordi den ikke kan ta inn de nasjonale radiokanalene, som NRK P1.",
+          "form": "trygghet",
+          "setning_tr": "Böyle bir radyo sahte bir güven duygusu verebilir, çünkü NRK P1 gibi ulusal radyo kanallarını alamaz."
+        },
+        {
+          "no": "emballasje",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "ambalaj, kutu",
+          "setning": "Sjekk at det står DAB+ på emballasjen.",
+          "form": "emballasjen",
+          "setning_tr": "Ambalajın üzerinde DAB+ yazdığını kontrol edin."
+        }
+      ],
+      "kilde": {
+        "navn": "NRK",
+        "url": "https://www.nrk.no/artikkel/advarer-alle-med-nodradio-flere-bryter-loven-1536307",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Bir acil durum radyosunda mutlaka ne olmalı?",
+        "svar": [
+          "Yalnızca FM",
+          "DAB+",
+          "Bluetooth"
+        ],
+        "riktig": 1
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Pure_Move_T4_-_CRo-Radiozurnal_20260107_123120.jpg/960px-Pure_Move_T4_-_CRo-Radiozurnal_20260107_123120.jpg",
+        "kreditt": "Mykhal",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Pure_Move_T4_-_CRo-Radiozurnal_20260107_123120.jpg",
+        "alt": "DAB+ yayını alan taşınabilir bir radyo"
+      },
+      "publisert": "2026-12-25T07:45:08+01:00",
+      "eklendi": "2026-12-25T12:33:20+01:00"
+    },
+    {
+      "id": "2026-12-25-vipps-julaften",
+      "seksjon": "norge",
+      "tema": "okonomi",
+      "nynorsk": true,
+      "tittel_tr": "Noel akşamı Vipps takıldı: Gönderilen paraların hepsi yerine ulaştı",
+      "tittel_no": "Vipps var tregt på julaften",
+      "tr": "Dün akşam Vipps'le para göndermeye çalışan pek çok kişi hata mesajı gördü. Şirkete göre o kadar çok kişi birbirine para ve hediye gönderdi ki sistem yavaşladı. Telefonu dokundurarak ödeme ise normal çalıştı.\n\nVipps, arızanın gece giderildiğini ve bütün ödemelerin yerine ulaştığını açıkladı. Para gönderilmişti; yalnızca uygulamada görünmesi her zamankinden uzun sürdü. Şirket, özellikle Noel akşamına denk geldiği için özür diledi.",
+      "bakgrunn": "Vipps, Norveç'te arkadaşa borç ödemekten bit pazarı alışverişine kadar her yerde kullanılan telefon uygulaması. Böyle bir gecikmede aynı parayı ikinci kez göndermeden önce uygulamadaki ödeme listesine ve banka hesabına bakmak işe yarar.",
+      "no": "Mange brukte Vipps på julaften. Systemet ble tregt, og noen fikk feilmelding. Pengene ble sendt, men det tok lang tid før folk så dem i appen. Nå er feilen rettet. Vipps sier unnskyld til kundene.",
+      "ord": [
+        {
+          "no": "betaling (nyn. betaling)",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "ödeme",
+          "setning": "No stadfestar Vipps at alle betalingane har gått gjennom.",
+          "form": "betalingane",
+          "setning_tr": "Vipps şimdi bütün ödemelerin gerçekleştiğini doğruluyor."
+        },
+        {
+          "no": "beklage (nyn. beklage)",
+          "klasse": "verb",
+          "tr": "özür dilemek, üzgün olmak",
+          "setning": "Vi beklagar dette, spesielt på sjølvaste julaftan.",
+          "form": "beklagar",
+          "setning_tr": "Bunun için özür dileriz, hele ki tam Noel akşamında."
+        },
+        {
+          "no": "forsinkelse (nyn. forseinking)",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "gecikme",
+          "setning": "Vi opplever nokre forseinkingar i systemet, noko vi sjølvsagt synest er veldig synd akkurat no.",
+          "form": "forseinkingar",
+          "setning_tr": "Sistemde bazı gecikmeler yaşıyoruz; tam da şu anda olması elbette bizi çok üzüyor."
+        }
+      ],
+      "kilde": {
+        "navn": "NRK",
+        "url": "https://www.nrk.no/artikkel/vipps-beklagar-trobbel-pa-julaftan-1536924",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Noel akşamı Vipps'te ne oldu?",
+        "svar": [
+          "Ödemeler gecikmeli göründü",
+          "Paralar kayboldu",
+          "Uygulama ücretli oldu"
+        ],
+        "riktig": 0
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Vipps_headquarter.jpg/960px-Vipps_headquarter.jpg",
+        "kreditt": "Premeditated",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Vipps_headquarter.jpg",
+        "alt": "Vipps'in merkez binasının girişi (arşiv)"
+      },
+      "publisert": "2026-12-24T21:18:36+01:00",
+      "eklendi": "2026-12-25T12:33:20+01:00"
+    },
+    {
+      "id": "2026-12-25-tryggest-grimstad",
+      "seksjon": "agder",
+      "yer": [
+        "grimstad"
+      ],
+      "tema": "samfunn",
+      "konular": [
+        "hak"
+      ],
+      "tittel_tr": "Grimstad: Bir yetişkinin şiddet gördüğünden şüphelenen, emin olmasa da belediyeyi arayabilir",
+      "tittel_no": "Grimstad: Du kan ringe TryggEst hvis du er bekymret",
+      "tr": "Grimstad belediyesinin TryggEst adlı bir ekibi var. Görevi, kendini korumakta zorlanan yetişkinlere yönelik şiddeti ve istismarı önlemek. Ekip bir yılı aşkın süredir çalışıyor, ama belediyeye göre halk onu hâlâ az tanıyor; arayanların çoğu belediye çalışanı.\n\nBelediyenin mesajı şu: Aramak için emin olmak ya da kanıt göstermek gerekmiyor. Birinin davranışındaki, ruh hâlindeki ya da yaşamındaki küçük değişiklikler de endişelenmek için yeterli olabilir. Şiddet yalnızca dayak demek değil; psikolojik baskı ve kişinin parasının sömürülmesi de buna giriyor. Belediye, risk altında olabilecekler arasında demans hastalarını, engellileri ve Norveç'e yeni gelip dili ve haklarını az bilenleri de sayıyor.\n\nTryggEst telefonu 48 12 07 00; salı ve perşembe günleri 10.00–14.00 arasında açık. Kendisi şiddet gören de, başkası için endişelenen de arayabiliyor ve isim vermek şart değil. Acil şiddet durumunda numara 112.",
+      "bakgrunn": "Ekipte 11 kişi var; çoğu sağlık ve bakım hizmetlerinden, ikisi polisten. Mülteci sağlık hizmetinden de temsilci bulunuyor. TryggEst 18 yaşından büyükler için. Ayrıntılar ve güncel telefon saatleri belediyenin kendi sayfasında; kendi durumunuz için oraya bakmanız gerekir.",
+      "no": "Grimstad kommune har et team som heter TryggEst. Teamet hjelper voksne som er utsatt for vold. Du kan ringe selv om du ikke er sikker. Du trenger ikke å si navnet ditt. Telefonen er åpen tirsdag og torsdag fra klokka 10 til 14. Ring 112 hvis det haster.",
+      "ord": [
+        {
+          "no": "bekymret",
+          "klasse": "adj",
+          "tr": "endişeli",
+          "setning": "Er du bekymret for noen, men usikker på om noe er galt?",
+          "form": "bekymret",
+          "setning_tr": "Biri için endişeleniyor ama bir sorun olup olmadığından emin değil misiniz?"
+        },
+        {
+          "no": "vold",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "şiddet",
+          "setning": "Det kan dreie seg om både fysisk og psykisk vold.",
+          "form": "vold",
+          "setning_tr": "Hem fiziksel hem de psikolojik şiddet söz konusu olabilir."
+        },
+        {
+          "no": "velge",
+          "klasse": "verb",
+          "tr": "seçmek",
+          "setning": "Du kan velge å være anonym.",
+          "form": "velge",
+          "setning_tr": "Kimliğinizi gizli tutmayı seçebilirsiniz."
+        },
+        {
+          "no": "henvendelse",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "başvuru, kendisine ulaşma",
+          "setning": "Vi får riktignok henvendelser med jevne mellomrom, men så langt kommer de hovedsakelig fra ansatte i kommunens tjenester.",
+          "form": "henvendelser",
+          "setning_tr": "Gerçi düzenli aralıklarla başvuru alıyoruz, ama bunlar şimdiye kadar çoğunlukla belediye hizmetlerinde çalışanlardan geliyor."
+        }
+      ],
+      "kilde": {
+        "navn": "Grimstad kommune",
+        "url": "https://www.grimstad.kommune.no/nyheter/vil-gjore-det-enklere-a-melde-fra-om-vold-og-overgrep.51676.aspx",
+        "abonnement": false
+      },
+      "publisert": "2026-12-09T13:17:00+01:00",
+      "ilgili": [
+        "2026-12-24-sosial-kontroll"
+      ],
+      "etki": {
+        "sorular": [
+          {
+            "s": "TryggEst kimler için?",
+            "c": "18 yaşından büyük olup şiddet ya da istismar gören ve kendini korumakta zorlananlar için. Birinin böyle bir durumda olduğundan endişelenen herkes de arayabilir."
+          },
+          {
+            "s": "Ne zaman ve nereye telefon edilir?",
+            "c": "48 12 07 00, salı ve perşembe 10.00–14.00. Acil şiddet durumunda 112; polise başka konular için 02800."
+          },
+          {
+            "s": "İsim vermek gerekiyor mu?",
+            "c": "Hayır. Belediyenin sayfasına göre kimliğinizi gizli tutmayı seçebilirsiniz."
+          },
+          {
+            "s": "Norveççe bilmeyene tercüman var mı?",
+            "c": "Belediyenin bu sayfasında ve haberinde tercümanla ilgili bilgi yazmıyor."
+          }
+        ],
+        "kaynaklar": [
+          {
+            "navn": "Grimstad kommune: TryggEst",
+            "url": "https://www.grimstad.kommune.no/tjenester/helse-omsorg-og-sosiale-tjenester/vold-i-nare-relasjoner/tryggest/"
+          }
+        ]
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Grimstad_-_panoramio.jpg/960px-Grimstad_-_panoramio.jpg",
+        "kreditt": "henninghafskjold",
+        "lisens": "CC BY-SA 3.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Grimstad_-_panoramio.jpg",
+        "alt": "Grimstad, denizden"
+      },
+      "quiz": {
+        "q": "Grimstad'daki TryggEst telefonu hangi günler açık?",
+        "svar": [
+          "Pazartesi ve cuma",
+          "Salı ve perşembe",
+          "Her gün"
+        ],
+        "riktig": 1
+      },
+      "eklendi": "2026-12-25T12:33:20+01:00"
+    },
+    {
+      "id": "2026-12-25-fjaereheia-2027",
+      "seksjon": "agder",
+      "yer": [
+        "grimstad"
+      ],
+      "tema": "kultur",
+      "konular": [
+        "eglence"
+      ],
+      "tittel_tr": "Grimstad'da taş ocağında yaz: Önce Galvan Mehidi güldürecek, sonra Nora evi terk edecek",
+      "tittel_no": "Stand-up, konsert og Ibsen i Fjæreheia",
+      "tr": "Dışarısı kış, ama Grimstad şimdiden yaz planı yapıyor. Eski taş ocağındaki açık hava sahnesi Fjæreheia, 2027 yazının ilk üç adını açıkladı.\n\nAçılış 18 Haziran'da komedyen Galvan Mehidi'nin «Hvis Gud vil» adlı stand-up gösterisiyle. Adı «Tanrı isterse» demek; yani açık havada, Norveç yazında oynanacak bir gösteri için gayet gerçekçi bir başlık. Mehidi daha önce «Et takkebrev til Saddam» gösterisiyle tanındı ve 45.000'den fazla seyirciye ulaştı.\n\n9–18 Temmuz'da sırada Ibsen'in «Et dukkehjem» («Bir Bebek Evi») oyunu var: yedi temsil. Nora'yı Laila Goody, Torvald'ı Trond Espen Seim oynuyor. Bu uyarlamada çift 50'li yaşlarının ortasında ve 30 yıldır birlikte. 21 Temmuz'da ise halk müziği grubu Valkyrien Allstars sahneye çıkıyor. Belediyenin haberine göre biletler Fjæreheia'nın sitesinde satışa çıkarılıyor.",
+      "bakgrunn": "Henrik Ibsen gençliğinde Grimstad'da eczacı çırağıydı; şehir bu yüzden ona çok sahip çıkıyor. «Et dukkehjem» 60'tan fazla dile çevrildi. Sonunda Nora'nın kocasını ve evini bırakıp gitmesi, oyunun ilk oynandığı yıllarda büyük tartışma çıkarmıştı.",
+      "no": "Fjæreheia i Grimstad er en scene i et gammelt steinbrudd. Nå er de første navnene for sommeren 2027 klare. Komikeren Galvan Mehidi kommer 18. juni. I juli kan du se «Et dukkehjem» av Henrik Ibsen. Bandet Valkyrien Allstars spiller 21. juli. Husk regnjakke, for scenen er ute!",
+      "ord": [
+        {
+          "no": "forestilling",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "gösteri, temsil",
+          "setning": "Det blir sju forestillinger i perioden 9.–18. juli.",
+          "form": "forestillinger",
+          "setning_tr": "9–18 Temmuz arasında yedi temsil olacak."
+        },
+        {
+          "no": "glede seg til",
+          "klasse": "uttrykk",
+          "tr": "dört gözle beklemek",
+          "setning": "Det er bare å glede seg til sommeren.",
+          "form": "glede seg til",
+          "setning_tr": "Yazı dört gözle beklemekten başka yapacak bir şey yok."
+        },
+        {
+          "no": "vekke",
+          "klasse": "verb",
+          "tr": "uyandırmak",
+          "setning": "Stykket skapte opphetet debatt da det kom, og vekker fortsatt sterke reaksjoner verden over.",
+          "form": "vekker",
+          "setning_tr": "Oyun ilk çıktığında hararetli bir tartışma yarattı ve hâlâ dünyanın her yerinde güçlü tepkiler uyandırıyor."
+        },
+        {
+          "no": "likestilling",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "eşitlik (kadın-erkek eşitliği)",
+          "setning": "Nora har blitt et internasjonalt symbol på kampen for likestilling og frihet.",
+          "form": "likestilling",
+          "setning_tr": "Nora, eşitlik ve özgürlük mücadelesinin uluslararası bir simgesi oldu."
+        }
+      ],
+      "kilde": {
+        "navn": "Grimstad kommune",
+        "url": "https://www.grimstad.kommune.no/nyheter/store-navn-til-fjareheia.51716.aspx",
+        "abonnement": false
+      },
+      "publisert": "2026-12-16T13:50:00+01:00",
+      "quiz": {
+        "q": "Fjæreheia'da 2027 yazında hangi Ibsen oyunu sahnelenecek?",
+        "svar": [
+          "Peer Gynt",
+          "Et dukkehjem",
+          "En folkefiende"
+        ],
+        "riktig": 1
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/20150704-TFF-Rudolstadt-Valkyrien-Allstars-6353.jpg/960px-20150704-TFF-Rudolstadt-Valkyrien-Allstars-6353.jpg",
+        "kreditt": "Carstor",
+        "lisens": "CC BY 3.0",
+        "lisens_url": "https://creativecommons.org/licenses/by/3.0",
+        "side": "https://commons.wikimedia.org/wiki/File:20150704-TFF-Rudolstadt-Valkyrien-Allstars-6353.jpg",
+        "alt": "Valkyrien Allstars'tan bir müzisyen sahnede (Rudolstadt, 2015)"
+      },
+      "eklendi": "2026-12-25T12:33:20+01:00"
+    },
+    {
+      "id": "2026-12-25-vaer-agder",
+      "seksjon": "agder",
+      "yer": [
+        "agder"
+      ],
+      "tema": "vaer",
+      "tittel_tr": "Agder'de yarın yağmur var, sonra soğuk geri dönüyor",
+      "tittel_no": "Regn i Agder i morgen, så blir det kaldere",
+      "tr": "Noel'in ikinci günü, yani yarın, Agder'de ıslak geçecek. Fædrelandsvennen'e göre en çok yağmur Hovden'e düşecek. Sonra eksi dereceler yavaş yavaş geri geliyor. Haberin ayrıntıları abonelere açık.",
+      "bakgrunn": "Yağmurdan sonra sıcaklık sıfırın altına inerse ıslak yollar ve kaldırımlar buz tutabilir. Yola çıkacaklar yerel tahmine yr.no'dan bakabilir.",
+      "no": "I morgen er det andre juledag. Det blir en våt dag i Agder. Det kommer mest regn på Hovden. Etterpå blir det kaldere igjen. Da kan det bli glatt på veiene.",
+      "ord": [
+        {
+          "no": "fuktig",
+          "klasse": "adj",
+          "tr": "nemli, ıslak",
+          "setning": "Andre juledag blir en fuktig dag i Agder – og mest regn blir det på Hovden.",
+          "form": "fuktig",
+          "setning_tr": "Noel’in ikinci günü Agder’de ıslak bir gün olacak, en çok yağmur da Hovden’e yağacak."
+        },
+        {
+          "no": "kuldegrad",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "eksi derece",
+          "setning": "Men gradvis vender kuldegradene tilbake.",
+          "form": "kuldegradene",
+          "setning_tr": "Ama eksi dereceler yavaş yavaş geri dönüyor."
+        },
+        {
+          "no": "vende tilbake",
+          "klasse": "verb",
+          "tr": "geri dönmek",
+          "setning": "Men gradvis vender kuldegradene tilbake.",
+          "form": "vender",
+          "setning_tr": "Ama eksi dereceler yavaş yavaş geri dönüyor."
+        }
+      ],
+      "kilde": {
+        "navn": "Fædrelandsvennen",
+        "url": "https://www.fvn.no/nyheter/lokalt/n/kM3jyB/melder-mest-regn-paa-hovden",
+        "abonnement": true
+      },
+      "quiz": {
+        "q": "Yarın Agder'de en çok yağmur nereye bekleniyor?",
+        "svar": [
+          "Risør",
+          "Hovden",
+          "Arendal"
+        ],
+        "riktig": 1
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Bykle_Hovden_IMG_7220.JPG/960px-Bykle_Hovden_IMG_7220.JPG",
+        "kreditt": "Bjoertvedt",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Bykle_Hovden_IMG_7220.JPG",
+        "alt": "Hovden kışın (arşiv)"
+      },
+      "publisert": "2026-12-25T11:44:11+01:00",
+      "eklendi": "2026-12-25T12:33:20+01:00"
+    },
+    {
+      "id": "2026-12-25-finland-missil",
+      "seksjon": "verden",
+      "tema": "krig",
+      "nynorsk": true,
+      "tittel_tr": "Finlandiya Cumhurbaşkanı: Düşürdüğümüz cisim büyük olasılıkla Rus füzesiydi",
+      "tittel_no": "Finland: Trolig et russisk missil",
+      "tr": "Finlandiya'nın çarşamba günü düşürdüğü cisim büyük olasılıkla bir Rus füzesiydi. Cumhurbaşkanı Alexander Stubb bunu bugün ilk bulgulara dayanarak açıkladı. Polis enkazı dün sabah bulmuştu.\n\nStubb'a göre şimdiye kadar bunun Finlandiya'ya bilerek yapılmış bir hareket olduğunu düşündüren bir şey yok ve ülkeye yönelik askeri tehdit bulunmuyor. Yine de olayı «son derece ciddi ve olağan dışı» diye tanımladı. Cisim bir patlayıcı deposunun yakınında düşürüldü; Stubb bunun vurma kararını etkilediğini söyledi.\n\nCumhurbaşkanı müttefiklerle ve NATO Genel Sekreteri Mark Rutte ile konuştu. Fin sınır yetkilileri Rus sınır yetkilileriyle iletişime geçti, ama açıklamaya göre henüz cevap gelmedi.",
+      "bakgrunn": "Finlandiya, İkinci Dünya Savaşı'ndan beri ilk kez düşman saydığı bir hedefe ateş açtı. Ülkenin Rusya ile uzun bir sınırı var ve 2023'ten beri NATO üyesi. Norveç de NATO üyesi ve Rusya'nın komşusu; bu yüzden olay burada da yakından izleniyor.",
+      "no": "Finland skjøt ned et objekt på onsdag. President Alexander Stubb sier at det trolig var et russisk missil. Han tror ikke at Russland ville angripe Finland. Men han sier at saken er svært alvorlig. Finland har snakket med Nato. Russland har ikke svart ennå.",
+      "ord": [
+        {
+          "no": "trussel (nyn. trussel)",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "tehdit",
+          "setning": "Det finst ingen militær trussel retta mot Finland.",
+          "form": "trussel",
+          "setning_tr": "Finlandiya’ya yönelik askeri bir tehdit yok."
+        },
+        {
+          "no": "alvorlig (nyn. alvorleg)",
+          "klasse": "adj",
+          "tr": "ciddi",
+          "setning": "Likevel var hendinga ekstremt alvorleg og eksepsjonell, sa Stubb, ifølge den finske kringkastaren YLE.",
+          "form": "alvorleg",
+          "setning_tr": "Finlandiya yayın kurumu YLE’ye göre Stubb, «Yine de olay son derece ciddi ve olağan dışıydı» dedi."
+        },
+        {
+          "no": "svare (nyn. svare)",
+          "klasse": "verb",
+          "tr": "cevap vermek",
+          "setning": "Dei russiske grensevaktene har så langt ikkje svart, seier dei finske styresmaktene.",
+          "form": "svart",
+          "setning_tr": "Fin yetkililer, Rus sınır muhafızlarının şimdiye kadar cevap vermediğini söylüyor."
+        }
+      ],
+      "kilde": {
+        "navn": "NRK",
+        "url": "https://www.nrk.no/artikkel/stubb-flygande-objekt-var-truleg-russisk-1536934",
+        "abonnement": false
+      },
+      "ilgili": [
+        "2026-12-23-finland-drone"
+      ],
+      "quiz": {
+        "q": "Stubb'a göre Finlandiya'nın düşürdüğü cisim büyük olasılıkla neydi?",
+        "svar": [
+          "Bir yolcu uçağı",
+          "Bir hava balonu",
+          "Bir Rus füzesi"
+        ],
+        "riktig": 2
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Finnish_Air_Force_F-A-18_Hornet_at_Atlantic_Trident_25_%289124238%29.jpg/960px-Finnish_Air_Force_F-A-18_Hornet_at_Atlantic_Trident_25_%289124238%29.jpg",
+        "kreditt": "U.S. Air National Guard / Bridget Rossignol",
+        "lisens": "Public domain",
+        "lisens_url": "https://commons.wikimedia.org/wiki/File:Finnish_Air_Force_F-A-18_Hornet_at_Atlantic_Trident_25_(9124238).jpg",
+        "side": "https://commons.wikimedia.org/wiki/File:Finnish_Air_Force_F-A-18_Hornet_at_Atlantic_Trident_25_(9124238).jpg",
+        "alt": "Finlandiya Hava Kuvvetleri'ne ait bir F/A-18 Hornet (arşiv, 2025 tatbikatı)"
+      },
+      "publisert": "2026-12-25T11:56:05+01:00",
+      "eklendi": "2026-12-25T12:33:20+01:00"
+    },
+    {
+      "id": "2026-12-25-gaza-julaften",
+      "seksjon": "verden",
+      "tema": "krig",
+      "tittel_tr": "Ateşkese rağmen Gazze'ye saldırı: Noel arifesinde en az üç ölü",
+      "tittel_no": "Minst tre drept i angrep på Gaza",
+      "tr": "İsrail'in dün Gazze'ye düzenlediği saldırılarda en az üç Filistinli öldü. Nasser Hastanesi'ne göre bir hava saldırısı bir ailenin evini vurdu; anne ve baba öldü, iki çocukları yaralandı. İsrail ordusu hedefin bir Hamas üyesi olduğunu söylüyor, ama hedefteki kişinin ölüp ölmediği belli değil. Üçüncü kişi, Gazze'nin orta kesimindeki Deir el-Balah'ın güneyinde hayatını kaybetti.\n\nAkşam saatlerinde Gazze kenti ve çevresi de bombalandı. Filistin haber ajansı Sawa'ya göre Cibaliya'da bir spor kulübü, bir ev ve bir atölye vuruldu; İsrail ordusu saldırılardan önce bölgedekilerden ayrılmalarını istemişti. Bu saldırılarda ölen ya da yaralanan olup olmadığı henüz bilinmiyor.",
+      "bakgrunn": "İsrail ile Hamas, Ekim 2025'te ABD'nin aracılığıyla ateşkes yaptı. Filistin sağlık makamlarına göre o günden beri 1829 kişi öldü, 6601 kişi yaralandı. İki taraf da birbirini ateşkesi bozmakla suçluyor.",
+      "no": "Israel angrep Gaza på julaften. Minst tre palestinere ble drept. Et ektepar døde da hjemmet deres ble truffet. De to barna deres ble såret. Israel og Hamas har hatt en våpenhvile siden oktober 2025. Begge sier at den andre bryter avtalen.",
+      "ord": [
+        {
+          "no": "ektepar",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "evli çift",
+          "setning": "Det var natt til julaften et palestinsk ektepar ble drept og de to barna deres såret i et israelsk angrep på Gazastripen, opplyser helsepersonell ved Nasser-sykehuset.",
+          "form": "ektepar",
+          "setning_tr": "Nasser Hastanesi’ndeki sağlık çalışanlarına göre Filistinli bir çift Noel arifesine bağlanan gece Gazze’ye yönelik bir İsrail saldırısında öldü, iki çocukları yaralandı."
+        },
+        {
+          "no": "våpenhvile",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "ateşkes",
+          "setning": "Israel og Hamas inngikk en USA-fremforhandlet våpenhvile i oktober 2025.",
+          "form": "våpenhvile",
+          "setning_tr": "İsrail ile Hamas, Ekim 2025’te ABD’nin aracılık ettiği bir ateşkes yaptı."
+        },
+        {
+          "no": "lete",
+          "klasse": "verb",
+          "tr": "aramak",
+          "setning": "Fredag morgen lette mennesker etter eiendelene sine i ruinene.",
+          "form": "lette",
+          "setning_tr": "Cuma sabahı insanlar yıkıntılar arasında eşyalarını aradı."
+        },
+        {
+          "no": "skade",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "hasar, zarar",
+          "setning": "Flere omkringliggende boliger har også fått store skader.",
+          "form": "skader",
+          "setning_tr": "Çevredeki birçok ev de büyük hasar gördü."
+        }
+      ],
+      "kilde": {
+        "navn": "VG",
+        "url": "https://www.vg.no/nyheter/i/7P5A4w/israelske-angrep-paa-gazastripen-julaften-minst-tre-palestinere-drept",
+        "abonnement": false
+      },
+      "ilgili": [
+        "2026-12-23-trump-eisenkot"
+      ],
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Images_of_war_23-25_from_Gaza%2C_by_Jaber_Badwen%2C_IMG_6099.jpg/960px-Images_of_war_23-25_from_Gaza%2C_by_Jaber_Badwen%2C_IMG_6099.jpg",
+        "kreditt": "Jaber Jehad Badwan",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Images_of_war_23-25_from_Gaza,_by_Jaber_Badwen,_IMG_6099.jpg",
+        "alt": "Gazze Şeridi’nde yıkılmış binalar (arşiv)"
+      },
+      "quiz": {
+        "q": "İsrail ile Hamas arasındaki ateşkes ne zaman yapıldı?",
+        "svar": [
+          "Ekim 2025",
+          "Mart 2026",
+          "Aralık 2026"
+        ],
+        "riktig": 0
+      },
+      "publisert": "2026-12-25T10:06:03+01:00",
+      "eklendi": "2026-12-25T12:33:20+01:00"
+    },
+    {
+      "id": "2026-12-25-juletreklynge",
+      "seksjon": "verden",
+      "tema": "natur",
+      "konular": [
+        "eglence"
+      ],
+      "nynorsk": true,
+      "tittel_tr": "NASA'nın Noel ağacı 2500 ışık yılı uzakta: İğnesi dökülmüyor, elektrik faturası da yok",
+      "tittel_no": "Nasa viser et juletre av stjerner",
+      "tr": "Ağacını erken kuranlar bile bunu geçemez: NASA, Noel için yıldızlardan oluşan bir çam ağacının görüntüsünü paylaştı. Asıl adı NGC 2264, ama herkes ona «Noel Ağacı Kümesi» diyor. Dünya'dan 2500 ışık yılı uzakta; yani baktığımız ışık yola çıktığında ortada ne Norveç vardı ne de Noel.\n\nÜstündeki süsler genç yıldızlar: yaşları 1 ile 5 milyon yıl arasında. Küçük bir itiraf da var: Teleskoptan bakınca ağaç hemen görünmüyor. Görüntü birkaç fotoğrafın birleşimi, yönü ve renkleri de ayarlanmış. Yani evrenin ağacı da fotoğraftan önce biraz düzeltilmiş.\n\nNorveç'in katkısı daha yakından geldi. Florø'daki bir kurtarma helikopteri, eğitim uçuşunun sonunda öyle bir rota çizdi ki Flightradar24 haritasında bir çam ağacı belirdi. Ekip ardından hemen işe döndü ve bir hastayı Førde'deki hastaneye taşıdı.",
+      "bakgrunn": "Işık yılı zaman değil, uzaklık ölçüsü: ışığın bir yılda aldığı yol. Flightradar24, uçakların ve helikopterlerin yerini haritada canlı gösteren bir site.",
+      "no": "Nasa har delt et bilde av stjerner som ligner et juletre. Stjernene er 2500 lysår unna oss. De er unge, bare noen millioner år gamle! Bildet er satt sammen av flere bilder. I Norge tegnet et redningshelikopter også et juletre. Du kunne se det på kartet til Flightradar24.",
+      "ord": [
+        {
+          "no": "stjerne (nyn. stjerne)",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "yıldız",
+          "setning": "Ifølgje Nasa hyser stjernehopen unge stjerner som er mellom éin og 5 millionar år gamle.",
+          "form": "stjerner",
+          "setning_tr": "NASA’ya göre yıldız kümesinde 1 ile 5 milyon yaş arasında genç yıldızlar var."
+        },
+        {
+          "no": "påminnelse (nyn. påminning)",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "hatırlatma",
+          "setning": "Dette var ei hyggeleg helsing frå lufta, og ei fin påminning om alle dei som er på jobb og i beredskap gjennom julehøgtida.",
+          "form": "påminning",
+          "setning_tr": "Bu, havadan gelen hoş bir selam ve Noel boyunca işte ve nöbette olan herkesi güzel bir hatırlatma oldu."
+        },
+        {
+          "no": "dele (nyn. dele)",
+          "klasse": "verb",
+          "tr": "paylaşmak",
+          "setning": "Tysdag 22. desember delte Nasa eit bilete av den kjende stjernehopen «Christmas Tree Cluster» – på norsk ofte kalla «juletrehopen».",
+          "form": "delte",
+          "setning_tr": "NASA 22 Aralık Salı günü, Norveççede çoğu zaman «juletrehopen» denen ünlü «Christmas Tree Cluster» yıldız kümesinin bir görüntüsünü paylaştı."
+        }
+      ],
+      "kilde": {
+        "navn": "NRK",
+        "url": "https://www.nrk.no/artikkel/nasa-feirar-jul-med-bilde-av-juletreklynge-1536923",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "«Noel Ağacı Kümesi» Dünya'dan ne kadar uzakta?",
+        "svar": [
+          "25 ışık yılı",
+          "2500 ışık yılı",
+          "5 milyon ışık yılı"
+        ],
+        "riktig": 1
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/NASA%27s_Chandra_Puts_on_a_Space_Winter_Festival_%28NGC_2264_%22Christmas_Tree_Nebula%22_Composite%29.jpg/960px-NASA%27s_Chandra_Puts_on_a_Space_Winter_Festival_%28NGC_2264_%22Christmas_Tree_Nebula%22_Composite%29.jpg",
+        "kreditt": "NASA/CXC/SAO; B. Meincke; L. Frattare",
+        "lisens": "Public domain",
+        "lisens_url": "https://commons.wikimedia.org/wiki/File:NASA%27s_Chandra_Puts_on_a_Space_Winter_Festival_(NGC_2264_%22Christmas_Tree_Nebula%22_Composite).jpg",
+        "side": "https://commons.wikimedia.org/wiki/File:NASA%27s_Chandra_Puts_on_a_Space_Winter_Festival_(NGC_2264_%22Christmas_Tree_Nebula%22_Composite).jpg",
+        "alt": "NGC 2264, «Noel Ağacı Kümesi»: X ışını ve optik görüntülerin birleşimi"
+      },
+      "publisert": "2026-12-24T21:00:37+01:00",
+      "eklendi": "2026-12-25T12:33:20+01:00"
     }
   ]
 }

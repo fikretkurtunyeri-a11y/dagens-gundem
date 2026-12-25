@@ -1,6 +1,186 @@
 {
- "oppdatert": "2026-12-25T06:37:00+01:00",
+ "oppdatert": "2026-12-25T12:33:20+01:00",
  "haberler": [
+  {
+   "id": "2026-12-25-finland-missil",
+   "seksjon": "verden",
+   "tema": "krig",
+   "tittel_tr": "Finlandiya Cumhurbaşkanı: Düşürdüğümüz cisim büyük olasılıkla Rus füzesiydi",
+   "tittel_no": "Finland: Trolig et russisk missil",
+   "publisert": "2026-12-25T11:56:05+01:00",
+   "eklendi": "2026-12-25T12:33:20+01:00",
+   "dato": "2026-12-25",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Finnish_Air_Force_F-A-18_Hornet_at_Atlantic_Trident_25_%289124238%29.jpg/960px-Finnish_Air_Force_F-A-18_Hornet_at_Atlantic_Trident_25_%289124238%29.jpg",
+    "kreditt": "U.S. Air National Guard / Bridget Rossignol",
+    "lisens": "Public domain",
+    "lisens_url": "https://commons.wikimedia.org/wiki/File:Finnish_Air_Force_F-A-18_Hornet_at_Atlantic_Trident_25_(9124238).jpg",
+    "side": "https://commons.wikimedia.org/wiki/File:Finnish_Air_Force_F-A-18_Hornet_at_Atlantic_Trident_25_(9124238).jpg",
+    "alt": "Finlandiya Hava Kuvvetleri'ne ait bir F/A-18 Hornet (arşiv, 2025 tatbikatı)"
+   },
+   "ilgili": [
+    "2026-12-23-finland-drone"
+   ]
+  },
+  {
+   "id": "2026-12-25-vaer-agder",
+   "seksjon": "agder",
+   "tema": "vaer",
+   "tittel_tr": "Agder'de yarın yağmur var, sonra soğuk geri dönüyor",
+   "tittel_no": "Regn i Agder i morgen, så blir det kaldere",
+   "publisert": "2026-12-25T11:44:11+01:00",
+   "eklendi": "2026-12-25T12:33:20+01:00",
+   "dato": "2026-12-25",
+   "abonnement": true,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Bykle_Hovden_IMG_7220.JPG/960px-Bykle_Hovden_IMG_7220.JPG",
+    "kreditt": "Bjoertvedt",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Bykle_Hovden_IMG_7220.JPG",
+    "alt": "Hovden kışın (arşiv)"
+   },
+   "yer": [
+    "agder"
+   ]
+  },
+  {
+   "id": "2026-12-25-gaza-julaften",
+   "seksjon": "verden",
+   "tema": "krig",
+   "tittel_tr": "Ateşkese rağmen Gazze'ye saldırı: Noel arifesinde en az üç ölü",
+   "tittel_no": "Minst tre drept i angrep på Gaza",
+   "publisert": "2026-12-25T10:06:03+01:00",
+   "eklendi": "2026-12-25T12:33:20+01:00",
+   "dato": "2026-12-25",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Images_of_war_23-25_from_Gaza%2C_by_Jaber_Badwen%2C_IMG_6099.jpg/960px-Images_of_war_23-25_from_Gaza%2C_by_Jaber_Badwen%2C_IMG_6099.jpg",
+    "kreditt": "Jaber Jehad Badwan",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Images_of_war_23-25_from_Gaza,_by_Jaber_Badwen,_IMG_6099.jpg",
+    "alt": "Gazze Şeridi’nde yıkılmış binalar (arşiv)"
+   },
+   "ilgili": [
+    "2026-12-23-trump-eisenkot"
+   ]
+  },
+  {
+   "id": "2026-12-25-nodradio",
+   "seksjon": "norge",
+   "tema": "samfunn",
+   "tittel_tr": "Acil durum radyosu aldıysan kutuya bak: Üzerinde «DAB+» yazmıyorsa işe yaramayabilir",
+   "tittel_no": "Sjekk om nødradioen din har DAB+",
+   "publisert": "2026-12-25T07:45:08+01:00",
+   "eklendi": "2026-12-25T12:33:20+01:00",
+   "dato": "2026-12-25",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Pure_Move_T4_-_CRo-Radiozurnal_20260107_123120.jpg/960px-Pure_Move_T4_-_CRo-Radiozurnal_20260107_123120.jpg",
+    "kreditt": "Mykhal",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Pure_Move_T4_-_CRo-Radiozurnal_20260107_123120.jpg",
+    "alt": "DAB+ yayını alan taşınabilir bir radyo"
+   }
+  },
+  {
+   "id": "2026-12-25-vipps-julaften",
+   "seksjon": "norge",
+   "tema": "okonomi",
+   "tittel_tr": "Noel akşamı Vipps takıldı: Gönderilen paraların hepsi yerine ulaştı",
+   "tittel_no": "Vipps var tregt på julaften",
+   "publisert": "2026-12-24T21:18:36+01:00",
+   "eklendi": "2026-12-25T12:33:20+01:00",
+   "dato": "2026-12-25",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Vipps_headquarter.jpg/960px-Vipps_headquarter.jpg",
+    "kreditt": "Premeditated",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Vipps_headquarter.jpg",
+    "alt": "Vipps'in merkez binasının girişi (arşiv)"
+   }
+  },
+  {
+   "id": "2026-12-25-juletreklynge",
+   "seksjon": "verden",
+   "tema": "natur",
+   "tittel_tr": "NASA'nın Noel ağacı 2500 ışık yılı uzakta: İğnesi dökülmüyor, elektrik faturası da yok",
+   "tittel_no": "Nasa viser et juletre av stjerner",
+   "publisert": "2026-12-24T21:00:37+01:00",
+   "eklendi": "2026-12-25T12:33:20+01:00",
+   "dato": "2026-12-25",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/NASA%27s_Chandra_Puts_on_a_Space_Winter_Festival_%28NGC_2264_%22Christmas_Tree_Nebula%22_Composite%29.jpg/960px-NASA%27s_Chandra_Puts_on_a_Space_Winter_Festival_%28NGC_2264_%22Christmas_Tree_Nebula%22_Composite%29.jpg",
+    "kreditt": "NASA/CXC/SAO; B. Meincke; L. Frattare",
+    "lisens": "Public domain",
+    "lisens_url": "https://commons.wikimedia.org/wiki/File:NASA%27s_Chandra_Puts_on_a_Space_Winter_Festival_(NGC_2264_%22Christmas_Tree_Nebula%22_Composite).jpg",
+    "side": "https://commons.wikimedia.org/wiki/File:NASA%27s_Chandra_Puts_on_a_Space_Winter_Festival_(NGC_2264_%22Christmas_Tree_Nebula%22_Composite).jpg",
+    "alt": "NGC 2264, «Noel Ağacı Kümesi»: X ışını ve optik görüntülerin birleşimi"
+   },
+   "konular": [
+    "eglence"
+   ]
+  },
+  {
+   "id": "2026-12-25-fjaereheia-2027",
+   "seksjon": "agder",
+   "tema": "kultur",
+   "tittel_tr": "Grimstad'da taş ocağında yaz: Önce Galvan Mehidi güldürecek, sonra Nora evi terk edecek",
+   "tittel_no": "Stand-up, konsert og Ibsen i Fjæreheia",
+   "publisert": "2026-12-16T13:50:00+01:00",
+   "eklendi": "2026-12-25T12:33:20+01:00",
+   "dato": "2026-12-25",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/20150704-TFF-Rudolstadt-Valkyrien-Allstars-6353.jpg/960px-20150704-TFF-Rudolstadt-Valkyrien-Allstars-6353.jpg",
+    "kreditt": "Carstor",
+    "lisens": "CC BY 3.0",
+    "lisens_url": "https://creativecommons.org/licenses/by/3.0",
+    "side": "https://commons.wikimedia.org/wiki/File:20150704-TFF-Rudolstadt-Valkyrien-Allstars-6353.jpg",
+    "alt": "Valkyrien Allstars'tan bir müzisyen sahnede (Rudolstadt, 2015)"
+   },
+   "yer": [
+    "grimstad"
+   ],
+   "konular": [
+    "eglence"
+   ]
+  },
+  {
+   "id": "2026-12-25-tryggest-grimstad",
+   "seksjon": "agder",
+   "tema": "samfunn",
+   "tittel_tr": "Grimstad: Bir yetişkinin şiddet gördüğünden şüphelenen, emin olmasa da belediyeyi arayabilir",
+   "tittel_no": "Grimstad: Du kan ringe TryggEst hvis du er bekymret",
+   "publisert": "2026-12-09T13:17:00+01:00",
+   "eklendi": "2026-12-25T12:33:20+01:00",
+   "dato": "2026-12-25",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Grimstad_-_panoramio.jpg/960px-Grimstad_-_panoramio.jpg",
+    "kreditt": "henninghafskjold",
+    "lisens": "CC BY-SA 3.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Grimstad_-_panoramio.jpg",
+    "alt": "Grimstad, denizden"
+   },
+   "yer": [
+    "grimstad"
+   ],
+   "konular": [
+    "hak"
+   ],
+   "ilgili": [
+    "2026-12-24-sosial-kontroll"
+   ],
+   "etki": true
+  },
   {
    "id": "2026-12-25-rode-dager",
    "seksjon": "norge",
