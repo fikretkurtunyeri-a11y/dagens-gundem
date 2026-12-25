@@ -1,4 +1,102 @@
 {
+"2026-12-25": [
+{
+"ikon": "🎄",
+"tema_tr": "Noel nasıl geçti?",
+"tema_no": "Hvordan har jula vært?",
+"forklaring": "Bugünden yılbaşına kadar en çok duyacağın soru bu. Noel kutlamıyor olsan da cevap vermek kolay: Dinlendiğini, çalıştığını ya da yalnızca iyi yemek yediğini söyleyebilirsin. Sonra soruyu geri sor.",
+"setninger": [
+{
+"no": "Har du hatt en fin jul?",
+"tr": "Noel'in güzel geçti mi?"
+},
+{
+"no": "Ja takk, vi har hatt noen rolige dager.",
+"tr": "Evet, sağ ol, sakin birkaç gün geçirdik."
+},
+{
+"no": "Vi feirer ikke jul, men det var godt å ha fri.",
+"tr": "Biz Noel kutlamıyoruz ama tatil iyi geldi."
+},
+{
+"no": "Jeg har vært på jobb i jula. Hva med deg?",
+"tr": "Noel'de çalıştım. Ya sen?"
+}
+]
+},
+{
+"ikon": "📱",
+"tema_tr": "Noel akşamı Vipps ağırlaştı",
+"tema_no": "Trøbbel med Vipps på julaften",
+"forklaring": "Dün akşam o kadar çok kişi Vipps'le para ve hediye gönderdi ki sistem yavaşladı. Paralar gitti ama uygulamada geç göründü. Vipps özür diledi, sorun gece çözüldü.",
+"setninger": [
+{
+"no": "Virket Vipps hos deg i går?",
+"tr": "Vipps dün sende çalıştı mı?"
+},
+{
+"no": "Jeg sendte penger, men de kom ikke fram med en gang.",
+"tr": "Para gönderdim ama hemen ulaşmadı."
+},
+{
+"no": "Heldigvis er feilen rettet nå.",
+"tr": "Neyse ki sorun şimdi düzeldi."
+}
+],
+"kilde": {
+"navn": "NRK",
+"url": "https://www.nrk.no/artikkel/vipps-beklagar-trobbel-pa-julaftan-1536924"
+}
+},
+{
+"ikon": "👑",
+"tema_tr": "Haakon'un kral olarak ilk Noel ayini",
+"tema_no": "Kong Haakons første jul som konge",
+"forklaring": "Kral Haakon dün Asker kilisesindeki Noel ayinine ilk kez kral olarak katıldı; babası Kral Harald ağustosta ölmüştü. Kraliçe Mette-Marit ile Prenses Märtha Louise ayinde yoktu.",
+"setninger": [
+{
+"no": "Så du bildene av kongefamilien i går?",
+"tr": "Dün kraliyet ailesinin fotoğraflarını gördün mü?"
+},
+{
+"no": "Det må være rart å feire jul uten kong Harald.",
+"tr": "Kral Harald olmadan Noel kutlamak tuhaf olmalı."
+},
+{
+"no": "Synes du Haakon er en god konge?",
+"tr": "Sence Haakon iyi bir kral mı?"
+}
+],
+"kilde": {
+"navn": "NRK",
+"url": "https://www.nrk.no/artikkel/her-helsar-haakon-pa-presten-etter-si-forste-julegudsteneste-som-konge-1536922"
+}
+},
+{
+"ikon": "❄️",
+"tema_tr": "Eve gitmek için buzun kalınlığını ölçen aile",
+"tema_no": "Familien som må måle isen før jul",
+"forklaring": "Hovden ailesi Vinje'de, Møsvatn gölündeki bir adada tek başına yaşıyor. Noel'i evde geçirmek için gölün donması gerekiyor. Geçen yıl buz güvenli değildi, karada kaldılar. Bu yıl 17 Aralık'ta buz 20 santimi geçti ve kar motosikletiyle dört kilometre gidip evlerine ulaştılar.",
+"setninger": [
+{
+"no": "Kunne du bodd alene på en øy?",
+"tr": "Bir adada tek başına yaşayabilir miydin?"
+},
+{
+"no": "Er isen trygg å gå på nå?",
+"tr": "Buzun üstünde yürümek şu an güvenli mi?"
+},
+{
+"no": "Jeg foretrekker å bo i byen!",
+"tr": "Ben şehirde yaşamayı tercih ederim!"
+}
+],
+"kilde": {
+"navn": "VG",
+"url": "https://www.vg.no/nyheter/i/j3zmAz/oensker-seg-trygg-is-til-jul"
+}
+}
+],
 "2026-12-24": [
 {
 "ikon": "⛪",

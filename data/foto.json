@@ -2383,5 +2383,111 @@
    "side": "https://commons.wikimedia.org/wiki/File:SagaOseberg_tbg.JPG",
    "alt": "Saga Oseberg: Tønsberg’de yapılmış bir Viking gemisi kopyası"
   }
+ },
+ {
+  "id": "hediye-paketleri",
+  "yer": [],
+  "uygun": "Noel, hediye, çöp, geri dönüşüm, alışveriş",
+  "bilde": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Gifts_xmas.jpg",
+   "kreditt": "Kelvin Kay, en:user:kkmd",
+   "lisens": "CC BY-SA 3.0",
+   "lisens_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "side": "https://commons.wikimedia.org/wiki/File:Gifts_xmas.jpg",
+   "alt": "Noel ağacının altında paketli hediyeler (arşiv)"
+  }
+ },
+ {
+  "id": "gazete-arabasi",
+  "yer": [],
+  "uygun": "gazete, medya",
+  "bilde": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Oslo%2C_carts_for_newspapers.JPG/960px-Oslo%2C_carts_for_newspapers.JPG",
+   "kreditt": "Michal Klajban",
+   "lisens": "CC BY-SA 3.0",
+   "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "side": "https://commons.wikimedia.org/wiki/File:Oslo,_carts_for_newspapers.JPG",
+   "alt": "Oslo'da gazete dağıtım arabaları (arşiv)"
+  }
+ },
+ {
+  "id": "gazete-arsivi",
+  "yer": [],
+  "uygun": "gazete, arşiv, tarih, kütüphane",
+  "bilde": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Deichmanske6.jpg/960px-Deichmanske6.jpg",
+   "kreditt": "Hildemalme",
+   "lisens": "CC BY-SA 4.0",
+   "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "side": "https://commons.wikimedia.org/wiki/File:Deichmanske6.jpg",
+   "alt": "Raflarda ciltlenmiş eski gazeteler, Oslo'daki Deichman kütüphanesi (arşiv)"
+  }
+ },
+ {
+  "id": "grimstad-storgaten",
+  "yer": [
+   "grimstad"
+  ],
+  "uygun": "merkez, cadde, Storgaten",
+  "bilde": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Storgaten_44.jpg/960px-Storgaten_44.jpg",
+   "kreditt": "Kranxoy",
+   "lisens": "CC0",
+   "lisens_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "side": "https://commons.wikimedia.org/wiki/File:Storgaten_44.jpg",
+   "alt": "Grimstad, Storgaten'de tuğla bir bina (arşiv)"
+  }
+ },
+ {
+  "id": "sohbet-banki",
+  "yer": [],
+  "uygun": "komşuluk, yalnızlık, sohbet, Kızılhaç, park",
+  "bilde": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/SUNNDALS%C3%98RA_Sunndal_Norway_2024-09-13_R%C3%B8dmalt_parkbenk_i_sentrum_Samtalebenk_R%C3%B8de_Kors%27_150-%C3%A5rsjubileum_2015_Sett_deg_ned._Sl%C3%A5_av_en_prat._Norwegian_Red_Cross_campaign_for_a_warmer_society_Chat_bench_IMG_9823.jpg/960px-thumbnail.jpg",
+   "kreditt": "Wolfmann",
+   "lisens": "CC BY-SA 4.0",
+   "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "side": "https://commons.wikimedia.org/wiki/File:SUNNDALS%C3%98RA_Sunndal_Norway_2024-09-13_R%C3%B8dmalt_parkbenk_i_sentrum_Samtalebenk_R%C3%B8de_Kors%27_150-%C3%A5rsjubileum_2015_Sett_deg_ned._Sl%C3%A5_av_en_prat._Norwegian_Red_Cross_campaign_for_a_warmer_society_Chat_bench_IMG_9823.jpg",
+   "alt": "Kızılhaç'ın kırmızı sohbet bankı: «Otur, biraz konuş» (Sunndalsøra, arşiv)"
+  }
+ },
+ {
+  "id": "kuba-havana",
+  "yer": [],
+  "uygun": "Küba, Havana",
+  "bilde": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Avenida_de_La_Independencia_y_Bruron%2C_La_Habana%2C_2023.jpg/960px-Avenida_de_La_Independencia_y_Bruron%2C_La_Habana%2C_2023.jpg",
+   "kreditt": "UnifiedFunctionality",
+   "lisens": "CC BY-SA 4.0",
+   "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "side": "https://commons.wikimedia.org/wiki/File:Avenida_de_La_Independencia_y_Bruron,_La_Habana,_2023.jpg",
+   "alt": "Havana'da bir cadde (arşiv, 2023)"
+  }
+ },
+ {
+  "id": "kinsasa",
+  "yer": [],
+  "uygun": "Kongo, Kinşasa",
+  "bilde": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Kinshasa_by_night.jpg/960px-Kinshasa_by_night.jpg",
+   "kreditt": "Marc Vick",
+   "lisens": "CC BY-SA 4.0",
+   "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "side": "https://commons.wikimedia.org/wiki/File:Kinshasa_by_night.jpg",
+   "alt": "Kinşasa'nın gece görünümü (arşiv)"
+  }
+ },
+ {
+  "id": "herson-liman",
+  "yer": [],
+  "uygun": "Ukrayna, savaş, Herson",
+  "bilde": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/%D0%A0%D1%96%D1%87%D0%BC%D0%BE%D1%80%D0%B2%D0%BE%D0%BA%D0%B7%D0%B0%D0%BB_%D0%A5%D0%B5%D1%80%D1%81%D0%BE%D0%BD_4.jpg/960px-%D0%A0%D1%96%D1%87%D0%BC%D0%BE%D1%80%D0%B2%D0%BE%D0%BA%D0%B7%D0%B0%D0%BB_%D0%A5%D0%B5%D1%80%D1%81%D0%BE%D0%BD_4.jpg",
+   "kreditt": "Oleksandr Malyon",
+   "lisens": "CC BY-SA 4.0",
+   "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "side": "https://commons.wikimedia.org/wiki/File:%D0%A0%D1%96%D1%87%D0%BC%D0%BE%D1%80%D0%B2%D0%BE%D0%BA%D0%B7%D0%B0%D0%BB_%D0%A5%D0%B5%D1%80%D1%81%D0%BE%D0%BD_4.jpg",
+   "alt": "Herson'daki nehir limanı binası (arşiv)"
+  }
  }
 ]

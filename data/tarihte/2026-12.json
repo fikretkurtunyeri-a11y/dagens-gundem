@@ -214,5 +214,77 @@
         "url": "https://www.newsinenglish.no/2014/12/28/tsunami-victims-remembered/"
       }
     }
+  ],
+  "2026-12-27": [
+    {
+      "yil": "1831",
+      "yer": "dunya",
+      "tur": "ilginc",
+      "ikon": "🚢",
+      "tittel_tr": "22 yaşındaki Darwin, dünyayı değiştirecek yolculuğa çıktı",
+      "tittel_no": "Charles Darwin reiste ut i verden",
+      "tr": "Charles Darwin, HMS Beagle adlı gemiyle İngiltere'nin Devonport limanından ayrıldı. Babası bu yolculuğa önce karşı çıkmış, sonra razı olmuştu. Gemi Eylül 1835'te Galápagos Adaları'na vardı, Darwin ancak Ekim 1836'da eve döndü. Türlerin Kökeni'ni ise yolculuktan yıllar sonra yayımladı.",
+      "no": "Charles Darwin var 22 år da han reiste med skipet HMS Beagle. Han besøkte Galápagosøyene. Reisen varte i nesten fem år.",
+      "kilde": {
+        "navn": "Smithsonian Magazine",
+        "url": "https://www.smithsonianmag.com/smart-news/on-this-day-in-1831-charles-darwin-embarked-on-a-journey-that-led-to-his-groundbreaking-theory-of-evolution-by-natural-selection-180985740/"
+      }
+    },
+    {
+      "yil": "1932",
+      "yer": "dunya",
+      "tur": "ilginc",
+      "ikon": "🎭",
+      "tittel_tr": "New York'ta Radio City Music Hall açıldı",
+      "tittel_no": "Radio City Music Hall åpnet i New York",
+      "tr": "Yaklaşık 6.000 koltuklu dev salon, Büyük Buhran'ın ortasında kapılarını açtı. Ertesi yıl, bugün hâlâ sahnelenen Noel gösterisi (Christmas Spectacular) başladı.",
+      "no": "Radio City Music Hall åpnet i 1932. Det er plass til nesten 6000 mennesker. Hvert år er det et stort juleshow der.",
+      "kilde": {
+        "navn": "CBS News",
+        "url": "https://cbsnews.com/news/almanac-radio-city-music-hall"
+      }
+    },
+    {
+      "yil": "1941",
+      "yer": "norge",
+      "tur": "ciddi",
+      "ikon": "⚓",
+      "tittel_tr": "Måløy baskını: İngiliz ve Norveçli komandolar kıyıya çıktı",
+      "tittel_no": "Måløyraidet under krigen",
+      "tr": "İngiliz ve Norveçli askerler, Almanların elindeki Måløy'a baskın düzenledi. Norveçli birliğin komutanı Martin Linge çatışmada öldü. Dokuz gemi batırıldı, 98 kişi esir alındı. 77 Norveçli de kendi isteğiyle askerlerle birlikte İngiltere'ye gitti.",
+      "no": "Britiske og norske soldater angrep tyskerne i Måløy i 1941. Den norske lederen Martin Linge døde. 77 nordmenn ble med soldatene tilbake.",
+      "kilde": {
+        "navn": "Store norske leksikon",
+        "url": "https://snl.no/M%C3%A5l%C3%B8y-raidet"
+      }
+    },
+    {
+      "yil": "1965",
+      "yer": "norge",
+      "tur": "komik",
+      "ikon": "🤠",
+      "tittel_tr": "Woody'nin ve Timon'un Norveççe sesi doğdu",
+      "tittel_no": "Åsleik Engmark ble født",
+      "tr": "Komedyen Åsleik Engmark bugün doğdu. Çocuğunuz Norveççe Aslan Kral izliyorsa Timon'da, Toy Story izliyorsa kovboy Woody'de onun sesini duyar. Yani onu yüzünden değil, sesinden tanıyan çok. Engmark 2009'da, konuşan bir dal parçasını anlatan çocuk filmi Knerten'i de yönetti.",
+      "no": "Åsleik Engmark er komiker og skuespiller. Han er stemmen til Woody i «Toy Story» på norsk. Han er også Timon i «Løvenes konge».",
+      "kilde": {
+        "navn": "Store norske leksikon",
+        "url": "https://snl.no/%C3%85sleik_Engmark"
+      }
+    },
+    {
+      "yil": "2015",
+      "yer": "norge",
+      "tur": "ciddi",
+      "ikon": "⛷️",
+      "tittel_tr": "Kayak efsanesi Stein Eriksen öldü",
+      "tittel_no": "Stein Eriksen døde",
+      "tr": "1927'de Oslo'da doğan Stein Eriksen, 1952'de kendi şehrindeki olimpiyatlarda büyük slalomda altın, slalomda gümüş madalya aldı. İki yıl sonra Åre'deki dünya şampiyonasında üç altın daha kazandı. Sonra ABD'ye yerleşip kayak okulları yönetti. Utah'daki Park City'de 88 yaşında hayatını kaybetti.",
+      "no": "Stein Eriksen vant OL-gull i Oslo i 1952. Senere flyttet han til USA og drev skiskoler. Han døde i Park City i 2015.",
+      "kilde": {
+        "navn": "Store norske leksikon",
+        "url": "https://snl.no/Stein_Eriksen"
+      }
+    }
   ]
 }

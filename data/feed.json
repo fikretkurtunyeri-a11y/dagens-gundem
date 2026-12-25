@@ -1,6 +1,328 @@
 {
- "oppdatert": "2026-12-25T00:20:47+01:00",
+ "oppdatert": "2026-12-25T06:37:00+01:00",
  "haberler": [
+  {
+   "id": "2026-12-25-rode-dager",
+   "seksjon": "norge",
+   "tema": "okonomi",
+   "tittel_tr": "Bugün çalışıyorsan ne kadar ödenir? «Kırmızı günde çift maaş» diye bir yasa yok",
+   "tittel_no": "Hva får du betalt når du jobber på røde dager?",
+   "publisert": "2026-12-25T06:30:00+01:00",
+   "eklendi": "2026-12-25T06:37:00+01:00",
+   "dato": "2026-12-25",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/REMA_1000_Supermarket_interior_grocery_store_T%C3%B8nsberg%2C_Norway_2017-11-03_cashier_checkout_b.jpg/960px-REMA_1000_Supermarket_interior_grocery_store_T%C3%B8nsberg%2C_Norway_2017-11-03_cashier_checkout_b.jpg",
+    "kreditt": "Wolfmann",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:REMA_1000_Supermarket_interior_grocery_store_T%C3%B8nsberg,_Norway_2017-11-03_cashier_checkout_b.jpg",
+    "alt": "Rema 1000 kasası, Tønsberg"
+   },
+   "konular": [
+    "hak",
+    "is"
+   ],
+   "ilgili": [
+    "2026-12-24-jobbsporsmal",
+    "2026-12-23-minstelonn",
+    "2026-12-23-lonnstyveri"
+   ],
+   "dosya": 5
+  },
+  {
+   "id": "2026-12-25-mottak-vegarshei",
+   "seksjon": "agder",
+   "tema": "samfunn",
+   "tittel_tr": "Vegårshei'deki sığınmacı merkezi 31 Aralık'ta kapanıyor",
+   "tittel_no": "Asylmottaket på Vegårshei legges ned ved nyttår",
+   "publisert": "2026-12-25T06:25:00+01:00",
+   "eklendi": "2026-12-25T06:37:00+01:00",
+   "dato": "2026-12-25",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Haukenes_Sag_-_panoramio.jpg/960px-Haukenes_Sag_-_panoramio.jpg",
+    "kreditt": "Leif Dalen",
+    "lisens": "CC BY 3.0",
+    "lisens_url": "https://creativecommons.org/licenses/by/3.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Haukenes_Sag_-_panoramio.jpg",
+    "alt": "Vegårshei, Haukenes kışın"
+   },
+   "yer": [
+    "vegarshei"
+   ],
+   "konular": [
+    "hak"
+   ],
+   "ilgili": [
+    "2026-12-24-flyttegrense",
+    "2026-12-22-flyktninger-grimstad"
+   ],
+   "etki": true
+  },
+  {
+   "id": "2026-12-25-flom-kinshasa",
+   "seksjon": "verden",
+   "tema": "vaer",
+   "tittel_tr": "Kongo'nun başkenti Kinşasa'da sel: En az 115 ölü",
+   "tittel_no": "Minst 115 døde i flom i Kinshasa",
+   "publisert": "2026-12-25T05:44:02+01:00",
+   "eklendi": "2026-12-25T06:37:00+01:00",
+   "dato": "2026-12-25",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Kinshasa_by_night.jpg/960px-Kinshasa_by_night.jpg",
+    "kreditt": "Marc Vick",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Kinshasa_by_night.jpg",
+    "alt": "Kinşasa'nın gece görünümü (arşiv)"
+   }
+  },
+  {
+   "id": "2026-12-25-trump-cuba",
+   "seksjon": "verden",
+   "tema": "politikk",
+   "tittel_tr": "Trump: Küba'ya askeri operasyona birkaç hafta içinde karar vereceğim",
+   "tittel_no": "Trump vil snart bestemme seg om Cuba",
+   "publisert": "2026-12-24T22:30:58+01:00",
+   "eklendi": "2026-12-25T06:37:00+01:00",
+   "dato": "2026-12-25",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Avenida_de_La_Independencia_y_Bruron%2C_La_Habana%2C_2023.jpg/960px-Avenida_de_La_Independencia_y_Bruron%2C_La_Habana%2C_2023.jpg",
+    "kreditt": "UnifiedFunctionality",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Avenida_de_La_Independencia_y_Bruron,_La_Habana,_2023.jpg",
+    "alt": "Havana'da bir cadde (arşiv, 2023)"
+   }
+  },
+  {
+   "id": "2026-12-25-julebord-arendal",
+   "seksjon": "agder",
+   "tema": "jul",
+   "tittel_tr": "Arendal'da Noel sofrası 40 kişilikti, 18 kişi geldi",
+   "tittel_no": "18 personer kom på julebord i Arendal",
+   "publisert": "2026-12-24T22:00:57+01:00",
+   "eklendi": "2026-12-25T06:37:00+01:00",
+   "dato": "2026-12-25",
+   "abonnement": true,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Arendal_Pollen_Tyholmen_in_snow_2007.JPG/960px-Arendal_Pollen_Tyholmen_in_snow_2007.JPG",
+    "kreditt": "Krg",
+    "lisens": "CC BY-SA 3.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Arendal_Pollen_Tyholmen_in_snow_2007.JPG",
+    "alt": "Arendal, Tyholmen karda (2007)"
+   },
+   "yer": [
+    "arendal"
+   ],
+   "ilgili": [
+    "2026-12-23-hjelpetelefon"
+   ]
+  },
+  {
+   "id": "2026-12-25-lp-arkiv",
+   "seksjon": "agder",
+   "tema": "kultur",
+   "tittel_tr": "Lillesand'ın gazetesi 1870'e kadar internette",
+   "tittel_no": "Les Lillesands-Posten fra 1870 på nettet",
+   "publisert": "2026-12-24T21:30:00+01:00",
+   "eklendi": "2026-12-25T06:37:00+01:00",
+   "dato": "2026-12-25",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Deichmanske6.jpg/960px-Deichmanske6.jpg",
+    "kreditt": "Hildemalme",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Deichmanske6.jpg",
+    "alt": "Raflarda ciltlenmiş eski gazeteler, Oslo'daki Deichman kütüphanesi (arşiv)"
+   },
+   "yer": [
+    "lillesand",
+    "birkenes"
+   ]
+  },
+  {
+   "id": "2026-12-25-ukraina-vapenhvile-slutt",
+   "seksjon": "verden",
+   "tema": "krig",
+   "tittel_tr": "Ukrayna'daki Noel ateşkesi bu akşam 22.00'de bitiyor",
+   "tittel_no": "Julevåpenhvilen i Ukraina slutter i kveld",
+   "publisert": "2026-12-24T21:01:06+01:00",
+   "eklendi": "2026-12-25T06:37:00+01:00",
+   "dato": "2026-12-25",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/%D0%A0%D1%96%D1%87%D0%BC%D0%BE%D1%80%D0%B2%D0%BE%D0%BA%D0%B7%D0%B0%D0%BB_%D0%A5%D0%B5%D1%80%D1%81%D0%BE%D0%BD_4.jpg/960px-%D0%A0%D1%96%D1%87%D0%BC%D0%BE%D1%80%D0%B2%D0%BE%D0%BA%D0%B7%D0%B0%D0%BB_%D0%A5%D0%B5%D1%80%D1%81%D0%BE%D0%BD_4.jpg",
+    "kreditt": "Oleksandr Malyon",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:%D0%A0%D1%96%D1%87%D0%BC%D0%BE%D1%80%D0%B2%D0%BE%D0%BA%D0%B7%D0%B0%D0%BB_%D0%A5%D0%B5%D1%80%D1%81%D0%BE%D0%BD_4.jpg",
+    "alt": "Herson'daki nehir limanı binası (arşiv)"
+   },
+   "ilgili": [
+    "2026-12-24-ukraina-forlenge",
+    "2026-12-23-ukraina-vapenhvile"
+   ]
+  },
+  {
+   "id": "2026-12-25-bil-butikk-grimstad",
+   "seksjon": "agder",
+   "tema": "trafikk",
+   "tittel_tr": "Grimstad'da el freni unutulan araba dükkâna girdi",
+   "tittel_no": "Bil trillet inn i en butikk i Grimstad",
+   "publisert": "2026-12-24T19:28:35+01:00",
+   "eklendi": "2026-12-25T06:37:00+01:00",
+   "dato": "2026-12-25",
+   "abonnement": true,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Storgaten_44.jpg/960px-Storgaten_44.jpg",
+    "kreditt": "Kranxoy",
+    "lisens": "CC0",
+    "lisens_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "side": "https://commons.wikimedia.org/wiki/File:Storgaten_44.jpg",
+    "alt": "Grimstad, Storgaten'de tuğla bir bina (arşiv; olayın olduğu dükkân değil)"
+   },
+   "yer": [
+    "grimstad"
+   ]
+  },
+  {
+   "id": "2026-12-25-badesken",
+   "seksjon": "norge",
+   "tema": "jul",
+   "tittel_tr": "15 yıl boyunca Noel yemeğini pişirdi, sonra öğrendi: Evde kimse sevmiyormuş",
+   "tittel_no": "Laget pinnekjøtt i 15 år – ingen likte det",
+   "publisert": "2026-12-24T18:36:37+01:00",
+   "eklendi": "2026-12-25T06:37:00+01:00",
+   "dato": "2026-12-25",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Oslo%2C_carts_for_newspapers.JPG/960px-Oslo%2C_carts_for_newspapers.JPG",
+    "kreditt": "Michal Klajban",
+    "lisens": "CC BY-SA 3.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Oslo,_carts_for_newspapers.JPG",
+    "alt": "Oslo'da gazete dağıtım arabaları (arşiv)"
+   },
+   "konular": [
+    "eglence"
+   ]
+  },
+  {
+   "id": "2026-12-25-juleavfall",
+   "seksjon": "norge",
+   "tema": "natur",
+   "tittel_tr": "Hediye paketleri çöpe: Parlak kâğıt, kurdele ve kızartma yağı nereye atılır?",
+   "tittel_no": "Slik kaster du gavepapir, bånd og fett",
+   "publisert": "2026-12-24T13:51:10+01:00",
+   "eklendi": "2026-12-25T06:37:00+01:00",
+   "dato": "2026-12-25",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Gifts_xmas.jpg",
+    "kreditt": "Kelvin Kay, en:user:kkmd",
+    "lisens": "CC BY-SA 3.0",
+    "lisens_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "side": "https://commons.wikimedia.org/wiki/File:Gifts_xmas.jpg",
+    "alt": "Noel ağacının altında paketli hediyeler (arşiv)"
+   }
+  },
+  {
+   "id": "2026-12-25-bestillingsvold",
+   "seksjon": "agder",
+   "tema": "krim",
+   "tittel_tr": "Agder'de «sipariş şiddet» dosyaları üçten dokuza çıktı; şüphelilerin üçü 14 yaşında",
+   "tittel_no": "Flere saker om bestillingsvold i Agder",
+   "publisert": "2026-12-20T16:00:00+01:00",
+   "eklendi": "2026-12-25T06:37:00+01:00",
+   "dato": "2026-12-25",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Kripos-2006-08-14.JPG/960px-Kripos-2006-08-14.JPG",
+    "kreditt": "User:ZorroIII",
+    "lisens": "CC BY 2.5",
+    "lisens_url": "https://creativecommons.org/licenses/by/2.5",
+    "side": "https://commons.wikimedia.org/wiki/File:Kripos-2006-08-14.JPG",
+    "alt": "Kripos'un binası, Oslo (2006)"
+   },
+   "yer": [
+    "agder",
+    "risor",
+    "gjerstad"
+   ]
+  },
+  {
+   "id": "2026-12-25-fravar-tvedestrand",
+   "seksjon": "agder",
+   "tema": "utdanning",
+   "tittel_tr": "Tvedestrand'da okula gelmeyenler azaldı: Devamsızlık yüzde 30 düştü",
+   "tittel_no": "Mindre fravær i skolene i Tvedestrand",
+   "publisert": "2026-12-18T12:31:00+01:00",
+   "eklendi": "2026-12-25T06:37:00+01:00",
+   "dato": "2026-12-25",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Fritz_Smiths_gate_2_Tvedestrand.JPG/960px-Fritz_Smiths_gate_2_Tvedestrand.JPG",
+    "kreditt": "Helge Høifødt",
+    "lisens": "CC BY-SA 3.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Fritz_Smiths_gate_2_Tvedestrand.JPG",
+    "alt": "Tvedestrand, Jacob Aalls plass (2013)"
+   },
+   "yer": [
+    "tvedestrand"
+   ],
+   "ilgili": [
+    "2026-12-23-sfo-tvedestrand"
+   ]
+  },
+  {
+   "id": "2026-12-25-akuttbygg-kristiansand",
+   "seksjon": "agder",
+   "tema": "helse",
+   "tittel_tr": "Kristiansand'daki yeni acil binası yerden yükselmeye başladı",
+   "tittel_no": "Det nye akuttbygget i Kristiansand tar form",
+   "publisert": "2026-12-07T15:00:00+01:00",
+   "eklendi": "2026-12-25T06:37:00+01:00",
+   "dato": "2026-12-25",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/SSK-hovedinngang.JPG/960px-SSK-hovedinngang.JPG",
+    "kreditt": "Carsten R D",
+    "lisens": "CC BY-SA 3.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "side": "https://commons.wikimedia.org/wiki/File:SSK-hovedinngang.JPG",
+    "alt": "Kristiansand'daki Sørlandet hastanesinin girişi"
+   },
+   "yer": [
+    "kristiansand",
+    "agder"
+   ]
+  },
+  {
+   "id": "2026-12-25-nav-undersokelse",
+   "seksjon": "norge",
+   "tema": "samfunn",
+   "tittel_tr": "NAV'a gidenlere soruldu: Saygı görüyoruz ama çok bekliyoruz",
+   "tittel_no": "Flere føler seg møtt med respekt hos Nav",
+   "publisert": "2026-12-01T08:00:00+01:00",
+   "eklendi": "2026-12-25T06:37:00+01:00",
+   "dato": "2026-12-25",
+   "abonnement": false,
+   "galeri": "okonomi-nav-brev-01",
+   "konular": [
+    "hak"
+   ],
+   "ilgili": [
+    "2026-12-24-nav-anke",
+    "2026-12-23-nav-satser"
+   ]
+  },
   {
    "id": "2026-12-24-kira-ne-kadar",
    "seksjon": "norge",

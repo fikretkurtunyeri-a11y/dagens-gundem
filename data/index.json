@@ -1,6 +1,41 @@
 {
- "latest": "2026-12-24",
+ "latest": "2026-12-25",
  "issues": [
+  {
+   "dato": "2026-12-25",
+   "nummer": 5,
+   "leder_tr": "Bugün kırmızı gün: Çalışanın hakkı yasada değil, sözleşmede yazıyor. Vegårshei'deki sığınmacı merkezi yıl sonunda kapanıyor, Ukrayna'daki Noel ateşkesi bu akşam bitiyor.",
+   "anket": {
+    "soru": "Dükkânlar pazar günleri ve kırmızı günlerde açık olmalı mı?",
+    "soru_no": "Bør butikkene være åpne på søndager og røde dager?",
+    "secenekler": [
+     {
+      "tr": "Evet, hep",
+      "no": "Ja, alltid"
+     },
+     {
+      "tr": "Yalnızca bazı günler",
+      "no": "Bare noen dager"
+     },
+     {
+      "tr": "Hayır, herkes dinlensin",
+      "no": "Nei, alle bør få hvile"
+     },
+     {
+      "tr": "Emin değilim",
+      "no": "Jeg er usikker"
+     }
+    ],
+    "haber": "2026-12-25-rode-dager"
+   },
+   "kose": {
+    "id": "2026-12-25-kose",
+    "tittel_tr": "Komşunun kapısını çal",
+    "tittel_no": "Kraften i Nabovenn",
+    "yazar": "Hanne M. Nøding",
+    "gazete": "Fædrelandsvennen"
+   }
+  },
   {
    "dato": "2026-12-24",
    "nummer": 4,
@@ -102,6 +137,7 @@
   }
  ],
  "tarihte": [
+  "2026-12-27",
   "2026-12-26",
   "2026-12-25",
   "2026-12-24"

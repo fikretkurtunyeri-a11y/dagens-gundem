@@ -13,7 +13,7 @@ Fikret bu konuları onayladı ve **günlere yayılmasını** istedi (24 Aralık 
 ## 27–31 Aralık: 2026 Almanağı kendiliğinden çıkar
 Beş bölüm hazır (`data/almanak/`), her gün gece yarısı bir bölüm açılır. Sabah güncellemesi bunun için bir şey yapmaz ve aynı yıl özetini haber olarak yazmaz. Aşağıdaki günlük konular eskisi gibi verilir; 29 Aralık dosyası 2027'de **değişecekleri**, 28 Aralık almanağı 2026'da **değişenleri** anlatır.
 
-## 25 Aralık Cuma – Günün dosyası: Kırmızı günde çalışana ne ödenir?
+## 25 Aralık Cuma – Günün dosyası: Kırmızı günde çalışana ne ödenir? – YAYINLANDI
 `dosya` alanıyla, `"konular": ["hak", "is"]`, tema `rett` ya da `okonomi`. Fotoğraf: `python3 scripts/foto.py iş` (ör. `market-kasa`, `kristiansand-hastane`).
 
 En önemli mesaj: Noel günleri için **yasada genel bir ek ücret yok**; ek ücret sözleşmeden ya da toplu sözleşmeden (tariffavtale) gelir. «Kırmızı günde çift maaş» diye bir yasa kuralı yok. Yasadaki özel kural 1 ve 17 Mayıs içindir.
@@ -36,7 +36,7 @@ Doğrulanan bilgiler:
 Tekrarlama: maaşın yatmaması, eksik saat ve raporluyken çıkarılma 24 Aralık'ta yazıldı (`2026-12-24-jobbsporsmal`); `ilgili` ile bağla. Asgari ücret artışı: `2026-12-23-minstelonn`.
 Bölüm önerisi: Yasa ne diyor? / Sözleşmende neye bakmalı? / Saatlik çalışan ve aylıklı / Hangi sektörde özel kural var? / 1 ve 17 Mayıs neden farklı? / Fazla mesai başka şey / Kendi bayramın için izin.
 
-## 25 Aralık Cuma – Småprat: «Noel nasıl geçti?»
+## 25 Aralık Cuma – Småprat: «Noel nasıl geçti?» – YAYINLANDI
 `prat` içinde bir madde: `ikon` 🎄, `tema_no` «Hvordan har jula vært?». Kutlamayanların da rahatça verebileceği cevaplar olsun. Kaynak gerekmez. Taslak cümleler:
 - Har du hatt en fin jul? – Noel'in güzel geçti mi?
 - Ja takk, vi har hatt noen rolige dager. – Evet, sağ ol, sakin birkaç gün geçirdik.

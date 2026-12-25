@@ -1,0 +1,1300 @@
+{
+  "dato": "2026-12-25",
+  "nummer": 5,
+  "oppdatert": "2026-12-25T06:37:00+01:00",
+  "leder_tr": "Bugün kırmızı gün: Çalışanın hakkı yasada değil, sözleşmede yazıyor. Vegårshei'deki sığınmacı merkezi yıl sonunda kapanıyor, Ukrayna'daki Noel ateşkesi bu akşam bitiyor.",
+  "leder_no": "I dag er en rød dag, men loven gir ikke alle ekstra lønn. Mottaket på Vegårshei stenger ved nyttår.",
+  "prat": [
+    {
+      "ikon": "🎄",
+      "tema_tr": "Noel nasıl geçti?",
+      "tema_no": "Hvordan har jula vært?",
+      "forklaring": "Bugünden yılbaşına kadar en çok duyacağın soru bu. Noel kutlamıyor olsan da cevap vermek kolay: Dinlendiğini, çalıştığını ya da yalnızca iyi yemek yediğini söyleyebilirsin. Sonra soruyu geri sor.",
+      "setninger": [
+        {
+          "no": "Har du hatt en fin jul?",
+          "tr": "Noel'in güzel geçti mi?"
+        },
+        {
+          "no": "Ja takk, vi har hatt noen rolige dager.",
+          "tr": "Evet, sağ ol, sakin birkaç gün geçirdik."
+        },
+        {
+          "no": "Vi feirer ikke jul, men det var godt å ha fri.",
+          "tr": "Biz Noel kutlamıyoruz ama tatil iyi geldi."
+        },
+        {
+          "no": "Jeg har vært på jobb i jula. Hva med deg?",
+          "tr": "Noel'de çalıştım. Ya sen?"
+        }
+      ]
+    },
+    {
+      "ikon": "📱",
+      "tema_tr": "Noel akşamı Vipps ağırlaştı",
+      "tema_no": "Trøbbel med Vipps på julaften",
+      "forklaring": "Dün akşam o kadar çok kişi Vipps'le para ve hediye gönderdi ki sistem yavaşladı. Paralar gitti ama uygulamada geç göründü. Vipps özür diledi, sorun gece çözüldü.",
+      "setninger": [
+        {
+          "no": "Virket Vipps hos deg i går?",
+          "tr": "Vipps dün sende çalıştı mı?"
+        },
+        {
+          "no": "Jeg sendte penger, men de kom ikke fram med en gang.",
+          "tr": "Para gönderdim ama hemen ulaşmadı."
+        },
+        {
+          "no": "Heldigvis er feilen rettet nå.",
+          "tr": "Neyse ki sorun şimdi düzeldi."
+        }
+      ],
+      "kilde": {
+        "navn": "NRK",
+        "url": "https://www.nrk.no/artikkel/vipps-beklagar-trobbel-pa-julaftan-1536924"
+      }
+    },
+    {
+      "ikon": "👑",
+      "tema_tr": "Haakon'un kral olarak ilk Noel ayini",
+      "tema_no": "Kong Haakons første jul som konge",
+      "forklaring": "Kral Haakon dün Asker kilisesindeki Noel ayinine ilk kez kral olarak katıldı; babası Kral Harald ağustosta ölmüştü. Kraliçe Mette-Marit ile Prenses Märtha Louise ayinde yoktu.",
+      "setninger": [
+        {
+          "no": "Så du bildene av kongefamilien i går?",
+          "tr": "Dün kraliyet ailesinin fotoğraflarını gördün mü?"
+        },
+        {
+          "no": "Det må være rart å feire jul uten kong Harald.",
+          "tr": "Kral Harald olmadan Noel kutlamak tuhaf olmalı."
+        },
+        {
+          "no": "Synes du Haakon er en god konge?",
+          "tr": "Sence Haakon iyi bir kral mı?"
+        }
+      ],
+      "kilde": {
+        "navn": "NRK",
+        "url": "https://www.nrk.no/artikkel/her-helsar-haakon-pa-presten-etter-si-forste-julegudsteneste-som-konge-1536922"
+      }
+    },
+    {
+      "ikon": "❄️",
+      "tema_tr": "Eve gitmek için buzun kalınlığını ölçen aile",
+      "tema_no": "Familien som må måle isen før jul",
+      "forklaring": "Hovden ailesi Vinje'de, Møsvatn gölündeki bir adada tek başına yaşıyor. Noel'i evde geçirmek için gölün donması gerekiyor. Geçen yıl buz güvenli değildi, karada kaldılar. Bu yıl 17 Aralık'ta buz 20 santimi geçti ve kar motosikletiyle dört kilometre gidip evlerine ulaştılar.",
+      "setninger": [
+        {
+          "no": "Kunne du bodd alene på en øy?",
+          "tr": "Bir adada tek başına yaşayabilir miydin?"
+        },
+        {
+          "no": "Er isen trygg å gå på nå?",
+          "tr": "Buzun üstünde yürümek şu an güvenli mi?"
+        },
+        {
+          "no": "Jeg foretrekker å bo i byen!",
+          "tr": "Ben şehirde yaşamayı tercih ederim!"
+        }
+      ],
+      "kilde": {
+        "navn": "VG",
+        "url": "https://www.vg.no/nyheter/i/j3zmAz/oensker-seg-trygg-is-til-jul"
+      }
+    }
+  ],
+  "anket": {
+    "soru": "Dükkânlar pazar günleri ve kırmızı günlerde açık olmalı mı?",
+    "soru_no": "Bør butikkene være åpne på søndager og røde dager?",
+    "secenekler": [
+      {
+        "tr": "Evet, hep",
+        "no": "Ja, alltid"
+      },
+      {
+        "tr": "Yalnızca bazı günler",
+        "no": "Bare noen dager"
+      },
+      {
+        "tr": "Hayır, herkes dinlensin",
+        "no": "Nei, alle bør få hvile"
+      },
+      {
+        "tr": "Emin değilim",
+        "no": "Jeg er usikker"
+      }
+    ],
+    "haber": "2026-12-25-rode-dager"
+  },
+  "kose": {
+    "id": "2026-12-25-kose",
+    "tur": "Debattinnlegg",
+    "tema": "samfunn",
+    "yazar": "Hanne M. Nøding",
+    "yazar_kim": "Agder'in yaşlılar ombudu (fylkeseldreombud)",
+    "tittel_tr": "Komşunun kapısını çal",
+    "tittel_no": "Kraften i Nabovenn",
+    "tr": "Hanne M. Nøding'in Agder'de yaşayan herkese bir Noel çağrısı var: «Nabovenn» ol, yani hem komşu hem arkadaş. Bunun için büyük bir plan gerekmediğini söylüyor; kapıyı çalıp kahveye çağırmak yeter.\n\nYazarın verdiği SSB rakamına göre, tek başına yaşayan yaşlıların neredeyse dörtte birinin yarım saatlik araba mesafesinde hiç akrabası yok. Bu, Norveç'te yaklaşık 73.700 kişi demek. Nøding toplantılarda iki soru sorarmış. «Kim yardım istemeyi sever?» deyince neredeyse kimse el kaldırmıyor. «Kim yardım etmeyi sever?» deyince bütün eller havada. Ona göre sorun da burada: Yardım etmek istiyoruz ama yardım istemekten utanıyoruz. Yalnız oturana mesajı açık: Kimseye yük değilsin.\n\nNøding gönüllü kuruluşları övüyor, ama hiçbirinin kendiliğinden ilgilenen bir komşunun yerini tutamayacağını düşünüyor. Yalnızlığın Noel süsleriyle birlikte kaldırılmadığını da hatırlatıyor; ocak ayı kimileri için aralıktan bile sessiz geçiyor. Yazarın isteği, bu ilginin sıradan bir salı günü de sürmesi.",
+    "alinti": {
+      "no": "Det er lett å tenke at vi må gjøre noe stort for å utgjøre en forskjell. Men ofte er det de små handlingene som betyr aller mest.",
+      "tr": "Bir fark yaratmak için büyük bir şey yapmamız gerektiğini düşünmek kolay. Ama çoğu zaman en çok anlam taşıyan, küçük davranışlardır."
+    },
+    "no": "Hanne M. Nøding skriver om ensomhet i jula. Hun vil at vi skal være gode naboer. Du kan banke på døren og invitere naboen på kaffe. Mange eldre bor alene og har ikke familie i nærheten. De fleste liker å hjelpe, men få liker å be om hjelp. Hun mener at små ting kan bety mye.",
+    "bakgrunn": "Yazar yaşlıların haklarını savunan bir görevde, yazıya da bu gözle bakmak gerekir. Konu yalnızca yaşlıları ilgilendirmiyor: Norveç'e yeni gelenler de komşuya nasıl yaklaşacağını çoğu zaman bilemiyor. Yazıda önerilen kahve daveti, dil pratiği için de iyi bir başlangıç olabilir.",
+    "ord": [
+      {
+        "no": "nabo",
+        "klasse": "subst",
+        "kjonn": "en",
+        "tr": "komşu",
+        "setning": "Kanskje vet du om en nabo som skal feire jul alene?",
+        "form": "nabo",
+        "setning_tr": "Belki Noel’i yalnız geçirecek bir komşu tanıyorsundur?"
+      },
+      {
+        "no": "ensomhet",
+        "klasse": "subst",
+        "kjonn": "en",
+        "tr": "yalnızlık",
+        "setning": "Ensomhet tar ikke juleferie, og behovet for fellesskap forsvinner ikke når julepynten pakkes bort.",
+        "form": "Ensomhet",
+        "setning_tr": "Yalnızlık Noel tatiline çıkmaz; Noel süsleri kaldırılınca birlikte olma ihtiyacı da kaybolmaz."
+      },
+      {
+        "no": "banke på",
+        "klasse": "uttrykk",
+        "tr": "kapıyı çalmak",
+        "setning": "Våg å banke på.",
+        "form": "banke på",
+        "setning_tr": "Kapıyı çalmaya cesaret et."
+      },
+      {
+        "no": "være til bry",
+        "klasse": "uttrykk",
+        "tr": "yük olmak, zahmet vermek",
+        "setning": "Vi vil ikke være til bry eller oppleves som en belastning.",
+        "form": "være til bry",
+        "setning_tr": "Zahmet vermek ya da yük gibi görülmek istemiyoruz."
+      }
+    ],
+    "kilde": {
+      "navn": "Fædrelandsvennen",
+      "url": "https://www.fvn.no/mening/debattinnlegg/o/KLpRk6/kraften-i-nabovenn",
+      "abonnement": false
+    },
+    "publisert": "2026-12-23T09:54:47Z",
+    "bilde": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/SUNNDALS%C3%98RA_Sunndal_Norway_2024-09-13_R%C3%B8dmalt_parkbenk_i_sentrum_Samtalebenk_R%C3%B8de_Kors%27_150-%C3%A5rsjubileum_2015_Sett_deg_ned._Sl%C3%A5_av_en_prat._Norwegian_Red_Cross_campaign_for_a_warmer_society_Chat_bench_IMG_9823.jpg/960px-thumbnail.jpg",
+      "kreditt": "Wolfmann",
+      "lisens": "CC BY-SA 4.0",
+      "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "side": "https://commons.wikimedia.org/wiki/File:SUNNDALS%C3%98RA_Sunndal_Norway_2024-09-13_R%C3%B8dmalt_parkbenk_i_sentrum_Samtalebenk_R%C3%B8de_Kors%27_150-%C3%A5rsjubileum_2015_Sett_deg_ned._Sl%C3%A5_av_en_prat._Norwegian_Red_Cross_campaign_for_a_warmer_society_Chat_bench_IMG_9823.jpg",
+      "alt": "Kızılhaç'ın kırmızı sohbet bankı: «Otur, biraz konuş» (Sunndalsøra, arşiv)"
+    }
+  },
+  "artikler": [
+    {
+      "id": "2026-12-25-rode-dager",
+      "seksjon": "norge",
+      "tema": "okonomi",
+      "konular": [
+        "hak",
+        "is"
+      ],
+      "tittel_tr": "Bugün çalışıyorsan ne kadar ödenir? «Kırmızı günde çift maaş» diye bir yasa yok",
+      "tittel_no": "Hva får du betalt når du jobber på røde dager?",
+      "tr": "Bugün ve yarın Norveç'te resmi tatil, yani takvimde kırmızı gün. Hastaneler, bakımevleri, oteller ve ulaşım ise çalışıyor. Pek çok kişi bu günlerde yasanın çift maaş verdiğini sanıyor, ama böyle bir genel kural yok.\n\nArbeidstilsynet'e göre akşam, gece, pazar ve kırmızı gün ekleri işverenle çalışan arasında kararlaştırılır ve iş sözleşmesinde yazmalıdır. Ek çoğu zaman toplu sözleşmeden gelir. Yasanın kendisinin ek ücret verdiği iki özel gün var: 1 Mayıs ve 17 Mayıs.",
+      "bakgrunn": "Norveç'te ücretin büyük bölümü yasayla değil, sözleşmelerle belirlenir. Bu yüzden aynı gün çalışan iki kişiden biri yüzde 100 ek alırken öteki hiç almayabilir. Sıradaki kırmızı gün 1 Ocak. Kendi durumunuz için iş sözleşmenize ve Arbeidstilsynet'in sayfasına bakmanız gerekir.",
+      "no": "I dag er det første juledag. Mange har fri, men noen må jobbe. Loven gir ikke alle ekstra lønn på røde dager. Tillegget skal stå i arbeidsavtalen eller i en tariffavtale. 1. og 17. mai har egne regler.",
+      "ord": [
+        {
+          "no": "tillegg",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "ek ödeme, ek ücret",
+          "setning": "Slike tillegg skal avtales mellom arbeidsgiver og arbeidstaker og skal stå i arbeidsavtalen.",
+          "form": "tillegg",
+          "setning_tr": "Bu tür ekler işverenle çalışan arasında kararlaştırılmalı ve iş sözleşmesinde yazmalıdır."
+        },
+        {
+          "no": "jobbe",
+          "klasse": "verb",
+          "tr": "çalışmak",
+          "setning": "1. og 17. mai har alle arbeidstakere som må jobbe, rett til lønn og lønnstillegg.",
+          "form": "jobbe",
+          "setning_tr": "1 ve 17 Mayıs’ta çalışmak zorunda olan bütün çalışanların ücret ve ek ücret hakkı vardır."
+        },
+        {
+          "no": "arbeidstaker",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "çalışan, işçi",
+          "setning": "Arbeidstakerne skal ha ekstra betalt for overtidsarbeid.",
+          "form": "Arbeidstakerne",
+          "setning_tr": "Çalışanlara fazla mesai için ek ödeme yapılmalıdır."
+        },
+        {
+          "no": "nødvendig",
+          "klasse": "adj",
+          "tr": "gerekli",
+          "setning": "Søndagsarbeid er ikke tillatt med mindre arbeidets art gjør det nødvendig.",
+          "form": "nødvendig",
+          "setning_tr": "İşin niteliği gerektirmedikçe pazar günü çalışmak serbest değildir."
+        },
+        {
+          "no": "avtale",
+          "klasse": "verb",
+          "tr": "anlaşmak, kararlaştırmak",
+          "setning": "Mange har avtalt kortere arbeidsdager og arbeidsuker enn grensene for alminnelig arbeidstid.",
+          "form": "avtalt",
+          "setning_tr": "Birçok kişi, normal çalışma süresi sınırlarından daha kısa iş günleri ve iş haftaları için anlaşmıştır."
+        }
+      ],
+      "dosya": {
+        "bolumler": [
+          {
+            "baslik": "Yasa ne diyor?",
+            "metin": "Yasa, pazar ve kırmızı günlerde çalışmayı sınırlıyor, ama o gün için genel bir ek ücret belirlemiyor. İşveren örgütü Virke de aynı şeyi söylüyor: Yasada pazar ve helligdag çalışması için ek ücret hakkı yok. Noel günlerinde çalışanın ücreti, yapılan anlaşmaya göre ödeniyor.\nArbeidstilsynet'e göre bu günlerde çalışmak ancak işin niteliği gerektiriyorsa serbest. Hastane, bakımevi ya da ulaşım akla gelen ilk örnekler. İşveren, başlatmadan önce bunun gerekli olup olmadığını çalışan temsilcileriyle görüşmek zorunda."
+          },
+          {
+            "baslik": "Sözleşmende neye bakmalı?",
+            "metin": "Aranacak kelimeler belli: «helligdagstillegg» (kırmızı gün eki), «søndagstillegg» (pazar eki), «kveldstillegg» (akşam eki) ve «nattillegg» (gece eki). Arbeidstilsynet'e göre maaşın bu parçaları iş sözleşmesinde ayrı ayrı yazmalı.\nİkinci soru şu: İş yeri bir toplu sözleşmeye, yani «tariffavtale»ye bağlı mı? Öyleyse ek büyük olasılıkla orada düzenlenmiştir. İki örnek: Devletin toplu sözleşmesinde kırmızı gün çalışması için kural olarak yüzde 100 ek var. Virke ile HK sendikasının mağaza anlaşmasında ise 24 ve 31 Aralık'ta saat 13.15'ten sonraki çalışmaya yüzde 100 ek ödeniyor. Bunlar yalnızca o anlaşmalara bağlı iş yerleri için geçerli."
+          },
+          {
+            "baslik": "İş yeri kapalıysa: Aylıklı ve saatlik farkı",
+            "metin": "25 ve 26 Aralık ile 1 Ocak yasaya göre çalışılmayan günler. 24 ve 31 Aralık ise resmi tatil değil; o günlerde izinli olmak kendiliğinden bir hak değil.\nSabit aylık alan için kırmızı gün genelde bir şey değiştirmiyor, maaş aynı kalıyor. Saatlik çalışan için durum farklı. Danışmanlık şirketi Sticos'a göre yasa, iş yerinin kapalı olduğu Noel günlerinde ücret hakkı vermiyor. Sözleşmede ya da iş yeri kurallarında başka bir şey yazmıyorsa, saatlik çalışan yalnızca gerçekten çalıştığı saatlerin parasını alıyor."
+          },
+          {
+            "baslik": "Fark ne kadar? Uydurma bir örnek",
+            "metin": "Diyelim ki saat ücreti 220 kron olan biri bugün 8 saat çalışıyor. Sözleşmesinde kırmızı gün eki yoksa 1760 kron kazanıyor. Yüzde 50 ek varsa bu 2640 kron, yüzde 100 ek varsa 3520 kron oluyor (hepsi vergi öncesi). Aynı iş, aynı gün, ama iki katı kadar fark. Bu yüzden asıl soru «bugün kırmızı gün mü?» değil, «benim sözleşmemde ne yazıyor?»."
+          },
+          {
+            "baslik": "Özel kuralı olan sektörler",
+            "metin": "Bazı sektörlerde asgari ücretle birlikte ek kurallar da var. Arbeidstilsynet'in sayfasından üç örnek:\nOtel, lokanta ve catering: Akşam, gece ve hafta sonu eki için kural yok. Ek ancak iş sözleşmesiyle kararlaştırılabiliyor.\nTarım ve seracılık: Sabit vardiyayla çalışan hayvan bakıcılarına ve yedeklerine hafta sonu, kırmızı günler, 24 ve 31 Aralık için saat başına yüzde 25 ek var. Bu kural bütün tarım işçilerini değil, yalnızca bu grubu kapsıyor.\nElektrik işleri: Normal çalışma süresinin üstündeki iş pazar ya da kırmızı güne denk gelirse ek yüzde 100."
+          },
+          {
+            "baslik": "1 ve 17 Mayıs neden farklı?",
+            "metin": "Bu iki günün kendi yasası var. 1 ya da 17 Mayıs'ta çalışan, normal ücretinin üstüne ek de alıyor. Ekin ne kadar olduğu bir anlaşmada yazmıyorsa en az yüzde 50 olmalı.\nO gün evde kalan da ücret alabiliyor. Şartlar şöyle: O gün normalde çalışacak olmak ve günden önce en az 30 gündür o iş yerinde çalışıyor olmak. Daha sonra başlayanlarda işin en az 30 gün sürmesi gerekiyor. Noel, Paskalya ve yılbaşı için böyle bir yasa yok. Karışıklığın bir nedeni de büyük olasılıkla bu."
+          },
+          {
+            "baslik": "Kırmızı gün ile fazla mesai aynı şey değil",
+            "metin": "Bugün çalışmak kendiliğinden fazla mesai sayılmıyor. Fazla mesai (overtid), normal sürenin üstüne çıkınca başlıyor: Kural olarak 24 saatte 9, 7 günde 40 saat. Pazar ve kırmızı günlerde vardiyalı çalışanlarda haftalık sınır çoğu zaman 38 ya da 36 saat.\nFazla mesaide ise yasa açık: Ek ücret en az yüzde 40. Yani Noel gününde sınırı aşan çalışan, sözleşmesinde kırmızı gün eki olmasa bile fazla saatleri için ek alıyor. Dinlenme kuralı da var: Çalışan kural olarak iki pazardan birinde boş olmalı."
+          },
+          {
+            "baslik": "Kendi bayramın için izin",
+            "metin": "Kutsal günleri Norveç'in resmi tatillerine denk gelmeyenler için ayrı bir hak bulunuyor. Din ve inanç toplulukları yasasının 18. maddesine göre bu kişiler, dini bayramları için yılda iki güne kadar izin alabiliyor. Bayram namazı ya da aile ziyareti için izin isteyenlerin bilmesi iyi olur.\nBu izin ücretli olmak zorunda değil: İşveren, kaybedilen sürenin başka bir zaman çalışılmasını isteyebiliyor. Günler çalışanın kendi seçimi. Kaynağımızda haber verme süresi yazmıyor; tarih belli olunca işverenle erken konuşmak işi kolaylaştırabilir."
+          }
+        ],
+        "no": "I dag er det første juledag, og det er en rød dag i Norge. I morgen er det andre juledag. Mange har fri, men sykehus og hoteller er åpne. Mange tror at alle får dobbel lønn på røde dager. Det er ikke riktig. Loven sier ikke at du skal ha ekstra lønn i jula. Tillegget skal stå i arbeidsavtalen din. Det kan også stå i en tariffavtale. Har du fast månedslønn, får du som regel samme lønn som før. Har du timelønn, får du kanskje bare betalt for timene du jobber. 1. og 17. mai er annerledes. Da skal du ha minst 50 prosent ekstra hvis du jobber og ikke har en annen avtale. Overtid er noe annet, og der er tillegget minst 40 prosent. Har du andre religiøse høytider, kan du få fri i opptil to dager i året.",
+        "kaynaklar": [
+          {
+            "navn": "Arbeidstilsynet: Lønn",
+            "url": "https://www.arbeidstilsynet.no/lonn-og-ansettelse/lonn/"
+          },
+          {
+            "navn": "Arbeidstilsynet: Søndagsarbeid",
+            "url": "https://www.arbeidstilsynet.no/arbeidstid-og-organisering/arbeidstid/sondagsarbeid/"
+          },
+          {
+            "navn": "Arbeidstilsynet: Overtid",
+            "url": "https://www.arbeidstilsynet.no/arbeidstid-og-organisering/arbeidstid/overtid/"
+          },
+          {
+            "navn": "Arbeidstilsynet: Minstelønn",
+            "url": "https://www.arbeidstilsynet.no/lonn-og-ansettelse/lonn/minstelonn/"
+          },
+          {
+            "navn": "Virke (işveren örgütü): Helligdager",
+            "url": "https://www.virke.no/arbeidsgiverstotte/arbeidstid-overtid/helligdager/"
+          },
+          {
+            "navn": "Sticos: Fri med lønn i jula?",
+            "url": "https://www.sticos.no/fagstoff/fri-med-lonn-i-jula?hs_amp=true"
+          },
+          {
+            "navn": "Store norske leksikon: Helligdagsarbeid",
+            "url": "https://snl.no/helligdagsarbeid"
+          }
+        ]
+      },
+      "kilde": {
+        "navn": "Arbeidstilsynet",
+        "url": "https://www.arbeidstilsynet.no/lonn-og-ansettelse/lonn/",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Noel günlerinde çalışana verilecek ek ücret nerede yazar?",
+        "svar": [
+          "Yasada, herkes için aynı",
+          "İş sözleşmesinde ya da toplu sözleşmede",
+          "NAV’ın sayfasında"
+        ],
+        "riktig": 1
+      },
+      "publisert": "2026-12-25T06:30:00+01:00",
+      "ilgili": [
+        "2026-12-24-jobbsporsmal",
+        "2026-12-23-minstelonn",
+        "2026-12-23-lonnstyveri"
+      ],
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/REMA_1000_Supermarket_interior_grocery_store_T%C3%B8nsberg%2C_Norway_2017-11-03_cashier_checkout_b.jpg/960px-REMA_1000_Supermarket_interior_grocery_store_T%C3%B8nsberg%2C_Norway_2017-11-03_cashier_checkout_b.jpg",
+        "kreditt": "Wolfmann",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:REMA_1000_Supermarket_interior_grocery_store_T%C3%B8nsberg,_Norway_2017-11-03_cashier_checkout_b.jpg",
+        "alt": "Rema 1000 kasası, Tønsberg"
+      },
+      "eklendi": "2026-12-25T06:37:00+01:00"
+    },
+    {
+      "id": "2026-12-25-nav-undersokelse",
+      "seksjon": "norge",
+      "tema": "samfunn",
+      "konular": [
+        "hak"
+      ],
+      "tittel_tr": "NAV'a gidenlere soruldu: Saygı görüyoruz ama çok bekliyoruz",
+      "tittel_no": "Flere føler seg møtt med respekt hos Nav",
+      "tr": "NAV'ın bu yılki kullanıcı araştırmasında katılanların yüzde 83'ü, kurumda saygıyla karşılandığını söylüyor. Yüzde 77 NAV'dan genel olarak memnun, yüzde 75 kuruma güveniyor. Oranlar son yıllarda yükseldi.\n\nŞikâyetler ise tanıdık: uzun bekleme süreleri, yetersiz bilgi, karışık kurallar ve birimler arasındaki kopukluk. Her üç kişiden ikisi NAV'a ulaşmanın kolay olduğunu düşünüyor, ama işlerin iyi koordine edildiğini düşünenler yarıdan biraz fazla. Sosyal yardım (sosialhjelp), bakım parası ve çocuk nafakası için başvuranlar, emeklilik başvurusu yapanlardan daha az memnun. Beklemek en çok 18–29 yaş arasını zorluyor.\n\nBir yenilik de yolda: NAV, başvurunun hangi aşamada olduğunu daha açık gösteren kişisel sayfaları yeni yılın başında deneyecek. Deneme önce AAP başvurusu yapmış bir grupla yapılacak, sonra başka yardımlara da genişletilebilir.",
+      "bakgrunn": "Araştırma 2008'den beri her yıl yapılıyor. Bu yılki sorular mayıs–ağustos arasında internetten ve telefonla soruldu. AAP (arbeidsavklaringspenger), hastalık ya da sakatlık yüzünden çalışma gücü azalan kişilere verilen geçici destektir. Yeni sayfalar henüz herkese açık değil; başvurunuzun durumu için nav.no'ya bakmanız gerekir.",
+      "no": "Nav har spurt mange brukere hva de mener. 83 prosent sier at de blir møtt med respekt. Mange er fornøyde med veilederne. Men folk synes at ventetiden er for lang. Noen synes også at informasjonen er dårlig. Neste år skal Nav teste nye sider på nettet. Der skal du lettere kunne se hvor saken din står.",
+      "ord": [
+        {
+          "no": "ventetid",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "bekleme süresi",
+          "setning": "Ventetid på møter eller oppfølging er en større belastning for unge (18–29 år) enn andre aldersgrupper.",
+          "form": "Ventetid",
+          "setning_tr": "Görüşme ya da takip için bekleme süresi, gençleri (18–29 yaş) öteki yaş gruplarından daha çok zorluyor."
+        },
+        {
+          "no": "fornøyd",
+          "klasse": "adj",
+          "tr": "memnun",
+          "setning": "77 prosent er fornøyde med Nav helhetlig sett, og 75 prosent har tillit til Nav.",
+          "form": "fornøyde",
+          "setning_tr": "Yüzde 77 genel olarak NAV’dan memnun, yüzde 75 NAV’a güveniyor."
+        },
+        {
+          "no": "tillit",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "güven",
+          "setning": "77 prosent er fornøyde med Nav helhetlig sett, og 75 prosent har tillit til Nav.",
+          "form": "tillit",
+          "setning_tr": "Yüzde 77 genel olarak NAV’dan memnun, yüzde 75 NAV’a güveniyor."
+        },
+        {
+          "no": "lytte",
+          "klasse": "verb",
+          "tr": "dinlemek",
+          "setning": "– Mange beskriver gode møter med veiledere som lytter og viser forståelse, men de uttrykker frustrasjon over blant annet ventetider, informasjon, regelverk eller manglende samordning.",
+          "form": "lytter",
+          "setning_tr": "«Birçok kişi, dinleyen ve anlayış gösteren danışmanlarla iyi görüşmeler anlatıyor; ama bekleme süreleri, bilgi, kurallar ya da koordinasyon eksikliği gibi konularda sıkıntısını dile getiriyor.»"
+        }
+      ],
+      "kilde": {
+        "navn": "NAV",
+        "url": "https://www.nav.no/no/samarbeidspartner/presse/nyheter-og-pressemeldinger/navs-personbrukerundersokelse-2026-flere-synes-de-blir-mott-med-respekt",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Araştırmada NAV'da saygıyla karşılandığını söyleyenlerin oranı kaç?",
+        "svar": [
+          "Yüzde 53",
+          "Yüzde 68",
+          "Yüzde 83"
+        ],
+        "riktig": 2
+      },
+      "publisert": "2026-12-01T08:00:00+01:00",
+      "ilgili": [
+        "2026-12-24-nav-anke",
+        "2026-12-23-nav-satser"
+      ],
+      "galeri": "okonomi-nav-brev-01",
+      "eklendi": "2026-12-25T06:37:00+01:00"
+    },
+    {
+      "id": "2026-12-25-juleavfall",
+      "seksjon": "norge",
+      "tema": "natur",
+      "tittel_tr": "Hediye paketleri çöpe: Parlak kâğıt, kurdele ve kızartma yağı nereye atılır?",
+      "tittel_no": "Slik kaster du gavepapir, bånd og fett",
+      "tr": "Paketler açıldı, şimdi sıra çöpte. Geri dönüşüm vakfı Loop, en çok kurdelelerden dertli: Kâğıt çöpüne atılan kurdele, ayırma tesisinin dişlilerine dolanıp bütün hattı durdurabiliyor. Neden yapılmış olursa olsun, kurdele restavfall'a, yani geri dönüştürülmeyen çöpe atılmalı.\n\nHediye kâğıdında dokunmak yetiyor. Gri kâğıt gibi yumuşaksa, çoğu zaman arkası da kahverengidir, kâğıt çöpüne gidebilir. Parlak, sert ya da simliyse restavfall'a atılmalı; sim genelde küçük plastik parçalarından oluşuyor. En iyisi ise kâğıdı katlayıp seneye yeniden kullanmak.\n\nKızartma yağı da lavaboya dökülmemeli. Borularda katılaşıp tıkanmaya yol açıyor. Yağı tavada bekletip donunca matavfall'a sıyırmak, sıvı kalanını kapalı bir süt kutusuna koyup restavfall'a atmak öneriliyor. Yağ alev alırsa asla su dökmeyin: Alevi boğun, ocağı kapatın ve soğumasını bekleyin.",
+      "bakgrunn": "Norveç'te evdeki çöp türlerine göre ayrılıyor: papir (kâğıt), plast (plastik), matavfall (yemek artığı) ve restavfall (geri kalan). Norconsult'un 2020'deki tahminine göre herkes yılda yaklaşık bir kilo yemek yağını lavaboya döküyor. Ayırma kuralları belediyeden belediyeye biraz değişebilir.",
+      "no": "Mange har mye søppel etter julaften. Gavebånd skal i restavfallet. Båndene kan stoppe maskinene på anlegget. Mykt papir kan gå i papiravfallet, men blankt papir med glitter må i restavfallet. Du kan også spare papiret til neste jul. Ikke hell fett i vasken! La det bli kaldt, og kast det i matavfallet.",
+      "ord": [
+        {
+          "no": "gavepapir",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "hediye kâğıdı",
+          "setning": "Hun anbefaler å sjekke emballasjen til gavepapiret for å se hvordan det skal resirkuleres.",
+          "form": "gavepapiret",
+          "setning_tr": "Nasıl geri dönüştürüleceğini görmek için hediye kâğıdının ambalajına bakmayı öneriyor."
+        },
+        {
+          "no": "restavfall",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "geri dönüştürülmeyen çöp",
+          "setning": "– Glitterpapir går i restavfall, sier hun.",
+          "form": "restavfall",
+          "setning_tr": "«Simli kâğıt restavfall’a gider» diyor."
+        },
+        {
+          "no": "kaste",
+          "klasse": "verb",
+          "tr": "atmak",
+          "setning": "– Noen få desiliter kan du helle på flaske og kaste i restavfallet, men er det store mengder matfett må man helle det over i en beholder og levere det på gjenvinningsstasjonen, sier Helgeland.",
+          "form": "kaste",
+          "setning_tr": "«Birkaç desilitreyi şişeye döküp restavfall’a atabilirsin; ama yağ çoksa bir kaba koyup geri dönüşüm istasyonuna götürmek gerekir» diyor Helgeland."
+        },
+        {
+          "no": "blank",
+          "klasse": "adj",
+          "tr": "parlak",
+          "setning": "Hvis papiret er blankt, stivt eller glitrende, må det kastes i restavfall.",
+          "form": "blankt",
+          "setning_tr": "Kâğıt parlak, sert ya da simliyse restavfall’a atılmalı."
+        }
+      ],
+      "kilde": {
+        "navn": "Agderposten (NTB)",
+        "url": "https://www.agderposten.no/nyheter/n/j3zA2L/slik-unngaar-du-at-juleavfallet-skaper-troebbel",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Hediye kurdelesi hangi çöpe atılır?",
+        "svar": [
+          "Restavfall",
+          "Papir",
+          "Matavfall"
+        ],
+        "riktig": 0
+      },
+      "bilde": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Gifts_xmas.jpg",
+        "kreditt": "Kelvin Kay, en:user:kkmd",
+        "lisens": "CC BY-SA 3.0",
+        "lisens_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "side": "https://commons.wikimedia.org/wiki/File:Gifts_xmas.jpg",
+        "alt": "Noel ağacının altında paketli hediyeler (arşiv)"
+      },
+      "publisert": "2026-12-24T13:51:10+01:00",
+      "eklendi": "2026-12-25T06:37:00+01:00"
+    },
+    {
+      "id": "2026-12-25-badesken",
+      "seksjon": "norge",
+      "tema": "jul",
+      "konular": [
+        "eglence"
+      ],
+      "tittel_tr": "15 yıl boyunca Noel yemeğini pişirdi, sonra öğrendi: Evde kimse sevmiyormuş",
+      "tittel_no": "Laget pinnekjøtt i 15 år – ingen likte det",
+      "tr": "Ken André Ottesen, Instagram'daki adıyla «BAdesKen», yıllardır Norveç'in yerel gazetelerindeki en tuhaf haberleri topluyor. Yaklaşık 400.000 takipçisi var. NRK için bu kez Noel arşivini açtı.\n\nEn sevdiği haber, 15 yıl boyunca pinnekjøtt (tuzlanmış kuzu kaburgası) yiyen aile. Yemeği yapan kadın herkesin bayıldığını sanıyormuş; meğer kimse sevmiyor, kimse de söylemiyormuş. Bir başka kahramanımız bahçesine 20 metrelik dev bir Noel cini dikmiş. Sonunda cinle sevgilisi arasında seçim yapması gerekmiş.\n\nOttesen'e göre dertler de bölgeye göre değişiyor: Kuzeybatıda fırtına her yıl Noel ağacını deviriyor, doğuda komşular en büyük şişme nisse kimde diye kavga ediyor. Kendisi gazetelerle dalga geçmediğini, onlarla birlikte güldüğünü söylüyor. Tatil planı da hazır: bol bol yerel gazete okumak.",
+      "bakgrunn": "Norveç'te neredeyse her kasabanın kendi gazetesi var ve küçük olaylar da büyük başlıklarla haber oluyor. Pinnekjøtt özellikle batı Norveç'in geleneksel Noel yemeği. Haberin dersi basit: Yemeği beğenmediysen 15 yıl bekleme.",
+      "no": "Ken André Ottesen samler på rare saker fra lokalaviser. Mange følger ham på Instagram. En av sakene handler om en familie som spiste pinnekjøtt i 15 år. Kvinnen som laget maten, trodde at alle elsket den. Men ingen likte pinnekjøtt! En mann hadde en nisse på 20 meter. Til slutt måtte han velge mellom nissen og samboeren.",
+      "ord": [
+        {
+          "no": "lokalavis",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "yerel gazete",
+          "setning": "Ken André Ottesen samler på morsomme og rare julesaker fra norske lokalaviser.",
+          "form": "lokalaviser",
+          "setning_tr": "Ken André Ottesen, Norveç yerel gazetelerinden komik ve tuhaf Noel haberleri topluyor."
+        },
+        {
+          "no": "velge",
+          "klasse": "verb",
+          "tr": "seçmek",
+          "setning": "Da en mann slo til med en 20 meter høy nisse, måtte han til slutt velge mellom nissen og samboeren.",
+          "form": "velge",
+          "setning_tr": "Bir adam 20 metrelik bir nisse dikince, sonunda nisse ile birlikte yaşadığı kişi arasında seçim yapmak zorunda kaldı."
+        },
+        {
+          "no": "krangle",
+          "klasse": "verb",
+          "tr": "kavga etmek, atışmak",
+          "setning": "Mens man på nordvest-landet har store problemer med å hindre at julegrana blåser ned for 15. året på rad, krangler naboer på Østlandet om hvem som har størst oppblåsbar nisse.",
+          "form": "krangler",
+          "setning_tr": "Kuzeybatıda Noel ağacının üst üste 15. yıl devrilmesini önlemek büyük dertken, Doğu Norveç’te komşular en büyük şişme nisse kimde diye atışıyor."
+        },
+        {
+          "no": "morsom",
+          "klasse": "adj",
+          "tr": "komik, eğlenceli",
+          "setning": "– Det er morsomt å se ulike problemstillinger basert på hvor du bor i Norge.",
+          "form": "morsomt",
+          "setning_tr": "«Norveç’te nerede yaşadığına göre değişen dertleri görmek eğlenceli.»"
+        }
+      ],
+      "kilde": {
+        "navn": "NRK",
+        "url": "https://www.nrk.no/artikkel/her-er-de-morsomste-julesakene-fra-avisene-1536623",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "20 metrelik nisse diken adam sonunda neyi seçmek zorunda kaldı?",
+        "svar": [
+          "Nisse ile komşusu arasında",
+          "Nisse ile sevgilisi arasında",
+          "Nisse ile Noel ağacı arasında"
+        ],
+        "riktig": 1
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Oslo%2C_carts_for_newspapers.JPG/960px-Oslo%2C_carts_for_newspapers.JPG",
+        "kreditt": "Michal Klajban",
+        "lisens": "CC BY-SA 3.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Oslo,_carts_for_newspapers.JPG",
+        "alt": "Oslo'da gazete dağıtım arabaları (arşiv)"
+      },
+      "publisert": "2026-12-24T18:36:37+01:00",
+      "eklendi": "2026-12-25T06:37:00+01:00"
+    },
+    {
+      "id": "2026-12-25-mottak-vegarshei",
+      "seksjon": "agder",
+      "tema": "samfunn",
+      "konular": [
+        "hak"
+      ],
+      "yer": [
+        "vegarshei"
+      ],
+      "tittel_tr": "Vegårshei'deki sığınmacı merkezi 31 Aralık'ta kapanıyor",
+      "tittel_no": "Asylmottaket på Vegårshei legges ned ved nyttår",
+      "tr": "Vegårshei'deki 150 kişilik sığınmacı merkezi (asylmottak) için son gün 31 Aralık. Göçmenlik dairesi UDI, kapatma kararını ağustosta açıklamıştı. Aynı gün Agder'in batısındaki Lyngdal'da bulunan Solsiden merkezi de kapanıyor.\n\nİkisi, ülke genelinde yıl sonunda kapanan 14 merkezin arasında; toplam 2137 yer eksiliyor. UDI kasımda üç merkezi daha listeye ekledi: Notodden, Kvæfjord ve Søndre Land mart ayında kapanacak.\n\nUDI'ye göre neden, Norveç'e beklenenden çok daha az sığınmacı gelmesi. Ukrayna'dan gelenlerin sayısı tahminlere yakın, azalan öteki ülkelerden gelenler. Kurum, oturum izni almış olanların doğrudan belediyelere yerleşmesini hedefliyor. Başka bir merkeze geçmesi gerekenlerin durumunun ise tek tek değerlendirildiğini söylüyor.",
+      "bakgrunn": "Asylmottak, sığınma başvurusu yapanların cevap ya da yerleşecekleri belediyeyi beklerken kaldığı yerdir. UDI ağustosta 106 merkez ve şubede 9.100 kişinin kaldığını, toplam yerin ise 14.311 olduğunu açıklamıştı. Merkezde kalanların kendi durumları için merkezdeki görevlilere ve udi.no'ya bakması gerekir.",
+      "no": "Asylmottaket på Vegårshei har plass til 150 personer. Siste dag er 31. desember. UDI legger ned 14 mottak i Norge ved nyttår. Det kommer færre asylsøkere enn planlagt. Tre mottak til skal stenge i mars. Noen beboere må flytte til et annet mottak. UDI sier at de skal ta hensyn til hver enkelt.",
+      "ord": [
+        {
+          "no": "mottak",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "kabul merkezi, sığınmacı merkezi",
+          "setning": "De 14 mottakene, med totalt 2137 plasser, vil legge ned driften ved årsskiftet.",
+          "form": "mottakene",
+          "setning_tr": "Toplam 2137 yeri olan 14 merkez, yıl sonunda faaliyetine son verecek."
+        },
+        {
+          "no": "legge ned",
+          "klasse": "uttrykk",
+          "tr": "kapatmak, son vermek",
+          "setning": "Utlendingsdirektoratet legger nå ned 14 asylmottak med totalt 2137 plasser.",
+          "form": "legger nå ned",
+          "setning_tr": "Göçmenlik dairesi şimdi toplam 2137 yeri olan 14 sığınmacı merkezini kapatıyor."
+        },
+        {
+          "no": "beboer",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "orada yaşayan kişi, sakin",
+          "setning": "– Hensynet til beboerne er veldig viktig for oss.",
+          "form": "beboerne",
+          "setning_tr": "«Merkezde yaşayanları gözetmek bizim için çok önemli.»"
+        },
+        {
+          "no": "bosette",
+          "klasse": "verb",
+          "tr": "yerleştirmek",
+          "setning": "Målet vårt er at de som har fått oppholdstillatelse skal bosettes direkte i kommuner.",
+          "form": "bosettes",
+          "setning_tr": "Hedefimiz, oturum izni almış olanların doğrudan belediyelere yerleştirilmesi."
+        }
+      ],
+      "etki": {
+        "sorular": [
+          {
+            "s": "Hangi merkezler kapanıyor?",
+            "c": "31 Aralık'ta: Kongsvinger, Hå, Søre Sunnmøre (Ulstein), Stord, Vang, Storslett (Nordreisa), Solsiden (Lyngdal), Renskaug (Lier), Ål, Holmestrand, Vegårshei, Ofoten (Narvik), Sulitjelma (Fauske) ve Gibostad (Senja). Mart ayında: Notodden, Kvæfjord ve Søndre Land."
+          },
+          {
+            "s": "Oturum izni almış olanlar nereye gidiyor?",
+            "c": "UDI'nin hedefi, onların doğrudan bir belediyeye yerleştirilmesi. Duyuruda tarih ya da garanti yazmıyor."
+          },
+          {
+            "s": "Cevap bekleyenler ne olacak?",
+            "c": "Başka bir merkeze geçmeleri gerekebilir. UDI bunun özellikle çocuklu aileler ve zor durumdaki kişiler için ağır olabileceğini kabul ediyor, bireysel değerlendirme yaptığını ve ihtiyaçları elinden geldiğince gözettiğini söylüyor."
+          },
+          {
+            "s": "Bu, başvurunun sonucunu etkiler mi?",
+            "c": "Duyurular yalnızca merkezlerdeki yer sayısıyla ilgili. Başvuruların değerlendirilmesi hakkında bir şey yazmıyor."
+          }
+        ],
+        "kaynaklar": [
+          {
+            "navn": "UDI: UDI legger ned 14 mottak",
+            "url": "https://www.udi.no/aktuelt/udi-legger-ned-mottak/"
+          },
+          {
+            "navn": "UDI: UDI legger ned 3 mottak",
+            "url": "https://www.udi.no/aktuelt/udi-legger-ned-3-mottak/"
+          }
+        ]
+      },
+      "kilde": {
+        "navn": "UDI",
+        "url": "https://www.udi.no/aktuelt/udi-legger-ned-mottak/",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "UDI'ye göre merkezler neden kapanıyor?",
+        "svar": [
+          "Binalar eskidiği için",
+          "Beklenenden az sığınmacı geldiği için",
+          "Belediyeler istemediği için"
+        ],
+        "riktig": 1
+      },
+      "publisert": "2026-12-25T06:25:00+01:00",
+      "ilgili": [
+        "2026-12-24-flyttegrense",
+        "2026-12-22-flyktninger-grimstad"
+      ],
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Haukenes_Sag_-_panoramio.jpg/960px-Haukenes_Sag_-_panoramio.jpg",
+        "kreditt": "Leif Dalen",
+        "lisens": "CC BY 3.0",
+        "lisens_url": "https://creativecommons.org/licenses/by/3.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Haukenes_Sag_-_panoramio.jpg",
+        "alt": "Vegårshei, Haukenes kışın"
+      },
+      "eklendi": "2026-12-25T06:37:00+01:00"
+    },
+    {
+      "id": "2026-12-25-julebord-arendal",
+      "seksjon": "agder",
+      "tema": "jul",
+      "yer": [
+        "arendal"
+      ],
+      "tittel_tr": "Arendal'da Noel sofrası 40 kişilikti, 18 kişi geldi",
+      "tittel_no": "18 personer kom på julebord i Arendal",
+      "tr": "Arendal Kızılhaçı (Røde Kors) dün akşam Longum'da bir Noel yemeği verdi. 40 kişilik yer vardı, sofraya 18 kişi oturdu.\n\nTone Hatten bunun nedenini utanmaya bağlıyor: Ona göre insanın Noel arifesinde yalnız olduğunu söylemesi kolay değil. Haberin devamı abonelere açık.",
+      "bakgrunn": "Norveç'te Noel yemeği çoğunlukla ailece ve evde yenir; bu yüzden yalnız olanlar için 24 Aralık yılın en zor akşamlarından biri olabiliyor. Bugünkü köşe yazısı da aynı konuda: komşunun kapısını çalmak.",
+      "no": "Røde Kors i Arendal laget julebord på julaften. De hadde plass til 40 personer. 18 personer kom. Noen synes det er vanskelig å si at de er alene.",
+      "ord": [
+        {
+          "no": "julebord",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "Noel yemeği, Noel sofrası",
+          "setning": "I kveld dekket Arendal Røde Kors julebord på Longum.",
+          "form": "julebord",
+          "setning_tr": "Bu akşam Arendal Kızılhaçı Longum’da Noel sofrası kurdu."
+        },
+        {
+          "no": "plass",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "yer",
+          "setning": "De hadde plass til 40, men ble 18 til bords.",
+          "form": "plass",
+          "setning_tr": "40 kişilik yerleri vardı, ama sofrada 18 kişi oldular."
+        },
+        {
+          "no": "fortelle",
+          "klasse": "verb",
+          "tr": "anlatmak, söylemek",
+          "setning": "Tone Hatten tror det kan sitte langt inne å fortelle at man er alene på julaften.",
+          "form": "fortelle",
+          "setning_tr": "Tone Hatten, Noel arifesinde yalnız olduğunu söylemenin insana zor gelebileceğini düşünüyor."
+        }
+      ],
+      "kilde": {
+        "navn": "Agderposten",
+        "url": "https://www.agderposten.no/nyheter/n/PvyAVJ/18-til-bords-paa-julaften-hadde-ventet-flere",
+        "abonnement": true
+      },
+      "quiz": {
+        "q": "Arendal'daki Noel sofrasına kaç kişi geldi?",
+        "svar": [
+          "18",
+          "40",
+          "80"
+        ],
+        "riktig": 0
+      },
+      "ilgili": [
+        "2026-12-23-hjelpetelefon"
+      ],
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Arendal_Pollen_Tyholmen_in_snow_2007.JPG/960px-Arendal_Pollen_Tyholmen_in_snow_2007.JPG",
+        "kreditt": "Krg",
+        "lisens": "CC BY-SA 3.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Arendal_Pollen_Tyholmen_in_snow_2007.JPG",
+        "alt": "Arendal, Tyholmen karda (2007)"
+      },
+      "publisert": "2026-12-24T22:00:57+01:00",
+      "eklendi": "2026-12-25T06:37:00+01:00"
+    },
+    {
+      "id": "2026-12-25-bil-butikk-grimstad",
+      "seksjon": "agder",
+      "tema": "trafikk",
+      "yer": [
+        "grimstad"
+      ],
+      "tittel_tr": "Grimstad'da el freni unutulan araba dükkâna girdi",
+      "tittel_no": "Bil trillet inn i en butikk i Grimstad",
+      "tr": "Grimstad'ın merkezindeki Storgaten'de dün akşam bir araba kendi kendine yuvarlanıp bir dükkânın girişine çarptı. Yerel gazetelere göre el freni çekilmemişti ve giriş kısmı hasar gördü. Polis olay yerine gitti.\n\nHaberin ayrıntıları abonelere açık; okuyabildiğimiz bölümde yaralanan olup olmadığı yazmıyor.",
+      "bakgrunn": "Storgaten, Grimstad'ın merkezindeki ana cadde. Noel arifesinde dükkânlar erken kapanıyor. El freni Norveççede «håndbrekk», kısaca «brekk» diye geçiyor.",
+      "no": "En bil trillet inn i en butikk i Grimstad på julaften. Det skjedde i Storgaten. Sjåføren hadde glemt å sette på bremsen. Inngangen til butikken ble ødelagt. Politiet kom til stedet.",
+      "ord": [
+        {
+          "no": "glemme",
+          "klasse": "verb",
+          "tr": "unutmak",
+          "setning": "Glemte å ta på brekket.",
+          "form": "Glemte",
+          "setning_tr": "El frenini çekmeyi unuttu."
+        },
+        {
+          "no": "trille",
+          "klasse": "verb",
+          "tr": "yuvarlanmak",
+          "setning": "Trillet inn i butikk.",
+          "form": "Trillet",
+          "setning_tr": "Yuvarlanıp dükkâna girdi."
+        },
+        {
+          "no": "hendelse",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "olay",
+          "setning": "Politiet er på vei til en hendelse i Storgaten i Grimstad.",
+          "form": "hendelse",
+          "setning_tr": "Polis, Grimstad’da Storgaten’deki bir olaya gidiyor."
+        }
+      ],
+      "kilde": {
+        "navn": "Grimstad Adressetidende",
+        "url": "https://www.gat.no/nyheter/n/vkOjWV/bil-har-kjoert-inn-i-forretning",
+        "abonnement": true
+      },
+      "quiz": {
+        "q": "Grimstad'daki arabada ne unutulmuştu?",
+        "svar": [
+          "Anahtarı almak",
+          "Işıkları kapatmak",
+          "El frenini çekmek"
+        ],
+        "riktig": 2
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Storgaten_44.jpg/960px-Storgaten_44.jpg",
+        "kreditt": "Kranxoy",
+        "lisens": "CC0",
+        "lisens_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "side": "https://commons.wikimedia.org/wiki/File:Storgaten_44.jpg",
+        "alt": "Grimstad, Storgaten'de tuğla bir bina (arşiv; olayın olduğu dükkân değil)"
+      },
+      "publisert": "2026-12-24T19:28:35+01:00",
+      "eklendi": "2026-12-25T06:37:00+01:00"
+    },
+    {
+      "id": "2026-12-25-lp-arkiv",
+      "seksjon": "agder",
+      "tema": "kultur",
+      "yer": [
+        "lillesand",
+        "birkenes"
+      ],
+      "tittel_tr": "Lillesand'ın gazetesi 1870'e kadar internette",
+      "tittel_no": "Les Lillesands-Posten fra 1870 på nettet",
+      "tr": "Lillesands-Posten'ın bütün eski sayıları artık internette: 1870'te çıkan ilk sayıdan bugüne kadar. Şimdiye kadar arşiv yalnızca 2012'ye uzanıyordu. Genel yayın yönetmeni Thor Børresen, bunun Lillesand ve Birkenes için önemli bir tarih arşivi olduğunu söylüyor.\n\nEski sayılar Milli Kütüphane'nin (Nasjonalbiblioteket) arşivinde zaten vardı. Dijital çağa rağmen yol biraz eski usul oldu: Dosyalar bir sabit diske kopyalanıp Danimarka'daki teknik şirkete gönderildi.\n\nArşiv, lp.no'da «e-avis» sekmesinde, soldaki menüde «arkiv» altında. Gün, ay ve yıl seçilebiliyor, metinde arama da yapılabiliyor. Küçük bir uyarı: 1928'e kadar gazete gotik harflerle basılıyordu, yani en eski sayıları Norveçliler bile zor okuyor.",
+      "bakgrunn": "Oturduğunuz sokağın 100 yıl önceki haberlerini aramak, yaşadığınız yeri tanımanın hoş bir yolu olabilir. Haberde arşivin ücretsiz olup olmadığı yazmıyor.",
+      "no": "Nå kan du lese gamle utgaver av Lillesands-Posten på nettet. Den første avisen kom i 1870. Før gikk arkivet bare tilbake til 2012. Du finner arkivet under «e-avis» på lp.no. Du kan søke etter dag, måned og år. De eldste avisene har gotiske bokstaver, og de er litt vanskelige å lese.",
+      "ord": [
+        {
+          "no": "utgave",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "sayı, baskı",
+          "setning": "Enkelte vil synes at de eldste utgavene er vanskeligere å lese.",
+          "form": "utgavene",
+          "setning_tr": "Bazıları en eski sayıları okumayı daha zor bulacak."
+        },
+        {
+          "no": "bokstav",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "harf",
+          "setning": "Fram til 1928 ble avisen satt med gotiske bokstaver.",
+          "form": "bokstaver",
+          "setning_tr": "Gazete 1928’e kadar gotik harflerle diziliyordu."
+        },
+        {
+          "no": "søke",
+          "klasse": "verb",
+          "tr": "aramak",
+          "setning": "På toppen av skjermen vil du da få mulighet til å søke etter dag, måned og årstall.",
+          "form": "søke",
+          "setning_tr": "Ekranın üst kısmında gün, ay ve yıla göre arama yapabilirsin."
+        },
+        {
+          "no": "tilgjengelig",
+          "klasse": "adj",
+          "tr": "erişilebilir",
+          "setning": "– Vi er glade for at alle avisene nå er gjort tilgjengelige på egen plattform.",
+          "form": "tilgjengelige",
+          "setning_tr": "«Bütün gazetelerin artık kendi platformumuzda erişilebilir olmasına seviniyoruz.»"
+        }
+      ],
+      "kilde": {
+        "navn": "Lillesands-Posten",
+        "url": "https://www.lp.no/nyheter/n/AR3R4M/naa-kan-du-lese-lillesands-posten-helt-tilbake-til-1870",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Lillesands-Posten'ın ilk sayısı hangi yıl çıktı?",
+        "svar": [
+          "1870",
+          "1928",
+          "2012"
+        ],
+        "riktig": 0
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Deichmanske6.jpg/960px-Deichmanske6.jpg",
+        "kreditt": "Hildemalme",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Deichmanske6.jpg",
+        "alt": "Raflarda ciltlenmiş eski gazeteler, Oslo'daki Deichman kütüphanesi (arşiv)"
+      },
+      "publisert": "2026-12-24T21:30:00+01:00",
+      "eklendi": "2026-12-25T06:37:00+01:00"
+    },
+    {
+      "id": "2026-12-25-fravar-tvedestrand",
+      "seksjon": "agder",
+      "tema": "utdanning",
+      "yer": [
+        "tvedestrand"
+      ],
+      "tittel_tr": "Tvedestrand'da okula gelmeyenler azaldı: Devamsızlık yüzde 30 düştü",
+      "tittel_no": "Mindre fravær i skolene i Tvedestrand",
+      "tr": "Tvedestrand belediyesinin okullarında devamsızlık belirgin biçimde azaldı. Okulların açılışından Noel'e kadarki dönemde devamsızlık, en yüksek olduğu 2024/25 öğretim yılına göre yüzde 30, geçen yılın aynı dönemine göre yüzde 13 daha düşük.\n\nİki yıl önce tablo hem belediyeyi hem politikacıları kaygılandırıyordu. Belediyeye göre düşüşün arkasında sıkı bir iş birliği var: öğrenci konseyi, veli birliği (FAU), belediye doktoru, belediye psikoloğu, öğretmenler ve okul yönetimleri birlikte çalıştı. Bu yılki öğrenci anketinde okulda kendini iyi hissetmeyle ilgili sonuçlar da olumlu çıktı.",
+      "bakgrunn": "Norveççede okula gelmemeye «fravær» deniyor. FAU, her okulda velilerin seçtiği çalışma grubudur; Norveççesi henüz iyi olmayan veliler de katılabilir. Belediye açıklamasında kaç öğrencinin söz konusu olduğu yazmıyor.",
+      "no": "Flere elever er på skolen i Tvedestrand nå. Fraværet er 30 prosent lavere enn i skoleåret 2024/25. For to år siden var mange elever borte fra skolen. Skolen, foreldrene og elevene har jobbet sammen. Kommunelegen og psykologen har også hjulpet til. Mange elever trives på skolen.",
+      "ord": [
+        {
+          "no": "fravær",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "devamsızlık",
+          "setning": "For to år siden opplevde Tvedestrandsskolen at altfor mange elever hadde et fravær som ga grunn til bekymring, både hos administrasjonen og blant politikerne.",
+          "form": "fravær",
+          "setning_tr": "İki yıl önce Tvedestrand okullarında çok fazla öğrencinin, hem yönetimi hem politikacıları kaygılandıran bir devamsızlığı vardı."
+        },
+        {
+          "no": "samarbeid",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "iş birliği",
+          "setning": "Resultatet skyldes et tett samarbeid mellom elevråd, FAU, kommunelege, kommunepsykolog, lærere og skoleledere.",
+          "form": "samarbeid",
+          "setning_tr": "Sonuç; öğrenci konseyi, veli birliği, belediye doktoru, belediye psikoloğu, öğretmenler ve okul yöneticileri arasındaki sıkı iş birliğinden kaynaklanıyor."
+        },
+        {
+          "no": "foresatt",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "veli",
+          "setning": "Elever, foresatte og skole har en felles forståelse av hvor viktig det er at elevene er til stede på skolen.",
+          "form": "foresatte",
+          "setning_tr": "Öğrenciler, veliler ve okul, öğrencilerin okulda bulunmasının ne kadar önemli olduğu konusunda aynı düşüncede."
+        },
+        {
+          "no": "oppleve",
+          "klasse": "verb",
+          "tr": "yaşamak, hissetmek",
+          "setning": "Tilstedeværelse på skolen er viktig for å oppleve mestring og tilhørighet, og for å skape et godt læringsmiljø.",
+          "form": "oppleve",
+          "setning_tr": "Okulda bulunmak, başarma ve ait olma duygusunu yaşamak ve iyi bir öğrenme ortamı kurmak için önemlidir."
+        }
+      ],
+      "kilde": {
+        "navn": "Tvedestrand kommune",
+        "url": "https://www.tvedestrand.kommune.no/informasjon-og-kunngjoringer-fra-kommunen/felles-mal-gir-resultater.38827.aspx",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Tvedestrand'da devamsızlık 2024/25'e göre ne kadar azaldı?",
+        "svar": [
+          "Yüzde 13",
+          "Yüzde 30",
+          "Yüzde 50"
+        ],
+        "riktig": 1
+      },
+      "publisert": "2026-12-18T12:31:00+01:00",
+      "ilgili": [
+        "2026-12-23-sfo-tvedestrand"
+      ],
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Fritz_Smiths_gate_2_Tvedestrand.JPG/960px-Fritz_Smiths_gate_2_Tvedestrand.JPG",
+        "kreditt": "Helge Høifødt",
+        "lisens": "CC BY-SA 3.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Fritz_Smiths_gate_2_Tvedestrand.JPG",
+        "alt": "Tvedestrand, Jacob Aalls plass (2013)"
+      },
+      "eklendi": "2026-12-25T06:37:00+01:00"
+    },
+    {
+      "id": "2026-12-25-akuttbygg-kristiansand",
+      "seksjon": "agder",
+      "tema": "helse",
+      "yer": [
+        "kristiansand",
+        "agder"
+      ],
+      "tittel_tr": "Kristiansand'daki yeni acil binası yerden yükselmeye başladı",
+      "tittel_no": "Det nye akuttbygget i Kristiansand tar form",
+      "tr": "Kristiansand'da, Eg'deki hastanenin arkasında yükselen acil binası (akuttbygg) ve sağlık evi (helsehus) için temel çalışmaları bitti. Bodrumun betonu dökülüyor, binanın ilk parçaları artık yerin üstünde görünüyor. Aralık başında cephenin nasıl olacağını gösteren ilk beton parça da tanıtıldı.\n\nHedef, bir yıl sonra binanın dışının kapanması ve mayıs 2029'da her şeyin bitmesi. Acil binası 11.000, belediyenin de ortak olduğu sağlık evi 6.000 metrekare olacak. Acil binası için ayrılan bütçe yaklaşık 1,98 milyar, sağlık evi için 619 milyon kron.\n\nŞu anda sahada 50–60 kişi çalışıyor, en yoğun dönemde bu sayı 200'ü geçecek. Hastane çalışırken inşaat yapmanın bedeli ise gürültü: Hastane yönetimi hastalara ve yakınlarına sabırları için teşekkür ediyor.",
+      "bakgrunn": "Eg'deki hastane, Agder'in tamamına hizmet veren Sørlandet sykehus'a bağlı. Projenin sahipleri hastane ile Kristiansand belediyesi; işi Veidekke yapıyor. Çalışma 24 Şubat 2026'da başlamıştı.",
+      "no": "Det bygges et nytt akuttbygg og et helsehus i Kristiansand. Grunnarbeidet er ferdig. Nå kan du se de første delene av bygget. 50–60 personer jobber der i dag. Senere blir det over 200. Bygget skal være ferdig i mai 2029. Arbeidet bråker, og det kan være slitsomt for pasientene.",
+      "ord": [
+        {
+          "no": "milepæl",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "kilometre taşı, önemli aşama",
+          "setning": "Byggingen av nytt akuttbygg og helsehus på Eg i Kristiansand har nådd en viktig milepæl.",
+          "form": "milepæl",
+          "setning_tr": "Kristiansand Eg’deki yeni acil binası ve sağlık evinin inşaatı önemli bir aşamaya ulaştı."
+        },
+        {
+          "no": "støy",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "gürültü",
+          "setning": "Byggearbeidet medfører støy og praktiske utfordringer som kan oppleves belastende for pasienter som står i sykdom og behandling.",
+          "form": "støy",
+          "setning_tr": "İnşaat, hasta olan ve tedavi gören kişiler için yorucu olabilecek gürültüye ve pratik zorluklara yol açıyor."
+        },
+        {
+          "no": "synlig",
+          "klasse": "adj",
+          "tr": "görünür",
+          "setning": "Gjennom det neste året vil akuttbygget og helsehuset bli stadig mer synlig på sykehusområdet.",
+          "form": "synlig",
+          "setning_tr": "Önümüzdeki yıl boyunca acil binası ve sağlık evi hastane alanında gitgide daha görünür olacak."
+        },
+        {
+          "no": "takke",
+          "klasse": "verb",
+          "tr": "teşekkür etmek",
+          "setning": "– Jeg vil takke pasienter og pårørende for tålmodigheten og forståelsen de viser.",
+          "form": "takke",
+          "setning_tr": "«Hastalara ve yakınlarına gösterdikleri sabır ve anlayış için teşekkür etmek istiyorum.»"
+        }
+      ],
+      "kilde": {
+        "navn": "Kristiansand kommune",
+        "url": "https://www.kristiansand.kommune.no/aktuelt/2026/akuttbygget-og-helsehuset-tar-form/",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Kristiansand'daki yeni acil binasının ne zaman bitmesi planlanıyor?",
+        "svar": [
+          "Aralık 2027",
+          "Mayıs 2029",
+          "Şubat 2031"
+        ],
+        "riktig": 1
+      },
+      "publisert": "2026-12-07T15:00:00+01:00",
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/SSK-hovedinngang.JPG/960px-SSK-hovedinngang.JPG",
+        "kreditt": "Carsten R D",
+        "lisens": "CC BY-SA 3.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "side": "https://commons.wikimedia.org/wiki/File:SSK-hovedinngang.JPG",
+        "alt": "Kristiansand'daki Sørlandet hastanesinin girişi"
+      },
+      "eklendi": "2026-12-25T06:37:00+01:00"
+    },
+    {
+      "id": "2026-12-25-bestillingsvold",
+      "seksjon": "agder",
+      "tema": "krim",
+      "yer": [
+        "agder",
+        "risor",
+        "gjerstad"
+      ],
+      "tittel_tr": "Agder'de «sipariş şiddet» dosyaları üçten dokuza çıktı; şüphelilerin üçü 14 yaşında",
+      "tittel_no": "Flere saker om bestillingsvold i Agder",
+      "tr": "Agder polisi bu yıl dokuz «sipariş şiddet» (bestillingsvold) dosyasını soruşturdu; geçen yıl bu sayı üçtü. Bu dosyalarda şüpheli ya da suçlanan 28 kişinin onu 18 yaşından küçük, üçü ise 14 yaşında.\n\nBu suçta yetişkin suçlular, çoğu zaman çocuklara ya da gençlere başkasını tehdit etme veya yaralama görevi veriyor. Emniyet müdür yardımcısı Morten Sjustøl'a göre gençlerle ilişki çoğunlukla dijital platformlarda kuruluyor. Polis, dokuz dosyanın hepsinde planlanan şiddetin önlendiğini söylüyor.\n\nRisør polis merkezinin şefi Odd Holum, Risør ve Gjerstad'da böyle bir dosya olmadığını belirtiyor.",
+      "bakgrunn": "Haber 20 Aralık'ta yerel gazetede, polis dergisi Politiforum'a dayanarak çıktı. Şüpheli ya da suçlanan olmak, suçlu bulunmak demek değil. Acil durumda polisin numarası 112.",
+      "no": "Politiet i Agder har etterforsket ni saker om bestillingsvold i år. I fjor var det tre saker. Ti av de mistenkte er under 18 år. Voksne kriminelle finner ofte ungdom på nettet. Politiet sier at de har stoppet volden i alle de ni sakene.",
+      "ord": [
+        {
+          "no": "øke",
+          "klasse": "verb",
+          "tr": "artmak",
+          "setning": "Antallet saker om bestillingsvold i Agder har økt fra tre i fjor til ni hittil i år.",
+          "form": "økt",
+          "setning_tr": "Agder’de sipariş şiddet dosyalarının sayısı geçen yılki üçten bu yıl şimdiye kadar dokuza çıktı."
+        },
+        {
+          "no": "mistenkt",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "şüpheli",
+          "setning": "Blant de 28 mistenkte og siktede i årets saker var tre 14-åringer.",
+          "form": "mistenkte",
+          "setning_tr": "Bu yılki dosyalarda şüpheli ve suçlanan 28 kişi arasında üç 14 yaşında çocuk vardı."
+        },
+        {
+          "no": "mindreårig",
+          "klasse": "adj",
+          "tr": "reşit olmayan",
+          "setning": "Bestillingsvold innebærer ofte at voksne kriminelle gir mindreårige eller unge voksne i oppdrag å true, skade eller drepe noen.",
+          "form": "mindreårige",
+          "setning_tr": "Sipariş şiddet çoğu zaman, yetişkin suçluların reşit olmayanlara ya da genç yetişkinlere birini tehdit etme, yaralama ya da öldürme görevi vermesi demektir."
+        },
+        {
+          "no": "avverge",
+          "klasse": "verb",
+          "tr": "önlemek",
+          "setning": "Politiet i Agder har avverget planlagt vold i alle sakene de har etterforsket, sier Sjustøl.",
+          "form": "avverget",
+          "setning_tr": "Sjustøl, Agder polisinin soruşturduğu bütün dosyalarda planlanan şiddeti önlediğini söylüyor."
+        }
+      ],
+      "kilde": {
+        "navn": "Aust Agder Blad",
+        "url": "https://www.austagderblad.no/agder-politiet-har-etterforsket-ni-saker-om-bestillingsvold-i-ar/s/80-6-19699",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Agder polisi bu yıl kaç sipariş şiddet dosyası soruşturdu?",
+        "svar": [
+          "Üç",
+          "Dokuz",
+          "Yirmi sekiz"
+        ],
+        "riktig": 1
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Kripos-2006-08-14.JPG/960px-Kripos-2006-08-14.JPG",
+        "kreditt": "User:ZorroIII",
+        "lisens": "CC BY 2.5",
+        "lisens_url": "https://creativecommons.org/licenses/by/2.5",
+        "side": "https://commons.wikimedia.org/wiki/File:Kripos-2006-08-14.JPG",
+        "alt": "Kripos'un binası, Oslo (2006)"
+      },
+      "publisert": "2026-12-20T16:00:00+01:00",
+      "eklendi": "2026-12-25T06:37:00+01:00"
+    },
+    {
+      "id": "2026-12-25-ukraina-vapenhvile-slutt",
+      "seksjon": "verden",
+      "tema": "krig",
+      "tittel_tr": "Ukrayna'daki Noel ateşkesi bu akşam 22.00'de bitiyor",
+      "tittel_no": "Julevåpenhvilen i Ukraina slutter i kveld",
+      "tr": "Rusya ile Ukrayna arasındaki 48 saatlik Noel ateşkesi, Norveç saatiyle bu akşam 22.00'de sona eriyor. ABD'nin aracılık ettiği anlaşmada iki ara daha var: 31 Aralık–2 Ocak ve 6–8 Ocak.\n\nTaraflar birbirini ihlalle suçluyor. Ukrayna genelkurmayı ilk 24 saatte 100'den fazla Rus ihlali saydı, yarıdan çoğu top ateşi. Rusya ise Ukrayna'nın ateşkesi 346 kez bozduğunu öne sürüyor; kanıt göstermedi. Herson bölgesinde bir drone'un sivil bir araca çarpması sonucu üç kişinin yaralandığı bildirildi.\n\nYine de cephenin büyük bölümü sakin. Ukrayna, ateşkes başladığından beri Rus füzesi ya da büyük bir drone saldırısı kaydetmedi. Zelenskiy ateşkesin 8 Ocak'a kadar kesintisiz sürmesini istiyor, Kremlin kabul etmiyor. Putin'e göre uzun bir ara görüşülmedi bile.",
+      "bakgrunn": "Bu, Rusya'nın 2022'deki geniş çaplı işgalinden beri iki ülkenin üzerinde anlaştığı ilk Noel ateşkesi. Önceki dört Noel'de Ukrayna ölümlü Rus saldırıları bildirmişti. Rakamlar savaşan taraflardan geliyor ve bağımsız olarak doğrulanmış değil.",
+      "no": "Russland og Ukraina har våpenhvile i jula. Den slutter i kveld klokken 22. Begge land sier at det andre landet har brutt avtalen. Men det er ganske rolig ved fronten. Ukraina vil ha våpenhvile til 8. januar. Russland sier nei. En ny pause starter 31. desember.",
+      "ord": [
+        {
+          "no": "våpenhvile",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "ateşkes",
+          "setning": "Zelenskyj vil forlenge våpenhvilen til 8. januar.",
+          "form": "våpenhvilen",
+          "setning_tr": "Zelenskiy ateşkesi 8 Ocak’a kadar uzatmak istiyor."
+        },
+        {
+          "no": "anklage",
+          "klasse": "verb",
+          "tr": "suçlamak",
+          "setning": "Allerede på julaften anklager partene hverandre for brudd på våpenhvilen.",
+          "form": "anklager",
+          "setning_tr": "Taraflar daha Noel arifesinde birbirini ateşkesi bozmakla suçluyor."
+        },
+        {
+          "no": "brudd",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "ihlal",
+          "setning": "Begge parter har varslet at de vil svare på eventuelle brudd.",
+          "form": "brudd",
+          "setning_tr": "İki taraf da olası ihlallere karşılık vereceğini duyurdu."
+        },
+        {
+          "no": "avvise",
+          "klasse": "verb",
+          "tr": "reddetmek",
+          "setning": "Kreml avviser forslaget.",
+          "form": "avviser",
+          "setning_tr": "Kremlin öneriyi reddediyor."
+        }
+      ],
+      "kilde": {
+        "navn": "VG",
+        "url": "https://www.vg.no/nyheter/i/xJ4vK8/putin-vaapenhvilen-holder-hundrevis-av-brudd-meldt",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Ukrayna'daki bir sonraki ateşkes ne zaman başlıyor?",
+        "svar": [
+          "26 Aralık",
+          "31 Aralık",
+          "15 Ocak"
+        ],
+        "riktig": 1
+      },
+      "ilgili": [
+        "2026-12-24-ukraina-forlenge",
+        "2026-12-23-ukraina-vapenhvile"
+      ],
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/%D0%A0%D1%96%D1%87%D0%BC%D0%BE%D1%80%D0%B2%D0%BE%D0%BA%D0%B7%D0%B0%D0%BB_%D0%A5%D0%B5%D1%80%D1%81%D0%BE%D0%BD_4.jpg/960px-%D0%A0%D1%96%D1%87%D0%BC%D0%BE%D1%80%D0%B2%D0%BE%D0%BA%D0%B7%D0%B0%D0%BB_%D0%A5%D0%B5%D1%80%D1%81%D0%BE%D0%BD_4.jpg",
+        "kreditt": "Oleksandr Malyon",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:%D0%A0%D1%96%D1%87%D0%BC%D0%BE%D1%80%D0%B2%D0%BE%D0%BA%D0%B7%D0%B0%D0%BB_%D0%A5%D0%B5%D1%80%D1%81%D0%BE%D0%BD_4.jpg",
+        "alt": "Herson'daki nehir limanı binası (arşiv)"
+      },
+      "publisert": "2026-12-24T21:01:06+01:00",
+      "eklendi": "2026-12-25T06:37:00+01:00"
+    },
+    {
+      "id": "2026-12-25-trump-cuba",
+      "seksjon": "verden",
+      "tema": "politikk",
+      "tittel_tr": "Trump: Küba'ya askeri operasyona birkaç hafta içinde karar vereceğim",
+      "tittel_no": "Trump vil snart bestemme seg om Cuba",
+      "tr": "ABD Başkanı Donald Trump, Küba'ya askeri operasyon başlatıp başlatmayacağına önümüzdeki haftalarda karar vereceğini söyledi. Sözleri Noel arifesinde NBC News'e verdi.\n\nWall Street Journal'a göre masadaki öneriler, rejimin üst düzey isimlerini yakalamaktan ya da öldürmekten ülkenin silahlarının bir bölümünü yok etmeye kadar uzanıyor. Gazete, görüşmelerin henüz başlangıç aşamasında olduğunu ve Trump'ın karar vermediğini yazıyor. Dışişleri Bakanı Marco Rubio'nun da aralarında bulunduğu danışmanlar, askeri gücün istenen sonucu vereceğinden emin değil.\n\nKüba Devlet Başkanı Miguel Díaz-Canel çatışma istemediğini, ama saldırı olursa karşılık vereceklerini söylüyor. Trump daha salı günü Politico'ya, hemen askeri adım gerektiren bir durum olmadığını söylemişti.",
+      "bakgrunn": "BBC'ye göre ABD ocak ayından beri Küba'ya petrol ablukası uyguluyor ve adaya yakıt veren ülkeleri ek gümrük vergisiyle tehdit ediyor. Küba, ABD'yi «psikolojik savaş» yürütmekle suçluyor.",
+      "no": "USAs president Donald Trump snakker om Cuba. Han skal bestemme seg de neste ukene. Kanskje vil USA bruke militærmakt. Men ingenting er bestemt ennå. Cubas president vil ikke ha krig. USA har stoppet mye olje til Cuba siden januar.",
+      "ord": [
+        {
+          "no": "avgjøre",
+          "klasse": "verb",
+          "tr": "karar vermek",
+          "setning": "President Donald Trump sier han i løpet av noen uker vil avgjøre om USA skal starte en militæroperasjon mot Cuba.",
+          "form": "avgjøre",
+          "setning_tr": "Başkan Donald Trump, ABD’nin Küba’ya karşı askeri operasyon başlatıp başlatmayacağına birkaç hafta içinde karar vereceğini söylüyor."
+        },
+        {
+          "no": "stadium",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "aşama",
+          "setning": "Diskusjonene er på et tidlig stadium, og Trump har ikke bestemt seg for å bruke militærmakt, skriver avisen.",
+          "form": "stadium",
+          "setning_tr": "Gazete, görüşmelerin erken bir aşamada olduğunu ve Trump’ın askeri güç kullanmaya karar vermediğini yazıyor."
+        },
+        {
+          "no": "øvelse",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "tatbikat",
+          "setning": "Det amerikanske forsvaret gjennomfører øvelser nær cubansk farvann.",
+          "form": "øvelser",
+          "setning_tr": "ABD ordusu Küba sularının yakınında tatbikat yapıyor."
+        }
+      ],
+      "kilde": {
+        "navn": "VG",
+        "url": "https://www.vg.no/nyheter/i/GPQAa9/trump-sier-han-vil-ta-cuba-avgjoerelse-i-loepet-av-noen-uker",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Trump, Küba konusunda ne dedi?",
+        "svar": [
+          "Operasyon başladı",
+          "Birkaç hafta içinde karar vereceğim",
+          "Abluka kalkıyor"
+        ],
+        "riktig": 1
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Avenida_de_La_Independencia_y_Bruron%2C_La_Habana%2C_2023.jpg/960px-Avenida_de_La_Independencia_y_Bruron%2C_La_Habana%2C_2023.jpg",
+        "kreditt": "UnifiedFunctionality",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Avenida_de_La_Independencia_y_Bruron,_La_Habana,_2023.jpg",
+        "alt": "Havana'da bir cadde (arşiv, 2023)"
+      },
+      "publisert": "2026-12-24T22:30:58+01:00",
+      "eklendi": "2026-12-25T06:37:00+01:00"
+    },
+    {
+      "id": "2026-12-25-flom-kinshasa",
+      "seksjon": "verden",
+      "tema": "vaer",
+      "tittel_tr": "Kongo'nun başkenti Kinşasa'da sel: En az 115 ölü",
+      "tittel_no": "Minst 115 døde i flom i Kinshasa",
+      "tr": "Kongo Demokratik Cumhuriyeti'nin başkenti Kinşasa'da bu hafta şiddetli yağmur ve sel yüzünden en az 115 kişi hayatını kaybetti. Sağlık bakanlığının raporuna göre 12 kişi de kayıp.\n\nKinşasa valisi Daniel Bumba, ölümlerin başlıca nedenlerini yıkılan duvarlar, toprak kaymaları ve taşan nehirler olarak açıkladı.",
+      "bakgrunn": "Afrika'da iki Kongo var: Sel, Kongo Demokratik Cumhuriyeti'nde (Kongo-Kinshasa) yaşandı; komşusu Kongo-Brazzaville ile karıştırılmamalı. Ülke Orta Afrika'da, Angola'dan Uganda'ya kadar uzanıyor.",
+      "no": "Det har regnet veldig mye i Kinshasa denne uken. Kinshasa er hovedstaden i Kongo. Minst 115 mennesker er døde, og 12 er savnet. Vegger har falt ned, og elver har gått over breddene.",
+      "ord": [
+        {
+          "no": "omkomme",
+          "klasse": "verb",
+          "tr": "hayatını kaybetmek",
+          "setning": "115 mennesker har omkommet etter styrtregn og flom i hovedstaden Kinshasa i Kongo så langt denne uken, ifølge en rapport fra helsedepartementet.",
+          "form": "omkommet",
+          "setning_tr": "Sağlık bakanlığının raporuna göre, Kongo’nun başkenti Kinşasa’da bu hafta şimdiye kadar sağanak ve sel nedeniyle 115 kişi hayatını kaybetti."
+        },
+        {
+          "no": "savnet",
+          "klasse": "adj",
+          "tr": "kayıp",
+          "setning": "I tillegg er 12 personer savnet.",
+          "form": "savnet",
+          "setning_tr": "Ayrıca 12 kişi kayıp."
+        },
+        {
+          "no": "jordskred",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "toprak kayması",
+          "setning": "– Hovedårsakene er sammenraste vegger, jordskred og elver som har gått over sine bredder, sier Kinshasas guvernør Daniel Bumba.",
+          "form": "jordskred",
+          "setning_tr": "«Başlıca nedenler yıkılan duvarlar, toprak kaymaları ve taşan nehirler» diyor Kinşasa valisi Daniel Bumba."
+        }
+      ],
+      "kilde": {
+        "navn": "NRK",
+        "url": "https://www.nrk.no/nyheter/minst-115-omkommet-i-flom-i-kongos-hovedstad-1.18098311",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Sel felaketi hangi şehirde yaşandı?",
+        "svar": [
+          "Nairobi",
+          "Kinşasa",
+          "Lagos"
+        ],
+        "riktig": 1
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Kinshasa_by_night.jpg/960px-Kinshasa_by_night.jpg",
+        "kreditt": "Marc Vick",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Kinshasa_by_night.jpg",
+        "alt": "Kinşasa'nın gece görünümü (arşiv)"
+      },
+      "publisert": "2026-12-25T05:44:02+01:00",
+      "eklendi": "2026-12-25T06:37:00+01:00"
+    }
+  ]
+}
