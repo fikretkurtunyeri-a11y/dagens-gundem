@@ -2489,5 +2489,48 @@
    "side": "https://commons.wikimedia.org/wiki/File:%D0%A0%D1%96%D1%87%D0%BC%D0%BE%D1%80%D0%B2%D0%BE%D0%BA%D0%B7%D0%B0%D0%BB_%D0%A5%D0%B5%D1%80%D1%81%D0%BE%D0%BD_4.jpg",
    "alt": "Herson'daki nehir limanı binası (arşiv)"
   }
+ },
+ {
+  "id": "kristiansand-domkirke",
+  "yer": [
+   "kristiansand"
+  ],
+  "uygun": "kilise, Noel, merkez, kültür",
+  "bilde": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Kristiansand_domkirke_Agder_2.jpg/960px-Kristiansand_domkirke_Agder_2.jpg",
+   "kreditt": "kallerna",
+   "lisens": "CC BY-SA 4.0",
+   "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "side": "https://commons.wikimedia.org/wiki/File:Kristiansand_domkirke_Agder_2.jpg",
+   "alt": "Kristiansand Katedrali (arşiv)"
+  }
+ },
+ {
+  "id": "vegarshei-istasyon",
+  "yer": [
+   "vegarshei"
+  ],
+  "uygun": "genel, tren, merkez",
+  "bilde": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Veg%C3%A5rshei_stasjon.jpg/960px-Veg%C3%A5rshei_stasjon.jpg",
+   "kreditt": "Jan-Tore Egge",
+   "lisens": "CC BY-SA 3.0",
+   "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "side": "https://commons.wikimedia.org/wiki/File:Veg%C3%A5rshei_stasjon.jpg",
+   "alt": "Vegårshei tren istasyonu (arşiv)"
+  }
+ },
+ {
+  "id": "hediye-paketleri-2",
+  "yer": [],
+  "uygun": "Noel, hediye, posta, alışveriş",
+  "bilde": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Christmas_gifts_or_presents.jpg/960px-Christmas_gifts_or_presents.jpg",
+   "kreditt": "Bim24",
+   "lisens": "CC0",
+   "lisens_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "side": "https://commons.wikimedia.org/wiki/File:Christmas_gifts_or_presents.jpg",
+   "alt": "Noel kâğıdına sarılmış hediye paketleri (arşiv)"
+  }
  }
 ]

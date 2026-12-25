@@ -1,6 +1,184 @@
 {
- "oppdatert": "2026-12-25T12:33:20+01:00",
+ "oppdatert": "2026-12-25T18:55:48+01:00",
  "haberler": [
+  {
+   "id": "2026-12-25-sveve-angrep",
+   "seksjon": "norge",
+   "tema": "teknologi",
+   "tittel_tr": "Hastanelerin SMS sistemine siber saldırı: Hasta bilgileri çalınmış olabilir",
+   "tittel_no": "Dataangrep: Meldinger til pasienter kan være stjålet",
+   "publisert": "2026-12-25T18:35:05+01:00",
+   "eklendi": "2026-12-25T18:55:48+01:00",
+   "dato": "2026-12-25",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/CERN_Server_03.jpg/960px-CERN_Server_03.jpg",
+    "kreditt": "Florian Hirzinger - www.fh-ap.com",
+    "lisens": "CC BY-SA 3.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "side": "https://commons.wikimedia.org/wiki/File:CERN_Server_03.jpg",
+    "alt": "Bir veri merkezinin içi (CERN, İsviçre)"
+   },
+   "konular": [
+    "saglik"
+   ],
+   "ilgili": [
+    "2026-12-24-datalekkasje",
+    "2026-12-24-coop-data"
+   ]
+  },
+  {
+   "id": "2026-12-25-nigeria-matutdeling",
+   "seksjon": "verden",
+   "tema": "nyheter",
+   "tittel_tr": "Nijerya: Noel'de yemek dağıtımında izdiham, en az 19 kişi öldü",
+   "tittel_no": "Minst 19 døde da folk ventet på mat i Nigeria",
+   "publisert": "2026-12-25T17:26:00+01:00",
+   "eklendi": "2026-12-25T18:55:48+01:00",
+   "dato": "2026-12-25",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Overview_calabar.jpg/960px-Overview_calabar.jpg",
+    "kreditt": "Eno okokon inyang",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Overview_calabar.jpg",
+    "alt": "Nijerya'nın Calabar kentinden bir görünüm (arşiv)"
+   }
+  },
+  {
+   "id": "2026-12-25-domkirke-kristiansand",
+   "seksjon": "agder",
+   "tema": "jul",
+   "tittel_tr": "Noel ayinlerinde en büyük artış Kristiansand'da: Yüzde 17 daha kalabalık",
+   "tittel_no": "Flere gikk i kirken i Kristiansand",
+   "publisert": "2026-12-25T17:23:45+01:00",
+   "eklendi": "2026-12-25T18:55:48+01:00",
+   "dato": "2026-12-25",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Kristiansand_domkirke_Agder_2.jpg/960px-Kristiansand_domkirke_Agder_2.jpg",
+    "kreditt": "kallerna",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Kristiansand_domkirke_Agder_2.jpg",
+    "alt": "Kristiansand Katedrali (arşiv)"
+   },
+   "yer": [
+    "kristiansand"
+   ]
+  },
+  {
+   "id": "2026-12-25-villheia-vegarshei",
+   "seksjon": "agder",
+   "tema": "samfunn",
+   "tittel_tr": "Vegårshei: Belediye gençlik kulübünü bıraktı, Ap 2027'de yeniden açılsın istiyor",
+   "tittel_no": "Ap vil ha ungdomsklubben tilbake på Vegårshei",
+   "publisert": "2026-12-25T17:00:00+01:00",
+   "eklendi": "2026-12-25T18:55:48+01:00",
+   "dato": "2026-12-25",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Veg%C3%A5rshei_stasjon.jpg/960px-Veg%C3%A5rshei_stasjon.jpg",
+    "kreditt": "Jan-Tore Egge",
+    "lisens": "CC BY-SA 3.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Veg%C3%A5rshei_stasjon.jpg",
+    "alt": "Vegårshei tren istasyonu (arşiv)"
+   },
+   "yer": [
+    "vegarshei"
+   ]
+  },
+  {
+   "id": "2026-12-25-juledetektiv",
+   "seksjon": "norge",
+   "tema": "jul",
+   "tittel_tr": "Posta dedektifi 22 hediyenin sahibini arıyor: «Tante Bøbbøl» kim?",
+   "tittel_no": "Posten leter etter eierne til 22 julegaver",
+   "publisert": "2026-12-25T16:51:34+01:00",
+   "eklendi": "2026-12-25T18:55:48+01:00",
+   "dato": "2026-12-25",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Christmas_gifts_or_presents.jpg/960px-Christmas_gifts_or_presents.jpg",
+    "kreditt": "Bim24",
+    "lisens": "CC0",
+    "lisens_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "side": "https://commons.wikimedia.org/wiki/File:Christmas_gifts_or_presents.jpg",
+    "alt": "Noel kâğıdına sarılmış hediye paketleri (arşiv)"
+   },
+   "konular": [
+    "eglence"
+   ]
+  },
+  {
+   "id": "2026-12-25-kong-haakon-intervju",
+   "seksjon": "norge",
+   "tema": "samfunn",
+   "tittel_tr": "Kral Haakon babasının son günlerini anlattı: «Herkesin gözlerinin içine baktı»",
+   "tittel_no": "Kong Haakon forteller om farvel med faren",
+   "publisert": "2026-12-25T13:14:47+01:00",
+   "eklendi": "2026-12-25T18:55:48+01:00",
+   "dato": "2026-12-25",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/King_Haakon_VIII_leaves_Stortinget.jpg/960px-King_Haakon_VIII_leaves_Stortinget.jpg",
+    "kreditt": "Birgit Fostervold",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:King_Haakon_VIII_leaves_Stortinget.jpg",
+    "alt": "Kral Haakon yemin töreninin ardından Storting’den çıkıyor, 1 Eylül 2026"
+   }
+  },
+  {
+   "id": "2026-12-25-bsu",
+   "seksjon": "norge",
+   "tema": "okonomi",
+   "tittel_tr": "Gençler ev için BSU'da daha az biriktiriyor: Banka kuralların değişmesini istiyor",
+   "tittel_no": "Færre unge sparer til bolig i BSU",
+   "publisert": "2026-12-25T12:37:41+01:00",
+   "eklendi": "2026-12-25T18:55:48+01:00",
+   "dato": "2026-12-25",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Sparepenger_p%C3%A5_Norgesglass.jpg/960px-Sparepenger_p%C3%A5_Norgesglass.jpg",
+    "kreditt": "Øyvind Holmstad",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Sparepenger_p%C3%A5_Norgesglass.jpg",
+    "alt": "Kavanozda Norveç kronu"
+   },
+   "ilgili": [
+    "2026-12-24-kira-ne-kadar"
+   ],
+   "etki": true
+  },
+  {
+   "id": "2026-12-25-besoksvenn-grimstad",
+   "seksjon": "agder",
+   "tema": "samfunn",
+   "tittel_tr": "Grimstad: Yalnızlığa karşı ziyaret arkadaşı, bazen dört ayaklı",
+   "tittel_no": "Røde Kors i Grimstad trenger flere besøksvenner",
+   "publisert": "2026-12-08T11:59:00+01:00",
+   "eklendi": "2026-12-25T18:55:48+01:00",
+   "dato": "2026-12-25",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Akani_Kopf.jpeg/960px-Akani_Kopf.jpeg",
+    "kreditt": "Vulkano12",
+    "lisens": "CC BY-SA 3.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Akani_Kopf.jpeg",
+    "alt": "Rhodesian ridgeback cinsi bir köpek, Ozzy ile aynı cinsten (arşiv)"
+   },
+   "yer": [
+    "grimstad"
+   ],
+   "ilgili": [
+    "2026-12-23-hjelpetelefon"
+   ]
+  },
   {
    "id": "2026-12-25-finland-missil",
    "seksjon": "verden",

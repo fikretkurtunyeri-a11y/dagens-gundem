@@ -1,7 +1,7 @@
 {
   "dato": "2026-12-25",
   "nummer": 5,
-  "oppdatert": "2026-12-25T12:33:20+01:00",
+  "oppdatert": "2026-12-25T18:55:48+01:00",
   "leder_tr": "Bugün kırmızı gün: Çalışanın hakkı yasada değil, sözleşmede yazıyor. Vegårshei'deki sığınmacı merkezi yıl sonunda kapanıyor, Ukrayna'daki Noel ateşkesi bu akşam bitiyor.",
   "leder_no": "I dag er en rød dag, men loven gir ikke alle ekstra lønn. Mottaket på Vegårshei stenger ved nyttår.",
   "prat": [
@@ -1879,6 +1879,611 @@
       },
       "publisert": "2026-12-24T21:00:37+01:00",
       "eklendi": "2026-12-25T12:33:20+01:00"
+    },
+    {
+      "id": "2026-12-25-sveve-angrep",
+      "seksjon": "norge",
+      "tema": "teknologi",
+      "konular": [
+        "saglik"
+      ],
+      "tittel_tr": "Hastanelerin SMS sistemine siber saldırı: Hasta bilgileri çalınmış olabilir",
+      "tittel_no": "Dataangrep: Meldinger til pasienter kan være stjålet",
+      "tr": "Hastanelerden hastalara SMS gönderen Sveve şirketi siber saldırıya uğradı. Dört bölgesel sağlık kurumu bugün aynı duyuruyu yaptı: Telefon numaraları ve hastalara giden mesajların içeriği yabancıların eline geçmiş olabilir.\n\nSveve, birçok hastanede dijital tedavi (e-behandling) için kullanılan Youwell adlı sisteme SMS hizmeti veriyor. Youwell'in kendi sistemine saldırıldığına dair bir iz bulunmadı. Üç bölgesel kurum saldırının 19 ve 20 Aralık'ta olduğunu söylüyor, Helse Vest ise 12–20 Aralık arasını veriyor. Yalnızca Helse Vest bölgesinde 550 hastanın bilgileri söz konusu; diğer bölgeler henüz sayı vermedi.\n\nEtkilenen hastalara önümüzdeki günlerde kendi hastaneleri bilgi verecek. Çalınan bilgilerle sahte SMS gönderilebileceği için sağlık kurumları uyarıyor: Hastaneden geliyormuş gibi görünen mesajlardaki linklere şifre, banka bilgisi ya da başka özel bilgi yazmayın. Hastaneler bunları SMS ile asla istemiyor.",
+      "bakgrunn": "Norveç'te hastaneler dört bölgesel kuruma bağlı: Sør-Øst, Vest, Midt ve Nord. Agder'deki Sørlandet sykehus, Helse Sør-Øst'ün içinde. Haberlerde Agder'den etkilenen hasta olup olmadığı yazmıyor. E-behandling, tedavinin bir bölümünün internet üzerinden yapılması demek.",
+      "no": "Et selskap som heter Sveve, har blitt utsatt for et dataangrep. Selskapet sender sms til pasienter for flere sykehus. Nå kan telefonnumre og meldinger være stjålet. I Helse Vest gjelder det 550 pasienter. Sykehusene skal kontakte dem som er rammet. Vær forsiktig hvis du får en sms med en lenke. Du skal aldri gi passord eller bankinformasjon. Sykehuset spør aldri om dette på sms.",
+      "ord": [
+        {
+          "no": "på avveie",
+          "klasse": "uttrykk",
+          "tr": "kaybolmuş, yanlış ellere geçmiş",
+          "setning": "Opplysninger om pasienter kan være på avveie.",
+          "form": "på avveie",
+          "setning_tr": "Hastalarla ilgili bilgiler yanlış ellere geçmiş olabilir."
+        },
+        {
+          "no": "beklage",
+          "klasse": "verb",
+          "tr": "üzgün olmak, özür dilemek",
+          "setning": "– Vi forstår godt at dette kan skape bekymring hos pasientene, og vi beklager at opplysninger kan ha kommet på avveie.",
+          "form": "beklager",
+          "setning_tr": "«Bunun hastalarda endişe yaratabileceğini anlıyoruz ve bilgilerin yanlış ellere geçmiş olabileceği için üzgünüz.»"
+        },
+        {
+          "no": "oppmerksom",
+          "klasse": "adj",
+          "tr": "dikkatli",
+          "setning": "Derfor blir pasienter oppfordret til å være ekstra oppmerksomme på tekstmeldinger som tilsynelatende kommer fra sykehus eller behandlere, skriver Helse Nord.",
+          "form": "oppmerksomme",
+          "setning_tr": "Helse Nord, bu yüzden hastalardan hastaneden ya da tedavi eden kişiden geliyormuş gibi görünen mesajlara karşı çok dikkatli olmalarını istiyor."
+        },
+        {
+          "no": "omfang",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "kapsam, boyut",
+          "setning": "– Nå jobber vi med å få oversikt over omfanget og sørge for at pasienter som er berørt, får nødvendig informasjon, sier fagdirektør Bjørn Egil Vikse i Helse Vest RHF.",
+          "form": "omfanget",
+          "setning_tr": "Helse Vest'in sorumlu direktörü Bjørn Egil Vikse, «Şimdi olayın boyutunu anlamaya ve etkilenen hastaların gerekli bilgiyi almasını sağlamaya çalışıyoruz» diyor."
+        }
+      ],
+      "kilde": {
+        "navn": "VG",
+        "url": "https://www.vg.no/nyheter/i/9BEAPq/dataangrep-hos-helsenorge-leverandoer-pasientinfo-kan-vaere-paa-avveie",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Hastaneler SMS ile hangi bilgiyi asla istemiyor?",
+        "svar": [
+          "Randevu onayı",
+          "Şifre ve banka bilgisi",
+          "Randevu saatini"
+        ],
+        "riktig": 1
+      },
+      "publisert": "2026-12-25T18:35:05+01:00",
+      "ilgili": [
+        "2026-12-24-datalekkasje",
+        "2026-12-24-coop-data"
+      ],
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/CERN_Server_03.jpg/960px-CERN_Server_03.jpg",
+        "kreditt": "Florian Hirzinger - www.fh-ap.com",
+        "lisens": "CC BY-SA 3.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "side": "https://commons.wikimedia.org/wiki/File:CERN_Server_03.jpg",
+        "alt": "Bir veri merkezinin içi (CERN, İsviçre)"
+      },
+      "eklendi": "2026-12-25T18:55:48+01:00"
+    },
+    {
+      "id": "2026-12-25-bsu",
+      "seksjon": "norge",
+      "tema": "okonomi",
+      "tittel_tr": "Gençler ev için BSU'da daha az biriktiriyor: Banka kuralların değişmesini istiyor",
+      "tittel_no": "Færre unge sparer til bolig i BSU",
+      "tr": "Ev almak isteyen gençlerin vergi indirimli birikim hesabı BSU eski gücünü kaybediyor. DNB'ye göre yılın bitmesine az kala her üç gençten ikisi bu yılki hakkını doldurmadı. Aynı bankada düzenli olarak fona para yatıran 20–30 yaş arası müşterilerin sayısı ise 2019'dan bu yana ikiye katlandı.\n\nİstatistik kurumu SSB'den Karl Henrik Nordbakken bir nedenin kural değişiklikleri olduğunu söylüyor: Ev sahipleri vergi indirimini kaybetti, 2023'te de indirim yüzde 20'den yüzde 10'a düştü. DNB indirimin yeniden yüzde 20'ye, toplam sınırın da 300.000 krondan 600.000 krona çıkmasını istiyor. Bu yalnızca bankanın önerisi, karar siyasetçilerin.\n\nTüketici kurumu Forbrukerrådet, yeterince vergi ödeyen gençler için BSU'nun hâlâ çok iyi bir seçenek olduğunu düşünüyor. Ama önerilen değişikliğin en çok zaten parası olan gençlere yarayacağı uyarısını da yapıyor.",
+      "bakgrunn": "BSU, «boligsparing for ungdom», yani gençler için konut birikimi demek. Yatırılan paranın bir bölümü vergiden düşülüyor; para ev için kullanılmak zorunda. Fonda kazanç daha yüksek olabilir, ama para kaybetme riski de var. Kendi durumunuz için Skatteetaten'in BSU sayfasına bakın.",
+      "no": "BSU er en sparekonto for unge som vil kjøpe bolig. Du kan spare 27 500 kroner i året og få lavere skatt. Men nå bruker færre unge BSU. Mange sparer heller i fond. DNB mener at ordningen må bli bedre. Banken vil at unge skal få spare mer. Forbrukerrådet sier at BSU fortsatt er bra for mange. Det er politikerne som bestemmer reglene.",
+      "ord": [
+        {
+          "no": "bolig",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "konut, ev",
+          "setning": "– For unge som betaler nok skatt til å utnytte fradraget, kan BSU fortsatt være et naturlig førstevalg når de sparer til egen bolig.",
+          "form": "bolig",
+          "setning_tr": "«İndirimden yararlanacak kadar vergi ödeyen gençler için BSU, kendi evleri için biriktirirken hâlâ doğal bir ilk seçenek olabilir.»"
+        },
+        {
+          "no": "spare",
+          "klasse": "verb",
+          "tr": "para biriktirmek",
+          "setning": "I dag kan unge spare inntil 27.500 kroner i året på BSU, med en samlet sparegrense på 300.000 kroner.",
+          "form": "spare",
+          "setning_tr": "Bugün gençler BSU'da yılda en fazla 27.500 kron biriktirebiliyor; toplam sınır 300.000 kron."
+        },
+        {
+          "no": "skattefradrag",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "vergi indirimi",
+          "setning": "I 2023 ble skattefradraget halvert fra 20 til 10 prosent.",
+          "form": "skattefradraget",
+          "setning_tr": "2023'te vergi indirimi yüzde 20'den yüzde 10'a, yani yarıya indirildi."
+        },
+        {
+          "no": "attraktiv",
+          "klasse": "adj",
+          "tr": "çekici, cazip",
+          "setning": "– Ordningen er rett og slett ikke attraktiv nok lenger.",
+          "form": "attraktiv",
+          "setning_tr": "«Bu sistem artık yeterince cazip değil.»"
+        }
+      ],
+      "kilde": {
+        "navn": "Fædrelandsvennen",
+        "url": "https://www.fvn.no/nyheter/okonomi/n/qORBMm/bsu-sparing-blant-unge-gaar-ned-dnb-vil-endre-ordningen",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "BSU hesabına bir yılda en fazla ne kadar yatırılabiliyor?",
+        "svar": [
+          "10.000 kron",
+          "27.500 kron",
+          "60.000 kron"
+        ],
+        "riktig": 1
+      },
+      "publisert": "2026-12-25T12:37:41+01:00",
+      "ilgili": [
+        "2026-12-24-kira-ne-kadar"
+      ],
+      "etki": {
+        "sorular": [
+          {
+            "s": "Kimler BSU'da biriktirebiliyor?",
+            "c": "Skatteetaten'e göre 33 yaşını doldurduğunuz yılın sonuna kadar para yatırılabiliyor; 34 yaşına girilen yıldan itibaren yatırılamıyor. Vergi indirimini yalnızca ev sahibi olmayanlar alıyor: 31 Aralık'ta bir evin tamamına ya da bir bölümüne sahip olana o yıl indirim yok."
+          },
+          {
+            "s": "Ne kadar yatırılabiliyor, indirim ne kadar?",
+            "c": "2026'da yılda en fazla 27.500 kron, toplamda en fazla 300.000 kron. Vergi indirimi yatırılan paranın yüzde 10'u; yani bir yılda en fazla 2.750 kron. İndirim, ödeyeceğiniz vergiden fazla olamıyor."
+          },
+          {
+            "s": "Bu yılın indirimi için son gün ne zaman?",
+            "c": "İndirim paranın yatırıldığı yıl için geçerli; 2026 için paranın yıl bitmeden hesapta olması gerekiyor."
+          },
+          {
+            "s": "Para neye harcanabiliyor?",
+            "c": "Kendi oturacağınız eve, satın alma masraflarına ve kendi evinizin tadilatına. Yazlık, mobilya ya da karavan için kullanılamıyor. Koşullar bozulursa daha önce alınan indirim vergiye geri ekleniyor."
+          }
+        ],
+        "kaynaklar": [
+          {
+            "navn": "Skatteetaten: BSU",
+            "url": "https://www.skatteetaten.no/person/skatt/hjelp-til-rett-skatt/bank-og-lan/bsu/"
+          },
+          {
+            "navn": "Skatteetaten: BSU 2026 oranları",
+            "url": "https://www.skatteetaten.no/satser/fradrag-for-boligsparing-for-ungdom-bsu/?year=2026"
+          }
+        ]
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Sparepenger_p%C3%A5_Norgesglass.jpg/960px-Sparepenger_p%C3%A5_Norgesglass.jpg",
+        "kreditt": "Øyvind Holmstad",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Sparepenger_p%C3%A5_Norgesglass.jpg",
+        "alt": "Kavanozda Norveç kronu"
+      },
+      "eklendi": "2026-12-25T18:55:48+01:00"
+    },
+    {
+      "id": "2026-12-25-kong-haakon-intervju",
+      "seksjon": "norge",
+      "tema": "samfunn",
+      "tittel_tr": "Kral Haakon babasının son günlerini anlattı: «Herkesin gözlerinin içine baktı»",
+      "tittel_no": "Kong Haakon forteller om farvel med faren",
+      "tr": "Kral Haakon, NRK'nin «Året med kongefamilien» programında hayatını değiştiren yılı anlattı. Babası Kral Harald 28 Ağustos sabahı öldü ve Haakon aynı anda hem babasını kaybetti hem kral oldu.\n\nKral, ailenin son günlerde bir araya gelebildiğini söylüyor. Harald ölümünden kısa süre önce iyi bir gün geçirmiş, bütün torunlarını görmüş ve herkesle son bir kez konuşmuş. «Herkes bu imkânı bulamıyor, bunun için minnettarız» diyor. Yıllardır bu göreve hazırlanmış olsa da o an geldiğinde kendini tam hazır hissetmediğini de ekliyor.\n\nHalkın Saray'ın önüne bıraktığı çiçekler ve mumlar aileye güç vermiş. Kraliçe Sonja da aynı programda eşini özlediğini anlattı; Harald'ın gidişini bir duvarın yıkılmasına benzetti.",
+      "bakgrunn": "Kral Harald 35 yıl tahtta kaldı. 2026 aile için başka nedenlerle de ağırdı: Haakon'un eşi Mette-Marit nakil ameliyatı oldu, onun oğlu Marius Borg Høiby de mahkemeye çıktı. Haakon VIII'in kutsama töreni ağustos 2027'de Trondheim'daki Nidaros Katedrali'nde yapılacak.",
+      "no": "Kong Harald døde 28. august i år. Nå forteller kong Haakon om de siste dagene. Hele familien fikk si farvel. Kong Harald snakket med alle barnebarna. Samme dag som han døde, ble Haakon konge. Han følte seg ikke helt klar. Mange nordmenn la ned blomster ved Slottet. Det ga familien styrke.",
+      "ord": [
+        {
+          "no": "farvel",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "veda",
+          "setning": "Kong Harald hadde rukket å ta farvel med familien.",
+          "form": "farvel",
+          "setning_tr": "Kral Harald ailesiyle vedalaşmaya vakit bulmuştu."
+        },
+        {
+          "no": "miste",
+          "klasse": "verb",
+          "tr": "kaybetmek",
+          "setning": "På en måte mistet jeg faren min, men jeg forsto ham litt bedre samtidig da jeg fikk den opplevelsen.",
+          "form": "mistet",
+          "setning_tr": "Bir bakıma babamı kaybettim, ama bunu yaşayınca onu aynı anda biraz daha iyi anladım."
+        },
+        {
+          "no": "takknemlig",
+          "klasse": "adj",
+          "tr": "minnettar",
+          "setning": "Så det er vi takknemlige for, sier han og smiler forsiktig.",
+          "form": "takknemlige",
+          "setning_tr": "«Bunun için minnettarız» diyor ve hafifçe gülümsüyor."
+        },
+        {
+          "no": "sorg",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "yas, keder",
+          "setning": "Det at vi sto sammen i sorgen med så mange, det ga både styrke og en følelse av at vi ikke sto alene.",
+          "form": "sorgen",
+          "setning_tr": "Yasta bu kadar çok insanla bir arada olmak bize hem güç hem de yalnız olmadığımız duygusunu verdi."
+        }
+      ],
+      "kilde": {
+        "navn": "NRK",
+        "url": "https://www.nrk.no/artikkel/kong-haralds-farvel-med-familien-han-fikk-sett-oss-i-oynene-og-hatt-en-siste-prat-1536268",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Haakon ne zaman kral oldu?",
+        "svar": [
+          "17 Mayıs 2026",
+          "28 Ağustos 2026",
+          "10 Aralık 2026"
+        ],
+        "riktig": 1
+      },
+      "publisert": "2026-12-25T13:14:47+01:00",
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/King_Haakon_VIII_leaves_Stortinget.jpg/960px-King_Haakon_VIII_leaves_Stortinget.jpg",
+        "kreditt": "Birgit Fostervold",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:King_Haakon_VIII_leaves_Stortinget.jpg",
+        "alt": "Kral Haakon yemin töreninin ardından Storting’den çıkıyor, 1 Eylül 2026"
+      },
+      "eklendi": "2026-12-25T18:55:48+01:00"
+    },
+    {
+      "id": "2026-12-25-juledetektiv",
+      "seksjon": "norge",
+      "tema": "jul",
+      "konular": [
+        "eglence"
+      ],
+      "tittel_tr": "Posta dedektifi 22 hediyenin sahibini arıyor: «Tante Bøbbøl» kim?",
+      "tittel_no": "Posten leter etter eierne til 22 julegaver",
+      "tr": "Norveç postasının (Posten) bir Noel dedektifi var ve elinde çözülmemiş 22 dosya duruyor. Anne Zimmermann, etiketi kopmuş ya da okunmayan hediyelerin sahibini buluyor. Normalde müşteri hizmetlerinde çalışıyor; aralıkta iş kıyafeti kırmızı külah ve Noel kazağı.\n\nEn zor dosya «Tante Bøbbøl». Bu gizemli teyze, kırmızı kalpli beyaz kâğıda sarılmış 28 küçük hediyelik bir Noel takvimi göndermiş, ama kime gönderdiği belli değil. Dedektifler internette, sosyal medyada ve adres kayıtlarında iz sürüyor. Bu yıl böyle 16 düğümü çözmüşler; sonuncusu 24 Aralık sabahı erkenden bulunmuş.\n\nHediyesi gelmeyen ya da Teyze Bøbbøl'ü tanıyan varsa Posten'ın internet sayfasında paketlerin fotoğraflarına bakıp müşteri hizmetlerine yazabilir.",
+      "bakgrunn": "Posten aralıkta milyonlarca paket taşıyor. Zimmermann bu görevi beş yıldır yapıyor ve hediyesine kavuşanların onlara «melek» dediğini anlatıyor.",
+      "no": "Anne Zimmermann er juledetektiv i Posten. Hun leter etter eierne til 22 julegaver. Lappene på gavene er borte, eller ingen kan lese dem. Én gave er fra «Tante Bøbbøl». Det er en kalender med 28 små pakker. Men hvem er Tante Bøbbøl? Ingen vet det ennå. Mangler du en pakke? Da kan du kontakte Posten.",
+      "ord": [
+        {
+          "no": "gave",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "hediye",
+          "setning": "Da har Posten en gave til deg fra henne.",
+          "form": "gave",
+          "setning_tr": "O zaman Posten'da sana ondan bir hediye var."
+        },
+        {
+          "no": "savne",
+          "klasse": "verb",
+          "tr": "eksikliğini fark etmek, özlemek",
+          "setning": "Savner du en pakke?",
+          "form": "Savner",
+          "setning_tr": "Gelmeyen bir paketin mi var?"
+        },
+        {
+          "no": "mottaker",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "alıcı",
+          "setning": "Den heldige mottakeren får den forsinkede gaven i posten så fort som mulig.",
+          "form": "mottakeren",
+          "setning_tr": "Şanslı alıcı, geciken hediyeyi en kısa sürede postayla alacak."
+        },
+        {
+          "no": "stå fast",
+          "klasse": "uttrykk",
+          "tr": "takılıp kalmak, ilerleyememek",
+          "setning": "– Vi står litt fast akkurat nå, så vi trenger hjelp, sier hun til NRK.",
+          "form": "står litt fast",
+          "setning_tr": "NRK'ye «Şu anda biraz takıldık, yardıma ihtiyacımız var» diyor."
+        }
+      ],
+      "kilde": {
+        "navn": "NRK",
+        "url": "https://www.nrk.no/artikkel/fremdeles-22-gaver-uten-kjente-eiere-1536910",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Tante Bøbbøl'ün paketinde ne var?",
+        "svar": [
+          "28 küçük hediyelik takvim",
+          "Örgü kazak",
+          "Bir kutu kurabiye"
+        ],
+        "riktig": 0
+      },
+      "publisert": "2026-12-25T16:51:34+01:00",
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Christmas_gifts_or_presents.jpg/960px-Christmas_gifts_or_presents.jpg",
+        "kreditt": "Bim24",
+        "lisens": "CC0",
+        "lisens_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "side": "https://commons.wikimedia.org/wiki/File:Christmas_gifts_or_presents.jpg",
+        "alt": "Noel kâğıdına sarılmış hediye paketleri (arşiv)"
+      },
+      "eklendi": "2026-12-25T18:55:48+01:00"
+    },
+    {
+      "id": "2026-12-25-domkirke-kristiansand",
+      "seksjon": "agder",
+      "tema": "jul",
+      "yer": [
+        "kristiansand"
+      ],
+      "tittel_tr": "Noel ayinlerinde en büyük artış Kristiansand'da: Yüzde 17 daha kalabalık",
+      "tittel_no": "Flere gikk i kirken i Kristiansand",
+      "tr": "Kristiansand Katedrali'ndeki Noel ayinlerine bu yıl geçen yıldan yüzde 17 daha fazla kişi geldi. Kirkerådet'in (Kilise Konseyi) ilk sayımına göre bu, ülkedeki on bir katedral arasındaki en büyük artış.\n\nBütün katedrallere 24 ve 25 Aralık'ta toplam 21.164 kişi gitti; bu geçen yıldan yüzde 3 fazla. En kalabalığı, yaklaşık 4.000 kişiyle Trondheim'daki Nidaros Katedrali oldu. Oslo Katedrali'ne yaklaşık 2.600 kişi gitti. Diğer kiliselere gidenler bu sayının dışında.\n\nKristiansand için kişi sayısı verilmedi, yalnızca artış oranı açıklandı.",
+      "bakgrunn": "Norveç'te birçok kişi yıl boyunca kiliseye pek gitmez ama Noel ayini bir gelenektir. Noel'den önceki bir ankette her altı kişiden biri 24 ya da 25 Aralık'ta ayine gitmeyi planladığını söylemişti. Katedral, piskoposluğun ana kilisesi demek; Kristiansand'daki şehir meydanı Torvet'in yanında.",
+      "no": "Mange gikk i kirken i jula. I Kristiansand domkirke kom det 17 prosent flere enn i fjor. Det er den største økningen i landet. Til sammen var over 21 000 personer i de elleve domkirkene. Flest kom til Nidarosdomen i Trondheim. Der var det nesten 4000 mennesker.",
+      "ord": [
+        {
+          "no": "økning",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "artış",
+          "setning": "Kristiansand domkirke opplevde den største økningen på hele 17 prosent.",
+          "form": "økningen",
+          "setning_tr": "Yüzde 17 ile en büyük artış Kristiansand Katedrali'nde oldu."
+        },
+        {
+          "no": "domkirke",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "katedral",
+          "setning": "Julebesøket økte i landets domkirker.",
+          "form": "domkirker",
+          "setning_tr": "Ülkenin katedrallerinde Noel ziyaretleri arttı."
+        },
+        {
+          "no": "delta",
+          "klasse": "verb",
+          "tr": "katılmak",
+          "setning": "Over 21.000 personer deltok på julegudstjeneste i en av landets domkirker på julaften og første juledag.",
+          "form": "deltok",
+          "setning_tr": "24 ve 25 Aralık'ta 21.000'den fazla kişi ülkenin katedrallerinden birinde Noel ayinine katıldı."
+        },
+        {
+          "no": "gledelig",
+          "klasse": "adj",
+          "tr": "sevindirici",
+          "setning": "– Det er svært gledelig at flere har funnet veien til julegudstjenestene i domkirkene våre i år.",
+          "form": "gledelig",
+          "setning_tr": "«Bu yıl daha çok kişinin katedrallerimizdeki Noel ayinlerine gelmesi çok sevindirici.»"
+        }
+      ],
+      "kilde": {
+        "navn": "NRK",
+        "url": "https://www.nrk.no/artikkel/flere-gikk-i-kirka-storst-okning-i-kristiansand-1536942",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Kristiansand Katedrali'ne gelenlerin sayısı ne kadar arttı?",
+        "svar": [
+          "Yüzde 3",
+          "Yüzde 17",
+          "Yüzde 40"
+        ],
+        "riktig": 1
+      },
+      "publisert": "2026-12-25T17:23:45+01:00",
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Kristiansand_domkirke_Agder_2.jpg/960px-Kristiansand_domkirke_Agder_2.jpg",
+        "kreditt": "kallerna",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Kristiansand_domkirke_Agder_2.jpg",
+        "alt": "Kristiansand Katedrali (arşiv)"
+      },
+      "eklendi": "2026-12-25T18:55:48+01:00"
+    },
+    {
+      "id": "2026-12-25-besoksvenn-grimstad",
+      "seksjon": "agder",
+      "tema": "samfunn",
+      "yer": [
+        "grimstad"
+      ],
+      "tittel_tr": "Grimstad: Yalnızlığa karşı ziyaret arkadaşı, bazen dört ayaklı",
+      "tittel_no": "Røde Kors i Grimstad trenger flere besøksvenner",
+      "tr": "Grimstad belediyesi ile Kızılhaç (Røde Kors) yalnızlığa karşı birlikte çalışmak için anlaşma imzaladı. Kızılhaç'ın gönüllü «ziyaret arkadaşları» (besøksvenn) hem evinde yaşayanlara hem bakım evlerindekilere gidiyor. Belediye de ziyaret isteyenleri Kızılhaç'a yönlendirecek.\n\nŞu anda Grimstad'da birebir görüşen 15 çift var, 10 kişi ise sırada bekliyor. Ziyaretler genelde iki haftada bir. Frivolltun ve Feviktun bakım evlerinde şarkı, müzik ve oyun günleri de yapılıyor. Altı eğitimli köpek de görevde; bunlardan biri olan Ozzy, yatan hastaların yatağına başını koyuveriyor.\n\nKızılhaç yeni gönüllüler arıyor. Yerel başkan Gry Moen, yaşı, cinsiyeti ve milliyeti ne olursa olsun herkesin gelip konuşabileceğini söylüyor. Gönüllüler eğitim alıyor ve gizlilik belgesi imzalıyor.",
+      "bakgrunn": "Norveç'te gönüllülük (frivillighet) günlük hayatın önemli bir parçası; yeni insanlarla tanışmak ve Norveççe konuşmak için de iyi bir yol. Ziyaret arkadaşı belediye çalışanlarının işini yapmıyor, ona ek olarak geliyor. Belediye bu duyuruyu aralık başında yayınladı.",
+      "no": "Mange mennesker er ensomme. Grimstad kommune og Røde Kors vil gjøre noe med det. Røde Kors har frivillige som kalles besøksvenner. De besøker folk hjemme eller på institusjon. Noen har med seg hund. Ti personer venter på en besøksvenn nå. Røde Kors trenger flere frivillige. Alle er velkomne, uansett alder og nasjonalitet.",
+      "ord": [
+        {
+          "no": "ensomhet",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "yalnızlık",
+          "setning": "Grimstad kommune og Grimstad Røde Kors har inngått samarbeid i kampen mot ensomhet.",
+          "form": "ensomhet",
+          "setning_tr": "Grimstad belediyesi ve Grimstad Kızılhaçı yalnızlıkla mücadelede iş birliğine girdi."
+        },
+        {
+          "no": "frivillig",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "gönüllü",
+          "setning": "– Vi trenger flere frivillige.",
+          "form": "frivillige",
+          "setning_tr": "«Daha fazla gönüllüye ihtiyacımız var.»"
+        },
+        {
+          "no": "besøke",
+          "klasse": "verb",
+          "tr": "ziyaret etmek",
+          "setning": "– Mange av de vi besøker, har hatt hund eller andre dyr tidligere, og gleder seg til vi kommer.",
+          "form": "besøker",
+          "setning_tr": "«Ziyaret ettiklerimizin çoğunun eskiden köpeği ya da başka hayvanı varmış, gelmemizi dört gözle bekliyorlar.»"
+        },
+        {
+          "no": "uansett",
+          "klasse": "adv",
+          "tr": "ne olursa olsun",
+          "setning": "– Uansett alder, kjønn og nasjonalitet.",
+          "form": "Uansett",
+          "setning_tr": "«Yaş, cinsiyet ve milliyet ne olursa olsun.»"
+        }
+      ],
+      "kilde": {
+        "navn": "Grimstad kommune",
+        "url": "https://www.grimstad.kommune.no/nyheter/gar-sammen-i-kampen-mot-ensomhet.51630.aspx",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Grimstad'da kaç kişi ziyaret arkadaşı bekliyor?",
+        "svar": [
+          "2",
+          "10",
+          "60"
+        ],
+        "riktig": 1
+      },
+      "publisert": "2026-12-08T11:59:00+01:00",
+      "ilgili": [
+        "2026-12-23-hjelpetelefon"
+      ],
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Akani_Kopf.jpeg/960px-Akani_Kopf.jpeg",
+        "kreditt": "Vulkano12",
+        "lisens": "CC BY-SA 3.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Akani_Kopf.jpeg",
+        "alt": "Rhodesian ridgeback cinsi bir köpek, Ozzy ile aynı cinsten (arşiv)"
+      },
+      "eklendi": "2026-12-25T18:55:48+01:00"
+    },
+    {
+      "id": "2026-12-25-villheia-vegarshei",
+      "seksjon": "agder",
+      "tema": "samfunn",
+      "yer": [
+        "vegarshei"
+      ],
+      "tittel_tr": "Vegårshei: Belediye gençlik kulübünü bıraktı, Ap 2027'de yeniden açılsın istiyor",
+      "tittel_no": "Ap vil ha ungdomsklubben tilbake på Vegårshei",
+      "tr": "Vegårshei'de gençlerin buluşma yeri Villheia için yeni bir tartışma var. Belediye meclisi, ekonomik durum zor olduğu için kulübü artık belediyenin işletmemesine karar verdi. İşçi Partisi (Ap) ise gazetedeki yazısında 2027'de yeni bir kulüp açılması için çalışacağını söylüyor.\n\nParti, meclis çoğunluğunun 2027 bütçesinden kulübe ayrılan 40.000 kronu çıkarmasını eleştiriyor. Yazıya göre meclis aynı zamanda belediye yönetiminden gençlik kuruluyla görüşüp içkisiz ve uyuşturucusuz bir hafta sonu etkinliğini geri getirmenin yolunu aramasını istedi.\n\nAp şimdi gönüllü bir yetişkin arıyor: Etkinlikleri düzenleyecek, gençlerle ve gönüllülerle çalışacak biri. İlgilenenlerin yılbaşından sonra belediye müdürü Ole Petter Skjævestad'a bağlayıcı olmadan ulaşabileceği yazıyor.",
+      "bakgrunn": "Bu bilgiler Vegårshei Ap'ın Tvedestrandsposten'daki görüş yazısından; diğer partilerin cevabı yazıda yok. Fritidsklubb ya da ungdomsklubb, gençlerin akşamları ücretsiz ya da ucuza buluştuğu yerdir.",
+      "no": "Villheia er en ungdomsklubb på Vegårshei. Kommunen har dårlig økonomi og vil ikke drive klubben lenger. Arbeiderpartiet vil ha et nytt tilbud i 2027. Partiet er kritisk til at 40 000 kroner er tatt ut av budsjettet. Nå leter de etter en voksen som kan hjelpe. Personen skal organisere aktiviteter og samarbeide med ungdommene.",
+      "ord": [
+        {
+          "no": "møteplass",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "buluşma yeri",
+          "setning": "Det har vært en trygg og sosial møteplass som vi ikke må undervurdere betydningen av.",
+          "form": "møteplass",
+          "setning_tr": "Burası, önemini küçümsemememiz gereken güvenli ve sosyal bir buluşma yeriydi."
+        },
+        {
+          "no": "tilskudd",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "ödenek, maddi destek",
+          "setning": "Samtidig er vi kritiske til at posisjonen valgte å fjerne tilskuddet på 40 000 kroner til ungdomsklubben fra budsjettet for 2027.",
+          "form": "tilskuddet",
+          "setning_tr": "Öte yandan çoğunluğun gençlik kulübüne verilen 40.000 kronluk desteği 2027 bütçesinden çıkarmasını eleştiriyoruz."
+        },
+        {
+          "no": "kjempe",
+          "klasse": "verb",
+          "tr": "mücadele etmek",
+          "setning": "Dette er noe vi vil kjempe for, og som vi også vil ta med i vårt neste partiprogram.",
+          "form": "kjempe",
+          "setning_tr": "Bunun için mücadele edeceğiz ve bir sonraki parti programımıza da alacağız."
+        },
+        {
+          "no": "rusfri",
+          "klasse": "adj",
+          "tr": "içkisiz ve uyuşturucusuz",
+          "setning": "«Kommunedirektør og ordfører går i dialog med Ungdomsrådet for å se på mulighetene for å få i gang en prosess som kan føre fram til gjenopprettelse av et rusfritt helgetilbud.»",
+          "form": "rusfritt",
+          "setning_tr": "«Belediye müdürü ve belediye başkanı, içkisiz ve uyuşturucusuz hafta sonu etkinliğinin geri gelmesini sağlayacak bir süreç başlatmanın yollarına bakmak için Gençlik Kurulu ile görüşecek.»"
+        }
+      ],
+      "kilde": {
+        "navn": "Tvedestrandsposten",
+        "url": "https://www.tvedestrandsposten.no/vi-ma-fa-ungdomsklubben-tilbake-pa-vegarshei/o/80-52-18622",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "2027 bütçesinden kulüp için ayrılan ne kadar para çıkarıldı?",
+        "svar": [
+          "4.000 kron",
+          "40.000 kron",
+          "400.000 kron"
+        ],
+        "riktig": 1
+      },
+      "publisert": "2026-12-25T17:00:00+01:00",
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Veg%C3%A5rshei_stasjon.jpg/960px-Veg%C3%A5rshei_stasjon.jpg",
+        "kreditt": "Jan-Tore Egge",
+        "lisens": "CC BY-SA 3.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Veg%C3%A5rshei_stasjon.jpg",
+        "alt": "Vegårshei tren istasyonu (arşiv)"
+      },
+      "eklendi": "2026-12-25T18:55:48+01:00"
+    },
+    {
+      "id": "2026-12-25-nigeria-matutdeling",
+      "seksjon": "verden",
+      "tema": "nyheter",
+      "tittel_tr": "Nijerya: Noel'de yemek dağıtımında izdiham, en az 19 kişi öldü",
+      "tittel_no": "Minst 19 døde da folk ventet på mat i Nigeria",
+      "tr": "Nijerya'nın güneyindeki Calabar kentinde Noel günü yemek dağıtılırken çıkan izdihamda en az 19 kişi öldü. Polise göre ölenlerin 15'i kadın, 3'ü erkek, biri de çocuk. 12 kişi de yaralandı.\n\nKalabalık, Noel için düzenlenen bir yardım etkinliğinde yemek ve başka ihtiyaç malzemeleri almak için toplanmıştı. Uluslararası Af Örgütü'nün Nijerya kolu, olayın ekonomik krizin yoksul insanları gıda konusunda ne kadar zor durumda bıraktığını gösterdiğini söyledi.",
+      "bakgrunn": "Calabar, petrol zengini Nijer Deltası bölgesindeki Cross River eyaletinin başkenti. Ülke petrol geliri olmasına rağmen ağır bir ekonomik krizden geçiyor ve birçok aile temel gıdayı almakta zorlanıyor.",
+      "no": "En tragisk ulykke skjedde i Nigeria første juledag. Mange mennesker ventet på mat i byen Calabar. Det ble veldig trangt. Minst 19 mennesker døde, og tolv ble skadet. De fleste som døde, var kvinner. Landet har en økonomisk krise, og mange har lite mat.",
+      "ord": [
+        {
+          "no": "trengsel",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "izdiham, sıkışıklık",
+          "setning": "Minst 19 mennesker mistet livet i trengselen som oppsto da folkemengder samlet seg for å få utdelt mat i Calabar sør i Nigeria 1. juledag, ifølge politiet.",
+          "form": "trengselen",
+          "setning_tr": "Polise göre Nijerya'nın güneyindeki Calabar'da 25 Aralık'ta yemek dağıtımı için toplanan kalabalıkta çıkan izdihamda en az 19 kişi hayatını kaybetti."
+        },
+        {
+          "no": "skade",
+          "klasse": "verb",
+          "tr": "yaralamak",
+          "setning": "Tolv andre ble skadet i hendelsen, som fant sted da mange mennesker møtte opp for å få mat og andre varer på et veldedighetsarrangement i forbindelse med julehøytiden.",
+          "form": "skadet",
+          "setning_tr": "Noel için düzenlenen bir yardım etkinliğine yemek ve başka malzeme almak için çok sayıda insanın geldiği olayda on iki kişi de yaralandı."
+        },
+        {
+          "no": "omkommet",
+          "klasse": "adj",
+          "tr": "ölen, hayatını kaybeden",
+          "setning": "Blant de omkomne var 15 kvinner, tre menn og et barn.",
+          "form": "omkomne",
+          "setning_tr": "Ölenlerin 15'i kadın, üçü erkek, biri çocuktu."
+        }
+      ],
+      "kilde": {
+        "navn": "NRK",
+        "url": "https://www.nrk.no/nyheter/minst-19-omkom-under-matutdeling-i-nigeria-1.-juledag_-ifolge-politiet-1.18098333",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Calabar hangi ülkede?",
+        "svar": [
+          "Gana",
+          "Nijerya",
+          "Kenya"
+        ],
+        "riktig": 1
+      },
+      "publisert": "2026-12-25T17:26:00+01:00",
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Overview_calabar.jpg/960px-Overview_calabar.jpg",
+        "kreditt": "Eno okokon inyang",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Overview_calabar.jpg",
+        "alt": "Nijerya'nın Calabar kentinden bir görünüm (arşiv)"
+      },
+      "eklendi": "2026-12-25T18:55:48+01:00"
     }
   ]
 }
