@@ -242,8 +242,8 @@ def load_numbers(issues):
     return konular
 
 
-ALM_FELT = ("gun", "sira", "ikon", "tema", "tittel_tr", "tittel_no", "giris", "bilde", "olaylar")
-ALM_OLAY = ("tarih", "tema", "tittel_tr", "tittel_no", "no", "bilde", "kilde")
+ALM_FELT = ("gun", "sira", "ikon", "seksjon", "tema", "tittel_tr", "tittel_no", "giris", "bilde", "olaylar", "kisa_ad")
+ALM_OLAY = ("tarih", "ne_zaman", "tema", "tittel_tr", "tittel_no", "no", "bilde", "kilde")
 
 
 def build_almanac(all_ids):
@@ -261,6 +261,8 @@ def build_almanac(all_ids):
                 fail(f"{hvor} «{navn}» mangler {', '.join(mangler)}")
             validate_photo(ting["bilde"], f"{hvor} «{navn}»")
         krev(d, ALM_FELT, "forside")
+        if d["seksjon"] not in ("norge", "agder", "verden"):
+            fail(f"{hvor}: ukjent seksjon {d['seksjon']}")
         if d["gun"] != f.stem:
             fail(f"{hvor}: 'gun' må være lik filnavnet")
         for o in d["olaylar"]:
@@ -274,14 +276,21 @@ def build_almanac(all_ids):
             krev(d["kelime"], ("kelime", "tema", "tr", "no", "liste", "bilde", "kilde"), "kelime")
         for v in d.get("veda", []):
             krev(v, ("ad", "tarih", "yas", "kim", "tema", "bilde"), v.get("ad", "?"))
-        if d.get("aylar") and (len(d["aylar"]) != 12 or any(not a.get("ay") or not a.get("ay_no") or not a.get("satirlar") for a in d["aylar"])):
-            fail(f"{hvor}: 'aylar' må ha alle 12 månedene med navn og hendelser")
+        for o in d["olaylar"] + d.get("kisa", []):  # plass på tidslinjen: "ne_zaman" er en dato i almanakkens år
+            try:
+                ok = datetime.date.fromisoformat(o["ne_zaman"]).year == int(f.stem[:4]) and o["tarih"]
+            except (KeyError, ValueError):
+                ok = False
+            if not ok:
+                fail(f"{hvor}: «{o.get('tittel_tr') or o.get('kisa')}» må ha 'tarih' og 'ne_zaman' (YYYY-MM-DD i samme år)")
+        if any(not o.get("kisa") for o in d.get("kisa", [])):
+            fail(f"{hvor}: hver linje i 'kisa' må ha teksten i 'kisa'")
         for t in d.get("test", []):
             if not t.get("q") or not t.get("aciklama") or len(t.get("svar", [])) != 3 or t.get("riktig") not in (0, 1, 2):
                 fail(f"{hvor}: ugyldig testspørsmål «{t.get('q', '?')}» (q, svar[3], riktig, aciklama)")
         if d.get("kaynaklar"):
             validate_sources(d["kaynaklar"], hvor)
-        deler.append({k: d[k] for k in ("gun", "sira", "ikon", "tema", "tittel_tr", "tittel_no", "bilde", "odak", "giris") if k in d})
+        deler.append({k: d[k] for k in ("gun", "sira", "ikon", "seksjon", "tema", "tittel_tr", "tittel_no", "bilde", "odak", "giris") if k in d})
     return deler
 
 
@@ -337,7 +346,7 @@ def build_share_pages(issues, almanak):
 """, encoding="utf-8")
         keep.add(f"{side}.html")
     for b in almanak:
-        ad, to = f"almanak-{b['gun']}.html", f"../#/almanak/{b['gun']}"
+        ad, to = f"{b['gun']}-almanak.html", f"../#/haber/{b['gun']}-almanak"
         tittel, ozet = f"{b['gun'][:4]} Almanağı: {b['tittel_tr']}", b["giris"].split("\n")[0]
         (out / ad).write_text(f"""<!DOCTYPE html>
 <html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">

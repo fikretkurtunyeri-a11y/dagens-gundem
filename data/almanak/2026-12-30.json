@@ -2,6 +2,7 @@
  "gun": "2026-12-30",
  "sira": 4,
  "ikon": "🏅",
+ "seksjon": "norge",
  "tema": "sport",
  "tittel_tr": "Spor ve eğlence: Norveç’in rüya gibi yılı",
  "tittel_no": "Sport og moro: Norges drømmeår",
@@ -17,6 +18,7 @@
  "olaylar": [
   {
    "tarih": "6–22 Şubat",
+   "ne_zaman": "2026-02-06",
    "tema": "sport",
    "tittel_tr": "Kış Olimpiyatları’nda 18 altın: Rekor!",
    "tittel_no": "18 OL-gull til Norge",
@@ -36,7 +38,29 @@
    }
   },
   {
+   "tarih": "17 Şubat",
+   "ne_zaman": "2026-02-17",
+   "tema": "sport",
+   "tittel_tr": "Birkenes’li Martin Uldal’a olimpiyat gümüşü",
+   "tittel_no": "OL-sølv til Martin Uldal",
+   "tr": "Biatlon bayrak yarışında ilk etabı Birkenes’li Martin Uldal koştu. Norveç, Fransa’nın 9,8 saniye arkasından gümüş madalya aldı.",
+   "no": "Martin Uldal fra Birkenes tok OL-sølv i skiskyting. Frankrike vant gull.",
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/2025-01-11_IBU_World_Cup_Biathlon_Oberhof_2025_STP_5116.jpg/960px-2025-01-11_IBU_World_Cup_Biathlon_Oberhof_2025_STP_5116.jpg",
+    "kreditt": "Steffen Prößdorf",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:2025-01-11_IBU_World_Cup_Biathlon_Oberhof_2025_STP_5116.jpg",
+    "alt": "Martin Uldal (sağda, arkada) bir dünya kupası yarışında, Oberhof, 2025"
+   },
+   "kilde": {
+    "navn": "NRK Sørlandet",
+    "url": "https://www.nrk.no/sorlandet/1.17773600"
+   }
+  },
+  {
    "tarih": "Şubat",
+   "ne_zaman": "2026-02-21",
    "tema": "sport",
    "tittel_tr": "Klæbo altı yarışta altı altın aldı",
    "tittel_no": "Klæbo tok seks gull",
@@ -57,47 +81,8 @@
    }
   },
   {
-   "tarih": "Şubat",
-   "tema": "sport",
-   "tittel_tr": "Birkenes’li Martin Uldal’a olimpiyat gümüşü",
-   "tittel_no": "OL-sølv til Martin Uldal",
-   "tr": "Biatlon bayrak yarışında ilk etabı Birkenes’li Martin Uldal koştu. Norveç, Fransa’nın 9,8 saniye arkasından gümüş madalya aldı.",
-   "no": "Martin Uldal fra Birkenes tok OL-sølv i skiskyting. Frankrike vant gull.",
-   "bilde": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/2025-01-11_IBU_World_Cup_Biathlon_Oberhof_2025_STP_5116.jpg/960px-2025-01-11_IBU_World_Cup_Biathlon_Oberhof_2025_STP_5116.jpg",
-    "kreditt": "Steffen Prößdorf",
-    "lisens": "CC BY-SA 4.0",
-    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "side": "https://commons.wikimedia.org/wiki/File:2025-01-11_IBU_World_Cup_Biathlon_Oberhof_2025_STP_5116.jpg",
-    "alt": "Martin Uldal (sağda, arkada) bir dünya kupası yarışında, Oberhof, 2025"
-   },
-   "kilde": {
-    "navn": "NRK Sørlandet",
-    "url": "https://www.nrk.no/sorlandet/1.17773600"
-   }
-  },
-  {
-   "tarih": "16 Mayıs",
-   "tema": "kultur",
-   "tittel_tr": "Eurovision’u «Bangaranga» kazandı",
-   "tittel_no": "Bulgaria vant Eurovision",
-   "tr": "Viyana’daki finalde Bulgaristan birinci oldu. Dara’nın «Bangaranga» şarkısını bir kez duyan, bütün gün mırıldandı. Kabul et, şimdi sen de merak ettin.",
-   "no": "Dara fra Bulgaria vant Eurovision med sangen «Bangaranga». Finalen var i Wien.",
-   "bilde": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/20260513_Dara_Z09_7272.jpg/960px-20260513_Dara_Z09_7272.jpg",
-    "kreditt": "Granada",
-    "lisens": "CC BY-SA 4.0",
-    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "side": "https://commons.wikimedia.org/wiki/File:20260513_Dara_Z09_7272.jpg",
-    "alt": "Dara ve dansçıları Eurovision sahnesinde, Viyana, Mayıs 2026"
-   },
-   "kilde": {
-    "navn": "NTB / Radio H: Dünyanın haber yılı",
-    "url": "https://radioh.no/epstein-krig-utroskap-og-databrikker-dette-var-nyhetsaret-2026/"
-   }
-  },
-  {
    "tarih": "Mayıs",
+   "ne_zaman": "2026-05-15",
    "tema": "natur",
    "tittel_tr": "Gezgin mors Magnus Norveç’e geldi",
    "tittel_no": "Hvalrossen Magnus kom til Norge",
@@ -117,7 +102,29 @@
    }
   },
   {
+   "tarih": "16 Mayıs",
+   "ne_zaman": "2026-05-16",
+   "tema": "kultur",
+   "tittel_tr": "Eurovision’u «Bangaranga» kazandı",
+   "tittel_no": "Bulgaria vant Eurovision",
+   "tr": "Viyana’daki finalde Bulgaristan birinci oldu. Dara’nın «Bangaranga» şarkısını bir kez duyan, bütün gün mırıldandı. Kabul et, şimdi sen de merak ettin.",
+   "no": "Dara fra Bulgaria vant Eurovision med sangen «Bangaranga». Finalen var i Wien.",
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/20260513_Dara_Z09_7272.jpg/960px-20260513_Dara_Z09_7272.jpg",
+    "kreditt": "Granada",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:20260513_Dara_Z09_7272.jpg",
+    "alt": "Dara ve dansçıları Eurovision sahnesinde, Viyana, Mayıs 2026"
+   },
+   "kilde": {
+    "navn": "NTB / Radio H: Dünyanın haber yılı",
+    "url": "https://radioh.no/epstein-krig-utroskap-og-databrikker-dette-var-nyhetsaret-2026/"
+   }
+  },
+  {
    "tarih": "5 Temmuz",
+   "ne_zaman": "2026-07-05",
    "tema": "sport",
    "tittel_tr": "Norveç Brezilya’yı eledi",
    "tittel_no": "Norge slo Brasil",
@@ -138,6 +145,7 @@
   },
   {
    "tarih": "11 Temmuz",
+   "ne_zaman": "2026-07-11",
    "tema": "sport",
    "tittel_tr": "Rüya, İngiltere maçında bitti",
    "tittel_no": "England ble for sterke",
@@ -159,6 +167,7 @@
   },
   {
    "tarih": "13 Temmuz",
+   "ne_zaman": "2026-07-13",
    "tema": "sport",
    "tittel_tr": "160.000 kişi takımı karşıladı",
    "tittel_no": "160 000 møtte laget i Oslo",
@@ -178,7 +187,8 @@
    }
   },
   {
-   "tarih": "Eylül",
+   "tarih": "6 Eylül",
+   "ne_zaman": "2026-09-06",
    "tema": "sport",
    "tittel_tr": "Plaj voleybolunda Avrupa altını",
    "tittel_no": "EM-gull i sandvolleyball",
@@ -199,6 +209,7 @@
   },
   {
    "tarih": "12 Eylül",
+   "ne_zaman": "2026-09-12",
    "tema": "sport",
    "tittel_tr": "Norveç disk golfte dünya şampiyonu",
    "tittel_no": "Verdensmestere i diskgolf",
@@ -218,7 +229,8 @@
    }
   },
   {
-   "tarih": "Kasım",
+   "tarih": "2 Kasım",
+   "ne_zaman": "2026-11-02",
    "tema": "natur",
    "tittel_tr": "28 yıl yürüdü, annesine kavuştu",
    "tittel_no": "Han gikk i 28 år",
@@ -240,6 +252,7 @@
   },
   {
    "tarih": "Aralık",
+   "ne_zaman": "2026-12-23",
    "tema": "natur",
    "tittel_tr": "Emu Sid arkadaş arıyor",
    "tittel_no": "Emuen Sid vil ha en venn",
@@ -261,5 +274,6 @@
    "haber": "2026-12-23-emu-sid"
   }
  ],
- "not": "Fotoğrafların bir kısmı olayın kendisini değil, o yeri ya da konuyu gösterir."
+ "not": "Fotoğrafların bir kısmı olayın kendisini değil, o yeri ya da konuyu gösterir.",
+ "kisa_ad": "🏅 Spor ve eğlence"
 }

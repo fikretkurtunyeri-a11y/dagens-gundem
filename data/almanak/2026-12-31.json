@@ -2,10 +2,11 @@
  "gun": "2026-12-31",
  "sira": 5,
  "ikon": "🎆",
+ "seksjon": "verden",
  "tema": "nyheter",
  "tittel_tr": "Büyük almanak: 2026’nın tamamı bir sayfada",
  "tittel_no": "Hele 2026 på én side",
- "giris": "Aya giden dört kişi, Budapeşte’de değişen iktidar, gündüz vakti kararan gökyüzü… Dünyanın yılı, yılın kelimesi, veda ettiklerimiz ve ay ay bütün 2026 burada.\n\nEn sonda da küçük bir test var: Bu yılı ne kadar hatırlıyorsun? Şimdiden mutlu yıllar, godt nytt år!",
+ "giris": "Aya giden dört kişi, Budapeşte’de değişen iktidar, gündüz vakti kararan gökyüzü… Dünyanın yılı ve almanağın bütün bölümleri tek bir zaman çizelgesinde; altında yılın kelimesi ve veda ettiklerimiz.\n\nEn sonda da küçük bir test var: Bu yılı ne kadar hatırlıyorsun? Şimdiden mutlu yıllar, godt nytt år!",
  "bilde": {
   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Orion%2C_the_Moon%2C_Earth_%28art002e016277%29.jpg/960px-Orion%2C_the_Moon%2C_Earth_%28art002e016277%29.jpg",
   "kreditt": "NASA Johnson Space Center",
@@ -17,6 +18,7 @@
  "olaylar": [
   {
    "tarih": "28 Şubat",
+   "ne_zaman": "2026-02-28",
    "tema": "krig",
    "tittel_tr": "İran’da savaş",
    "tittel_no": "Krig i Iran",
@@ -37,6 +39,7 @@
   },
   {
    "tarih": "1–10 Nisan",
+   "ne_zaman": "2026-04-01",
    "tema": "teknologi",
    "tittel_tr": "İnsanlar yeniden Ay’a gitti",
    "tittel_no": "Mennesker reiste til månen igjen",
@@ -57,6 +60,7 @@
   },
   {
    "tarih": "12 Nisan",
+   "ne_zaman": "2026-04-12",
    "tema": "valg",
    "tittel_tr": "Macaristan’da 16 yıllık Orbán dönemi bitti",
    "tittel_no": "Orbán tapte valget i Ungarn",
@@ -77,6 +81,7 @@
   },
   {
    "tarih": "19 Temmuz",
+   "ne_zaman": "2026-07-19",
    "tema": "sport",
    "tittel_tr": "Dünya Kupası İspanya’nın",
    "tittel_no": "Spania vant fotball-VM",
@@ -97,6 +102,7 @@
   },
   {
    "tarih": "12 Ağustos",
+   "ne_zaman": "2026-08-12",
    "tema": "natur",
    "tittel_tr": "Gündüz gökyüzü karardı",
    "tittel_no": "Det ble mørkt midt på dagen",
@@ -117,6 +123,7 @@
   },
   {
    "tarih": "29 Ağustos",
+   "ne_zaman": "2026-08-29",
    "tema": "politikk",
    "tittel_tr": "İzlanda AB görüşmelerine «hayır» dedi",
    "tittel_no": "Island sa nei til EU-samtaler",
@@ -137,6 +144,7 @@
   },
   {
    "tarih": "3 Kasım",
+   "ne_zaman": "2026-11-03",
    "tema": "valg",
    "tittel_tr": "ABD’de Kongre el değiştirdi",
    "tittel_no": "Demokratene vant valget til Kongressen",
@@ -385,288 +393,6 @@
    "odak": 18
   }
  ],
- "aylar": [
-  {
-   "ay": "Ocak",
-   "ay_no": "januar",
-   "satirlar": [
-    {
-     "gun": "1",
-     "tr": "İsviçre’nin Crans-Montana kasabasında yılbaşı gecesi çıkan bar yangınında 41 kişi öldü."
-    },
-    {
-     "gun": "3",
-     "tr": "ABD, Venezuela lideri Maduro’yu yakaladı."
-    },
-    {
-     "gun": "18",
-     "tr": "İspanya’da tren kazası: 46 ölü."
-    },
-    {
-     "gun": "22",
-     "tr": "UDI, Suriyelilerin iltica başvurularını yeniden incelemeye başladı."
-    }
-   ]
-  },
-  {
-   "ay": "Şubat",
-   "ay_no": "februar",
-   "satirlar": [
-    {
-     "gun": "3",
-     "tr": "Marius Borg Høiby davası başladı."
-    },
-    {
-     "gun": "6–22",
-     "tr": "Kış Olimpiyatları: Norveç 18 altınla rekor kırdı."
-    },
-    {
-     "gun": "14",
-     "tr": "Erna Solberg 22 yıl sonra Høyre liderliğini bıraktı; yerine Ine Eriksen Søreide geçti."
-    },
-    {
-     "gun": "28",
-     "tr": "ABD ve İsrail İran’a saldırdı."
-    }
-   ]
-  },
-  {
-   "ay": "Mart",
-   "ay_no": "mars",
-   "satirlar": [
-    {
-     "gun": "8",
-     "tr": "ABD’nin Oslo Büyükelçiliği’nde patlama; yaralanan olmadı."
-    },
-    {
-     "gun": "16",
-     "tr": "«Affeksjonsverdi» Oscar aldı."
-    },
-    {
-     "gun": "24",
-     "tr": "Danimarka’da genel seçim yapıldı."
-    }
-   ]
-  },
-  {
-   "ay": "Nisan",
-   "ay_no": "april",
-   "satirlar": [
-    {
-     "gun": "1",
-     "tr": "Benzin ve dizel vergisi geçici olarak indi."
-    },
-    {
-     "gun": "1–10",
-     "tr": "Artemis II, Ay’ın çevresini dolaştı."
-    },
-    {
-     "gun": "5",
-     "tr": "Fırtına Dave: Norveç’te 6.600 ev elektriksiz kaldı."
-    },
-    {
-     "gun": "12",
-     "tr": "Macaristan’da Orbán seçimi kaybetti."
-    },
-    {
-     "gun": "26",
-     "tr": "Doğu Norveç’te 3,6 büyüklüğünde deprem."
-    }
-   ]
-  },
-  {
-   "ay": "Mayıs",
-   "ay_no": "mai",
-   "satirlar": [
-    {
-     "gun": "7",
-     "tr": "Politika faizi yüzde 4,25’e çıktı."
-    },
-    {
-     "gun": "Mayıs",
-     "tr": "Arendal’daki pil fabrikası Morrow iflas etti."
-    },
-    {
-     "gun": "16",
-     "tr": "Eurovision’u Bulgaristan’dan Dara kazandı."
-    },
-    {
-     "gun": "17",
-     "tr": "Kongo’daki Ebola salgını için uluslararası acil durum ilan edildi."
-    }
-   ]
-  },
-  {
-   "ay": "Haziran",
-   "ay_no": "juni",
-   "satirlar": [
-    {
-     "gun": "15",
-     "tr": "Høiby davasında ilk karar: 4 yıl hapis. Karar temyiz edildi."
-    },
-    {
-     "gun": "17",
-     "tr": "Mette-Marit’e akciğer nakli yapıldı."
-    },
-    {
-     "gun": "24",
-     "tr": "Venezuela’daki depremlerde 6.500’den fazla kişi öldü."
-    },
-    {
-     "gun": "25",
-     "tr": "Dyreparken 60 yaşına girdi."
-    }
-   ]
-  },
-  {
-   "ay": "Temmuz",
-   "ay_no": "juli",
-   "satirlar": [
-    {
-     "gun": "5",
-     "tr": "Norveç, Haaland’ın iki golüyle Brezilya’yı eledi."
-    },
-    {
-     "gun": "13",
-     "tr": "Yaklaşık 160.000 kişi millî takımı Oslo’da karşıladı."
-    },
-    {
-     "gun": "17",
-     "tr": "Krokstadelva’da 118 ev yandı."
-    },
-    {
-     "gun": "19",
-     "tr": "İspanya dünya şampiyonu oldu."
-    },
-    {
-     "gun": "22",
-     "tr": "22 Temmuz saldırılarının 15. yılı anıldı."
-    }
-   ]
-  },
-  {
-   "ay": "Ağustos",
-   "ay_no": "august",
-   "satirlar": [
-    {
-     "gun": "1",
-     "tr": "16 ve 17 yaşındakiler için doktorda katkı payı kalktı."
-    },
-    {
-     "gun": "10–14",
-     "tr": "Arendalsuka: 2.247 etkinlik."
-    },
-    {
-     "gun": "12",
-     "tr": "Tam güneş tutulması."
-    },
-    {
-     "gun": "26",
-     "tr": "Nepal–Tibet sınırındaki buzul selinde 5.300’den fazla kişi öldü."
-    },
-    {
-     "gun": "28",
-     "tr": "Kral Harald hayatını kaybetti."
-    }
-   ]
-  },
-  {
-   "ay": "Eylül",
-   "ay_no": "september",
-   "satirlar": [
-    {
-     "gun": "1",
-     "tr": "Kral Haakon Storting’de yemin etti."
-    },
-    {
-     "gun": "9",
-     "tr": "Kral Harald’ın cenaze töreni."
-    },
-    {
-     "gun": "11",
-     "tr": "Kral Harald’ın ablası Prenses Astrid 94 yaşında öldü."
-    },
-    {
-     "gun": "13",
-     "tr": "İsveç’te genel seçim yapıldı."
-    },
-    {
-     "gun": "18",
-     "tr": "Makinistler greve çıktı."
-    },
-    {
-     "gun": "24",
-     "tr": "Politika faizi yüzde 4,5’e çıktı."
-    }
-   ]
-  },
-  {
-   "ay": "Ekim",
-   "ay_no": "oktober",
-   "satirlar": [
-    {
-     "gun": "5",
-     "tr": "Risør Akvaryumu’na pembe bir ıstakoz geldi."
-    },
-    {
-     "gun": "8",
-     "tr": "Telefonlar sustu, bütün trenler durdu."
-    },
-    {
-     "gun": "9",
-     "tr": "Nobel Barış Ödülü Navi Pillay’a verildi."
-    },
-    {
-     "gun": "17",
-     "tr": "Dört haftalık tren grevi bitti."
-    }
-   ]
-  },
-  {
-   "ay": "Kasım",
-   "ay_no": "november",
-   "satirlar": [
-    {
-     "gun": "2",
-     "tr": "Karl Bushby 28 yıllık yürüyüşünü Hull’daki evinde bitirdi."
-    },
-    {
-     "gun": "3",
-     "tr": "ABD ara seçimlerini Demokratlar kazandı."
-    },
-    {
-     "gun": "13",
-     "tr": "Yüksek Mahkeme üç petrol sahasının iznini geçersiz saydı."
-    },
-    {
-     "gun": "22",
-     "tr": "Antalya’daki iklim zirvesi COP31 ortak karar çıkmadan bitti."
-    }
-   ]
-  },
-  {
-   "ay": "Aralık",
-   "ay_no": "desember",
-   "satirlar": [
-    {
-     "gun": "6",
-     "tr": "Start, Eliteserien’den düştü."
-    },
-    {
-     "gun": "10",
-     "tr": "Trondheim Spektrum’un bir bölümü yandı."
-    },
-    {
-     "gun": "15",
-     "tr": "Yılın kelimesi açıklandı: «Ro!»"
-    },
-    {
-     "gun": "18",
-     "tr": "Hükümet, Ukraynalılar için geçici korumayı Mart 2028’e kadar sürdüreceğini duyurdu."
-    }
-   ]
-  }
- ],
  "test": [
   {
    "q": "Norveç, Kış Olimpiyatları’nda kaç altın madalya kazandı?",
@@ -787,5 +513,108 @@
    "url": "https://eurovoix.com/2026/06/19/norway-kirsti-sparboe-dies-aged-79/"
   }
  ],
- "not": "Fotoğrafların bir kısmı olayın kendisini değil, o yeri ya da konuyu gösterir."
+ "not": "Fotoğrafların bir kısmı olayın kendisini değil, o yeri ya da konuyu gösterir.",
+ "kisa_ad": "🌍 Dünya",
+ "kisa": [
+  {
+   "tarih": "1 Ocak",
+   "ne_zaman": "2026-01-01",
+   "kisa": "İsviçre’nin Crans-Montana kasabasında yılbaşı gecesi çıkan bar yangınında 41 kişi öldü."
+  },
+  {
+   "tarih": "3 Ocak",
+   "ne_zaman": "2026-01-03",
+   "kisa": "ABD, Venezuela lideri Maduro’yu yakaladı."
+  },
+  {
+   "tarih": "18 Ocak",
+   "ne_zaman": "2026-01-18",
+   "kisa": "İspanya’da tren kazası: 46 ölü."
+  },
+  {
+   "tarih": "3 Şubat",
+   "ne_zaman": "2026-02-03",
+   "kisa": "Marius Borg Høiby davası başladı."
+  },
+  {
+   "tarih": "14 Şubat",
+   "ne_zaman": "2026-02-14",
+   "kisa": "Erna Solberg 22 yıl sonra Høyre liderliğini bıraktı; yerine Ine Eriksen Søreide geçti."
+  },
+  {
+   "tarih": "24 Mart",
+   "ne_zaman": "2026-03-24",
+   "kisa": "Danimarka’da genel seçim yapıldı."
+  },
+  {
+   "tarih": "5 Nisan",
+   "ne_zaman": "2026-04-05",
+   "kisa": "Fırtına Dave: Norveç’te 6.600 ev elektriksiz kaldı."
+  },
+  {
+   "tarih": "26 Nisan",
+   "ne_zaman": "2026-04-26",
+   "kisa": "Doğu Norveç’te 3,6 büyüklüğünde deprem."
+  },
+  {
+   "tarih": "17 Mayıs",
+   "ne_zaman": "2026-05-17",
+   "kisa": "Kongo’daki Ebola salgını için uluslararası acil durum ilan edildi."
+  },
+  {
+   "tarih": "24 Haziran",
+   "ne_zaman": "2026-06-24",
+   "kisa": "Venezuela’daki depremlerde 6.500’den fazla kişi öldü."
+  },
+  {
+   "tarih": "22 Temmuz",
+   "ne_zaman": "2026-07-22",
+   "kisa": "Oslo ve Utøya saldırılarının 15. yılı anıldı."
+  },
+  {
+   "tarih": "26 Ağustos",
+   "ne_zaman": "2026-08-26",
+   "kisa": "Nepal–Tibet sınırındaki buzul selinde 5.300’den fazla kişi öldü."
+  },
+  {
+   "tarih": "9 Eylül",
+   "ne_zaman": "2026-09-09",
+   "kisa": "Kral Harald’ın cenaze töreni."
+  },
+  {
+   "tarih": "11 Eylül",
+   "ne_zaman": "2026-09-11",
+   "kisa": "Kral Harald’ın ablası Prenses Astrid 94 yaşında öldü."
+  },
+  {
+   "tarih": "13 Eylül",
+   "ne_zaman": "2026-09-13",
+   "kisa": "İsveç’te genel seçim yapıldı."
+  },
+  {
+   "tarih": "13 Kasım",
+   "ne_zaman": "2026-11-13",
+   "kisa": "Yüksek Mahkeme üç petrol sahasının iznini geçersiz saydı."
+  },
+  {
+   "tarih": "22 Kasım",
+   "ne_zaman": "2026-11-22",
+   "kisa": "Antalya’daki iklim zirvesi COP31 ortak karar çıkmadan bitti."
+  },
+  {
+   "tarih": "10 Aralık",
+   "ne_zaman": "2026-12-10",
+   "kisa": "Trondheim Spektrum’un bir bölümü yandı."
+  },
+  {
+   "tarih": "15 Aralık",
+   "ne_zaman": "2026-12-15",
+   "kisa": "Yılın kelimesi açıklandı: «Ro!»"
+  },
+  {
+   "tarih": "18 Aralık",
+   "ne_zaman": "2026-12-18",
+   "kisa": "Hükümet, Ukraynalılar için geçici korumayı Mart 2028’e kadar sürdüreceğini duyurdu."
+  }
+ ]
 }

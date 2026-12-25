@@ -147,6 +147,7 @@
    "gun": "2026-12-27",
    "sira": 1,
    "ikon": "🇳🇴",
+   "seksjon": "norge",
    "tema": "samfunn",
    "tittel_tr": "Norveç’te 2026: Bir kral gitti, bir kral geldi",
    "tittel_no": "Norge i 2026: Et år med sorg og glede",
@@ -164,6 +165,7 @@
    "gun": "2026-12-28",
    "sira": 2,
    "ikon": "📋",
+   "seksjon": "norge",
    "tema": "rett",
    "tittel_tr": "Bizi ilgilendirenler: 2026’da değişen 10 kural",
    "tittel_no": "Ti nye regler i 2026",
@@ -181,6 +183,7 @@
    "gun": "2026-12-29",
    "sira": 3,
    "ikon": "⚓",
+   "seksjon": "agder",
    "tema": "samfunn",
    "tittel_tr": "Agder’de 2026: Aslan yavruları, pembe ıstakoz ve 10.000 kişilik maç",
    "tittel_no": "Agder i 2026: Løveunger, rosa hummer og fotballfest",
@@ -198,6 +201,7 @@
    "gun": "2026-12-30",
    "sira": 4,
    "ikon": "🏅",
+   "seksjon": "norge",
    "tema": "sport",
    "tittel_tr": "Spor ve eğlence: Norveç’in rüya gibi yılı",
    "tittel_no": "Sport og moro: Norges drømmeår",
@@ -215,6 +219,7 @@
    "gun": "2026-12-31",
    "sira": 5,
    "ikon": "🎆",
+   "seksjon": "verden",
    "tema": "nyheter",
    "tittel_tr": "Büyük almanak: 2026’nın tamamı bir sayfada",
    "tittel_no": "Hele 2026 på én side",
@@ -226,7 +231,7 @@
     "side": "https://commons.wikimedia.org/wiki/File:Orion,_the_Moon,_Earth_(art002e016277).jpg",
     "alt": "Orion uzay aracı, Ay ve çok uzakta küçücük Dünya: Artemis II ekibinin yolculuğundan, Nisan 2026"
    },
-   "giris": "Aya giden dört kişi, Budapeşte’de değişen iktidar, gündüz vakti kararan gökyüzü… Dünyanın yılı, yılın kelimesi, veda ettiklerimiz ve ay ay bütün 2026 burada.\n\nEn sonda da küçük bir test var: Bu yılı ne kadar hatırlıyorsun? Şimdiden mutlu yıllar, godt nytt år!"
+   "giris": "Aya giden dört kişi, Budapeşte’de değişen iktidar, gündüz vakti kararan gökyüzü… Dünyanın yılı ve almanağın bütün bölümleri tek bir zaman çizelgesinde; altında yılın kelimesi ve veda ettiklerimiz.\n\nEn sonda da küçük bir test var: Bu yılı ne kadar hatırlıyorsun? Şimdiden mutlu yıllar, godt nytt år!"
   }
  ]
 }

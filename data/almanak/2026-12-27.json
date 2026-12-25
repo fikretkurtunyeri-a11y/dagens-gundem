@@ -2,6 +2,7 @@
  "gun": "2026-12-27",
  "sira": 1,
  "ikon": "🇳🇴",
+ "seksjon": "norge",
  "tema": "samfunn",
  "tittel_tr": "Norveç’te 2026: Bir kral gitti, bir kral geldi",
  "tittel_no": "Norge i 2026: Et år med sorg og glede",
@@ -17,6 +18,7 @@
  "olaylar": [
   {
    "tarih": "8 Mart",
+   "ne_zaman": "2026-03-08",
    "tema": "krim",
    "tittel_tr": "Oslo’daki ABD Büyükelçiliği’nde patlama",
    "tittel_no": "Bombe ved USAs ambassade i Oslo",
@@ -37,6 +39,7 @@
   },
   {
    "tarih": "15–16 Mart",
+   "ne_zaman": "2026-03-15",
    "tema": "kultur",
    "tittel_tr": "Norveç ilk kez en iyi uluslararası film Oscar’ını aldı",
    "tittel_no": "Norge vant Oscar for «Affeksjonsverdi»",
@@ -57,6 +60,7 @@
   },
   {
    "tarih": "1 Nisan",
+   "ne_zaman": "2026-04-01",
    "tema": "okonomi",
    "tittel_tr": "Benzin ve dizelde vergi beş ay indirildi",
    "tittel_no": "Lavere avgift på bensin og diesel",
@@ -77,6 +81,7 @@
   },
   {
    "tarih": "7 Mayıs ve 24 Eylül",
+   "ne_zaman": "2026-05-07",
    "tema": "okonomi",
    "tittel_tr": "Faiz iki kez yükseldi",
    "tittel_no": "Renta gikk opp to ganger",
@@ -97,6 +102,7 @@
   },
   {
    "tarih": "15 Haziran",
+   "ne_zaman": "2026-06-15",
    "tema": "rett",
    "tittel_tr": "Marius Borg Høiby davasında karar",
    "tittel_no": "Dom i saken mot Marius Borg Høiby",
@@ -117,6 +123,7 @@
   },
   {
    "tarih": "17 Haziran",
+   "ne_zaman": "2026-06-17",
    "tema": "helse",
    "tittel_tr": "Mette-Marit’e akciğer nakli yapıldı",
    "tittel_no": "Mette-Marit fikk nye lunger",
@@ -137,6 +144,7 @@
   },
   {
    "tarih": "17 Temmuz",
+   "ne_zaman": "2026-07-17",
    "tema": "krim",
    "tittel_tr": "Krokstadelva: 118 ev yandı",
    "tittel_no": "118 boliger brant i Krokstadelva",
@@ -158,6 +166,7 @@
   },
   {
    "tarih": "28 Ağustos",
+   "ne_zaman": "2026-08-28",
    "tema": "samfunn",
    "tittel_tr": "Kral Harald hayatını kaybetti",
    "tittel_no": "Kong Harald døde",
@@ -178,6 +187,7 @@
   },
   {
    "tarih": "1 Eylül",
+   "ne_zaman": "2026-09-01",
    "tema": "politikk",
    "tittel_tr": "Yeni kral: VIII. Haakon",
    "tittel_no": "Haakon ble Norges nye konge",
@@ -198,6 +208,7 @@
   },
   {
    "tarih": "18 Eylül – 17 Ekim",
+   "ne_zaman": "2026-09-18",
    "tema": "trafikk",
    "tittel_tr": "Trenler bir ay durdu",
    "tittel_no": "Togstreiken varte i en måned",
@@ -218,6 +229,7 @@
   },
   {
    "tarih": "8 Ekim",
+   "ne_zaman": "2026-10-08",
    "tema": "teknologi",
    "tittel_tr": "Telefonlar sustu, trenler durdu",
    "tittel_no": "Mobilnettet sviktet",
@@ -238,6 +250,7 @@
   },
   {
    "tarih": "9 Ekim",
+   "ne_zaman": "2026-10-09",
    "tema": "politikk",
    "tittel_tr": "Nobel Barış Ödülü Navi Pillay’a",
    "tittel_no": "Navi Pillay fikk Nobels fredspris",
@@ -257,5 +270,6 @@
    }
   }
  ],
- "not": "Fotoğrafların bir kısmı olayın kendisini değil, o yeri ya da konuyu gösterir."
+ "not": "Fotoğrafların bir kısmı olayın kendisini değil, o yeri ya da konuyu gösterir.",
+ "kisa_ad": "🇳🇴 Norveç"
 }
