@@ -2532,5 +2532,72 @@
    "side": "https://commons.wikimedia.org/wiki/File:Christmas_gifts_or_presents.jpg",
    "alt": "Noel kâğıdına sarılmış hediye paketleri (arşiv)"
   }
+ },
+ {
+  "id": "televizyon-eski",
+  "yer": [],
+  "uygun": "televizyon, film, nostalji, 1960'lar",
+  "bilde": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/1968_living_room_with_Telefunken_Opus_Studio_and_Philco_Predicta_Siesta_%281959%29.jpg/960px-1968_living_room_with_Telefunken_Opus_Studio_and_Philco_Predicta_Siesta_%281959%29.jpg",
+   "kreditt": "Yolanda",
+   "lisens": "CC BY 2.0",
+   "lisens_url": "https://creativecommons.org/licenses/by/2.0",
+   "side": "https://commons.wikimedia.org/wiki/File:1968_living_room_with_Telefunken_Opus_Studio_and_Philco_Predicta_Siesta_(1959).jpg",
+   "alt": "1960'lardan kalma televizyon ve mobilyalarla döşenmiş bir oturma odası, 1968 (arşiv)"
+  }
+ },
+ {
+  "id": "satranc-saati",
+  "yer": [],
+  "uygun": "satranç, spor",
+  "bilde": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/DGT_2010_digital_chess_clock.ajb.jpg/960px-DGT_2010_digital_chess_clock.ajb.jpg",
+   "kreditt": "Ajepbah",
+   "lisens": "CC BY-SA 3.0",
+   "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "side": "https://commons.wikimedia.org/wiki/File:DGT_2010_digital_chess_clock.ajb.jpg",
+   "alt": "Dijital bir satranç saati (arşiv)"
+  }
+ },
+ {
+  "id": "odderoya",
+  "yer": [
+   "kristiansand"
+  ],
+  "uygun": "Odderøya, doğa, deniz, yürüyüş",
+  "bilde": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Odder%C3%B8ya_-_Kristiansand%2C_Norway_2021-08-12_%2801%29.jpg/960px-Odder%C3%B8ya_-_Kristiansand%2C_Norway_2021-08-12_%2801%29.jpg",
+   "kreditt": "Ryan Hodnett",
+   "lisens": "CC BY-SA 4.0",
+   "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "side": "https://commons.wikimedia.org/wiki/File:Odder%C3%B8ya_-_Kristiansand,_Norway_2021-08-12_(01).jpg",
+   "alt": "Kristiansand'daki Odderøya'nın kıyısı (arşiv, 2021)"
+  }
+ },
+ {
+  "id": "kyiv-maydan",
+  "yer": [],
+  "uygun": "Ukrayna, Kyiv, savaş",
+  "bilde": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Independence_square%2C_Kiev%2C_Ukraine.jpg/960px-Independence_square%2C_Kiev%2C_Ukraine.jpg",
+   "kreditt": "Noobuster007",
+   "lisens": "CC BY-SA 3.0",
+   "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "side": "https://commons.wikimedia.org/wiki/File:Independence_square,_Kiev,_Ukraine.jpg",
+   "alt": "Kyiv'deki Bağımsızlık Meydanı (arşiv, savaştan önce)"
+  }
+ },
+ {
+  "id": "lefkosa-girne-kapisi",
+  "yer": [],
+  "uygun": "Kıbrıs, Lefkoşa, Kuzey Kıbrıs",
+  "bilde": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Kyrenia_Gate_at_North_Nicosia.jpg/960px-Kyrenia_Gate_at_North_Nicosia.jpg",
+   "kreditt": "ToprakM",
+   "lisens": "CC BY 4.0",
+   "lisens_url": "https://creativecommons.org/licenses/by/4.0",
+   "side": "https://commons.wikimedia.org/wiki/File:Kyrenia_Gate_at_North_Nicosia.jpg",
+   "alt": "Lefkoşa'nın kuzeyindeki tarihî Girne Kapısı (arşiv)"
+  }
  }
 ]

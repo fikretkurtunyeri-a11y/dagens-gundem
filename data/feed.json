@@ -1,6 +1,336 @@
 {
- "oppdatert": "2026-12-25T18:55:48+01:00",
+ "oppdatert": "2026-12-26T06:40:06+01:00",
  "haberler": [
+  {
+   "id": "2026-12-26-ema-familie",
+   "seksjon": "norge",
+   "tema": "rett",
+   "tittel_tr": "Norveç'e tek başına gelen çocuklar: Anne, baba ve kardeş için kurallar 1 Şubat'ta sıkılaşıyor",
+   "tittel_no": "Strengere regler når foreldre og søsken vil komme til barn i Norge",
+   "publisert": "2026-12-26T06:30:00+01:00",
+   "eklendi": "2026-12-26T06:40:06+01:00",
+   "dato": "2026-12-26",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/OSL_departure_new_and_old.jpg/960px-OSL_departure_new_and_old.jpg",
+    "kreditt": "Avinor Oslo lufthavn/Espen Solli",
+    "lisens": "CC BY 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:OSL_departure_new_and_old.jpg",
+    "alt": "Oslo Gardermoen havalimanı"
+   },
+   "konular": [
+    "hak"
+   ],
+   "ilgili": [
+    "2026-12-24-une-identitet",
+    "2026-12-25-mottak-vegarshei"
+   ],
+   "dosya": 5
+  },
+  {
+   "id": "2026-12-26-grevinnen",
+   "seksjon": "norge",
+   "tema": "kultur",
+   "tittel_tr": "Kırk yıldır aynı uşak, aynı halı, aynı kahkaha: Norveçliler Noel'de neden hep aynı şeyi izliyor?",
+   "tittel_no": "Hvorfor ser nordmenn på det samme hver jul?",
+   "publisert": "2026-12-26T06:30:00+01:00",
+   "eklendi": "2026-12-26T06:40:06+01:00",
+   "dato": "2026-12-26",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/1968_living_room_with_Telefunken_Opus_Studio_and_Philco_Predicta_Siesta_%281959%29.jpg/960px-1968_living_room_with_Telefunken_Opus_Studio_and_Philco_Predicta_Siesta_%281959%29.jpg",
+    "kreditt": "Yolanda",
+    "lisens": "CC BY 2.0",
+    "lisens_url": "https://creativecommons.org/licenses/by/2.0",
+    "side": "https://commons.wikimedia.org/wiki/File:1968_living_room_with_Telefunken_Opus_Studio_and_Philco_Predicta_Siesta_(1959).jpg",
+    "alt": "1960'lardan kalma televizyon ve mobilyalarla döşenmiş bir oturma odası, 1968 (arşiv)"
+   },
+   "konular": [
+    "eglence"
+   ]
+  },
+  {
+   "id": "2026-12-26-eurospar-gjerstad",
+   "seksjon": "agder",
+   "tema": "samfunn",
+   "tittel_tr": "Müşteri sordu: «Denizatı var mı?» Gjerstad'ın ünlü marketinde genç olmak",
+   "tittel_no": "«Har dere sjøhest?» Unge på jobb i kjent butikk",
+   "publisert": "2026-12-26T06:00:00+01:00",
+   "eklendi": "2026-12-26T06:40:06+01:00",
+   "dato": "2026-12-26",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Meny_Supermarket%2C_Bergen_Storsenter_%28shopping_mall%29%2C_Bergen%2C_Norway%2C_2017-10-31_cereals_etc.jpg/960px-Meny_Supermarket%2C_Bergen_Storsenter_%28shopping_mall%29%2C_Bergen%2C_Norway%2C_2017-10-31_cereals_etc.jpg",
+    "kreditt": "Wolfmann",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Meny_Supermarket,_Bergen_Storsenter_(shopping_mall),_Bergen,_Norway,_2017-10-31_cereals_etc.jpg",
+    "alt": "Meny marketinde raflar, Bergen"
+   },
+   "yer": [
+    "gjerstad"
+   ],
+   "konular": [
+    "eglence",
+    "is"
+   ]
+  },
+  {
+   "id": "2026-12-26-kyiv-angrep",
+   "seksjon": "verden",
+   "tema": "krig",
+   "tittel_tr": "Noel ateşkesi bitti, bir saat sonra Kyiv'de patlamalar: En az 11 yaralı",
+   "tittel_no": "Nye angrep mot Kyiv etter våpenhvilen",
+   "publisert": "2026-12-25T23:27:04+01:00",
+   "eklendi": "2026-12-26T06:40:06+01:00",
+   "dato": "2026-12-26",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Independence_square%2C_Kiev%2C_Ukraine.jpg/960px-Independence_square%2C_Kiev%2C_Ukraine.jpg",
+    "kreditt": "Noobuster007",
+    "lisens": "CC BY-SA 3.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Independence_square,_Kiev,_Ukraine.jpg",
+    "alt": "Kyiv'deki Bağımsızlık Meydanı (arşiv, savaştan önce)"
+   },
+   "ilgili": [
+    "2026-12-25-ukraina-vapenhvile-slutt",
+    "2026-12-24-ukraina-forlenge"
+   ]
+  },
+  {
+   "id": "2026-12-26-mitusov-vm",
+   "seksjon": "norge",
+   "tema": "sport",
+   "tittel_tr": "Bombadan kaçtı, bugün satrançta Norveç için oynuyor: Semen (20) İstanbul'daki Dünya Şampiyonası'nda",
+   "tittel_no": "Han flyktet fra Ukraina. Nå spiller han sjakk for Norge",
+   "publisert": "2026-12-25T22:24:35+01:00",
+   "eklendi": "2026-12-26T06:40:06+01:00",
+   "dato": "2026-12-26",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/DGT_2010_digital_chess_clock.ajb.jpg/960px-DGT_2010_digital_chess_clock.ajb.jpg",
+    "kreditt": "Ajepbah",
+    "lisens": "CC BY-SA 3.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "side": "https://commons.wikimedia.org/wiki/File:DGT_2010_digital_chess_clock.ajb.jpg",
+    "alt": "Dijital bir satranç saati (arşiv)"
+   }
+  },
+  {
+   "id": "2026-12-26-nord-kypros",
+   "seksjon": "verden",
+   "tema": "politikk",
+   "tittel_tr": "Kuzey Kıbrıs'ta birleşmeyi destekleyen partiler hükümet kuruyor",
+   "tittel_no": "Ny regjering på Nord-Kypros vil samle øya",
+   "publisert": "2026-12-25T21:02:18+01:00",
+   "eklendi": "2026-12-26T06:40:06+01:00",
+   "dato": "2026-12-26",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Kyrenia_Gate_at_North_Nicosia.jpg/960px-Kyrenia_Gate_at_North_Nicosia.jpg",
+    "kreditt": "ToprakM",
+    "lisens": "CC BY 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Kyrenia_Gate_at_North_Nicosia.jpg",
+    "alt": "Lefkoşa'nın kuzeyindeki tarihî Girne Kapısı (arşiv)"
+   }
+  },
+  {
+   "id": "2026-12-26-millionaer-arendal",
+   "seksjon": "agder",
+   "tema": "samfunn",
+   "tittel_tr": "Noel günü iki yeni milyoner: Østre Agder'den iki adama gecikmiş hediye",
+   "tittel_no": "To menn fra østre Agder ble millionærer 1. juledag",
+   "publisert": "2026-12-25T20:36:45+01:00",
+   "eklendi": "2026-12-26T06:40:06+01:00",
+   "dato": "2026-12-26",
+   "abonnement": true,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Pollen_4.jpg/960px-Pollen_4.jpg",
+    "kreditt": "KEN",
+    "lisens": "CC BY 3.0",
+    "lisens_url": "https://creativecommons.org/licenses/by/3.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Pollen_4.jpg",
+    "alt": "Arendal, Pollen ve Trefoldighetskirken"
+   },
+   "yer": [
+    "arendal"
+   ],
+   "konular": [
+    "eglence"
+   ]
+  },
+  {
+   "id": "2026-12-26-varmerekord-2027",
+   "seksjon": "verden",
+   "tema": "vaer",
+   "tittel_tr": "2027 bütün sıcaklık rekorlarını kırabilir: «Büyük bir sıçrama olacak»",
+   "tittel_no": "2027 kan bli det varmeste året noen gang",
+   "publisert": "2026-12-25T20:27:58+01:00",
+   "eklendi": "2026-12-26T06:40:06+01:00",
+   "dato": "2026-12-26",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Brann_ved_Randselva_i_Ringerike%2C_2025_%282%29.jpg/960px-Brann_ved_Randselva_i_Ringerike%2C_2025_%282%29.jpg",
+    "kreditt": "Ssu",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Brann_ved_Randselva_i_Ringerike,_2025_(2).jpg",
+    "alt": "Norveç’te orman üzerinde yangın dumanı (Ringerike, 2025)"
+   }
+  },
+  {
+   "id": "2026-12-26-fyrverkeri-odderoya",
+   "seksjon": "agder",
+   "tema": "kultur",
+   "tittel_tr": "Kristiansand'da yılbaşı havai fişekleri yine Odderøya'nın tepesinden",
+   "tittel_no": "Kristiansand sender opp fyrverkeri fra Odderøya",
+   "publisert": "2026-12-25T19:30:01+01:00",
+   "eklendi": "2026-12-26T06:40:06+01:00",
+   "dato": "2026-12-26",
+   "abonnement": true,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Odder%C3%B8ya_-_Kristiansand%2C_Norway_2021-08-12_%2801%29.jpg/960px-Odder%C3%B8ya_-_Kristiansand%2C_Norway_2021-08-12_%2801%29.jpg",
+    "kreditt": "Ryan Hodnett",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Odder%C3%B8ya_-_Kristiansand,_Norway_2021-08-12_(01).jpg",
+    "alt": "Kristiansand'daki Odderøya'nın kıyısı (arşiv, 2021)"
+   },
+   "yer": [
+    "kristiansand"
+   ],
+   "ilgili": [
+    "2026-12-23-fyrverkeri"
+   ]
+  },
+  {
+   "id": "2026-12-26-terrorsiktet-15",
+   "seksjon": "norge",
+   "tema": "krim",
+   "tittel_tr": "15 yaşındaki bir çocuk terör eylemi girişimi şüphesiyle tutuklandı",
+   "tittel_no": "15-åring er siktet for forsøk på terror",
+   "publisert": "2026-12-25T18:47:25+01:00",
+   "eklendi": "2026-12-26T06:40:06+01:00",
+   "dato": "2026-12-26",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Politidirektoratet_Norway.jpg/960px-Politidirektoratet_Norway.jpg",
+    "kreditt": "Photo: Kjetil Ree Architect: Ove Bang",
+    "lisens": "CC BY-SA 2.5",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/2.5",
+    "side": "https://commons.wikimedia.org/wiki/File:Politidirektoratet_Norway.jpg",
+    "alt": "Emniyet Müdürlüğü (Politidirektoratet), Oslo"
+   }
+  },
+  {
+   "id": "2026-12-26-sms-svindel",
+   "seksjon": "norge",
+   "tema": "teknologi",
+   "tittel_tr": "Hastaneden çıktı, telefonuna «ödeme bilgini güncelle» mesajı geldi: Sahteydi",
+   "tittel_no": "Fikk falsk SMS etter time på sykehuset",
+   "publisert": "2026-12-25T18:39:40+01:00",
+   "eklendi": "2026-12-26T06:40:06+01:00",
+   "dato": "2026-12-26",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/S%C3%B8rlandet_Sykehus_Arendal_2.jpg/960px-S%C3%B8rlandet_Sykehus_Arendal_2.jpg",
+    "kreditt": "KEN",
+    "lisens": "CC BY 3.0",
+    "lisens_url": "https://creativecommons.org/licenses/by/3.0",
+    "side": "https://commons.wikimedia.org/wiki/File:S%C3%B8rlandet_Sykehus_Arendal_2.jpg",
+    "alt": "Arendal'daki Sørlandet hastanesi"
+   },
+   "ilgili": [
+    "2026-12-25-sveve-angrep",
+    "2026-12-24-datalekkasje"
+   ]
+  },
+  {
+   "id": "2026-12-26-vinterplan-risor",
+   "seksjon": "agder",
+   "tema": "trafikk",
+   "tittel_tr": "Risør'de buzlu kaldırım kavgasına son: Belediye ve esnaftan ortak kış planı",
+   "tittel_no": "Risør har en ny plan for vinteren",
+   "publisert": "2026-12-25T16:00:00+01:00",
+   "eklendi": "2026-12-26T06:40:06+01:00",
+   "dato": "2026-12-26",
+   "abonnement": true,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Ris%C3%B8r_april_2023_%282%29.jpg/960px-Ris%C3%B8r_april_2023_%282%29.jpg",
+    "kreditt": "Peulle",
+    "lisens": "CC BY 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Ris%C3%B8r_april_2023_(2).jpg",
+    "alt": "Risør ve takımadalar (2023)"
+   },
+   "yer": [
+    "risor"
+   ]
+  },
+  {
+   "id": "2026-12-26-romjul-tur",
+   "seksjon": "agder",
+   "tema": "natur",
+   "tittel_tr": "Evde sıkıldınız mı? Romjul'da Agder'de ailece yapılabilecekler, çoğu bedava",
+   "tittel_no": "Dette kan familien gjøre i romjula",
+   "publisert": "2026-12-25T09:37:21+01:00",
+   "eklendi": "2026-12-26T06:40:06+01:00",
+   "dato": "2026-12-26",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Veien_fra_Stomn%C3%A5s_til_Furuly_-_panoramio.jpg/960px-Veien_fra_Stomn%C3%A5s_til_Furuly_-_panoramio.jpg",
+    "kreditt": "Espen Skibbuvollen",
+    "lisens": "CC BY 3.0",
+    "lisens_url": "https://creativecommons.org/licenses/by/3.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Veien_fra_Stomn%C3%A5s_til_Furuly_-_panoramio.jpg",
+    "alt": "Agder'de orman yolu"
+   },
+   "yer": [
+    "arendal",
+    "grimstad",
+    "lillesand",
+    "tvedestrand",
+    "risor",
+    "froland"
+   ],
+   "ilgili": [
+    "2026-12-24-apningstider-romjul",
+    "2026-12-24-bua-ski"
+   ]
+  },
+  {
+   "id": "2026-12-26-flyktninger-grimstad",
+   "seksjon": "agder",
+   "tema": "samfunn",
+   "tittel_tr": "Grimstad 2027'de 50 mülteci alacak, ama 15 yaş altı refakatsiz çocuklara hayır dedi",
+   "tittel_no": "Grimstad sier ja til 50 flyktninger neste år",
+   "publisert": "2026-12-22T17:45:00+01:00",
+   "eklendi": "2026-12-26T06:40:06+01:00",
+   "dato": "2026-12-26",
+   "abonnement": true,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Grimstad_078.jpg/960px-Grimstad_078.jpg",
+    "kreditt": "Colliekar",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Grimstad_078.jpg",
+    "alt": "Grimstad misafir limanı"
+   },
+   "yer": [
+    "grimstad",
+    "agder"
+   ],
+   "konular": [
+    "hak"
+   ],
+   "ilgili": [
+    "2026-12-24-flyttegrense",
+    "2026-12-26-ema-familie"
+   ]
+  },
   {
    "id": "2026-12-25-sveve-angrep",
    "seksjon": "norge",

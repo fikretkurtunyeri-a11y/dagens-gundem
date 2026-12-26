@@ -46,7 +46,7 @@ Bölüm önerisi: Yasa ne diyor? / Sözleşmende neye bakmalı? / Saatlik çalı
 
 24 Aralık'taki «Bugün kiliseye gidiyor musunuz?» maddesindeki cümleleri aynen kullanma.
 
-## 26 Aralık Cumartesi – Eğlencelik: Norveçliler neden her Noel aynı filmleri izliyor?
+## 26 Aralık Cumartesi – Eğlencelik: Norveçliler neden her Noel aynı filmleri izliyor? – YAYINLANDI
 Kısa ve neşeli haber, `"seksjon": "norge"`, tema `kultur`, `"konular": ["eglence"]`.
 - «Grevinnen og hovmesteren»: 1963 yapımı kısa skeç, NRK'de ilk kez 1980'de küçük Noel arifesinde (23 Aralık) gösterildi. NRK'nin yazısına göre 11 dakika; uşak James, 90. yaş gününde Miss Sophie'ye ve masada olmayan dört misafirine servis yapıyor. [NRK](https://www.nrk.no/kultur/40-ar-siden-den-ble-sendt-pa-tv-for-forste-gang-1.15301312)
 - «Tre nøtter til Askepott»: Çekoslovak–Doğu Alman filmi; ilk kez 24 Aralık'ta 1978'de yayınlandı, 1996'dan beri her yıl. 2022'de 742.000 izleyici, aynı yıl «Grevinnen» 1,6 milyon. [Dagsavisen, 2023](https://www.dagsavisen.no/kultur/donald-og-askepott-skaper-julestemningen-i-ar-ogsa/6971866)

@@ -1,6 +1,41 @@
 {
- "latest": "2026-12-25",
+ "latest": "2026-12-26",
  "issues": [
+  {
+   "dato": "2026-12-26",
+   "nummer": 6,
+   "leder_tr": "Norveç'e tek başına gelen çocukların ailesi için kurallar 1 Şubat'ta sıkılaşıyor. Grimstad gelecek yıl 50 mülteci alacak, Kyiv'de ateşkes biter bitmez patlamalar duyuldu.",
+   "anket": {
+    "soru": "Norveç'in Noel klasiklerinden en çok hangisini seviyorsun?",
+    "soru_no": "Hvilken norsk juleklassiker liker du best?",
+    "secenekler": [
+     {
+      "tr": "Grevinnen og hovmesteren",
+      "no": "Grevinnen og hovmesteren"
+     },
+     {
+      "tr": "Tre nøtter til Askepott",
+      "no": "Tre nøtter til Askepott"
+     },
+     {
+      "tr": "Donald Duck",
+      "no": "Donald Duck"
+     },
+     {
+      "tr": "Hiçbirini izlemedim",
+      "no": "Jeg har ikke sett noen av dem"
+     }
+    ],
+    "haber": "2026-12-26-grevinnen"
+   },
+   "kose": {
+    "id": "2026-12-26-kose",
+    "tittel_tr": "Kreş çalışanı: «Beklentilerin altında boğuluyoruz»",
+    "tittel_no": "Vi drukner i krav",
+    "yazar": "Karina Pettersen",
+    "gazete": "VG"
+   }
+  },
   {
    "dato": "2026-12-25",
    "nummer": 5,
@@ -137,6 +172,7 @@
   }
  ],
  "tarihte": [
+  "2026-12-28",
   "2026-12-27",
   "2026-12-26",
   "2026-12-25",

@@ -286,5 +286,77 @@
         "url": "https://snl.no/Stein_Eriksen"
       }
     }
+  ],
+  "2026-12-28": [
+    {
+      "yil": "1895",
+      "yer": "dunya",
+      "tur": "ilginc",
+      "ikon": "🎬",
+      "tittel_tr": "Lumière kardeşler ilk kez biletli film gösterdi",
+      "tittel_no": "Brødrene Lumière viste film for et publikum",
+      "tr": "Auguste ve Louis Lumière, Paris'teki Grand Café'nin Salon Indien adlı salonunda on kısa film gösterdi. İzleyenler giriş ücreti ödemişti. Bu gösteri çoğu zaman sinemanın doğum günü sayılıyor.",
+      "no": "Brødrene Lumière viste ti korte filmer i Paris. Folk betalte for å se dem. Mange sier at kinoen ble født denne dagen.",
+      "kilde": {
+        "navn": "History of Information",
+        "url": "https://historyofinformation.com/detail.php?id=2032"
+      }
+    },
+    {
+      "yil": "1895",
+      "yer": "dunya",
+      "tur": "ciddi",
+      "ikon": "🩻",
+      "tittel_tr": "Röntgen, görünmeyen ışınları dünyaya duyurdu",
+      "tittel_no": "Røntgen fortalte om de nye strålene",
+      "tr": "Alman fizikçi Wilhelm Conrad Röntgen, «Yeni bir ışın türü üzerine» adlı yazısını yayımladı. Işınları 8 Kasım'da bulmuştu. Eşinin elinin röntgeni en tanınmış ilk görüntülerden oldu. Röntgen 1901'de ilk Nobel Fizik Ödülü'nü aldı.",
+      "no": "Wilhelm Röntgen skrev om en ny type stråler. Med dem kunne man se skjelettet i kroppen. I 1901 fikk han den første nobelprisen i fysikk.",
+      "kilde": {
+        "navn": "Store norske leksikon",
+        "url": "https://snl.no/Wilhelm_R%C3%B6ntgen"
+      }
+    },
+    {
+      "yil": "1950",
+      "yer": "norge",
+      "tur": "komik",
+      "ikon": "🛵",
+      "tittel_tr": "Moped tutkunu Fridtjof'u canlandıran Øivind Blunck doğdu",
+      "tittel_no": "Øivind Blunck ble født i Oslo",
+      "tr": "Oyuncu ve komedyen Øivind Blunck Oslo'da doğdu. Norveçliler onu en çok moped delisi Fridtjof tiplemesiyle tanıyor. 1988'de Kardemomme kasabasının haydutlarından Jesper'i oynadı. 2012'de Komiprisen'de onur ödülü aldı.",
+      "no": "Øivind Blunck er skuespiller og komiker. Mange kjenner ham som Fridtjof, som elsker mopeder. Han har også spilt røveren Jesper i Kardemomme by.",
+      "kilde": {
+        "navn": "Store norske leksikon",
+        "url": "https://snl.no/%C3%98ivind_Blunck"
+      }
+    },
+    {
+      "yil": "1976",
+      "yer": "norge",
+      "tur": "ilginc",
+      "ikon": "🥇",
+      "tittel_tr": "Altın madalyasını yedi yıl bekleyen yürüyüşçü Trond Nymark doğdu",
+      "tittel_no": "Trond Nymark ble født i Bergen",
+      "tr": "Bergenli Trond Nymark, 2009'da Berlin'deki Dünya Şampiyonası'nda 50 kilometre yürüyüşte ikinci oldu. Birinci gelen Rus Kirdyapkin dopingden diskalifiye edilince altın ona geçti. Madalyasını ancak 2016'da, Amsterdam'daki Avrupa Şampiyonası'nın açılış gününde aldı.",
+      "no": "Trond Nymark er fra Bergen. Han kom på andreplass i VM i kappgang i 2009. Vinneren hadde brukt doping. Derfor fikk Nymark gullet sju år senere.",
+      "kilde": {
+        "navn": "Store norske leksikon",
+        "url": "https://snl.no/Trond_Nymark"
+      }
+    },
+    {
+      "yil": "2022",
+      "yer": "norge",
+      "tur": "ilginc",
+      "ikon": "♟️",
+      "tittel_tr": "Magnus Carlsen dördüncü kez hızlı satranç dünya şampiyonu oldu",
+      "tittel_no": "Magnus Carlsen vant VM i hurtigsjakk",
+      "tr": "Kazakistan'ın Almatı şehrindeki turnuvayı Carlsen 13 turda 10 puanla kazandı. Şampiyonluk son turda belli oldu. Daha önce 2014, 2015 ve 2019'da da kazanmıştı. Kadınlarda şampiyon Çinli Tan Zhongyi oldu.",
+      "no": "Magnus Carlsen vant VM i hurtigsjakk i Almaty. Han fikk ti poeng i 13 partier. Det var fjerde gang han vant.",
+      "kilde": {
+        "navn": "FIDE",
+        "url": "https://fide.com/news/2156"
+      }
+    }
   ]
 }

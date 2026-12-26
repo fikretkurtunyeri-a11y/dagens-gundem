@@ -1,4 +1,98 @@
 {
+"2026-12-26": [
+{
+"ikon": "📺",
+"tema_tr": "Noel'de ne izledin?",
+"tema_no": "Hva har du sett på TV i jula?",
+"forklaring": "«Grevinnen og hovmesteren» ve «Tre nøtter til Askepott» herkesin çocukluğunda var. Hiç izlemediysen söyle: Karşındaki mutlaka heyecanla anlatmaya başlar.",
+"setninger": [
+{
+"no": "Så du på «Grevinnen og hovmesteren»?",
+"tr": "«Kontes ile Uşak»ı izledin mi?"
+},
+{
+"no": "Jeg har aldri sett den. Hva handler den om?",
+"tr": "Hiç izlemedim. Konusu ne?"
+},
+{
+"no": "Vi ser den samme filmen hvert år.",
+"tr": "Her yıl aynı filmi izliyoruz."
+},
+{
+"no": "Hvilken julefilm liker du best?",
+"tr": "En çok hangi Noel filmini seviyorsun?"
+}
+]
+},
+{
+"ikon": "💰",
+"tema_tr": "Bir milyon kazansan ne yapardın?",
+"tema_no": "Hva ville du gjort med en million?",
+"forklaring": "Østre Agder'de iki kişi Noel günü milyoner oldu. Öğle molasında sorulacak en kolay soru; «ville» ile hayal kurmayı da çalışırsın.",
+"setninger": [
+{
+"no": "Hørte du om de to som ble millionærer i jula?",
+"tr": "Noel'de milyoner olan iki kişiyi duydun mu?"
+},
+{
+"no": "Hva ville du gjort med en million?",
+"tr": "Bir milyonla ne yapardın?"
+},
+{
+"no": "Jeg ville betalt ned på lånet.",
+"tr": "Kredimin bir kısmını öderdim."
+},
+{
+"no": "Jeg ville reist på en lang ferie.",
+"tr": "Uzun bir tatile çıkardım."
+}
+]
+},
+{
+"ikon": "📱",
+"tema_tr": "Sahte SMS'ler",
+"tema_no": "Falske SMS-er",
+"forklaring": "Hastanelere SMS hizmeti veren şirkete yapılan saldırı herkesin dilinde. Sana da böyle mesajlar geliyorsa anlatabilir, emin olmadığın bir mesajı gösterip sorabilirsin.",
+"setninger": [
+{
+"no": "Har du fått noen rare meldinger i det siste?",
+"tr": "Son zamanlarda garip mesajlar aldın mı?"
+},
+{
+"no": "Jeg trykker aldri på lenker i SMS-er.",
+"tr": "SMS'lerdeki linklere asla basmam."
+},
+{
+"no": "Kan du se på denne meldingen? Er den ekte?",
+"tr": "Şu mesaja bakar mısın? Gerçek mi?"
+}
+]
+},
+{
+"ikon": "♟️",
+"tema_tr": "Romjul'da satranç",
+"tema_no": "Sjakk-VM i romjula",
+"forklaring": "Norveç'te Noel ile yılbaşı arasında televizyonda satranç izlemek gerçekten bir gelenek oldu. Dünya şampiyonası bu yıl İstanbul'da: Türkiye'den söz açmak için de güzel bir fırsat.",
+"setninger": [
+{
+"no": "Følger du med på sjakk-VM?",
+"tr": "Satranç dünya şampiyonasını takip ediyor musun?"
+},
+{
+"no": "I år er det i Istanbul.",
+"tr": "Bu yıl İstanbul'da."
+},
+{
+"no": "Jeg kan reglene, men jeg er ikke så god.",
+"tr": "Kuralları biliyorum ama pek iyi değilim."
+},
+{
+"no": "Skal vi ta et parti?",
+"tr": "Bir el oynayalım mı?"
+}
+]
+}
+],
 "2026-12-25": [
 {
 "ikon": "🎄",
