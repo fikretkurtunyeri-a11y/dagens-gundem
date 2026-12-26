@@ -216,12 +216,8 @@
       "etki": {
         "sorular": [
           {
-            "s": "Kimleri ilgilendiriyor?",
-            "c": "NAV kararına itiraz etmiş, Navs klageinstans'tan gelen cevaba da katılmayan ve anke yoluna gitmek isteyenleri. NAV, bazı istisnalar olduğunu da belirtiyor."
-          },
-          {
             "s": "Kararım 1 Ocak 2027 ya da sonrası tarihliyse?",
-            "c": "Anke doğrudan Trygderetten'e gönderiliyor. Bütün süreci baştan sona Trygderetten yürütüyor. Nasıl yapılacağı trygderetten.no adresinde anlatılıyor."
+            "c": "Anke doğrudan Trygderetten'e gönderiliyor. Bütün süreci baştan sona Trygderetten yürütüyor. Nasıl yapılacağı trygderetten.no adresinde anlatılıyor. NAV, bazı istisnalar olduğunu da belirtiyor."
           },
           {
             "s": "Kararım 31 Aralık 2026 ya da öncesi tarihliyse?",
@@ -1216,8 +1212,8 @@
       "etki": {
         "sorular": [
           {
-            "s": "Kimler için geçerli?",
-            "c": "Başkalarının eşyasını para karşılığı otomobil ya da varebil ile taşıyan işletmeler, bunların şoförleri ve yardımcıları. Bu işi tek başına yapan şahıs şirketi (enkeltpersonforetak) sahipleri de kapsamda. Araç sınırı izin verilen toplam ağırlıkta 3.500 kilo, elektrikli araçta 4.250 kilo. Ağır taşımacılık kapsam dışında."
+            "s": "Hangi taşımalarda kart gerekiyor?",
+            "c": "Başkalarının eşyası para karşılığı otomobil ya da varebil ile taşınıyorsa. Araç sınırı izin verilen toplam ağırlıkta 3.500 kilo, elektrikli araçta 4.250 kilo; ağır taşımacılık kapsam dışında. Şoförün de yardımcısının da kartı olmalı. Bu işi tek başına yapan şahıs şirketi (enkeltpersonforetak) sahipleri de kapsamda."
           },
           {
             "s": "1 Ocak 2027'de ne değişiyor?",

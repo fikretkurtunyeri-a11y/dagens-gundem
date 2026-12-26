@@ -197,7 +197,7 @@
       ],
       "tittel_tr": "Norveç'e tek başına gelen çocuklar: Anne, baba ve kardeş için kurallar 1 Şubat'ta sıkılaşıyor",
       "tittel_no": "Strengere regler når foreldre og søsken vil komme til barn i Norge",
-      "tr": "Bu haber bütün aile birleşimi başvurularını değil, tek bir grubu ilgilendiriyor: Norveç'e ailesi olmadan gelip burada koruma (iltica) alan çocukların anne, baba ve kardeşleri. Adalet Bakanlığı'na göre onlar için yeni kurallar 1 Şubat 2027'de yürürlüğe giriyor.\n\nÜç şey değişiyor. Birleşme çocuğun yararına değilse başvuru reddedilebilecek. Çocuk reşit olup kendi ailesini kurduysa anne, baba ve kardeşler bu hakkı kaybedecek. Reşit olmayan kardeşin başvurusunda, yalnızca bir ebeveyn Norveç'te izin alıyorsa ülkedeki öteki ebeveynin onayı istenecek. Değişikliği Storting kabul etti.",
+      "tr": "Norveç'e ailesi olmadan gelip burada koruma (iltica) alan çocukların anne, baba ve kardeşleri için aile birleşimi kuralları değişiyor. Adalet Bakanlığı'na göre yeni kurallar 1 Şubat 2027'de yürürlüğe giriyor.\n\nÜç şey değişiyor. Birleşme çocuğun yararına değilse başvuru reddedilebilecek. Çocuk reşit olup kendi ailesini kurduysa anne, baba ve kardeşler bu hakkı kaybedecek. Reşit olmayan kardeşin başvurusunda, yalnızca bir ebeveyn Norveç'te izin alıyorsa ülkedeki öteki ebeveynin onayı istenecek. Değişikliği Storting kabul etti.",
       "bakgrunn": "Hükûmet bu değişikliği «Prop. 108 L» adlı yasa önerisiyle haziranda Storting'e göndermişti. Bakanlık amacın çocukları şiddetten, kötü muameleden ve ağır ihmalden korumak olduğunu söylüyor. Eşini ya da kendi çocuğunu getirmek isteyenler için kurallar ayrı. Kendi durumunuz için UDI'nin sayfasına bakmanız gerekir.",
       "no": "Noen barn kommer alene til Norge og får beskyttelse her. Foreldre og søsken kan søke om å komme etter. Fra 1. februar 2027 blir reglene strengere. UDI kan si nei hvis det ikke er bra for barnet. Foreldrene mister retten hvis barnet er voksent og har egen familie. Noen søsken må også ha ja fra forelderen i hjemlandet.",
       "ord": [
@@ -249,8 +249,8 @@
       "dosya": {
         "bolumler": [
           {
-            "baslik": "Kimi ilgilendiriyor, kimi ilgilendirmiyor?",
-            "metin": "Norveç'te bu çocuklara «enslig mindreårig» deniyor: 18 yaşından küçük, yanında anne babası ya da başka bir velisi olmadan gelmiş çocuk. Koruma alınca anne ve babası, bir de reşit olmayan kardeşleri onun yanına gelmek için başvurabiliyor. Yasadaki yeri, Yabancılar Yasası'nın (utlendingsloven) 43. maddesi.\nEşini yanına almak isteyen yetişkin bir mülteci ya da çalışma izniyle gelen biri bu haberin konusu değil. «Aile birleşimi zorlaşıyor» başlığını görüp telaşlanan pek çok kişi için 1 Şubat'ta değişen bir şey yok."
+            "baslik": "«Enslig mindreårig» ne demek?",
+            "metin": "18 yaşından küçük, yanında anne babası ya da başka bir velisi olmadan Norveç'e gelmiş çocuklara bu ad veriliyor. Koruma alınca anne ve babası, bir de reşit olmayan kardeşleri onun yanına gelmek için başvurabiliyor. Yasadaki yeri, Yabancılar Yasası'nın (utlendingsloven) 43. maddesi.\nEşini yanına almak isteyen yetişkin mülteciler ve çalışma izniyle gelenler için 1 Şubat'ta değişen bir şey yok."
           },
           {
             "baslik": "Bugün kural nasıl?",
@@ -1276,11 +1276,7 @@
         "sorular": [
           {
             "s": "Bu kural şimdi geçerli mi?",
-            "c": "Hayır. Bu, Meclis'e sunulan bir yasa önerisi. Bugünkü sınır beş yıl. Değişikliğin hangi gün yürürlüğe gireceği duyuruda yazmıyor."
-          },
-          {
-            "s": "Kimleri ilgilendiriyor?",
-            "c": "Geçici toplu koruması olanları. Hükümete göre bu, uygulamada en çok Ukrayna'dan gelenler demek. İltica başvurusu kişisel olarak incelenenler için bir değişiklik anlatılmıyor."
+            "c": "Hayır. Bu, Meclis'e sunulan bir yasa önerisi. Bugünkü sınır beş yıl. Değişikliğin hangi gün yürürlüğe gireceği duyuruda yazmıyor. İltica başvurusu kişisel olarak incelenenler için bir değişiklik anlatılmıyor."
           },
           {
             "s": "Kalıcı oturum hakkı verecek mi?",

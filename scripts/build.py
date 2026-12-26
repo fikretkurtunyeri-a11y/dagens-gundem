@@ -274,7 +274,7 @@ def build_almanac(all_ids):
             krev(d["kelime"], ("kelime", "tema", "tr", "no", "liste", "bilde", "kilde"), "kelime")
         for v in d.get("veda", []):
             krev(v, ("ad", "tarih", "yas", "kim", "tema", "bilde"), v.get("ad", "?"))
-        for o in d["olaylar"] + d.get("kisa", []):  # plass på tidslinjen: "ne_zaman" er en dato i almanakkens år
+        for o in d["olaylar"] + d.get("kisa", []):  # rekkefølgen: "ne_zaman" er en dato i almanakkens år
             try:
                 ok = datetime.date.fromisoformat(o["ne_zaman"]).year == int(f.stem[:4]) and o["tarih"]
             except (KeyError, ValueError):
@@ -409,6 +409,10 @@ def validate_sources(kilder, hvor):
         fail(f"{hvor}: 'kaynaklar' må ha minst én kilde med 'navn' og https-'url'")
 
 
+# Fikret 2026-12-26: readers find "who does this concern?" headings condescending.
+KIMI_BASLIK = re.compile(r"(kim|hangi).*(ilgilendir|kapsıyor|etkiliyor)|kimler için|kimlere yönelik", re.I)
+
+
 def validate_depth(a, navn):
     """Optional depth fields: dosya (long story), etki (what it means for the reader)."""
     hvor = f"{navn}: {a['id']}"
@@ -420,6 +424,11 @@ def validate_depth(a, navn):
         if not d.get("no"):
             fail(f"{hvor} dosya mangler 'no' (lengre tekst på lett norsk)")
         validate_sources(d.get("kaynaklar"), f"{hvor} dosya")
+    basliklar = [b.get("baslik", "") for b in (a.get("dosya") or {}).get("bolumler", [])]
+    basliklar += [x.get("s", "") for x in (a.get("etki") or {}).get("sorular", [])]
+    for b in basliklar:
+        if KIMI_BASLIK.search(b):
+            fail(f"{hvor}: «{b}» başlığı kullanılmaz (CLAUDE.md, «Kimi ilgilendiriyor?» başlığı yok)")
     if a.get("etki"):
         sorular = a["etki"].get("sorular", [])
         if not 2 <= len(sorular) <= 6 or any(not x.get("s") or not x.get("c") for x in sorular):
