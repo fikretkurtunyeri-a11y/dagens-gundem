@@ -2599,5 +2599,57 @@
    "side": "https://commons.wikimedia.org/wiki/File:Kyrenia_Gate_at_North_Nicosia.jpg",
    "alt": "Lefkoşa'nın kuzeyindeki tarihî Girne Kapısı (arşiv)"
   }
+ },
+ {
+  "id": "sempanze",
+  "yer": [],
+  "uygun": "şempanze, Julius, Dyreparken, hayvan",
+  "bilde": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Chimpanzee_at_a_zoo.jpg/960px-Chimpanzee_at_a_zoo.jpg",
+   "kreditt": "RedGazelle15",
+   "lisens": "CC BY-SA 4.0",
+   "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "side": "https://commons.wikimedia.org/wiki/File:Chimpanzee_at_a_zoo.jpg",
+   "alt": "Bir hayvanat bahçesinde şempanze (Julius değil, arşiv)"
+  }
+ },
+ {
+  "id": "yemek-kuryesi",
+  "yer": [],
+  "uygun": "kurye, yemek, bisiklet, iş, Foodora",
+  "bilde": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Foodora_messenger_2.jpg/960px-Foodora_messenger_2.jpg",
+   "kreditt": "Tiia Monto",
+   "lisens": "CC BY-SA 3.0",
+   "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "side": "https://commons.wikimedia.org/wiki/File:Foodora_messenger_2.jpg",
+   "alt": "Bisikletli bir yemek kuryesi (arşiv)"
+  }
+ },
+ {
+  "id": "bunia",
+  "yer": [],
+  "uygun": "Kongo, Bunia, Ebola",
+  "bilde": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Bunia_centre_ville_%281%29.JPG/960px-Bunia_centre_ville_%281%29.JPG",
+   "kreditt": "Dans",
+   "lisens": "CC BY-SA 3.0",
+   "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "side": "https://commons.wikimedia.org/wiki/File:Bunia_centre_ville_(1).JPG",
+   "alt": "Bunia şehir merkezi, Kongo'nun doğusu (arşiv)"
+  }
+ },
+ {
+  "id": "finlandiya-pellinki",
+  "yer": [],
+  "uygun": "Finlandiya, Porvoo, deniz, hava sahası",
+  "bilde": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Pellinki_aerial_photo.jpg/960px-Pellinki_aerial_photo.jpg",
+   "kreditt": "Bernt Rostad from Oslo, Norway",
+   "lisens": "CC BY 2.0",
+   "lisens_url": "https://creativecommons.org/licenses/by/2.0",
+   "side": "https://commons.wikimedia.org/wiki/File:Pellinki_aerial_photo.jpg",
+   "alt": "Porvoo açıklarındaki Pellinki adaları, uçaktan (arşiv)"
+  }
  }
 ]

@@ -1,6 +1,161 @@
 {
- "oppdatert": "2026-12-26T06:40:06+01:00",
+ "oppdatert": "2026-12-26T12:29:30+01:00",
  "haberler": [
+  {
+   "id": "2026-12-26-julius-47",
+   "seksjon": "agder",
+   "tema": "kultur",
+   "tittel_tr": "Ehliyeti bile vardı, elinden aldılar: Norveç'in en ünlü şempanzesi Julius bugün 47 yaşında",
+   "tittel_no": "Julius fyller 47 år. En gang hadde han førerkort",
+   "publisert": "2026-12-26T11:00:57+01:00",
+   "eklendi": "2026-12-26T12:29:30+01:00",
+   "dato": "2026-12-26",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Chimpanzee_at_a_zoo.jpg/960px-Chimpanzee_at_a_zoo.jpg",
+    "kreditt": "RedGazelle15",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Chimpanzee_at_a_zoo.jpg",
+    "alt": "Bir hayvanat bahçesinde şempanze (Julius değil, arşiv)"
+   },
+   "yer": [
+    "kristiansand"
+   ],
+   "konular": [
+    "eglence"
+   ]
+  },
+  {
+   "id": "2026-12-26-matbud-bergen",
+   "seksjon": "norge",
+   "tema": "krim",
+   "tittel_tr": "Yemek getiren kurye bir kadına yardım etti: Polis «harika bir iş çıkardı» diyor",
+   "tittel_no": "Matbud hjalp en kvinne i Bergen",
+   "publisert": "2026-12-26T10:51:21+01:00",
+   "eklendi": "2026-12-26T12:29:30+01:00",
+   "dato": "2026-12-26",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Foodora_messenger_2.jpg/960px-Foodora_messenger_2.jpg",
+    "kreditt": "Tiia Monto",
+    "lisens": "CC BY-SA 3.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Foodora_messenger_2.jpg",
+    "alt": "Bisikletli bir yemek kuryesi (arşiv; haberdeki kurye değil)"
+   }
+  },
+  {
+   "id": "2026-12-26-ebola-kongo",
+   "seksjon": "verden",
+   "tema": "helse",
+   "tittel_tr": "Kongo'da Ebola'dan ölenler 7000'i geçti",
+   "tittel_no": "Over 7000 døde av ebola i Kongo",
+   "publisert": "2026-12-26T09:52:00+01:00",
+   "eklendi": "2026-12-26T12:29:30+01:00",
+   "dato": "2026-12-26",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Bunia_centre_ville_%281%29.JPG/960px-Bunia_centre_ville_%281%29.JPG",
+    "kreditt": "Dans",
+    "lisens": "CC BY-SA 3.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Bunia_centre_ville_(1).JPG",
+    "alt": "Bunia şehir merkezi, Kongo'nun doğusu (arşiv)"
+   },
+   "ilgili": [
+    "2026-12-25-flom-kinshasa"
+   ]
+  },
+  {
+   "id": "2026-12-26-brann-strommen",
+   "seksjon": "agder",
+   "tema": "krim",
+   "tittel_tr": "Arendal: Strømmen'de bir ev yandı, evde kimse yoktu",
+   "tittel_no": "Et hus brant på Strømmen i Arendal",
+   "publisert": "2026-12-26T09:13:15+01:00",
+   "eklendi": "2026-12-26T12:29:30+01:00",
+   "dato": "2026-12-26",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/SCANIA_Fire_rescue_truck_BRANNBIL_Mannskapsbil_Brann-_og_redningskj%C3%B8ret%C3%B8y_2017_Vestfold_interkommunale_brannvesen_Brannvesenet_C-1.1.1._LJ_80130_Tj%C3%B8me_NORWAY_2021-07-12_IMG_8587.jpg/960px-thumbnail.jpg",
+    "kreditt": "Wolfmann",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:SCANIA_Fire_rescue_truck_BRANNBIL_Mannskapsbil_Brann-_og_redningskj%C3%B8ret%C3%B8y_2017_Vestfold_interkommunale_brannvesen_Brannvesenet_C-1.1.1._LJ_80130_Tj%C3%B8me_NORWAY_2021-07-12_IMG_8587.jpg",
+    "alt": "Norveç itfaiye aracı (2021)"
+   },
+   "yer": [
+    "arendal"
+   ]
+  },
+  {
+   "id": "2026-12-26-glatt-vegarshei",
+   "seksjon": "agder",
+   "tema": "trafikk",
+   "tittel_tr": "Vegårshei'de kaygan yol: Araba yan yattı, bir kişi hastanede",
+   "tittel_no": "Bil kjørte i grøfta på glatt vei på Vegårshei",
+   "publisert": "2026-12-25T22:56:10+01:00",
+   "eklendi": "2026-12-26T12:29:30+01:00",
+   "dato": "2026-12-26",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Norway_ambulance.jpg/960px-Norway_ambulance.jpg",
+    "kreditt": "Dickelbers",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Norway_ambulance.jpg",
+    "alt": "Norveç ambulansı (2016)"
+   },
+   "yer": [
+    "vegarshei"
+   ]
+  },
+  {
+   "id": "2026-12-26-finland-fly",
+   "seksjon": "verden",
+   "tema": "krig",
+   "tittel_tr": "Finlandiya: Bu kez bir Rus askeri uçağı hava sahamıza girmiş olabilir",
+   "tittel_no": "Finland mistenker at et russisk fly brøt grensen",
+   "publisert": "2026-12-25T21:37:28+01:00",
+   "eklendi": "2026-12-26T12:29:30+01:00",
+   "dato": "2026-12-26",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Pellinki_aerial_photo.jpg/960px-Pellinki_aerial_photo.jpg",
+    "kreditt": "Bernt Rostad from Oslo, Norway",
+    "lisens": "CC BY 2.0",
+    "lisens_url": "https://creativecommons.org/licenses/by/2.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Pellinki_aerial_photo.jpg",
+    "alt": "Porvoo açıklarındaki Pellinki adaları, uçaktan (arşiv)"
+   },
+   "ilgili": [
+    "2026-12-25-finland-missil"
+   ]
+  },
+  {
+   "id": "2026-12-26-ukraina-sju-ar",
+   "seksjon": "norge",
+   "tema": "rett",
+   "tittel_tr": "Ukraynalıların geçici koruması beş yılda bitmesin: Hükümet sınırı yedi yıla çıkarmak istiyor",
+   "tittel_no": "Regjeringen vil gi ukrainere beskyttelse i inntil sju år",
+   "publisert": "2026-12-18T09:00:00+01:00",
+   "eklendi": "2026-12-26T12:29:30+01:00",
+   "dato": "2026-12-26",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/H%C3%B8yblokken_%282026%29.jpg/960px-H%C3%B8yblokken_%282026%29.jpg",
+    "kreditt": "Jan-Tore Egge",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:H%C3%B8yblokken_(2026).jpg",
+    "alt": "Oslo'daki hükümet mahallesi, Høyblokken (2026)"
+   },
+   "konular": [
+    "hak"
+   ],
+   "etki": true
+  },
   {
    "id": "2026-12-26-ema-familie",
    "seksjon": "norge",

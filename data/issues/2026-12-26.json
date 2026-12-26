@@ -1,1224 +1,1712 @@
 {
- "dato": "2026-12-26",
- "nummer": 6,
- "oppdatert": "2026-12-26T06:40:06+01:00",
- "leder_tr": "Norveç'e tek başına gelen çocukların ailesi için kurallar 1 Şubat'ta sıkılaşıyor. Grimstad gelecek yıl 50 mülteci alacak, Kyiv'de ateşkes biter bitmez patlamalar duyuldu.",
- "leder_no": "Reglene for familien til barn som kommer alene, blir strengere. Grimstad tar imot 50 flyktninger neste år.",
- "prat": [
-  {
-   "ikon": "📺",
-   "tema_tr": "Noel'de ne izledin?",
-   "tema_no": "Hva har du sett på TV i jula?",
-   "forklaring": "«Grevinnen og hovmesteren» ve «Tre nøtter til Askepott» herkesin çocukluğunda var. Hiç izlemediysen söyle: Karşındaki mutlaka heyecanla anlatmaya başlar.",
-   "setninger": [
+  "dato": "2026-12-26",
+  "nummer": 6,
+  "oppdatert": "2026-12-26T12:29:30+01:00",
+  "leder_tr": "Norveç'e tek başına gelen çocukların ailesi için kurallar 1 Şubat'ta sıkılaşıyor. Grimstad gelecek yıl 50 mülteci alacak, Kyiv'de ateşkes biter bitmez patlamalar duyuldu.",
+  "leder_no": "Reglene for familien til barn som kommer alene, blir strengere. Grimstad tar imot 50 flyktninger neste år.",
+  "prat": [
     {
-     "no": "Så du på «Grevinnen og hovmesteren»?",
-     "tr": "«Kontes ile Uşak»ı izledin mi?"
+      "ikon": "📺",
+      "tema_tr": "Noel'de ne izledin?",
+      "tema_no": "Hva har du sett på TV i jula?",
+      "forklaring": "«Grevinnen og hovmesteren» ve «Tre nøtter til Askepott» herkesin çocukluğunda var. Hiç izlemediysen söyle: Karşındaki mutlaka heyecanla anlatmaya başlar.",
+      "setninger": [
+        {
+          "no": "Så du på «Grevinnen og hovmesteren»?",
+          "tr": "«Kontes ile Uşak»ı izledin mi?"
+        },
+        {
+          "no": "Jeg har aldri sett den. Hva handler den om?",
+          "tr": "Hiç izlemedim. Konusu ne?"
+        },
+        {
+          "no": "Vi ser den samme filmen hvert år.",
+          "tr": "Her yıl aynı filmi izliyoruz."
+        },
+        {
+          "no": "Hvilken julefilm liker du best?",
+          "tr": "En çok hangi Noel filmini seviyorsun?"
+        }
+      ]
     },
     {
-     "no": "Jeg har aldri sett den. Hva handler den om?",
-     "tr": "Hiç izlemedim. Konusu ne?"
+      "ikon": "💰",
+      "tema_tr": "Bir milyon kazansan ne yapardın?",
+      "tema_no": "Hva ville du gjort med en million?",
+      "forklaring": "Østre Agder'de iki kişi Noel günü milyoner oldu. Öğle molasında sorulacak en kolay soru; «ville» ile hayal kurmayı da çalışırsın.",
+      "setninger": [
+        {
+          "no": "Hørte du om de to som ble millionærer i jula?",
+          "tr": "Noel'de milyoner olan iki kişiyi duydun mu?"
+        },
+        {
+          "no": "Hva ville du gjort med en million?",
+          "tr": "Bir milyonla ne yapardın?"
+        },
+        {
+          "no": "Jeg ville betalt ned på lånet.",
+          "tr": "Kredimin bir kısmını öderdim."
+        },
+        {
+          "no": "Jeg ville reist på en lang ferie.",
+          "tr": "Uzun bir tatile çıkardım."
+        }
+      ]
     },
     {
-     "no": "Vi ser den samme filmen hvert år.",
-     "tr": "Her yıl aynı filmi izliyoruz."
+      "ikon": "📱",
+      "tema_tr": "Sahte SMS'ler",
+      "tema_no": "Falske SMS-er",
+      "forklaring": "Hastanelere SMS hizmeti veren şirkete yapılan saldırı herkesin dilinde. Sana da böyle mesajlar geliyorsa anlatabilir, emin olmadığın bir mesajı gösterip sorabilirsin.",
+      "setninger": [
+        {
+          "no": "Har du fått noen rare meldinger i det siste?",
+          "tr": "Son zamanlarda garip mesajlar aldın mı?"
+        },
+        {
+          "no": "Jeg trykker aldri på lenker i SMS-er.",
+          "tr": "SMS'lerdeki linklere asla basmam."
+        },
+        {
+          "no": "Kan du se på denne meldingen? Er den ekte?",
+          "tr": "Şu mesaja bakar mısın? Gerçek mi?"
+        }
+      ]
     },
     {
-     "no": "Hvilken julefilm liker du best?",
-     "tr": "En çok hangi Noel filmini seviyorsun?"
+      "ikon": "♟️",
+      "tema_tr": "Romjul'da satranç",
+      "tema_no": "Sjakk-VM i romjula",
+      "forklaring": "Norveç'te Noel ile yılbaşı arasında televizyonda satranç izlemek gerçekten bir gelenek oldu. Dünya şampiyonası bu yıl İstanbul'da: Türkiye'den söz açmak için de güzel bir fırsat.",
+      "setninger": [
+        {
+          "no": "Følger du med på sjakk-VM?",
+          "tr": "Satranç dünya şampiyonasını takip ediyor musun?"
+        },
+        {
+          "no": "I år er det i Istanbul.",
+          "tr": "Bu yıl İstanbul'da."
+        },
+        {
+          "no": "Jeg kan reglene, men jeg er ikke så god.",
+          "tr": "Kuralları biliyorum ama pek iyi değilim."
+        },
+        {
+          "no": "Skal vi ta et parti?",
+          "tr": "Bir el oynayalım mı?"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "ikon": "💰",
-   "tema_tr": "Bir milyon kazansan ne yapardın?",
-   "tema_no": "Hva ville du gjort med en million?",
-   "forklaring": "Østre Agder'de iki kişi Noel günü milyoner oldu. Öğle molasında sorulacak en kolay soru; «ville» ile hayal kurmayı da çalışırsın.",
-   "setninger": [
-    {
-     "no": "Hørte du om de to som ble millionærer i jula?",
-     "tr": "Noel'de milyoner olan iki kişiyi duydun mu?"
-    },
-    {
-     "no": "Hva ville du gjort med en million?",
-     "tr": "Bir milyonla ne yapardın?"
-    },
-    {
-     "no": "Jeg ville betalt ned på lånet.",
-     "tr": "Kredimin bir kısmını öderdim."
-    },
-    {
-     "no": "Jeg ville reist på en lang ferie.",
-     "tr": "Uzun bir tatile çıkardım."
-    }
-   ]
-  },
-  {
-   "ikon": "📱",
-   "tema_tr": "Sahte SMS'ler",
-   "tema_no": "Falske SMS-er",
-   "forklaring": "Hastanelere SMS hizmeti veren şirkete yapılan saldırı herkesin dilinde. Sana da böyle mesajlar geliyorsa anlatabilir, emin olmadığın bir mesajı gösterip sorabilirsin.",
-   "setninger": [
-    {
-     "no": "Har du fått noen rare meldinger i det siste?",
-     "tr": "Son zamanlarda garip mesajlar aldın mı?"
-    },
-    {
-     "no": "Jeg trykker aldri på lenker i SMS-er.",
-     "tr": "SMS'lerdeki linklere asla basmam."
-    },
-    {
-     "no": "Kan du se på denne meldingen? Er den ekte?",
-     "tr": "Şu mesaja bakar mısın? Gerçek mi?"
-    }
-   ]
-  },
-  {
-   "ikon": "♟️",
-   "tema_tr": "Romjul'da satranç",
-   "tema_no": "Sjakk-VM i romjula",
-   "forklaring": "Norveç'te Noel ile yılbaşı arasında televizyonda satranç izlemek gerçekten bir gelenek oldu. Dünya şampiyonası bu yıl İstanbul'da: Türkiye'den söz açmak için de güzel bir fırsat.",
-   "setninger": [
-    {
-     "no": "Følger du med på sjakk-VM?",
-     "tr": "Satranç dünya şampiyonasını takip ediyor musun?"
-    },
-    {
-     "no": "I år er det i Istanbul.",
-     "tr": "Bu yıl İstanbul'da."
-    },
-    {
-     "no": "Jeg kan reglene, men jeg er ikke så god.",
-     "tr": "Kuralları biliyorum ama pek iyi değilim."
-    },
-    {
-     "no": "Skal vi ta et parti?",
-     "tr": "Bir el oynayalım mı?"
-    }
-   ]
-  }
- ],
- "anket": {
-  "soru": "Norveç'in Noel klasiklerinden en çok hangisini seviyorsun?",
-  "soru_no": "Hvilken norsk juleklassiker liker du best?",
-  "secenekler": [
-   {
-    "tr": "Grevinnen og hovmesteren",
-    "no": "Grevinnen og hovmesteren"
-   },
-   {
-    "tr": "Tre nøtter til Askepott",
-    "no": "Tre nøtter til Askepott"
-   },
-   {
-    "tr": "Donald Duck",
-    "no": "Donald Duck"
-   },
-   {
-    "tr": "Hiçbirini izlemedim",
-    "no": "Jeg har ikke sett noen av dem"
-   }
   ],
-  "haber": "2026-12-26-grevinnen"
- },
- "kose": {
-  "id": "2026-12-26-kose",
-  "tur": "Debattinnlegg",
-  "tema": "utdanning",
-  "yazar": "Karina Pettersen",
-  "yazar_kim": "Møre og Romsdal'da bir kreşte pedagojik lider (pedagogisk leder)",
-  "tittel_tr": "Kreş çalışanı: «Beklentilerin altında boğuluyoruz»",
-  "tittel_no": "Vi drukner i krav",
-  "tr": "Karina Pettersen yaklaşık 16 yıldır kreşlerde çalışıyor ve gidişattan korktuğunu yazıyor. Ona göre kreş çalışanlarından beklenenler on yılda inanılmaz arttı, personel normu ve plan yapma süresi ise aynı kaldı.\n\nBeklentiler listesi uzun: Sıfırdan yemek pişir, temizlik yap, sebze yetiştir, gitar çal, kavgaları ayır, hastalıkla uğraş; bir de çocuk öğle uykusunda beş dakika fazla uyumasın. Yazar çocukların bu arada serbest oyundan, sorun çözmeyi öğrenmekten uzaklaştığını düşünüyor. Aklından çıkmayan görüntü şu: İki çocuk oyuncak için kavga ederken ortalarında korkuyla oturan bir yaşındaki çocuk ve onu kucağına alacak vakti olmayan yetişkinler.\n\nPettersen kendisi de anne. Çocukları kreşteyken tek derdi, arkadaşlarının ve onları gerçekten gören bir yetişkinin olup olmadığıymış. Velilere, devlete ve politikacılara sesleniyor: Kreş çalışanlarının ensesinde gözü, ahtapot gibi kolları yok. Meslektaşlarına çağrısı ise daha yüksek sesle konuşmaları.",
-  "alinti": {
-   "no": "Vår jobb, og det er jeg så ydmykt takknemlig for å få lov til å bidra med, er å skape en trygg hverdag for det viktigste vi har i samfunnet – barna.",
-   "tr": "Bizim işimiz, ki buna katkı verebildiğim için gerçekten minnettarım, toplumun en değerli varlığı olan çocuklara güvenli bir günlük hayat kurmak."
+  "anket": {
+    "soru": "Norveç'in Noel klasiklerinden en çok hangisini seviyorsun?",
+    "soru_no": "Hvilken norsk juleklassiker liker du best?",
+    "secenekler": [
+      {
+        "tr": "Grevinnen og hovmesteren",
+        "no": "Grevinnen og hovmesteren"
+      },
+      {
+        "tr": "Tre nøtter til Askepott",
+        "no": "Tre nøtter til Askepott"
+      },
+      {
+        "tr": "Donald Duck",
+        "no": "Donald Duck"
+      },
+      {
+        "tr": "Hiçbirini izlemedim",
+        "no": "Jeg har ikke sett noen av dem"
+      }
+    ],
+    "haber": "2026-12-26-grevinnen"
   },
-  "no": "Karina Pettersen jobber i barnehage. Hun har jobbet der i nesten 16 år. Hun mener at kravene blir større og større. Men det kommer ikke flere ansatte. De må lage mat, vaske og passe på barna samtidig. Hun er redd for at de minste barna ikke får nok trøst.",
-  "bakgrunn": "Yazar içeriden, bir çalışan gözüyle konuşuyor. Kreşlerde personel konusu bu kış çok gündemde: Kreş çalışanları aralıkta greve çıktı. Bazı veliler ve politikacılar ise sıcak yemek gibi hizmetlerin çocuklar için önemli olduğunu savunuyor. Norveç'te kreşte her üç küçük çocuğa (üç yaş altı) en az bir çalışan düşmesi gerekiyor; «bemanningsnorm» bu kural.",
-  "ord": [
-   {
-    "no": "krav",
-    "klasse": "subst",
-    "kjonn": "et",
-    "tr": "talep, beklenti, şart",
-    "setning": "Kravene øker, men bemanningsnormen og plantiden er uforandret.",
-    "form": "Kravene",
-    "setning_tr": "Beklentiler artıyor, ama personel normu ve plan süresi değişmedi."
-   },
-   {
-    "no": "øke",
-    "klasse": "verb",
-    "tr": "artmak",
-    "setning": "Kravene øker, men bemanningsnormen og plantiden er uforandret.",
-    "form": "øker",
-    "setning_tr": "Beklentiler artıyor, ama personel normu ve plan süresi değişmedi."
-   },
-   {
-    "no": "trygg",
-    "klasse": "adj",
-    "tr": "güvenli, güvende",
-    "setning": "Vår jobb, og det er jeg så ydmykt takknemlig for å få lov til å bidra med, er å skape en trygg hverdag for det viktigste vi har i samfunnet – barna.",
-    "form": "trygg",
-    "setning_tr": "Bizim işimiz, ki buna katkı verebildiğim için gerçekten minnettarım, toplumun en değerli varlığı olan çocuklara güvenli bir günlük hayat kurmak."
-   },
-   {
-    "no": "ansatt",
-    "klasse": "subst",
-    "kjonn": "en",
-    "tr": "çalışan",
-    "setning": "Rollene en ansatt i barnehage nå får tredd over hodet er uoverkommelige.",
-    "form": "ansatt",
-    "setning_tr": "Bir kreş çalışanına bugün yüklenen roller altından kalkılacak gibi değil."
-   }
-  ],
-  "kilde": {
-   "navn": "VG",
-   "url": "https://www.vg.no/nyheter/i/7P5ovB/barnehageansatt-om-hverdagen-hjertet-mitt-bloer-for-den-ettaaringen",
-   "abonnement": false
-  },
-  "publisert": "2026-12-22T10:47:12Z",
-  "bilde": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Husev%C3%A5g_Husev%C3%A5g%C3%B8y_Nordfjord_tunliweb_14.jpg/960px-Husev%C3%A5g_Husev%C3%A5g%C3%B8y_Nordfjord_tunliweb_14.jpg",
-   "kreditt": "Svein-Magne Tunli - tunliweb.no",
-   "lisens": "CC BY-SA 4.0",
-   "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
-   "side": "https://commons.wikimedia.org/wiki/File:Husev%C3%A5g_Husev%C3%A5g%C3%B8y_Nordfjord_tunliweb_14.jpg",
-   "alt": "Husevåg'da eski okul ve salıncaklar"
-  }
- },
- "artikler": [
-  {
-   "id": "2026-12-26-ema-familie",
-   "seksjon": "norge",
-   "tema": "rett",
-   "konular": [
-    "hak"
-   ],
-   "tittel_tr": "Norveç'e tek başına gelen çocuklar: Anne, baba ve kardeş için kurallar 1 Şubat'ta sıkılaşıyor",
-   "tittel_no": "Strengere regler når foreldre og søsken vil komme til barn i Norge",
-   "tr": "Bu haber bütün aile birleşimi başvurularını değil, tek bir grubu ilgilendiriyor: Norveç'e ailesi olmadan gelip burada koruma (iltica) alan çocukların anne, baba ve kardeşleri. Adalet Bakanlığı'na göre onlar için yeni kurallar 1 Şubat 2027'de yürürlüğe giriyor.\n\nÜç şey değişiyor. Birleşme çocuğun yararına değilse başvuru reddedilebilecek. Çocuk reşit olup kendi ailesini kurduysa anne, baba ve kardeşler bu hakkı kaybedecek. Reşit olmayan kardeşin başvurusunda, yalnızca bir ebeveyn Norveç'te izin alıyorsa ülkedeki öteki ebeveynin onayı istenecek. Değişikliği Storting kabul etti.",
-   "bakgrunn": "Hükûmet bu değişikliği «Prop. 108 L» adlı yasa önerisiyle haziranda Storting'e göndermişti. Bakanlık amacın çocukları şiddetten, kötü muameleden ve ağır ihmalden korumak olduğunu söylüyor. Eşini ya da kendi çocuğunu getirmek isteyenler için kurallar ayrı. Kendi durumunuz için UDI'nin sayfasına bakmanız gerekir.",
-   "no": "Noen barn kommer alene til Norge og får beskyttelse her. Foreldre og søsken kan søke om å komme etter. Fra 1. februar 2027 blir reglene strengere. UDI kan si nei hvis det ikke er bra for barnet. Foreldrene mister retten hvis barnet er voksent og har egen familie. Noen søsken må også ha ja fra forelderen i hjemlandet.",
-   "ord": [
-    {
-     "no": "nekte",
-     "klasse": "verb",
-     "tr": "reddetmek, izin vermemek",
-     "setning": "Fra 1. februar 2027 kan familiegjenforening nektes dersom det ikke er til barnets beste.",
-     "form": "nektes",
-     "setning_tr": "1 Şubat 2027'den itibaren aile birleşimi, çocuğun yararına değilse reddedilebilir."
+  "kose": {
+    "id": "2026-12-26-kose",
+    "tur": "Debattinnlegg",
+    "tema": "utdanning",
+    "yazar": "Karina Pettersen",
+    "yazar_kim": "Møre og Romsdal'da bir kreşte pedagojik lider (pedagogisk leder)",
+    "tittel_tr": "Kreş çalışanı: «Beklentilerin altında boğuluyoruz»",
+    "tittel_no": "Vi drukner i krav",
+    "tr": "Karina Pettersen yaklaşık 16 yıldır kreşlerde çalışıyor ve gidişattan korktuğunu yazıyor. Ona göre kreş çalışanlarından beklenenler on yılda inanılmaz arttı, personel normu ve plan yapma süresi ise aynı kaldı.\n\nBeklentiler listesi uzun: Sıfırdan yemek pişir, temizlik yap, sebze yetiştir, gitar çal, kavgaları ayır, hastalıkla uğraş; bir de çocuk öğle uykusunda beş dakika fazla uyumasın. Yazar çocukların bu arada serbest oyundan, sorun çözmeyi öğrenmekten uzaklaştığını düşünüyor. Aklından çıkmayan görüntü şu: İki çocuk oyuncak için kavga ederken ortalarında korkuyla oturan bir yaşındaki çocuk ve onu kucağına alacak vakti olmayan yetişkinler.\n\nPettersen kendisi de anne. Çocukları kreşteyken tek derdi, arkadaşlarının ve onları gerçekten gören bir yetişkinin olup olmadığıymış. Velilere, devlete ve politikacılara sesleniyor: Kreş çalışanlarının ensesinde gözü, ahtapot gibi kolları yok. Meslektaşlarına çağrısı ise daha yüksek sesle konuşmaları.",
+    "alinti": {
+      "no": "Vår jobb, og det er jeg så ydmykt takknemlig for å få lov til å bidra med, er å skape en trygg hverdag for det viktigste vi har i samfunnet – barna.",
+      "tr": "Bizim işimiz, ki buna katkı verebildiğim için gerçekten minnettarım, toplumun en değerli varlığı olan çocuklara güvenli bir günlük hayat kurmak."
     },
-    {
-     "no": "familiegjenforening",
-     "klasse": "subst",
-     "kjonn": "en",
-     "tr": "aile birleşimi",
-     "setning": "Fra 1. februar 2027 kan familiegjenforening nektes dersom det ikke er til barnets beste.",
-     "form": "familiegjenforening",
-     "setning_tr": "1 Şubat 2027'den itibaren aile birleşimi, çocuğun yararına değilse reddedilebilir."
+    "no": "Karina Pettersen jobber i barnehage. Hun har jobbet der i nesten 16 år. Hun mener at kravene blir større og større. Men det kommer ikke flere ansatte. De må lage mat, vaske og passe på barna samtidig. Hun er redd for at de minste barna ikke får nok trøst.",
+    "bakgrunn": "Yazar içeriden, bir çalışan gözüyle konuşuyor. Kreşlerde personel konusu bu kış çok gündemde: Kreş çalışanları aralıkta greve çıktı. Bazı veliler ve politikacılar ise sıcak yemek gibi hizmetlerin çocuklar için önemli olduğunu savunuyor. Norveç'te kreşte her üç küçük çocuğa (üç yaş altı) en az bir çalışan düşmesi gerekiyor; «bemanningsnorm» bu kural.",
+    "ord": [
+      {
+        "no": "krav",
+        "klasse": "subst",
+        "kjonn": "et",
+        "tr": "talep, beklenti, şart",
+        "setning": "Kravene øker, men bemanningsnormen og plantiden er uforandret.",
+        "form": "Kravene",
+        "setning_tr": "Beklentiler artıyor, ama personel normu ve plan süresi değişmedi."
+      },
+      {
+        "no": "øke",
+        "klasse": "verb",
+        "tr": "artmak",
+        "setning": "Kravene øker, men bemanningsnormen og plantiden er uforandret.",
+        "form": "øker",
+        "setning_tr": "Beklentiler artıyor, ama personel normu ve plan süresi değişmedi."
+      },
+      {
+        "no": "trygg",
+        "klasse": "adj",
+        "tr": "güvenli, güvende",
+        "setning": "Vår jobb, og det er jeg så ydmykt takknemlig for å få lov til å bidra med, er å skape en trygg hverdag for det viktigste vi har i samfunnet – barna.",
+        "form": "trygg",
+        "setning_tr": "Bizim işimiz, ki buna katkı verebildiğim için gerçekten minnettarım, toplumun en değerli varlığı olan çocuklara güvenli bir günlük hayat kurmak."
+      },
+      {
+        "no": "ansatt",
+        "klasse": "subst",
+        "kjonn": "en",
+        "tr": "çalışan",
+        "setning": "Rollene en ansatt i barnehage nå får tredd over hodet er uoverkommelige.",
+        "form": "ansatt",
+        "setning_tr": "Bir kreş çalışanına bugün yüklenen roller altından kalkılacak gibi değil."
+      }
+    ],
+    "kilde": {
+      "navn": "VG",
+      "url": "https://www.vg.no/nyheter/i/7P5ovB/barnehageansatt-om-hverdagen-hjertet-mitt-bloer-for-den-ettaaringen",
+      "abonnement": false
     },
-    {
-     "no": "tre i kraft",
-     "klasse": "uttrykk",
-     "tr": "yürürlüğe girmek",
-     "setning": "Reglene trer i kraft 1. februar 2027.",
-     "form": "trer i kraft",
-     "setning_tr": "Kurallar 1 Şubat 2027'de yürürlüğe giriyor."
+    "publisert": "2026-12-22T10:47:12Z",
+    "bilde": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Husev%C3%A5g_Husev%C3%A5g%C3%B8y_Nordfjord_tunliweb_14.jpg/960px-Husev%C3%A5g_Husev%C3%A5g%C3%B8y_Nordfjord_tunliweb_14.jpg",
+      "kreditt": "Svein-Magne Tunli - tunliweb.no",
+      "lisens": "CC BY-SA 4.0",
+      "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "side": "https://commons.wikimedia.org/wiki/File:Husev%C3%A5g_Husev%C3%A5g%C3%B8y_Nordfjord_tunliweb_14.jpg",
+      "alt": "Husevåg'da eski okul ve salıncaklar"
     }
-   ],
-   "kilde": {
-    "navn": "Regjeringen.no",
-    "url": "https://www.regjeringen.no/no/aktuelt/strengere-regler-for-familiegjenforening-med-barn/id3197836/",
-    "abonnement": false
-   },
-   "quiz": {
-    "q": "1 Şubat'ta değişen kural kimlerin aile birleşimini ilgilendiriyor?",
-    "svar": [
-     "Çalışma izniyle gelenlerin eşlerini",
-     "Tek başına gelip koruma alan çocukların anne, baba ve kardeşlerini",
-     "Norveç vatandaşlarının eşlerini"
-    ],
-    "riktig": 1
-   },
-   "publisert": "2026-12-26T06:30:00+01:00",
-   "ilgili": [
-    "2026-12-24-une-identitet",
-    "2026-12-25-mottak-vegarshei"
-   ],
-   "dosya": {
-    "bolumler": [
-     {
-      "baslik": "Kimi ilgilendiriyor, kimi ilgilendirmiyor?",
-      "metin": "Norveç'te bu çocuklara «enslig mindreårig» deniyor: 18 yaşından küçük, yanında anne babası ya da başka bir velisi olmadan gelmiş çocuk. Koruma alınca anne ve babası, bir de reşit olmayan kardeşleri onun yanına gelmek için başvurabiliyor. Yasadaki yeri, Yabancılar Yasası'nın (utlendingsloven) 43. maddesi.\nEşini yanına almak isteyen yetişkin bir mülteci ya da çalışma izniyle gelen biri bu haberin konusu değil. «Aile birleşimi zorlaşıyor» başlığını görüp telaşlanan pek çok kişi için 1 Şubat'ta değişen bir şey yok."
-     },
-     {
-      "baslik": "Bugün kural nasıl?",
-      "metin": "Bakanlığın açıklamasına göre bugün anne, baba ve kardeşlerin, koruma almış bu çocuğun yanına gelme hakkı var. Dayanağı açık: Aile, çocuğun kaçtığı ülkede bir araya gelemiyor.\nKoşullar bakanlığın 2024'teki danışma metninde şöyle sıralanıyor: Çocuk, ailesinin başvurusu ulaştığında 18 yaşından küçük olmalı. Anne ve baba onunla birlikte yaşayacak. Kardeşler de 18'inden küçük olmalı, evli olmamalı ve anne babalarıyla yaşıyor olmalı. Norveç'teki kişi 18 yaşından küçük bir çocuksa aileden gelir şartı aranmıyor. Yeni kurallar bunların üstüne üç koşul daha ekliyor."
-     },
-     {
-      "baslik": "Birinci değişiklik: Çocuğun yararına mı?",
-      "metin": "Yasa önerisi bu maddeye «güvenlik supabı» diyor. Yani her dosyada kullanılacak bir ret nedeni değil, çocuğun zarar görebileceği durumlar için bir çıkış. Verilen örnekler ağır: Anne babası tarafından istismar edilmiş, insan ticaretine kurban edilmiş ya da küçük yaşta zorla evlendirilmiş çocuklar. Koruyucu ailesinin yanında kalmak isteyen çocuk da örnekler arasında.\nHer dosyada çocuğun yaşı, olgunluğu, yaşadıkları ve Norveç'teki durumu tek tek değerlendirilecek. Çocuğun «gelmelerini istemiyorum» demesi önemli, ama tek başına sonucu belirlemiyor. Karar verildiğinde çocuk 18'ini geçmişse ölçü değişiyor: Ret için, birleşmenin onun temel çıkarlarına aykırı olması gerekiyor."
-     },
-     {
-      "baslik": "İkinci değişiklik: Çocuk evlendiyse",
-      "metin": "Çocuk 18 yaşını doldurduktan sonra evlenmiş, birlikte yaşamaya başlamış ya da benzer bir bağ kurmuşsa anne, baba ve kardeşler için izin çıkmayacak. Öneriye göre bu, resmi nikâh olmasa da kalıcı ve bağlayıcı sayılan dini ya da geleneksel evlilikleri de kapsıyor.\nBuradaki ayrıntı önemli: Öneriye göre çocuğun durumuna başvurunun yapıldığı gün değil, kararın verildiği gün bakılacak. 18 yaşından önce yapılmış evlilikler bu kuralın dışında. Daha önce verilmiş bir iznin yenilenmesinde de bu şart aranmıyor."
-     },
-     {
-      "baslik": "Üçüncü değişiklik: Öteki ebeveynin onayı",
-      "metin": "Kardeş, Norveç'e yalnızca annesiyle ya da yalnızca babasıyla gelecekse, velayeti paylaşan öteki ebeveynin «evet» demesi gerekecek. Bakanlık bunu çocuk kaçırmayı önlemek ve anne baba kavgasının Norveç makamlarınca çözülmesini engellemek için istiyor.\nİstisnalar dar tutulmuş. Onayı almak imkânsızsa, örneğin öteki ebeveynin kaybolduğu inandırıcı biçimde anlatılabiliyorsa, onay aranmayabilir. Öteki ebeveyn ölmüşse de gerekmiyor. Ama bunu göstermek başvurana düşüyor."
-     },
-     {
-      "baslik": "Rakamlar: Kaç aile?",
-      "metin": "Öneride 2014–2025 yıllarının dökümü var. Bu sürede 1.164 çocuğun yanına toplam 4.318 anne, baba ve kardeş gelmiş; yani çocuk başına dört kişiye yakın. Bunların 1.694'ü ebeveyn, 2.624'ü kardeş. Ailelerin çoğu Suriye, Afganistan ve Eritre'den.\nÇocukların yarıdan fazlası, 640'ı, ailesi için karar çıktığında 18'ini geçmişti. Evlilik kuralının kimleri etkileyebileceğini bu sayı gösteriyor: Karar günü esas alınacağı için, dosya uzadıkça çocuğun o tarihte yetişkin olma ihtimali artıyor. Tek başına gelen ve izin alan çocukların sayısı ise çok düştü: 2016'da 1.342, 2025'te 55."
-     },
-     {
-      "baslik": "Kim ne diyor?",
-      "metin": "Storting'deki komisyonda Ap, Frp, Høyre ve Senterpartiet'ten oluşan çoğunluk öneriyi destekledi. Çoğunluğa göre bu hak çocuğun ihtiyacına dayanıyor, ailenin Norveç'te yaşama isteğine değil. Frp ve Høyre daha sert kurallar istiyor.\nSV ve Rødt öneriyi desteklemedi. Evlilik kuralının çocuğu anne babasından ayırabileceğini, erken evliliklerin her zaman gönüllü olmadığını söylüyorlar. Onay istenmesine karşı değiller, ama «imkânsız» ölçüsünü fazla yüksek buluyorlar. Mültecilere hukuki yardım veren NOAS'a göre ise değişikliğe gerek yok: Norveç'teki çocuk onay vermiyorsa başvuru bugün de reddedilebiliyor."
-     },
-     {
-      "baslik": "Başvurusu sürenler ne olacak?",
-      "metin": "En çok merak edilecek soru bu, ama okuduğumuz resmi sayfalarda cevabı yok. Bakanlığın duyurusu yalnızca kuralların 1 Şubat 2027'de yürürlüğe girdiğini söylüyor; daha önce yapılmış başvurular için bir geçiş kuralından söz etmiyor. UDI'nin aile birleşimi sayfasında da bugün bu değişiklik hakkında bir bilgi görmedik.\nBu yüzden dosyası olanların, kendi durumlarını UDI'den ya da varsa avukatlarından ve çocuğun temsilcisinden (representant) sorması en sağlam yol. UDI yeni bilgi yayımlarsa burada yazacağız."
-     }
-    ],
-    "no": "Noen barn kommer til Norge uten foreldre. De kalles enslige mindreårige. Hvis barnet får beskyttelse, kan foreldre og søsken søke om å komme til Norge. Fra 1. februar 2027 blir reglene strengere. For det første kan søknaden bli avslått hvis det ikke er best for barnet. Det kan for eksempel handle om vold i familien. For det andre mister foreldre og søsken retten hvis barnet er over 18 år og har giftet seg. For det tredje må noen søsken ha samtykke fra mor eller far i hjemlandet. Samtykke betyr at man sier ja. Fra 2014 til 2025 fikk 4318 foreldre og søsken opphold på denne måten. De fleste kom fra Syria, Afghanistan og Eritrea. Reglene gjelder ikke alle familier. Vi vet ikke hva som skjer med søknader som allerede er sendt.",
-    "kaynaklar": [
-     {
-      "navn": "Regjeringen.no: Strengere regler for familiegjenforening med barn",
-      "url": "https://www.regjeringen.no/no/aktuelt/strengere-regler-for-familiegjenforening-med-barn/id3197836/"
-     },
-     {
-      "navn": "Regjeringen.no: Prop. 108 L (2025–2026), yasa önerisi",
-      "url": "https://www.regjeringen.no/no/dokumenter/prop.-108-l-20252026/id3166575/"
-     },
-     {
-      "navn": "Stortinget: Innst. 64 L (2026–2027), komisyon raporu",
-      "url": "https://www.stortinget.no/globalassets/pdf/innstillinger/stortinget/2026-2027/inns-202627-064l.pdf"
-     },
-     {
-      "navn": "Regjeringen.no: Nytt fra nyttår på Justis- og beredskapsdepartementets område",
-      "url": "https://www.regjeringen.no/no/aktuelt/nytt-fra-nyttar-pa-justis-og-beredskapsdepartementets-omrade/id3197321/"
-     },
-     {
-      "navn": "Høringsnotat: Endringer i adgangen til familiegjenforening (2024)",
-      "url": "https://cms12.regjeringen.no/contentassets/37d63d1f6fd048818532be5e13af6ea0/horingsnotat-endringer-i-adgangen-til-familiegjenforening-med-ema.pdf"
-     },
-     {
-      "navn": "UDI: Familieinnvandring",
-      "url": "https://www.udi.no/skal-soke/familieinnvandring/"
-     }
-    ]
-   },
-   "bilde": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/OSL_departure_new_and_old.jpg/960px-OSL_departure_new_and_old.jpg",
-    "kreditt": "Avinor Oslo lufthavn/Espen Solli",
-    "lisens": "CC BY 4.0",
-    "lisens_url": "https://creativecommons.org/licenses/by/4.0",
-    "side": "https://commons.wikimedia.org/wiki/File:OSL_departure_new_and_old.jpg",
-    "alt": "Oslo Gardermoen havalimanı"
-   },
-   "eklendi": "2026-12-26T06:40:06+01:00"
   },
-  {
-   "id": "2026-12-26-grevinnen",
-   "seksjon": "norge",
-   "tema": "kultur",
-   "konular": [
-    "eglence"
-   ],
-   "tittel_tr": "Kırk yıldır aynı uşak, aynı halı, aynı kahkaha: Norveçliler Noel'de neden hep aynı şeyi izliyor?",
-   "tittel_no": "Hvorfor ser nordmenn på det samme hver jul?",
-   "tr": "Bir uşak sofraya servis yapıyor, dört konuk için kadeh kaldırıyor, yerdeki kaplan postuna takılıp duruyor. Konukların hepsi çoktan ölmüş. «Grevinnen og hovmesteren» (Kontes ile Uşak) adlı bu 11 dakikalık skeç, 1980'den beri her 23 Aralık'ta NRK'de. Geçen yıl 1,2 milyon kişi yine ekran başındaydı. NRK saymış: Uşak James 11 dakikada tam 11 kez tökezliyor.\n\nİşin tuhafı, oyuncular İngiliz, dil İngilizce, ama NRK'ye göre skeci İngiltere'de kimse tanımıyor. Başka ülkeler onu yılbaşı gecesi yayınlıyor, Noel'den önce izleyen yalnızca Norveç. Geleneğe dokunmak da kolay değil: 1992'de skeç yanlışlıkla 15 dakika erken başlayınca öyle çok telefon yağmış ki NRK aynı gece bir daha yayınlamış. 2001'de renkli hâli oylamaya sunulmuş, halk «siyah beyaz kalsın» demiş.\n\n24 Aralık'ın demirbaşı ise «Tre nøtter til Askepott», yani Külkedisi'nin Çekoslovak–Doğu Alman uyarlaması. 1996'dan beri her Noel arifesinde yayında. 2022'de 742.000 kişi izlemişti.",
-   "bakgrunn": "Oslo Üniversitesi'nden medya araştırmacısı Gry Cecilie Rustad bunu şöyle açıklıyor: Noel evde ve aileyle geçiyor, aile de televizyonun başında toplanıyor. Skeç kısa olduğu için hazırlıkların arasına kolayca sığıyor. İşte «Grevinnen» deyince herkesin gülümsemesinin nedeni bu; en ünlü repliği «Same procedure as every year»: her yılki gibi.",
-   "no": "Hver jul ser mange nordmenn på de samme programmene. «Grevinnen og hovmesteren» varer bare i 11 minutter. Hovmesteren James serverer mat til en gammel dame. Han snubler 11 ganger! I fjor så 1,2 millioner på sketsjen. Skuespillerne er britiske, men i England er sketsjen ukjent. På julaften ser mange på «Tre nøtter til Askepott».",
-   "ord": [
+  "artikler": [
     {
-     "no": "snuble",
-     "klasse": "verb",
-     "tr": "tökezlemek, takılmak",
-     "setning": "Hovmesteren snubler hele 11 ganger i løpet av sketsjens 11 minutter.",
-     "form": "snubler",
-     "setning_tr": "Uşak, skecin 11 dakikası boyunca tam 11 kez tökezliyor."
+      "id": "2026-12-26-ema-familie",
+      "seksjon": "norge",
+      "tema": "rett",
+      "konular": [
+        "hak"
+      ],
+      "tittel_tr": "Norveç'e tek başına gelen çocuklar: Anne, baba ve kardeş için kurallar 1 Şubat'ta sıkılaşıyor",
+      "tittel_no": "Strengere regler når foreldre og søsken vil komme til barn i Norge",
+      "tr": "Bu haber bütün aile birleşimi başvurularını değil, tek bir grubu ilgilendiriyor: Norveç'e ailesi olmadan gelip burada koruma (iltica) alan çocukların anne, baba ve kardeşleri. Adalet Bakanlığı'na göre onlar için yeni kurallar 1 Şubat 2027'de yürürlüğe giriyor.\n\nÜç şey değişiyor. Birleşme çocuğun yararına değilse başvuru reddedilebilecek. Çocuk reşit olup kendi ailesini kurduysa anne, baba ve kardeşler bu hakkı kaybedecek. Reşit olmayan kardeşin başvurusunda, yalnızca bir ebeveyn Norveç'te izin alıyorsa ülkedeki öteki ebeveynin onayı istenecek. Değişikliği Storting kabul etti.",
+      "bakgrunn": "Hükûmet bu değişikliği «Prop. 108 L» adlı yasa önerisiyle haziranda Storting'e göndermişti. Bakanlık amacın çocukları şiddetten, kötü muameleden ve ağır ihmalden korumak olduğunu söylüyor. Eşini ya da kendi çocuğunu getirmek isteyenler için kurallar ayrı. Kendi durumunuz için UDI'nin sayfasına bakmanız gerekir.",
+      "no": "Noen barn kommer alene til Norge og får beskyttelse her. Foreldre og søsken kan søke om å komme etter. Fra 1. februar 2027 blir reglene strengere. UDI kan si nei hvis det ikke er bra for barnet. Foreldrene mister retten hvis barnet er voksent og har egen familie. Noen søsken må også ha ja fra forelderen i hjemlandet.",
+      "ord": [
+        {
+          "no": "nekte",
+          "klasse": "verb",
+          "tr": "reddetmek, izin vermemek",
+          "setning": "Fra 1. februar 2027 kan familiegjenforening nektes dersom det ikke er til barnets beste.",
+          "form": "nektes",
+          "setning_tr": "1 Şubat 2027'den itibaren aile birleşimi, çocuğun yararına değilse reddedilebilir."
+        },
+        {
+          "no": "familiegjenforening",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "aile birleşimi",
+          "setning": "Fra 1. februar 2027 kan familiegjenforening nektes dersom det ikke er til barnets beste.",
+          "form": "familiegjenforening",
+          "setning_tr": "1 Şubat 2027'den itibaren aile birleşimi, çocuğun yararına değilse reddedilebilir."
+        },
+        {
+          "no": "tre i kraft",
+          "klasse": "uttrykk",
+          "tr": "yürürlüğe girmek",
+          "setning": "Reglene trer i kraft 1. februar 2027.",
+          "form": "trer i kraft",
+          "setning_tr": "Kurallar 1 Şubat 2027'de yürürlüğe giriyor."
+        }
+      ],
+      "kilde": {
+        "navn": "Regjeringen.no",
+        "url": "https://www.regjeringen.no/no/aktuelt/strengere-regler-for-familiegjenforening-med-barn/id3197836/",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "1 Şubat'ta değişen kural kimlerin aile birleşimini ilgilendiriyor?",
+        "svar": [
+          "Çalışma izniyle gelenlerin eşlerini",
+          "Tek başına gelip koruma alan çocukların anne, baba ve kardeşlerini",
+          "Norveç vatandaşlarının eşlerini"
+        ],
+        "riktig": 1
+      },
+      "publisert": "2026-12-26T06:30:00+01:00",
+      "ilgili": [
+        "2026-12-24-une-identitet",
+        "2026-12-25-mottak-vegarshei"
+      ],
+      "dosya": {
+        "bolumler": [
+          {
+            "baslik": "Kimi ilgilendiriyor, kimi ilgilendirmiyor?",
+            "metin": "Norveç'te bu çocuklara «enslig mindreårig» deniyor: 18 yaşından küçük, yanında anne babası ya da başka bir velisi olmadan gelmiş çocuk. Koruma alınca anne ve babası, bir de reşit olmayan kardeşleri onun yanına gelmek için başvurabiliyor. Yasadaki yeri, Yabancılar Yasası'nın (utlendingsloven) 43. maddesi.\nEşini yanına almak isteyen yetişkin bir mülteci ya da çalışma izniyle gelen biri bu haberin konusu değil. «Aile birleşimi zorlaşıyor» başlığını görüp telaşlanan pek çok kişi için 1 Şubat'ta değişen bir şey yok."
+          },
+          {
+            "baslik": "Bugün kural nasıl?",
+            "metin": "Bakanlığın açıklamasına göre bugün anne, baba ve kardeşlerin, koruma almış bu çocuğun yanına gelme hakkı var. Dayanağı açık: Aile, çocuğun kaçtığı ülkede bir araya gelemiyor.\nKoşullar bakanlığın 2024'teki danışma metninde şöyle sıralanıyor: Çocuk, ailesinin başvurusu ulaştığında 18 yaşından küçük olmalı. Anne ve baba onunla birlikte yaşayacak. Kardeşler de 18'inden küçük olmalı, evli olmamalı ve anne babalarıyla yaşıyor olmalı. Norveç'teki kişi 18 yaşından küçük bir çocuksa aileden gelir şartı aranmıyor. Yeni kurallar bunların üstüne üç koşul daha ekliyor."
+          },
+          {
+            "baslik": "Birinci değişiklik: Çocuğun yararına mı?",
+            "metin": "Yasa önerisi bu maddeye «güvenlik supabı» diyor. Yani her dosyada kullanılacak bir ret nedeni değil, çocuğun zarar görebileceği durumlar için bir çıkış. Verilen örnekler ağır: Anne babası tarafından istismar edilmiş, insan ticaretine kurban edilmiş ya da küçük yaşta zorla evlendirilmiş çocuklar. Koruyucu ailesinin yanında kalmak isteyen çocuk da örnekler arasında.\nHer dosyada çocuğun yaşı, olgunluğu, yaşadıkları ve Norveç'teki durumu tek tek değerlendirilecek. Çocuğun «gelmelerini istemiyorum» demesi önemli, ama tek başına sonucu belirlemiyor. Karar verildiğinde çocuk 18'ini geçmişse ölçü değişiyor: Ret için, birleşmenin onun temel çıkarlarına aykırı olması gerekiyor."
+          },
+          {
+            "baslik": "İkinci değişiklik: Çocuk evlendiyse",
+            "metin": "Çocuk 18 yaşını doldurduktan sonra evlenmiş, birlikte yaşamaya başlamış ya da benzer bir bağ kurmuşsa anne, baba ve kardeşler için izin çıkmayacak. Öneriye göre bu, resmi nikâh olmasa da kalıcı ve bağlayıcı sayılan dini ya da geleneksel evlilikleri de kapsıyor.\nBuradaki ayrıntı önemli: Öneriye göre çocuğun durumuna başvurunun yapıldığı gün değil, kararın verildiği gün bakılacak. 18 yaşından önce yapılmış evlilikler bu kuralın dışında. Daha önce verilmiş bir iznin yenilenmesinde de bu şart aranmıyor."
+          },
+          {
+            "baslik": "Üçüncü değişiklik: Öteki ebeveynin onayı",
+            "metin": "Kardeş, Norveç'e yalnızca annesiyle ya da yalnızca babasıyla gelecekse, velayeti paylaşan öteki ebeveynin «evet» demesi gerekecek. Bakanlık bunu çocuk kaçırmayı önlemek ve anne baba kavgasının Norveç makamlarınca çözülmesini engellemek için istiyor.\nİstisnalar dar tutulmuş. Onayı almak imkânsızsa, örneğin öteki ebeveynin kaybolduğu inandırıcı biçimde anlatılabiliyorsa, onay aranmayabilir. Öteki ebeveyn ölmüşse de gerekmiyor. Ama bunu göstermek başvurana düşüyor."
+          },
+          {
+            "baslik": "Rakamlar: Kaç aile?",
+            "metin": "Öneride 2014–2025 yıllarının dökümü var. Bu sürede 1.164 çocuğun yanına toplam 4.318 anne, baba ve kardeş gelmiş; yani çocuk başına dört kişiye yakın. Bunların 1.694'ü ebeveyn, 2.624'ü kardeş. Ailelerin çoğu Suriye, Afganistan ve Eritre'den.\nÇocukların yarıdan fazlası, 640'ı, ailesi için karar çıktığında 18'ini geçmişti. Evlilik kuralının kimleri etkileyebileceğini bu sayı gösteriyor: Karar günü esas alınacağı için, dosya uzadıkça çocuğun o tarihte yetişkin olma ihtimali artıyor. Tek başına gelen ve izin alan çocukların sayısı ise çok düştü: 2016'da 1.342, 2025'te 55."
+          },
+          {
+            "baslik": "Kim ne diyor?",
+            "metin": "Storting'deki komisyonda Ap, Frp, Høyre ve Senterpartiet'ten oluşan çoğunluk öneriyi destekledi. Çoğunluğa göre bu hak çocuğun ihtiyacına dayanıyor, ailenin Norveç'te yaşama isteğine değil. Frp ve Høyre daha sert kurallar istiyor.\nSV ve Rødt öneriyi desteklemedi. Evlilik kuralının çocuğu anne babasından ayırabileceğini, erken evliliklerin her zaman gönüllü olmadığını söylüyorlar. Onay istenmesine karşı değiller, ama «imkânsız» ölçüsünü fazla yüksek buluyorlar. Mültecilere hukuki yardım veren NOAS'a göre ise değişikliğe gerek yok: Norveç'teki çocuk onay vermiyorsa başvuru bugün de reddedilebiliyor."
+          },
+          {
+            "baslik": "Başvurusu sürenler ne olacak?",
+            "metin": "En çok merak edilecek soru bu, ama okuduğumuz resmi sayfalarda cevabı yok. Bakanlığın duyurusu yalnızca kuralların 1 Şubat 2027'de yürürlüğe girdiğini söylüyor; daha önce yapılmış başvurular için bir geçiş kuralından söz etmiyor. UDI'nin aile birleşimi sayfasında da bugün bu değişiklik hakkında bir bilgi görmedik.\nBu yüzden dosyası olanların, kendi durumlarını UDI'den ya da varsa avukatlarından ve çocuğun temsilcisinden (representant) sorması en sağlam yol. UDI yeni bilgi yayımlarsa burada yazacağız."
+          }
+        ],
+        "no": "Noen barn kommer til Norge uten foreldre. De kalles enslige mindreårige. Hvis barnet får beskyttelse, kan foreldre og søsken søke om å komme til Norge. Fra 1. februar 2027 blir reglene strengere. For det første kan søknaden bli avslått hvis det ikke er best for barnet. Det kan for eksempel handle om vold i familien. For det andre mister foreldre og søsken retten hvis barnet er over 18 år og har giftet seg. For det tredje må noen søsken ha samtykke fra mor eller far i hjemlandet. Samtykke betyr at man sier ja. Fra 2014 til 2025 fikk 4318 foreldre og søsken opphold på denne måten. De fleste kom fra Syria, Afghanistan og Eritrea. Reglene gjelder ikke alle familier. Vi vet ikke hva som skjer med søknader som allerede er sendt.",
+        "kaynaklar": [
+          {
+            "navn": "Regjeringen.no: Strengere regler for familiegjenforening med barn",
+            "url": "https://www.regjeringen.no/no/aktuelt/strengere-regler-for-familiegjenforening-med-barn/id3197836/"
+          },
+          {
+            "navn": "Regjeringen.no: Prop. 108 L (2025–2026), yasa önerisi",
+            "url": "https://www.regjeringen.no/no/dokumenter/prop.-108-l-20252026/id3166575/"
+          },
+          {
+            "navn": "Stortinget: Innst. 64 L (2026–2027), komisyon raporu",
+            "url": "https://www.stortinget.no/globalassets/pdf/innstillinger/stortinget/2026-2027/inns-202627-064l.pdf"
+          },
+          {
+            "navn": "Regjeringen.no: Nytt fra nyttår på Justis- og beredskapsdepartementets område",
+            "url": "https://www.regjeringen.no/no/aktuelt/nytt-fra-nyttar-pa-justis-og-beredskapsdepartementets-omrade/id3197321/"
+          },
+          {
+            "navn": "Høringsnotat: Endringer i adgangen til familiegjenforening (2024)",
+            "url": "https://cms12.regjeringen.no/contentassets/37d63d1f6fd048818532be5e13af6ea0/horingsnotat-endringer-i-adgangen-til-familiegjenforening-med-ema.pdf"
+          },
+          {
+            "navn": "UDI: Familieinnvandring",
+            "url": "https://www.udi.no/skal-soke/familieinnvandring/"
+          }
+        ]
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/OSL_departure_new_and_old.jpg/960px-OSL_departure_new_and_old.jpg",
+        "kreditt": "Avinor Oslo lufthavn/Espen Solli",
+        "lisens": "CC BY 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:OSL_departure_new_and_old.jpg",
+        "alt": "Oslo Gardermoen havalimanı"
+      },
+      "eklendi": "2026-12-26T06:40:06+01:00"
     },
     {
-     "no": "samles",
-     "klasse": "verb",
-     "tr": "toplanmak, bir araya gelmek",
-     "setning": "Hver lille julaften samles folk til TV-en for å se den 11 minutter lange sketsjen.",
-     "form": "samles",
-     "setning_tr": "Her 23 Aralık'ta insanlar 11 dakikalık skeci izlemek için televizyonun başında toplanıyor."
+      "id": "2026-12-26-grevinnen",
+      "seksjon": "norge",
+      "tema": "kultur",
+      "konular": [
+        "eglence"
+      ],
+      "tittel_tr": "Kırk yıldır aynı uşak, aynı halı, aynı kahkaha: Norveçliler Noel'de neden hep aynı şeyi izliyor?",
+      "tittel_no": "Hvorfor ser nordmenn på det samme hver jul?",
+      "tr": "Bir uşak sofraya servis yapıyor, dört konuk için kadeh kaldırıyor, yerdeki kaplan postuna takılıp duruyor. Konukların hepsi çoktan ölmüş. «Grevinnen og hovmesteren» (Kontes ile Uşak) adlı bu 11 dakikalık skeç, 1980'den beri her 23 Aralık'ta NRK'de. Geçen yıl 1,2 milyon kişi yine ekran başındaydı. NRK saymış: Uşak James 11 dakikada tam 11 kez tökezliyor.\n\nİşin tuhafı, oyuncular İngiliz, dil İngilizce, ama NRK'ye göre skeci İngiltere'de kimse tanımıyor. Başka ülkeler onu yılbaşı gecesi yayınlıyor, Noel'den önce izleyen yalnızca Norveç. Geleneğe dokunmak da kolay değil: 1992'de skeç yanlışlıkla 15 dakika erken başlayınca öyle çok telefon yağmış ki NRK aynı gece bir daha yayınlamış. 2001'de renkli hâli oylamaya sunulmuş, halk «siyah beyaz kalsın» demiş.\n\n24 Aralık'ın demirbaşı ise «Tre nøtter til Askepott», yani Külkedisi'nin Çekoslovak–Doğu Alman uyarlaması. 1996'dan beri her Noel arifesinde yayında. 2022'de 742.000 kişi izlemişti.",
+      "bakgrunn": "Oslo Üniversitesi'nden medya araştırmacısı Gry Cecilie Rustad bunu şöyle açıklıyor: Noel evde ve aileyle geçiyor, aile de televizyonun başında toplanıyor. Skeç kısa olduğu için hazırlıkların arasına kolayca sığıyor. İşte «Grevinnen» deyince herkesin gülümsemesinin nedeni bu; en ünlü repliği «Same procedure as every year»: her yılki gibi.",
+      "no": "Hver jul ser mange nordmenn på de samme programmene. «Grevinnen og hovmesteren» varer bare i 11 minutter. Hovmesteren James serverer mat til en gammel dame. Han snubler 11 ganger! I fjor så 1,2 millioner på sketsjen. Skuespillerne er britiske, men i England er sketsjen ukjent. På julaften ser mange på «Tre nøtter til Askepott».",
+      "ord": [
+        {
+          "no": "snuble",
+          "klasse": "verb",
+          "tr": "tökezlemek, takılmak",
+          "setning": "Hovmesteren snubler hele 11 ganger i løpet av sketsjens 11 minutter.",
+          "form": "snubler",
+          "setning_tr": "Uşak, skecin 11 dakikası boyunca tam 11 kez tökezliyor."
+        },
+        {
+          "no": "samles",
+          "klasse": "verb",
+          "tr": "toplanmak, bir araya gelmek",
+          "setning": "Hver lille julaften samles folk til TV-en for å se den 11 minutter lange sketsjen.",
+          "form": "samles",
+          "setning_tr": "Her 23 Aralık'ta insanlar 11 dakikalık skeci izlemek için televizyonun başında toplanıyor."
+        },
+        {
+          "no": "juletradisjon",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "Noel geleneği",
+          "setning": "Grevinnen og hovmesteren har blitt en av våre kjæreste og trofaste juletradisjoner.",
+          "form": "juletradisjoner",
+          "setning_tr": "Kontes ile Uşak, en sevdiğimiz ve en vefalı Noel geleneklerimizden biri oldu."
+        },
+        {
+          "no": "forslag",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "öneri",
+          "setning": "I 2001 kunne norske TV-seere stemme på om de ville gå over fra svart/hvitt til en ny versjon i farger, men forslaget ble nedstemt.",
+          "form": "forslaget",
+          "setning_tr": "2001'de Norveçli izleyiciler siyah beyazdan yeni renkli sürüme geçilsin mi diye oy verebildi, ama öneri reddedildi."
+        }
+      ],
+      "kilde": {
+        "navn": "NRK",
+        "url": "https://www.nrk.no/kultur/40-ar-siden-den-ble-sendt-pa-tv-for-forste-gang-1.15301312",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "1992'de NRK «Grevinnen og hovmesteren»i neden aynı gece iki kez yayınladı?",
+        "svar": [
+          "Yanlışlıkla erken başladı, izleyiciler telefona sarıldı",
+          "Oyuncular stüdyoya konuk oldu",
+          "Elektrikler kesildi"
+        ],
+        "riktig": 0
+      },
+      "publisert": "2026-12-26T06:30:00+01:00",
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/1968_living_room_with_Telefunken_Opus_Studio_and_Philco_Predicta_Siesta_%281959%29.jpg/960px-1968_living_room_with_Telefunken_Opus_Studio_and_Philco_Predicta_Siesta_%281959%29.jpg",
+        "kreditt": "Yolanda",
+        "lisens": "CC BY 2.0",
+        "lisens_url": "https://creativecommons.org/licenses/by/2.0",
+        "side": "https://commons.wikimedia.org/wiki/File:1968_living_room_with_Telefunken_Opus_Studio_and_Philco_Predicta_Siesta_(1959).jpg",
+        "alt": "1960'lardan kalma televizyon ve mobilyalarla döşenmiş bir oturma odası, 1968 (arşiv)"
+      },
+      "eklendi": "2026-12-26T06:40:06+01:00"
     },
     {
-     "no": "juletradisjon",
-     "klasse": "subst",
-     "kjonn": "en",
-     "tr": "Noel geleneği",
-     "setning": "Grevinnen og hovmesteren har blitt en av våre kjæreste og trofaste juletradisjoner.",
-     "form": "juletradisjoner",
-     "setning_tr": "Kontes ile Uşak, en sevdiğimiz ve en vefalı Noel geleneklerimizden biri oldu."
+      "id": "2026-12-26-mitusov-vm",
+      "seksjon": "norge",
+      "tema": "sport",
+      "tittel_tr": "Bombadan kaçtı, bugün satrançta Norveç için oynuyor: Semen (20) İstanbul'daki Dünya Şampiyonası'nda",
+      "tittel_no": "Han flyktet fra Ukraina. Nå spiller han sjakk for Norge",
+      "tr": "Semen Mitusov, Şubat 2022'de Ukrayna'nın yıldırım satranç şampiyonu oldu. Birkaç gün sonra savaş başladı. Kramatorsk'ta mahallelerindeki bir eve bomba düşünce annesiyle birlikte yola çıktı. Şimdi 20 yaşında ve hızlı ile yıldırım satrançta Dünya Şampiyonası'nda ilk kez Norveç'i temsil ediyor. Turnuva İstanbul'da.\n\nKaçarken bile akıllarında satranç varmış: «Satranç okulu olan bir yer bulmak önemliydi» diyor. Kanada ile Norveç arasında kalmışlar, Kanada için belgeleri eksik olunca Norveç'i seçmişler. Bærum'da spor lisesi NTG'de, Magnus Carlsen'i de yetiştiren Simen Agdestein'ın öğrencisi olmuş. Agdestein'a göre geldiğinde tek kelime Norveççe bilmiyordu. NRK ise bugün Norveççesinin çok iyi olduğunu yazıyor; liseyi bitirmiş, bir buçuk yıldır da robot ve akıllı sistemler okuyor.\n\nİstanbul'a Carlsen'le aynı uçakta gitmiş. Memleketi Kramatorsk ise hâlâ cephenin hemen yanında. Orada arkadaşı kalmamış; büyükannesi ülkenin ortasındaki Poltava'ya sığınmış.",
+      "bakgrunn": "Hızlı satrançta (hurtigsjakk) her oyuncuya az süre veriliyor, yıldırımda (lynsjakk) daha da az. Şampiyona her yıl romjul'da, yani Noel ile yılbaşı arasında yapılıyor ve NRK'den canlı izlenebiliyor.",
+      "no": "Semen Mitusov er 20 år og kommer fra Ukraina. Han flyktet til Norge med moren sin i 2022. Nå spiller han sjakk for Norge i VM i Istanbul. Han gikk på en skole med sjakklinje i Bærum. Læreren hans var Simen Agdestein, som også har trent Magnus Carlsen. Semen snakker veldig godt norsk. Han studerer roboter og droner.",
+      "ord": [
+        {
+          "no": "flykte",
+          "klasse": "verb",
+          "tr": "kaçmak, sığınmak",
+          "setning": "Men da vi skulle flykte, var det viktig å finne et sted med en sjakkskole, forteller Mitusov.",
+          "form": "flykte",
+          "setning_tr": "«Ama kaçacağımız zaman satranç okulu olan bir yer bulmak önemliydi» diye anlatıyor Mitusov."
+        },
+        {
+          "no": "representere",
+          "klasse": "verb",
+          "tr": "temsil etmek",
+          "setning": "Nå skal den ukrainske flyktningen for første gang representere Norge i VM i hurtig- og lynsjakk.",
+          "form": "representere",
+          "setning_tr": "Şimdi Ukraynalı mülteci, hızlı ve yıldırım satranç dünya şampiyonasında ilk kez Norveç'i temsil edecek."
+        },
+        {
+          "no": "slektning",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "akraba",
+          "setning": "Semen Mitusov er glad for at verken han eller noen av slektningene lenger befinner seg i byen.",
+          "form": "slektningene",
+          "setning_tr": "Semen Mitusov, ne kendisi ne de akrabaları artık o şehirde olduğu için memnun."
+        },
+        {
+          "no": "forberedt",
+          "klasse": "adj",
+          "tr": "hazırlıklı",
+          "setning": "Jeg føler at jeg er godt forberedt, sier han beskjedent.",
+          "form": "forberedt",
+          "setning_tr": "«İyi hazırlandığımı hissediyorum» diyor alçakgönüllü bir sesle."
+        }
+      ],
+      "kilde": {
+        "navn": "NRK",
+        "url": "https://www.nrk.no/artikkel/ukraina-flyktningen-skal-spille-vm-for-norge-1536491",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Semen Mitusov Norveç'i hangi sporda temsil ediyor?",
+        "svar": [
+          "Buz hokeyi",
+          "Satranç",
+          "Kayaklı koşu"
+        ],
+        "riktig": 1
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/DGT_2010_digital_chess_clock.ajb.jpg/960px-DGT_2010_digital_chess_clock.ajb.jpg",
+        "kreditt": "Ajepbah",
+        "lisens": "CC BY-SA 3.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "side": "https://commons.wikimedia.org/wiki/File:DGT_2010_digital_chess_clock.ajb.jpg",
+        "alt": "Dijital bir satranç saati (arşiv)"
+      },
+      "publisert": "2026-12-25T22:24:35+01:00",
+      "eklendi": "2026-12-26T06:40:06+01:00"
     },
     {
-     "no": "forslag",
-     "klasse": "subst",
-     "kjonn": "et",
-     "tr": "öneri",
-     "setning": "I 2001 kunne norske TV-seere stemme på om de ville gå over fra svart/hvitt til en ny versjon i farger, men forslaget ble nedstemt.",
-     "form": "forslaget",
-     "setning_tr": "2001'de Norveçli izleyiciler siyah beyazdan yeni renkli sürüme geçilsin mi diye oy verebildi, ama öneri reddedildi."
+      "id": "2026-12-26-sms-svindel",
+      "seksjon": "norge",
+      "tema": "teknologi",
+      "tittel_tr": "Hastaneden çıktı, telefonuna «ödeme bilgini güncelle» mesajı geldi: Sahteydi",
+      "tittel_no": "Fikk falsk SMS etter time på sykehuset",
+      "tr": "20 yaşındaki bir kadın Vestfold'daki hastaneden eve döndü. Birkaç saat sonra sağlık kurumundan gelmiş gibi görünen bir SMS aldı: «Ödeme bilgilerinizi güncelleyin.» Kart bilgilerini yazdı, sayfa donunca dolandırıldığını anladı. Parayı çekmeye çalıştılar, ama bankanın güvenlik sistemi işlemi durdurdu. Banka kartını ve BankID'sini kapattı.\n\nMesaj, hastanelere SMS hizmeti veren Sveve şirketine yapılan siber saldırıyla aynı günlere denk geldi. NRK ikisi arasında bağlantı olduğuna dair bir onay alamadı; hastane de bunu ne doğruluyor ne yalanlıyor. Hastaneler şimdi hangi hastaların etkilendiğini araştırıyor ve bu kişilere kendileri ulaşacak. Agderposten'e göre etkilenenler arasında Sørlandet hastanesinin hastaları da var.\n\nHastanenin uyarısı net: Şifre, banka bilgisi ya da başka hassas bilgi SMS'teki bir linkten istenmez. Dolandırıcılık denemesi polise bildirilebilir. Helse Vest'e göre randevu, giriş ve ödeme mesajları bu saldırıdan etkilenmedi; sızan bilgiler dijital tedaviyle (e-behandling) ilgili.",
+      "bakgrunn": "Sveve'ye saldırı 19–20 Aralık'ta oldu, hastaneler bunu 25 Aralık'ta duyurdu. Şirketin müşterileri arasında belediyeler ve Kristiansand'daki Dyreparken de var. Şirket, saldırganların kendi sistemi üzerinden sahte SMS göndermesini engellediğini söylüyor.",
+      "no": "En kvinne på 20 år var på sykehuset. Etterpå fikk hun en SMS om betaling. Meldingen var falsk, men hun skrev inn kortnummeret sitt. Banken stoppet tyvene. Sykehuset sier at de aldri ber om passord eller bankinformasjon på SMS. Ikke trykk på lenker i slike meldinger. Pasienter som er rammet, får beskjed fra sykehuset.",
+      "ord": [
+        {
+          "no": "svindle",
+          "klasse": "verb",
+          "tr": "dolandırmak",
+          "setning": "Kort tid etter en time på Sykehuset Vestfold ble en ung kvinne forsøkt svindlet på SMS.",
+          "form": "svindlet",
+          "setning_tr": "Vestfold Hastanesi'ndeki randevusundan kısa süre sonra genç bir kadın SMS'le dolandırılmak istendi."
+        },
+        {
+          "no": "sperre",
+          "klasse": "verb",
+          "tr": "(kartı) kapatmak, bloke etmek",
+          "setning": "Rett før jeg klarte å sperre det, så hadde de prøvd å ta en utbetaling, men banken sitt svindlerprogram hadde stoppet det.",
+          "form": "sperre",
+          "setning_tr": "Tam kartı kapatmadan önce para çekmeyi denemişler, ama bankanın dolandırıcılık programı bunu durdurmuş."
+        },
+        {
+          "no": "lenke",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "link, bağlantı",
+          "setning": "De ber pasienter om ikke å oppgi passord, bankinformasjon eller andre sensitive personopplysninger gjennom lenker i SMS-meldinger.",
+          "form": "lenker",
+          "setning_tr": "Hastalardan, SMS'lerdeki linkler üzerinden şifre, banka bilgisi ya da başka hassas kişisel bilgi vermemelerini istiyorlar."
+        },
+        {
+          "no": "ramme",
+          "klasse": "verb",
+          "tr": "etkilemek, vurmak",
+          "setning": "Sykehuset Vestfold bekrefter at de er rammet av SMS-svindelforsøk.",
+          "form": "rammet",
+          "setning_tr": "Vestfold Hastanesi, SMS'le dolandırıcılık denemelerinden etkilendiğini doğruluyor."
+        }
+      ],
+      "kilde": {
+        "navn": "NRK",
+        "url": "https://www.nrk.no/artikkel/cecilie-20-ble-forsokt-svindlet-etter-sykehustime-1536946",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Hastaneye göre SMS'teki linkten ne asla istenmez?",
+        "svar": [
+          "Randevuya gelip gelmeyeceğin",
+          "Şifre ve banka bilgisi",
+          "Hiçbiri, hepsi istenebilir"
+        ],
+        "riktig": 1
+      },
+      "ilgili": [
+        "2026-12-25-sveve-angrep",
+        "2026-12-24-datalekkasje"
+      ],
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/S%C3%B8rlandet_Sykehus_Arendal_2.jpg/960px-S%C3%B8rlandet_Sykehus_Arendal_2.jpg",
+        "kreditt": "KEN",
+        "lisens": "CC BY 3.0",
+        "lisens_url": "https://creativecommons.org/licenses/by/3.0",
+        "side": "https://commons.wikimedia.org/wiki/File:S%C3%B8rlandet_Sykehus_Arendal_2.jpg",
+        "alt": "Arendal'daki Sørlandet hastanesi"
+      },
+      "publisert": "2026-12-25T18:39:40+01:00",
+      "eklendi": "2026-12-26T06:40:06+01:00"
+    },
+    {
+      "id": "2026-12-26-terrorsiktet-15",
+      "seksjon": "norge",
+      "tema": "krim",
+      "tittel_tr": "15 yaşındaki bir çocuk terör eylemi girişimi şüphesiyle tutuklandı",
+      "tittel_no": "15-åring er siktet for forsøk på terror",
+      "tr": "Sør-Øst polisi, terör eylemi girişimiyle suçlanan bir çocuğun yakalandığını doğruladı. NRK'ye göre çocuk 15 yaşında ve pazartesi günü mahkeme kararıyla tutuklandı. Güvenlik servisi PST soruşturmaya yardım ediyor.\n\nPolis de PST de çocuğun hangi ideolojiyle ilişkilendirildiğini söylemiyor. NRK avukatına henüz ulaşamadı. Suçlama, soruşturmanın sürdüğü anlamına geliyor; verilmiş bir mahkûmiyet yok.",
+      "bakgrunn": "PST kasımda Norveç'te terör girişimi olasılığını «mümkün»den «muhtemel»e yükseltti. Kripos ve PST son dönemde internette şiddeti yücelten gençlerin arttığını söyleyerek ailelere ve okullara dikkat çağrısı yapıyordu.",
+      "no": "Politiet har pågrepet en gutt på 15 år. Han er siktet for forsøk på en terrorhandling. Retten bestemte mandag at han skal sitte i varetekt. PST hjelper politiet med saken. Politiet sier ikke hvilken ideologi det handler om. Saken er fortsatt under etterforskning.",
+      "ord": [
+        {
+          "no": "siktet",
+          "klasse": "adj",
+          "tr": "suçlanan, şüpheli",
+          "setning": "Tenåringsgutt siktet for forsøk på terrorhandling",
+          "form": "siktet",
+          "setning_tr": "Ergen bir erkek çocuk terör eylemi girişimiyle suçlanıyor"
+        },
+        {
+          "no": "bekrefte",
+          "klasse": "verb",
+          "tr": "doğrulamak",
+          "setning": "PST bekrefter at de er involvert i etterforskingen.",
+          "form": "bekrefter",
+          "setning_tr": "PST, soruşturmada yer aldığını doğruluyor."
+        },
+        {
+          "no": "fare",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "tehlike, risk",
+          "setning": "PST oppjusterte i november faren for terrorforsøk i Norge fra «mulig» til «sannsynlig».",
+          "form": "faren",
+          "setning_tr": "PST kasımda Norveç'teki terör girişimi riskini «mümkün»den «muhtemel»e yükseltti."
+        }
+      ],
+      "kilde": {
+        "navn": "NRK",
+        "url": "https://www.nrk.no/artikkel/tenaringsgutt-siktet-for-forsok-pa-terrorhandling-1536944",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "PST kasımda terör girişimi olasılığını hangi düzeye çıkardı?",
+        "svar": [
+          "Muhtemel (sannsynlig)",
+          "Çok düşük",
+          "Kesin"
+        ],
+        "riktig": 0
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Politidirektoratet_Norway.jpg/960px-Politidirektoratet_Norway.jpg",
+        "kreditt": "Photo: Kjetil Ree Architect: Ove Bang",
+        "lisens": "CC BY-SA 2.5",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/2.5",
+        "side": "https://commons.wikimedia.org/wiki/File:Politidirektoratet_Norway.jpg",
+        "alt": "Emniyet Müdürlüğü (Politidirektoratet), Oslo"
+      },
+      "publisert": "2026-12-25T18:47:25+01:00",
+      "eklendi": "2026-12-26T06:40:06+01:00"
+    },
+    {
+      "id": "2026-12-26-millionaer-arendal",
+      "seksjon": "agder",
+      "tema": "samfunn",
+      "yer": [
+        "arendal"
+      ],
+      "konular": [
+        "eglence"
+      ],
+      "tittel_tr": "Noel günü iki yeni milyoner: Østre Agder'den iki adama gecikmiş hediye",
+      "tittel_no": "To menn fra østre Agder ble millionærer 1. juledag",
+      "tr": "Østre Agder'den iki adam 25 Aralık'ta milyoner oldu, biri Arendal'dan. Agderposten buna «gecikmiş Noel hediyesi» diyor. Arendallı kazanan gazeteye «Biraz şoktayım» demiş. Şokta kim olmaz?",
+      "bakgrunn": "Haberin tamamı abonelere açık; açık bölümde hangi oyun olduğu yazmıyor. Norveç'te para ödüllü oyunları esas olarak devletin şirketi Norsk Tipping düzenliyor.",
+      "no": "To menn fra østre Agder fikk en fin overraskelse i jula. Begge ble millionærer 1. juledag. Den ene er fra Arendal. Han sier til avisen at han er litt i sjokk. Avisen kaller det en forsinket julegave.",
+      "ord": [
+        {
+          "no": "forsinket",
+          "klasse": "adj",
+          "tr": "gecikmiş",
+          "setning": "To menn fra østre Agder fikk en forsinket julegave 1. juledag.",
+          "form": "forsinket",
+          "setning_tr": "Østre Agder'den iki adam 25 Aralık'ta gecikmiş bir Noel hediyesi aldı."
+        },
+        {
+          "no": "julegave",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "Noel hediyesi",
+          "setning": "To menn fra østre Agder fikk en forsinket julegave 1. juledag.",
+          "form": "julegave",
+          "setning_tr": "Østre Agder'den iki adam 25 Aralık'ta gecikmiş bir Noel hediyesi aldı."
+        },
+        {
+          "no": "bli",
+          "klasse": "verb",
+          "tr": "olmak",
+          "setning": "De ble begge millionærer.",
+          "form": "ble",
+          "setning_tr": "İkisi de milyoner oldu."
+        }
+      ],
+      "kilde": {
+        "navn": "Agderposten",
+        "url": "https://www.agderposten.no/nyheter/n/9BEAj9/arendalitt-ble-millionaer-foerste-juledag-jeg-er-litt-i-sjokk",
+        "abonnement": true
+      },
+      "quiz": {
+        "q": "Østre Agder'den kaç kişi 25 Aralık'ta milyoner oldu?",
+        "svar": [
+          "Bir",
+          "İki",
+          "On iki"
+        ],
+        "riktig": 1
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Pollen_4.jpg/960px-Pollen_4.jpg",
+        "kreditt": "KEN",
+        "lisens": "CC BY 3.0",
+        "lisens_url": "https://creativecommons.org/licenses/by/3.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Pollen_4.jpg",
+        "alt": "Arendal, Pollen ve Trefoldighetskirken"
+      },
+      "publisert": "2026-12-25T20:36:45+01:00",
+      "eklendi": "2026-12-26T06:40:06+01:00"
+    },
+    {
+      "id": "2026-12-26-romjul-tur",
+      "seksjon": "agder",
+      "tema": "natur",
+      "yer": [
+        "arendal",
+        "grimstad",
+        "lillesand",
+        "tvedestrand",
+        "risor",
+        "froland"
+      ],
+      "tittel_tr": "Evde sıkıldınız mı? Romjul'da Agder'de ailece yapılabilecekler, çoğu bedava",
+      "tittel_no": "Dette kan familien gjøre i romjula",
+      "tr": "Romjul, yani Noel ile yılbaşı arasındaki günler başladı. Agderposten evde bunalan aileler için bir liste yaptı; en iyi yanı, çoğunun para istememesi.\n\nArendal'da stolpejakt var: haritaya bakıp doğadaki direkleri arıyorsunuz. Beş parkur 1 Ocak'a kadar açık. Yürüyüş için Arendal'da Hove, Spornes ve Bjellandstrand; Grimstad'da Groos ve Dømmesmoen; Risør'de Urheia ve Risørflekken; Lillesand'da Kaldvell; Tvedestrand'da Fagerhei, Heståsen ve Gjeving'deki kültür yolu; Froland'da Himmelsyna, Stimoen ve Frolands Verk öneriliyor. Hovden Fjellbad'ın yanındaki buz pisti de bedava, ışıkları 23.00'e kadar yanıyor.\n\nÜcretli seçenekler arasında Brokke'deki kayak merkezi var: hava izin verirse tatil boyunca her gün 10.00–16.00 arası açık. Deniz kenarındaki saunalar da bütün Noel boyunca çalışıyor; sonrasında buz gibi denize atlamak serbest, ama zorunlu değil.",
+      "bakgrunn": "Arendal'daki Myra buz pisti 25 Aralık'ta açıktı; belediye çok yağış olursa pistin kısa sürede kapanabileceğini söylüyor, gitmeden bakmakta yarar var. Norveç'te doğada yürümek herkese açık ve ücretsizdir; bu hakka «allemannsretten» denir.",
+      "no": "Mange vil ut på tur i romjula. I Arendal kan du gå på stolpejakt. Da leter du etter stolper i naturen med et kart. Fem turer er åpne til 1. januar. Det er gratis. Du kan også gå tur på Hove, på Dømmesmoen eller på Urheia. I Brokke kan du stå på ski, men det koster penger.",
+      "ord": [
+        {
+          "no": "åpen",
+          "klasse": "adj",
+          "tr": "açık",
+          "setning": "I Arendal er fem turer åpne frem til 1. januar.",
+          "form": "åpne",
+          "setning_tr": "Arendal'da beş parkur 1 Ocak'a kadar açık."
+        },
+        {
+          "no": "koste",
+          "klasse": "verb",
+          "tr": "(fiyatı) olmak, tutmak",
+          "setning": "Mens aktivitetene over krever inngangsbillett, finnes det også flere alternativer som ikke koster noe.",
+          "form": "koster",
+          "setning_tr": "Yukarıdaki etkinlikler giriş bileti isterken, hiç para tutmayan seçenekler de var."
+        },
+        {
+          "no": "lommebok",
+          "klasse": "subst",
+          "kjonn": "ei",
+          "tr": "cüzdan",
+          "setning": "Det er derfor ikke nødvendig å åpne lommeboka for å finne på noe 1. juledag.",
+          "form": "lommeboka",
+          "setning_tr": "Bu yüzden 25 Aralık'ta bir şeyler yapmak için cüzdanı açmak gerekmiyor."
+        },
+        {
+          "no": "klø",
+          "klasse": "verb",
+          "tr": "kaşınmak",
+          "setning": "Etter en rolig morgen klør det kanskje i små og stores kropper etter å komme seg ut av huset - om så bare for noen få timer.",
+          "form": "klør",
+          "setning_tr": "Sakin bir sabahtan sonra küçüğün de büyüğün de içi kıpır kıpır olabilir: birkaç saatliğine bile olsa evden çıkmak ister."
+        }
+      ],
+      "kilde": {
+        "navn": "Agderposten",
+        "url": "https://www.agderposten.no/nyheter/n/JnEARR/behov-for-en-luftetur-dette-kan-du-gjoere-med-familien-i-romjulen",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Stolpejakt nedir?",
+        "svar": [
+          "Buz üstünde balık tutma",
+          "Haritayla doğadaki direkleri bulma",
+          "Kayakla atlama"
+        ],
+        "riktig": 1
+      },
+      "ilgili": [
+        "2026-12-24-apningstider-romjul",
+        "2026-12-24-bua-ski"
+      ],
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Veien_fra_Stomn%C3%A5s_til_Furuly_-_panoramio.jpg/960px-Veien_fra_Stomn%C3%A5s_til_Furuly_-_panoramio.jpg",
+        "kreditt": "Espen Skibbuvollen",
+        "lisens": "CC BY 3.0",
+        "lisens_url": "https://creativecommons.org/licenses/by/3.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Veien_fra_Stomn%C3%A5s_til_Furuly_-_panoramio.jpg",
+        "alt": "Agder'de orman yolu"
+      },
+      "publisert": "2026-12-25T09:37:21+01:00",
+      "eklendi": "2026-12-26T06:40:06+01:00"
+    },
+    {
+      "id": "2026-12-26-flyktninger-grimstad",
+      "seksjon": "agder",
+      "tema": "samfunn",
+      "yer": [
+        "grimstad",
+        "agder"
+      ],
+      "konular": [
+        "hak"
+      ],
+      "tittel_tr": "Grimstad 2027'de 50 mülteci alacak, ama 15 yaş altı refakatsiz çocuklara hayır dedi",
+      "tittel_no": "Grimstad sier ja til 50 flyktninger neste år",
+      "tr": "Grimstad belediye meclisi gelecek yıl 50 mülteci yerleştirmeyi kabul etti. GAT gazetesine göre meclis, 15 yaşından küçüklerin gönderilmesini istemiyor.\n\nGrimstad'dan 50 kişiyi isteyen, Entegrasyon ve Çeşitlilik Müdürlüğü IMDi. Bu sayının içinde refakatsiz, yani ailesi olmadan gelmiş beş çocuk da var. IMDi'nin listesinde Agder'in 2027 payı 510 kişi: Kristiansand'dan 120, Arendal'dan 60, Risør'den 18, Lillesand ve Tvedestrand'dan 10'ar kişi isteniyor.",
+      "bakgrunn": "IMDi 2027 için bütün ülkede 299 belediyeden toplam 8.680 mülteci yerleştirmesini istedi. Bu yıl sayı yaklaşık 10.500'dü. Son kararı belediye meclisleri verir: IMDi'nin istediği sayıyı kabul edebilir, azaltabilir ya da geri çevirebilirler. GAT'ın haberinin tamamı abonelere açık.",
+      "no": "Grimstad skal ta imot 50 flyktninger i 2027. Det har kommunestyret bestemt. Men kommunen vil ikke ha barn under 15 år som kommer alene. IMDi spør kommunene hvert år. Neste år trenger 8680 flyktninger et sted å bo. Agder er bedt om å ta imot 510 personer.",
+      "ord": [
+        {
+          "no": "ta imot",
+          "klasse": "uttrykk",
+          "tr": "kabul etmek, karşılamak",
+          "setning": "Kommunestyret sier ja til å ta imot 50 flyktninger neste år.",
+          "form": "ta imot",
+          "setning_tr": "Belediye meclisi gelecek yıl 50 mülteci kabul etmeye evet diyor."
+        },
+        {
+          "no": "ønske",
+          "klasse": "verb",
+          "tr": "istemek, dilemek",
+          "setning": "Men ingen under 15 år ønsker de å få tilsendt.",
+          "form": "ønsker",
+          "setning_tr": "Ama 15 yaşın altında kimsenin gönderilmesini istemiyorlar."
+        },
+        {
+          "no": "bosette",
+          "klasse": "verb",
+          "tr": "yerleştirmek",
+          "setning": "Integrerings- og mangfoldsdirektoratet (IMDi) ber kommunene bosette 8680 flyktninger i 2027.",
+          "form": "bosette",
+          "setning_tr": "IMDi, belediyelerden 2027'de 8.680 mülteci yerleştirmelerini istiyor."
+        },
+        {
+          "no": "nedgang",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "düşüş, azalma",
+          "setning": "Det er en liten nedgang fra årets nivå, men behovet er fortsatt høyt i historisk sammenheng.",
+          "form": "nedgang",
+          "setning_tr": "Bu yılın düzeyine göre küçük bir düşüş, ama ihtiyaç geçmişe bakınca hâlâ yüksek."
+        }
+      ],
+      "kilde": {
+        "navn": "Grimstad Adressetidende",
+        "url": "https://www.gat.no/nyheter/n/2v396B/vil-ikke-ta-imot-flyktninger-under-15-aar",
+        "abonnement": true
+      },
+      "quiz": {
+        "q": "Grimstad 2027'de kaç mülteci almayı kabul etti?",
+        "svar": [
+          "50",
+          "120",
+          "510"
+        ],
+        "riktig": 0
+      },
+      "ilgili": [
+        "2026-12-24-flyttegrense",
+        "2026-12-26-ema-familie"
+      ],
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Grimstad_078.jpg/960px-Grimstad_078.jpg",
+        "kreditt": "Colliekar",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Grimstad_078.jpg",
+        "alt": "Grimstad misafir limanı"
+      },
+      "publisert": "2026-12-22T17:45:00+01:00",
+      "eklendi": "2026-12-26T06:40:06+01:00"
+    },
+    {
+      "id": "2026-12-26-fyrverkeri-odderoya",
+      "seksjon": "agder",
+      "tema": "kultur",
+      "yer": [
+        "kristiansand"
+      ],
+      "tittel_tr": "Kristiansand'da yılbaşı havai fişekleri yine Odderøya'nın tepesinden",
+      "tittel_no": "Kristiansand sender opp fyrverkeri fra Odderøya",
+      "tr": "Kristiansand Belediyesi bu yıl da yılbaşı gecesi havai fişek gösterisi yapıyor. Fişekler tam gece yarısı Odderøya'nın tepesinden atılacak. Fædrelandsvennen'e göre gösteri belediyeye yaklaşık 125.000 krona mal oluyor.",
+      "bakgrunn": "Odderøya, şehir merkezinin hemen yanındaki eski askerî ada; bugün yürüyüş yolları ve kültür mekânlarıyla biliniyor. Haberin tamamı abonelere açık.",
+      "no": "Kristiansand kommune har fyrverkeri på nyttårsaften i år også. Rakettene blir sendt opp fra Odderøya. Det skjer klokka tolv om natten. Fyrverkeriet koster rundt 125.000 kroner.",
+      "ord": [
+        {
+          "no": "fyrverkeri",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "havai fişek",
+          "setning": "Kristiansand kommune bruker rundt 125.000 kroner på årets nyttårsfyrverkeri.",
+          "form": "nyttårsfyrverkeri",
+          "setning_tr": "Kristiansand Belediyesi bu yılki yılbaşı havai fişeklerine yaklaşık 125.000 kron harcıyor."
+        },
+        {
+          "no": "midnatt",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "gece yarısı",
+          "setning": "Ved midnatt skytes det opp fra toppen av Odderøya.",
+          "form": "midnatt",
+          "setning_tr": "Gece yarısı Odderøya'nın tepesinden atış yapılacak."
+        },
+        {
+          "no": "bruke",
+          "klasse": "verb",
+          "tr": "harcamak, kullanmak",
+          "setning": "Kristiansand kommune bruker rundt 125.000 kroner på årets nyttårsfyrverkeri.",
+          "form": "bruker",
+          "setning_tr": "Kristiansand Belediyesi bu yılki yılbaşı havai fişeklerine yaklaşık 125.000 kron harcıyor."
+        }
+      ],
+      "kilde": {
+        "navn": "Fædrelandsvennen",
+        "url": "https://www.fvn.no/nyheter/lokalt/n/GPQgB9/fortsetter-med-nyttaarsfyrverkeri-fra-odderoeya",
+        "abonnement": true
+      },
+      "quiz": {
+        "q": "Kristiansand'ın yılbaşı havai fişekleri nereden atılacak?",
+        "svar": [
+          "Dyreparken",
+          "Kvadraturen",
+          "Odderøya"
+        ],
+        "riktig": 2
+      },
+      "ilgili": [
+        "2026-12-23-fyrverkeri"
+      ],
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Odder%C3%B8ya_-_Kristiansand%2C_Norway_2021-08-12_%2801%29.jpg/960px-Odder%C3%B8ya_-_Kristiansand%2C_Norway_2021-08-12_%2801%29.jpg",
+        "kreditt": "Ryan Hodnett",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Odder%C3%B8ya_-_Kristiansand,_Norway_2021-08-12_(01).jpg",
+        "alt": "Kristiansand'daki Odderøya'nın kıyısı (arşiv, 2021)"
+      },
+      "publisert": "2026-12-25T19:30:01+01:00",
+      "eklendi": "2026-12-26T06:40:06+01:00"
+    },
+    {
+      "id": "2026-12-26-vinterplan-risor",
+      "seksjon": "agder",
+      "tema": "trafikk",
+      "yer": [
+        "risor"
+      ],
+      "tittel_tr": "Risør'de buzlu kaldırım kavgasına son: Belediye ve esnaftan ortak kış planı",
+      "tittel_no": "Risør har en ny plan for vinteren",
+      "tr": "Risør merkezinde kış demek, kar yığınları, kaygan kaldırımlar ve «burayı kim temizleyecek?» tartışması demekti. Belediye ile merkezdeki işletmeler şimdi ortak bir plan üzerinde anlaştı. Aust-Agder Blad'a göre plan, masrafın paylaşılmasını ve yeni kuralları içeriyor.",
+      "bakgrunn": "Risør'ün dar sokaklarında ve ahşap evlerinin arasında kar küremek zor. Yeni kuralların ayrıntısı haberin abonelere açık bölümünde; bu yüzden burada yazmıyoruz.",
+      "no": "Det kan være glatt på fortauene i Risør om vinteren. Mange har kranglet om hvem som skal måke snøen. Nå har kommunen og bedriftene i sentrum laget en felles plan. De skal dele på kostnadene. Det kommer også nye regler.",
+      "ord": [
+        {
+          "no": "fortau",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "kaldırım",
+          "setning": "Etter flere vintre med brøytekanter, glatte fortau og krangel om ansvarsfordeling, er Risør kommune og sentrumsaktørene nå klare med en felles plan for vinteren.",
+          "form": "fortau",
+          "setning_tr": "Kar yığınları, kaygan kaldırımlar ve sorumluluk tartışmasıyla geçen birkaç kıştan sonra Risør Belediyesi ve merkezdeki işletmeler kış için ortak bir planla hazır."
+        },
+        {
+          "no": "glatt",
+          "klasse": "adj",
+          "tr": "kaygan",
+          "setning": "Etter flere vintre med brøytekanter, glatte fortau og krangel om ansvarsfordeling, er Risør kommune og sentrumsaktørene nå klare med en felles plan for vinteren.",
+          "form": "glatte",
+          "setning_tr": "Kar yığınları, kaygan kaldırımlar ve sorumluluk tartışmasıyla geçen birkaç kıştan sonra Risør Belediyesi ve merkezdeki işletmeler kış için ortak bir planla hazır."
+        },
+        {
+          "no": "felles",
+          "klasse": "adj",
+          "tr": "ortak",
+          "setning": "Etter flere vintre med brøytekanter, glatte fortau og krangel om ansvarsfordeling, er Risør kommune og sentrumsaktørene nå klare med en felles plan for vinteren.",
+          "form": "felles",
+          "setning_tr": "Kar yığınları, kaygan kaldırımlar ve sorumluluk tartışmasıyla geçen birkaç kıştan sonra Risør Belediyesi ve merkezdeki işletmeler kış için ortak bir planla hazır."
+        }
+      ],
+      "kilde": {
+        "navn": "Aust Agder Blad",
+        "url": "https://www.austagderblad.no/spleiselag-og-nye-regler-skal-redde-vinteren-i-risor/s/80-6-21093",
+        "abonnement": true
+      },
+      "quiz": {
+        "q": "Risør'deki ortak plan ne için?",
+        "svar": [
+          "Yaz festivali",
+          "Kışın kar ve buz",
+          "Yeni otopark"
+        ],
+        "riktig": 1
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Ris%C3%B8r_april_2023_%282%29.jpg/960px-Ris%C3%B8r_april_2023_%282%29.jpg",
+        "kreditt": "Peulle",
+        "lisens": "CC BY 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Ris%C3%B8r_april_2023_(2).jpg",
+        "alt": "Risør ve takımadalar (2023)"
+      },
+      "publisert": "2026-12-25T16:00:00+01:00",
+      "eklendi": "2026-12-26T06:40:06+01:00"
+    },
+    {
+      "id": "2026-12-26-eurospar-gjerstad",
+      "seksjon": "agder",
+      "tema": "samfunn",
+      "yer": [
+        "gjerstad"
+      ],
+      "konular": [
+        "eglence",
+        "is"
+      ],
+      "tittel_tr": "Müşteri sordu: «Denizatı var mı?» Gjerstad'ın ünlü marketinde genç olmak",
+      "tittel_no": "«Har dere sjøhest?» Unge på jobb i kjent butikk",
+      "tr": "Brokelandsheia'daki Eurospar'da bir müşteri 16 yaşındaki Ronja Eriksen-Solli'ye denizatı satıp satmadıklarını sormuş. Ronja biraz duraksamış, sonra «Yok, ama belki sizin için bulabiliriz» demiş. Müşteri gitmiş, konu da kapanmış.\n\nE18 kenarındaki bu market, yaklaşık 2.500 nüfuslu Gjerstad'ın en büyük işyerlerinden. Maaş listesinde 94 kişi var, 40 kadarı 23 yaşından küçük. Yirmi yaşındaki Agathe Samuelsen Moe ile Evelina Wester artık Bergen ve Oslo'da üniversitede okuyor, ama her tatilde kasaya geri dönüyorlar. Marketin eğlence komitesi de onlardan soruluyor. Agathe başladığında bölgeden kimseyi tanımıyormuş; bugün iyi arkadaşlarının bir kısmı oradan.\n\nMarketi Solstad kardeşler işletiyor. Tore Solstad'ın videolarını Facebook'ta 150.000 kadar kişi izliyor, sloganları «Biz tersini yaparız». Ciro 2016'da 86 milyon krondu, şimdi 230 milyon.",
+      "bakgrunn": "Norveç'te lise ve üniversite öğrencilerinin akşam, hafta sonu ve tatillerde çalışması çok yaygın; buna «deltidsjobb» ya da «ekstrajobb» denir. Haberdeki gençlerin anlattığı gibi, iş yalnızca para değil, çevre edinmenin ve dili kullanmanın da bir yolu.",
+      "no": "På Brokelandsheia i Gjerstad ligger en kjent butikk. 94 personer jobber der, og rundt 40 av dem er under 23 år. En kunde spurte om de solgte sjøhest! Det gjorde de ikke. Agathe og Evelina studerer nå i Bergen og Oslo. Men de jobber i butikken når de har ferie. De sier at de har fått mange venner der.",
+      "ord": [
+        {
+          "no": "sliten",
+          "klasse": "adj",
+          "tr": "yorgun",
+          "setning": "Man blir jo sliten etter åtte timer, men det er masse gøy, sier de.",
+          "form": "sliten",
+          "setning_tr": "«Sekiz saatten sonra insan yoruluyor tabii, ama çok eğlenceli» diyorlar."
+        },
+        {
+          "no": "trives",
+          "klasse": "verb",
+          "tr": "keyfi yerinde olmak, kendini iyi hissetmek",
+          "setning": "Vi trives, og det synes nok også, kanskje derfor så mange som spør oss hvordan det er å jobbe her, sier Evelina Wester.",
+          "form": "trives",
+          "setning_tr": "«Burada keyfimiz yerinde, herhâlde belli de oluyor; belki bu yüzden herkes burada çalışmanın nasıl olduğunu soruyor» diyor Evelina Wester."
+        },
+        {
+          "no": "kunde",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "müşteri",
+          "setning": "Så gikk kunden, og det ble ikke mer snakk om det.",
+          "form": "kunden",
+          "setning_tr": "Sonra müşteri gitti, konu da kapandı."
+        },
+        {
+          "no": "gøy",
+          "klasse": "adj",
+          "tr": "eğlenceli",
+          "setning": "Man blir jo sliten etter åtte timer, men det er masse gøy, sier de.",
+          "form": "gøy",
+          "setning_tr": "«Sekiz saatten sonra insan yoruluyor tabii, ama çok eğlenceli» diyorlar."
+        }
+      ],
+      "kilde": {
+        "navn": "Aust Agder Blad",
+        "url": "https://www.austagderblad.no/hektisk-og-morsomt-mange-som-spor-hvordan-det-er-a-jobbe-her/s/80-6-23448",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Bir müşteri Eurospar'da ne satın almak istedi?",
+        "svar": [
+          "Denizatı",
+          "Timsah",
+          "Penguen"
+        ],
+        "riktig": 0
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Meny_Supermarket%2C_Bergen_Storsenter_%28shopping_mall%29%2C_Bergen%2C_Norway%2C_2017-10-31_cereals_etc.jpg/960px-Meny_Supermarket%2C_Bergen_Storsenter_%28shopping_mall%29%2C_Bergen%2C_Norway%2C_2017-10-31_cereals_etc.jpg",
+        "kreditt": "Wolfmann",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Meny_Supermarket,_Bergen_Storsenter_(shopping_mall),_Bergen,_Norway,_2017-10-31_cereals_etc.jpg",
+        "alt": "Meny marketinde raflar, Bergen"
+      },
+      "publisert": "2026-12-26T06:00:00+01:00",
+      "eklendi": "2026-12-26T06:40:06+01:00"
+    },
+    {
+      "id": "2026-12-26-kyiv-angrep",
+      "seksjon": "verden",
+      "tema": "krig",
+      "tittel_tr": "Noel ateşkesi bitti, bir saat sonra Kyiv'de patlamalar: En az 11 yaralı",
+      "tittel_no": "Nye angrep mot Kyiv etter våpenhvilen",
+      "tr": "Rusya ile Ukrayna arasındaki iki günlük Noel ateşkesi cuma akşamı Norveç saatiyle 22.00'de sona erdi. Yaklaşık bir saat sonra Kyiv'de patlamalar duyuldu. Yerel makamlara göre Rusya'nın füze saldırısında en az 11 kişi yaralandı.\n\nBelediye Başkanı Vitali Kliçko, önemli bir altyapı tesisinin ve bir apartmanın vurulduğunu, şehrin bir bölümünde suların kesildiğini söyledi. Gece 02.15 sularında yeni bir saldırı daha bildirildi.\n\nAnlaşmaya göre iki kısa ateşkes daha var: 31 Aralık–2 Ocak ve 6–8 Ocak. Ukrayna ve Avrupalı müttefikleri bunların tek ve kesintisiz bir araya dönüştürülmesini istemişti.",
+      "bakgrunn": "Bu, bayram dönemi için kararlaştırılan üç ayrı ateşkesin ilkiydi; çarşamba günü başlamıştı. Devlet Başkanı Zelenskyj, iki günlük üç ara yerine tek uzun bir ara önermişti.",
+      "no": "Våpenhvilen mellom Russland og Ukraina sluttet fredag kveld. En time senere kom det nye angrep mot Kyiv. Minst elleve personer ble skadd. En boligblokk ble truffet. Noen deler av byen mangler vann. Den neste våpenhvilen starter 31. desember.",
+      "ord": [
+        {
+          "no": "våpenhvile",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "ateşkes",
+          "setning": "Den neste våpenhvilen vil være fra 31. desember til 2. januar, og den siste fra 6. til 8. januar.",
+          "form": "våpenhvilen",
+          "setning_tr": "Bir sonraki ateşkes 31 Aralık–2 Ocak, sonuncusu 6–8 Ocak arasında olacak."
+        },
+        {
+          "no": "treffe",
+          "klasse": "verb",
+          "tr": "vurmak, isabet etmek",
+          "setning": "Ifølge Klitsjko skal kritisk infrastruktur og en boligbygning være truffet.",
+          "form": "truffet",
+          "setning_tr": "Kliçko'ya göre kritik altyapı ve bir apartman vuruldu."
+        },
+        {
+          "no": "skadd",
+          "klasse": "adj",
+          "tr": "yaralı",
+          "setning": "Minst elleve personer er skadd i russisk rakettangrep mot Kyiv natt til lørdag, opplyser lokale myndigheter.",
+          "form": "skadd",
+          "setning_tr": "Yerel makamların bildirdiğine göre cumartesiye bağlanan gece Rusya'nın Kyiv'e füze saldırısında en az on bir kişi yaralandı."
+        }
+      ],
+      "kilde": {
+        "navn": "NRK",
+        "url": "https://www.nrk.no/artikkel/nye-angrep-mot-kyiv-etter-at-julevapenhvilen-gikk-ut-1536954",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Bir sonraki ateşkes ne zaman başlıyor?",
+        "svar": [
+          "27 Aralık",
+          "31 Aralık",
+          "6 Ocak"
+        ],
+        "riktig": 1
+      },
+      "ilgili": [
+        "2026-12-25-ukraina-vapenhvile-slutt",
+        "2026-12-24-ukraina-forlenge"
+      ],
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Independence_square%2C_Kiev%2C_Ukraine.jpg/960px-Independence_square%2C_Kiev%2C_Ukraine.jpg",
+        "kreditt": "Noobuster007",
+        "lisens": "CC BY-SA 3.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Independence_square,_Kiev,_Ukraine.jpg",
+        "alt": "Kyiv'deki Bağımsızlık Meydanı (arşiv, savaştan önce)"
+      },
+      "publisert": "2026-12-25T23:27:04+01:00",
+      "eklendi": "2026-12-26T06:40:06+01:00"
+    },
+    {
+      "id": "2026-12-26-nord-kypros",
+      "seksjon": "verden",
+      "tema": "politikk",
+      "tittel_tr": "Kuzey Kıbrıs'ta birleşmeyi destekleyen partiler hükümet kuruyor",
+      "tittel_no": "Ny regjering på Nord-Kypros vil samle øya",
+      "tr": "Kuzey Kıbrıs'ta adanın yeniden birleşmesini destekleyen partiler hükümet kurmak için anlaştı. Haberi, başbakan olması beklenen CTP lideri Sıla Usar İncirli duyurdu. CTP, 6 Aralık seçiminde meclisteki sandalyelerin yarısını kazanmıştı; şimdi sosyal demokrat TDP'nin üç temsilcisiyle anlaştı.\n\nHaberde bu değişikliğin, adanın birleşmesi için yeni görüşmeler umudu doğurduğu belirtiliyor. Son barış süreci dokuz yıl önce sonuçsuz kalmıştı.",
+      "bakgrunn": "Kıbrıs 1974'ten beri bölünmüş durumda: Yunanistan'daki cuntanın yandaşlarının yaptığı darbeden sonra Türkiye adanın kuzeyine asker çıkardı. Kuzey Kıbrıs'ı ayrı bir devlet olarak yalnızca Türkiye tanıyor.",
+      "no": "Kypros er en delt øy. På Nord-Kypros skal noen partier danne en ny regjering. Partiene vil at øya skal bli samlet igjen. CTP vant halvparten av plassene i valget 6. desember. Nå håper mange på nye samtaler. De siste samtalene stoppet for ni år siden.",
+      "ord": [
+        {
+          "no": "danne",
+          "klasse": "verb",
+          "tr": "kurmak, oluşturmak",
+          "setning": "Partier som støtter et gjenforent Kypros, er enige om å danne en ny regjering på Nord-Kypros etter valget.",
+          "form": "danne",
+          "setning_tr": "Yeniden birleşmiş bir Kıbrıs'ı destekleyen partiler, seçimden sonra Kuzey Kıbrıs'ta yeni bir hükümet kurmakta anlaştı."
+        },
+        {
+          "no": "regjering",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "hükümet",
+          "setning": "Partier som støtter et gjenforent Kypros, er enige om å danne en ny regjering på Nord-Kypros etter valget.",
+          "form": "regjering",
+          "setning_tr": "Yeniden birleşmiş bir Kıbrıs'ı destekleyen partiler, seçimden sonra Kuzey Kıbrıs'ta yeni bir hükümet kurmakta anlaştı."
+        },
+        {
+          "no": "halvpart",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "yarı, yarısı",
+          "setning": "Partiet vant halvparten av plassene i valget på nytt parlament i Nord-Kypros 6. desember.",
+          "form": "halvparten",
+          "setning_tr": "Parti, 6 Aralık'ta Kuzey Kıbrıs'taki yeni meclis seçiminde sandalyelerin yarısını kazandı."
+        }
+      ],
+      "kilde": {
+        "navn": "VG",
+        "url": "https://www.vg.no/nyheter/i/2v3xnB/nord-kypros-faar-regjering-som-stoetter-gjenforening",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Kıbrıs hangi yıldan beri bölünmüş durumda?",
+        "svar": [
+          "1960",
+          "1974",
+          "1990"
+        ],
+        "riktig": 1
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Kyrenia_Gate_at_North_Nicosia.jpg/960px-Kyrenia_Gate_at_North_Nicosia.jpg",
+        "kreditt": "ToprakM",
+        "lisens": "CC BY 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Kyrenia_Gate_at_North_Nicosia.jpg",
+        "alt": "Lefkoşa'nın kuzeyindeki tarihî Girne Kapısı (arşiv)"
+      },
+      "publisert": "2026-12-25T21:02:18+01:00",
+      "eklendi": "2026-12-26T06:40:06+01:00"
+    },
+    {
+      "id": "2026-12-26-varmerekord-2027",
+      "seksjon": "verden",
+      "tema": "vaer",
+      "tittel_tr": "2027 bütün sıcaklık rekorlarını kırabilir: «Büyük bir sıçrama olacak»",
+      "tittel_no": "2027 kan bli det varmeste året noen gang",
+      "tr": "İklim araştırmacıları 2027'nin ölçülmüş en sıcak yıl olmasını bekliyor. İngiltere'nin meteoroloji kurumu Met Office'e göre dünya, sanayi öncesi dönemden 1,70 derece daha sıcak olacak. Rekor şimdi 1,55 dereceyle 2024'te. Met Office'in en düşük tahmini bile (1,58) bu rekorun üstünde. Norveçli iklim araştırmacısı Bjørn Samset bunu «çok büyük bir sıçrama» diye niteliyor; rekorlar normalde küçük adımlarla kırılıyor.\n\nBunun iki nedeni var: küresel ısınma ve El Niño, yani Pasifik Okyanusu'nun yüzeyini ısıtan doğal hava olayı. NRK'ye göre bugünkü El Niño şimdiye kadar ölçülenlerin en güçlüsü. Kasımda dünya ortalaması 12 gün üst üste 2 derecenin üstünde kaldı.\n\nEtkileri şimdiden görülüyor. Brezilya Amazonları'nda kasımda 20.000'den fazla yangın çıktı, geçen yıldan yüzde 150 fazla. Ekvador ve Peru olağanüstü hâl ilan etti. Samset'e göre 50 milyona yakın insan, 2027'de açlık tehlikesi yüksek olan bölgelerde yaşıyor.",
+      "bakgrunn": "El Niño birkaç yılda bir geliyor ve hemen her yerde havayı değiştiriyor; en sıcak yıl genelde başladığı yılın ertesi oluyor. Paris Anlaşması'nda ülkeler ısınmayı uzun vadede 2 derecenin epey altında, mümkünse 1,5 derecede tutmayı hedeflemişti. Tek bir sıcak yıl, bu hedefin kesin olarak aşıldığı anlamına gelmiyor.",
+      "no": "Forskere tror at 2027 blir det varmeste året vi har målt. I dag er 2024 rekordåret. Verden blir varmere fordi klimaet endrer seg. I tillegg har vi en sterk El Niño nå. El Niño gjør vannet i Stillehavet varmere. Da endrer været seg i hele verden. Noen land får tørke, andre får mye regn. Forskerne er bekymret for mangel på mat.",
+      "ord": [
+        {
+          "no": "vente",
+          "klasse": "verb",
+          "tr": "beklemek",
+          "setning": "Den pågående El Niño ventes å ta slutt i mai/juni neste år.",
+          "form": "ventes",
+          "setning_tr": "Süren El Niño'nun gelecek yıl mayıs–haziranda sona ermesi bekleniyor."
+        },
+        {
+          "no": "hopp",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "sıçrama, atlayış",
+          "setning": "Det vil være et voldsomt hopp, sier klimaforsker Bjørn Samset ved Cicero.",
+          "form": "hopp",
+          "setning_tr": "«Çok büyük bir sıçrama olacak» diyor Cicero'dan iklim araştırmacısı Bjørn Samset."
+        },
+        {
+          "no": "tørke",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "kuraklık",
+          "setning": "Tørke i Amazonas førte i november til over 20.000 branner i den brasilianske delen av regnskogen, ifølge Brasils nasjonale instituttet for romforskning (INPE).",
+          "form": "Tørke",
+          "setning_tr": "Brezilya uzay araştırmaları enstitüsü INPE'ye göre Amazon'daki kuraklık, kasımda yağmur ormanının Brezilya bölümünde 20.000'den fazla yangına yol açtı."
+        }
+      ],
+      "kilde": {
+        "navn": "NRK",
+        "url": "https://www.nrk.no/artikkel/venter-at-2027-sprenger-varmerekorder-1535972",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Şimdiye kadar ölçülmüş en sıcak yıl hangisi?",
+        "svar": [
+          "2016",
+          "2020",
+          "2024"
+        ],
+        "riktig": 2
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Brann_ved_Randselva_i_Ringerike%2C_2025_%282%29.jpg/960px-Brann_ved_Randselva_i_Ringerike%2C_2025_%282%29.jpg",
+        "kreditt": "Ssu",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Brann_ved_Randselva_i_Ringerike,_2025_(2).jpg",
+        "alt": "Norveç’te orman üzerinde yangın dumanı (Ringerike, 2025)"
+      },
+      "publisert": "2026-12-25T20:27:58+01:00",
+      "eklendi": "2026-12-26T06:40:06+01:00"
+    },
+    {
+      "id": "2026-12-26-ukraina-sju-ar",
+      "seksjon": "norge",
+      "tema": "rett",
+      "konular": [
+        "hak"
+      ],
+      "tittel_tr": "Ukraynalıların geçici koruması beş yılda bitmesin: Hükümet sınırı yedi yıla çıkarmak istiyor",
+      "tittel_no": "Regjeringen vil gi ukrainere beskyttelse i inntil sju år",
+      "tr": "Hükümet, toplu geçici korumanın (midlertidig kollektiv beskyttelse) en uzun süresini beş yıldan yedi yıla çıkarmak istiyor. Yasa önerisini 18 Aralık'ta Meclis'e sundu. Öneri henüz kabul edilmedi.\n\nKural genel yazılmış, ama uygulamada en çok Ukrayna'dan gelenleri ilgilendiriyor. Büyük savaşın başında gelen ilk Ukraynalılar Mart 2027'de beş yılı dolduruyor. Bugünkü yasa, izinlerinin bundan sonra uzatılmasına olanak vermiyor. Öneriye göre izin yine birer yıllığına verilecek.\n\nHükümet, düzenlemeyi Mart 2028'e kadar sürdürme kararı aldığını yazıyor; AB ve Danimarka da aynı kararı almış. İzin geçici kalacak ve kalıcı oturuma sayılmayacak. Hükümet düzenlemeyi yedi yıl dolmadan da kaldırabilir.",
+      "bakgrunn": "Toplu korumada her başvuru tek tek savaş gerekçesiyle incelenmiyor, gruba birlikte koruma veriliyor. Hükümet ayrıca, çalışan ve yeterli geliri olan Ukraynalılar için işe dayalı ayrı bir oturum izni önermişti; o önerinin görüş süresi 5 Kasım'da bitti. Kendi durumunuz için UDI'nin sayfasına bakmak gerekiyor.",
+      "no": "Mange ukrainere i Norge har midlertidig kollektiv beskyttelse. I dag kan de ha denne tillatelsen i høyst fem år. Regjeringen foreslår å øke grensen til sju år. Stortinget må først si ja. De første som kom, har vært her i fem år i mars 2027. Tillatelsen gis for ett år om gangen. Den gir ikke rett til permanent opphold.",
+      "ord": [
+        {
+          "no": "utvide",
+          "klasse": "verb",
+          "tr": "genişletmek, uzatmak",
+          "setning": "Lovforslaget går ut på å utvide antall år det kan gis midlertidig kollektiv beskyttelse, fra fem til totalt syv år.",
+          "form": "utvide",
+          "setning_tr": "Yasa önerisi, geçici toplu koruma verilebilecek yıl sayısını beşten toplam yediye çıkarmayı öngörüyor."
+        },
+        {
+          "no": "midlertidig",
+          "klasse": "adj",
+          "tr": "geçici",
+          "setning": "Oppholdstillatelsen vil fortsatt være midlertidig og ikke danne grunnlag for permanent oppholdstillatelse.",
+          "form": "midlertidig",
+          "setning_tr": "Oturum izni yine geçici olacak ve kalıcı oturum iznine temel oluşturmayacak."
+        },
+        {
+          "no": "oppheve",
+          "klasse": "verb",
+          "tr": "(kuralı, düzenlemeyi) kaldırmak",
+          "setning": "De fleste ukrainere som er i Norge, har midlertidig kollektiv beskyttelse, og ordningen med midlertidig kollektiv beskyttelse gjelder inntil regjeringen bestemmer at den skal oppheves.",
+          "form": "oppheves",
+          "setning_tr": "Norveç'teki Ukraynalıların çoğunun geçici toplu koruması var ve bu düzenleme, hükümet kaldırılmasına karar verene kadar geçerli."
+        }
+      ],
+      "kilde": {
+        "navn": "regjeringen.no",
+        "url": "https://www.regjeringen.no/no/aktuelt/videreforing-av-midlertidig-kollektiv-beskyttelse-for-fordrevne-fra-ukraina/id3197756/",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Hükümet geçici toplu korumanın en uzun süresini kaç yıla çıkarmak istiyor?",
+        "svar": [
+          "Altı",
+          "Yedi",
+          "On"
+        ],
+        "riktig": 1
+      },
+      "etki": {
+        "sorular": [
+          {
+            "s": "Bu kural şimdi geçerli mi?",
+            "c": "Hayır. Bu, Meclis'e sunulan bir yasa önerisi. Bugünkü sınır beş yıl. Değişikliğin hangi gün yürürlüğe gireceği duyuruda yazmıyor."
+          },
+          {
+            "s": "Kimleri ilgilendiriyor?",
+            "c": "Geçici toplu koruması olanları. Hükümete göre bu, uygulamada en çok Ukrayna'dan gelenler demek. İltica başvurusu kişisel olarak incelenenler için bir değişiklik anlatılmıyor."
+          },
+          {
+            "s": "Kalıcı oturum hakkı verecek mi?",
+            "c": "Hayır. Duyuruya göre izin geçici kalacak ve kalıcı oturum için temel oluşturmayacak."
+          },
+          {
+            "s": "İzin kendiliğinden mi uzayacak?",
+            "c": "Duyuruda yazmıyor. Yalnızca iznin birer yıllığına verileceği belirtiliyor. UDI, 2027'de beş yılı dolacaklar için sürecin nasıl işleyeceğine dair bilginin zamanında geleceğini yazmıştı."
+          }
+        ],
+        "kaynaklar": [
+          {
+            "navn": "regjeringen.no, 18 Aralık 2026",
+            "url": "https://www.regjeringen.no/no/aktuelt/videreforing-av-midlertidig-kollektiv-beskyttelse-for-fordrevne-fra-ukraina/id3197756/"
+          },
+          {
+            "navn": "UDI, 18 Eylül 2026",
+            "url": "https://www.udi.no/aktuelt/avvikler-ikke-kollektiv-beskyttelse-i-2027/"
+          }
+        ]
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/H%C3%B8yblokken_%282026%29.jpg/960px-H%C3%B8yblokken_%282026%29.jpg",
+        "kreditt": "Jan-Tore Egge",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:H%C3%B8yblokken_(2026).jpg",
+        "alt": "Oslo'daki hükümet mahallesi, Høyblokken (2026)"
+      },
+      "publisert": "2026-12-18T09:00:00+01:00",
+      "eklendi": "2026-12-26T12:29:30+01:00"
+    },
+    {
+      "id": "2026-12-26-julius-47",
+      "seksjon": "agder",
+      "tema": "kultur",
+      "konular": [
+        "eglence"
+      ],
+      "yer": [
+        "kristiansand"
+      ],
+      "tittel_tr": "Ehliyeti bile vardı, elinden aldılar: Norveç'in en ünlü şempanzesi Julius bugün 47 yaşında",
+      "tittel_no": "Julius fyller 47 år. En gang hadde han førerkort",
+      "tr": "Kristiansand'daki Dyreparken'de bugün doğum günü var: Şempanze Julius 47 yaşına bastı. Misafirler kutlama için yeni şempanze evine geldi.\n\nHayatı film gibi. 1979'da, Noel'in ikinci günü doğdu; bakıcı onu önce kız sanıp adını Juliane koydu. Annesi bakmayınca insanların yanında büyüdü. Kaşıkla yemeyi, diş fırçalamayı öğrendi, çikolatalı sütü sevdi, bir yaşına gelmeden televizyona çıktı. 18. yaş gününde 1000'den fazla kişi geldi, bir galeri araba hediye etti, trafik istasyonundan bir görevli de ona ehliyet yazdı. Oslo'daki merkez bunu duyunca pek gülmedi: Ehliyetin imha edilmek üzere geri gönderilmesini istedi.\n\nÜnün bir bedeli de oldu. İnsan gibi büyüdüğü için öteki şempanzelerin arasında yerini bulamadı ve yıllarca sürüden ayrı yaşadı. 2005'te babası ölünce sürüye döndü ve başına geçti. O gün bugündür patron o.",
+      "bakgrunn": "Julius'u Norveç'te neredeyse herkes tanır; NRK 1980'lerde büyümesini ekrana taşıdı. Terje Formoe'nin 1983'te çıkan «Her kommer Julius» adlı şarkısı da onu ünlü yaptı. Norveçli bir iş arkadaşınızla sohbet açmak için iyi bir konu.",
+      "no": "Julius er en sjimpanse i Dyreparken i Kristiansand. I dag fyller han 47 år. Da han var liten, bodde han hos mennesker. Han lærte å spise med skje og pusse tennene. Da han ble 18 år, fikk han både bil og førerkort. Men førerkortet måtte sendes tilbake til Oslo. Nå er Julius sjef for flokken sin.",
+      "ord": [
+        {
+          "no": "førerkort",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "ehliyet",
+          "setning": "Han utsteder et førerkort til en sjimpanse.",
+          "form": "førerkort",
+          "setning_tr": "Bir şempanzeye ehliyet düzenliyor."
+        },
+        {
+          "no": "pusse",
+          "klasse": "verb",
+          "tr": "fırçalamak, parlatmak",
+          "setning": "Han lærte å spise med skje og pusse tennene.",
+          "form": "pusse",
+          "setning_tr": "Kaşıkla yemeyi ve dişlerini fırçalamayı öğrendi."
+        },
+        {
+          "no": "oppvekst",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "çocukluk, büyüme dönemi",
+          "setning": "Norske TV-seere fikk følge oppveksten hans gjennom NRK.",
+          "form": "oppveksten",
+          "setning_tr": "Norveçli televizyon izleyicileri onun büyümesini NRK'den takip etti."
+        },
+        {
+          "no": "flokk",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "sürü",
+          "setning": "Dødsfallet gjorde at det åpnet seg en mulighet for Julius å ta sin fars plass som leder for flokken i Dyreparken.",
+          "form": "flokken",
+          "setning_tr": "Bu ölüm, Julius'a Dyreparken'deki sürünün başında babasının yerini alma fırsatı verdi."
+        }
+      ],
+      "kilde": {
+        "navn": "VG",
+        "url": "https://www.vg.no/rampelys/i/53ngWE/julius-sjimpansen-fyller-aar-her-er-historien-om-norges-kjaereste-ape",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Julius 18. yaş gününde ne aldı ama geri vermek zorunda kaldı?",
+        "svar": [
+          "Pasaport",
+          "Ehliyet",
+          "Kredi kartı"
+        ],
+        "riktig": 1
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Chimpanzee_at_a_zoo.jpg/960px-Chimpanzee_at_a_zoo.jpg",
+        "kreditt": "RedGazelle15",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Chimpanzee_at_a_zoo.jpg",
+        "alt": "Bir hayvanat bahçesinde şempanze (Julius değil, arşiv)"
+      },
+      "publisert": "2026-12-26T11:00:57+01:00",
+      "eklendi": "2026-12-26T12:29:30+01:00"
+    },
+    {
+      "id": "2026-12-26-brann-strommen",
+      "seksjon": "agder",
+      "tema": "krim",
+      "yer": [
+        "arendal"
+      ],
+      "tittel_tr": "Arendal: Strømmen'de bir ev yandı, evde kimse yoktu",
+      "tittel_no": "Et hus brant på Strømmen i Arendal",
+      "tr": "Arendal'ın Strømmen semtinde bir ev bu sabah yandı. Polis yangını saat 9 sularında duyurdu. İtfaiye geldiğinde alevler bütün evi sarmıştı.\n\nPolisten Vegard Heyn, evde oturanların kim olduğunu bildiklerini ve yaralanan olduğunu gösteren bir bilgi bulunmadığını söyledi. Agderposten'in herkese açık başlığına göre aile o sırada başka bir yerdeydi. Yakındaki bir evden insanlar dışarı çıkarıldı, ama yangının öteki binalara sıçrama tehlikesi yoktu.\n\nAlevler yaklaşık yarım saatte bastırıldı, saat 10.30'da yangının söndüğü bildirildi. Polis inceleme için bir süre daha orada kalacak. NRK'nin haberinde yangının nedeni yazmıyor.",
+      "bakgrunn": "Strømmen, Arendal'da evlerin sık olduğu bir yerleşim bölgesi. Norveç'te yangında aranacak numara 110; polis 112, ambulans 113.",
+      "no": "Et hus brant på Strømmen i Arendal lørdag morgen. Politiet fikk melding om brannen rundt klokka 9. Hele huset brant da brannvesenet kom. Ingen er meldt skadet. Noen naboer måtte ut av huset sitt. Klokka 10.30 var brannen slukket. Politiet undersøker saken.",
+      "ord": [
+        {
+          "no": "overtent",
+          "klasse": "adj",
+          "tr": "tamamen alevler içinde",
+          "setning": "Da brannvesenet kom til stedet var boligen overtent.",
+          "form": "overtent",
+          "setning_tr": "İtfaiye olay yerine geldiğinde ev tamamen alevler içindeydi."
+        },
+        {
+          "no": "slukke",
+          "klasse": "verb",
+          "tr": "söndürmek",
+          "setning": "Rund klokken 10.30 ble det meldt at brannen var slukket.",
+          "form": "slukket",
+          "setning_tr": "Saat 10.30 sularında yangının söndürüldüğü bildirildi."
+        },
+        {
+          "no": "spredning",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "yayılma, sıçrama",
+          "setning": "Det var ikke fare for spredning til nærliggende bygg.",
+          "form": "spredning",
+          "setning_tr": "Yakındaki binalara sıçrama tehlikesi yoktu."
+        }
+      ],
+      "kilde": {
+        "navn": "NRK",
+        "url": "https://www.nrk.no/artikkel/boligbrann-i-arendal-1536962",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Norveç'te yangında hangi numara aranır?",
+        "svar": [
+          "110",
+          "112",
+          "113"
+        ],
+        "riktig": 0
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/SCANIA_Fire_rescue_truck_BRANNBIL_Mannskapsbil_Brann-_og_redningskj%C3%B8ret%C3%B8y_2017_Vestfold_interkommunale_brannvesen_Brannvesenet_C-1.1.1._LJ_80130_Tj%C3%B8me_NORWAY_2021-07-12_IMG_8587.jpg/960px-thumbnail.jpg",
+        "kreditt": "Wolfmann",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:SCANIA_Fire_rescue_truck_BRANNBIL_Mannskapsbil_Brann-_og_redningskj%C3%B8ret%C3%B8y_2017_Vestfold_interkommunale_brannvesen_Brannvesenet_C-1.1.1._LJ_80130_Tj%C3%B8me_NORWAY_2021-07-12_IMG_8587.jpg",
+        "alt": "Norveç itfaiye aracı (2021)"
+      },
+      "publisert": "2026-12-26T09:13:15+01:00",
+      "eklendi": "2026-12-26T12:29:30+01:00"
+    },
+    {
+      "id": "2026-12-26-glatt-vegarshei",
+      "seksjon": "agder",
+      "tema": "trafikk",
+      "yer": [
+        "vegarshei"
+      ],
+      "tittel_tr": "Vegårshei'de kaygan yol: Araba yan yattı, bir kişi hastanede",
+      "tittel_no": "Bil kjørte i grøfta på glatt vei på Vegårshei",
+      "tr": "Vegårshei'de dün akşam içinde iki kişi olan bir araba yoldan çıkıp hendeğe düştü. Polise ihbar saat 21.30'da geldi. Araba yan yatmıştı.\n\nBir kişi kendisi dışarı çıktı, öteki arabada kaldı ve ekiplerin yardımıyla çıkarıldı. Bu kişi 22.30'dan önce Arendal'daki hastaneye götürüldü. Haberde durumunun nasıl olduğu yazmıyor. Polise göre kazanın nedeni büyük olasılıkla kaygan yol.",
+      "bakgrunn": "Kazanın yeri polisin kaydında Telemarksveien olarak geçiyor. Kışın iç bölgelerde yol, kıyıda kuru görünse bile buzlu olabilir.",
+      "no": "En bil kjørte i grøfta på Vegårshei fredag kveld. Det var to personer i bilen. Den ene kom seg ut selv. Den andre måtte få hjelp og ble kjørt til sykehuset i Arendal. Politiet tror at veien var glatt.",
+      "ord": [
+        {
+          "no": "grøft",
+          "klasse": "subst",
+          "kjonn": "ei",
+          "tr": "hendek",
+          "setning": "En bil med to personer har kjørt i grøfta, opplyste politiets operasjonssentral.",
+          "form": "grøfta",
+          "setning_tr": "Polisin operasyon merkezi, içinde iki kişi olan bir arabanın hendeğe girdiğini bildirdi."
+        },
+        {
+          "no": "glatt",
+          "klasse": "adj",
+          "tr": "kaygan",
+          "setning": "Glatt veibane skal ha vært årsaken.",
+          "form": "Glatt",
+          "setning_tr": "Nedenin kaygan yol olduğu belirtiliyor."
+        },
+        {
+          "no": "melde",
+          "klasse": "verb",
+          "tr": "bildirmek",
+          "setning": "En halvtime senere meldte politiet at bilen skal ligge på siden.",
+          "form": "meldte",
+          "setning_tr": "Yarım saat sonra polis arabanın yan yattığını bildirdi."
+        }
+      ],
+      "kilde": {
+        "navn": "Aust Agder Blad",
+        "url": "https://www.austagderblad.no/bil-med-to-personer-havnet-i-grofta/s/80-6-23635",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Polise göre kazanın nedeni büyük olasılıkla neydi?",
+        "svar": [
+          "Kaygan yol",
+          "Yola çıkan geyik",
+          "Yoğun sis"
+        ],
+        "riktig": 0
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Norway_ambulance.jpg/960px-Norway_ambulance.jpg",
+        "kreditt": "Dickelbers",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Norway_ambulance.jpg",
+        "alt": "Norveç ambulansı (2016)"
+      },
+      "publisert": "2026-12-25T22:56:10+01:00",
+      "eklendi": "2026-12-26T12:29:30+01:00"
+    },
+    {
+      "id": "2026-12-26-matbud-bergen",
+      "seksjon": "norge",
+      "tema": "krim",
+      "nynorsk": true,
+      "tittel_tr": "Yemek getiren kurye bir kadına yardım etti: Polis «harika bir iş çıkardı» diyor",
+      "tittel_no": "Matbud hjalp en kvinne i Bergen",
+      "tr": "Bergen'in güneyinde bir adrese yemek götüren kadın kurye, oradaki bir kadın için endişelendi. Onu yanına alıp arabasıyla başka bir adrese götürdü. Polis gece 20'li yaşlarında bir erkeği, partnerine şiddet uyguladığı şüphesiyle gözaltına aldı.\n\nPolis avukatı Arne Fjellstad kuryenin yaptığını «harika» diye niteledi. Ama böyle durumlarda araya girmenin tehlikeli olabileceğini, dikkatli olmak gerektiğini de söyledi. NRK'ye göre kadının ağır yaralanması yok, şimdi kendi evinde. Taraflar henüz ifade vermedi; polis bu yüzden fazla ayrıntı paylaşmıyor.",
+      "bakgrunn": "Norveç'te aile içi şiddet polise bildirilebilir. Acil durumda numara 112, acil olmayan durumda 02800. VO-linjen (116 006) şiddet ve istismar yaşayanlar için ücretsiz yardım hattı.",
+      "no": "Et matbud leverte mat til en adresse i Bergen. Der så hun en kvinne og ble bekymret for henne. Matbudet kjørte kvinnen til et annet sted. Politiet arresterte en mann i 20-årene. Politiet roser matbudet. Men de sier også at det kan være farlig å gripe inn.",
+      "ord": [
+        {
+          "no": "gripe inn (nyn. gripa inn)",
+          "klasse": "uttrykk",
+          "tr": "araya girmek, müdahale etmek",
+          "setning": "Politiadvokaten understrekar at ein skal vera forsiktig med å gripa inn i slike situasjonar, og at det potensielt kan vera farleg.",
+          "form": "gripa inn",
+          "setning_tr": "Polis avukatı, böyle durumlara müdahale ederken dikkatli olmak gerektiğini ve bunun tehlikeli olabileceğini vurguluyor."
+        },
+        {
+          "no": "rose (nyn. rosa)",
+          "klasse": "verb",
+          "tr": "övmek",
+          "setning": "Men i denne situasjonen vil dei rosa matbodet for innsatsen.",
+          "form": "rosa",
+          "setning_tr": "Ama bu durumda kuryeyi yaptığı iş için övmek istiyorlar."
+        },
+        {
+          "no": "innsats",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "çaba, emek",
+          "setning": "Innsatsen til matbodet her er fantastisk, seier han.",
+          "form": "Innsatsen",
+          "setning_tr": "«Kuryenin buradaki çabası harika» diyor."
+        }
+      ],
+      "kilde": {
+        "navn": "NRK",
+        "url": "https://www.nrk.no/artikkel/kvinneleg-matbod-greip-inn-og-stoppa-mogleg-partnarvald-1536963",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Kadına kim yardım etti?",
+        "svar": [
+          "Bir taksi şoförü",
+          "Bir yemek kuryesi",
+          "Bir komşu"
+        ],
+        "riktig": 1
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Foodora_messenger_2.jpg/960px-Foodora_messenger_2.jpg",
+        "kreditt": "Tiia Monto",
+        "lisens": "CC BY-SA 3.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Foodora_messenger_2.jpg",
+        "alt": "Bisikletli bir yemek kuryesi (arşiv; haberdeki kurye değil)"
+      },
+      "publisert": "2026-12-26T10:51:21+01:00",
+      "eklendi": "2026-12-26T12:29:30+01:00"
+    },
+    {
+      "id": "2026-12-26-ebola-kongo",
+      "seksjon": "verden",
+      "tema": "helse",
+      "tittel_tr": "Kongo'da Ebola'dan ölenler 7000'i geçti",
+      "tittel_no": "Over 7000 døde av ebola i Kongo",
+      "tr": "Demokratik Kongo Cumhuriyeti'nde Ebola salgınında ölenlerin sayısı 7000'i geçti. Sağlık yetkililerinin bugünkü rakamı 7021. Reuters'a göre 15 Aralık'ta bu sayı 6635'ti. Doğrulanan hasta sayısı 14.000'e yaklaştı ve salgın sekiz eyalete yayılmış durumda.\n\nSalgın 15 Mayıs'ta ilan edildi. Etkeni, virüsün Bundibugyo adlı türü; bu tür için onaylanmış aşı ya da tedavi yok. BM, önlemler artırılmazsa hastalığın başka ülkelere de yayılabileceği uyarısında bulunuyor. Yeni hastaların çoğu ülkenin doğusundaki Kuzey Kivu'da.",
+      "bakgrunn": "Bundan daha büyük tek Ebola salgını 2014–2016'da Batı Afrika'da yaşandı: 28.600'den fazla hasta, 11.000'den fazla ölüm. Doğu Kongo'daki çatışmalar sağlık ekiplerinin işini zorlaştırıyor.",
+      "no": "Det er et stort utbrudd av ebola i Kongo. Nå er over 7000 mennesker døde. Nesten 14 000 er bekreftet smittet. Utbruddet startet i mai. Det finnes ingen godkjent vaksine mot denne typen ebola. FN er redd for at sykdommen kan spre seg til flere land.",
+      "ord": [
+        {
+          "no": "utbrudd",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "salgın, patlak verme",
+          "setning": "Det nye utbruddet av Ebola i Den demokratiske republikken Kongo har tatt livet av over 7000 mennesker, melder landets myndigheter.",
+          "form": "utbruddet",
+          "setning_tr": "Ülke yetkililerine göre Demokratik Kongo Cumhuriyeti'ndeki yeni Ebola salgını 7000'den fazla insanın hayatına mal oldu."
+        },
+        {
+          "no": "smittsom",
+          "klasse": "adj",
+          "tr": "bulaşıcı",
+          "setning": "Den svært smittsomme sykdommen har herjet i landet i flere måneder.",
+          "form": "smittsomme",
+          "setning_tr": "Çok bulaşıcı olan hastalık aylardır ülkeyi kasıp kavuruyor."
+        },
+        {
+          "no": "spre seg",
+          "klasse": "uttrykk",
+          "tr": "yayılmak",
+          "setning": "De sier at det vil kunne spre seg til flere land dersom større smittetiltak ikke tas.",
+          "form": "spre seg",
+          "setning_tr": "Daha büyük önlemler alınmazsa bunun başka ülkelere yayılabileceğini söylüyorlar."
+        }
+      ],
+      "kilde": {
+        "navn": "NRK",
+        "url": "https://www.nrk.no/nyheter/over-7000-dode-av-ebola-i-kongo-1.18098384",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Bu Ebola türü için durum ne?",
+        "svar": [
+          "Onaylanmış aşısı yok",
+          "Aşısı herkese yapıldı",
+          "Hastalık bitti"
+        ],
+        "riktig": 0
+      },
+      "ilgili": [
+        "2026-12-25-flom-kinshasa"
+      ],
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Bunia_centre_ville_%281%29.JPG/960px-Bunia_centre_ville_%281%29.JPG",
+        "kreditt": "Dans",
+        "lisens": "CC BY-SA 3.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Bunia_centre_ville_(1).JPG",
+        "alt": "Bunia şehir merkezi, Kongo'nun doğusu (arşiv)"
+      },
+      "publisert": "2026-12-26T09:52:00+01:00",
+      "eklendi": "2026-12-26T12:29:30+01:00"
+    },
+    {
+      "id": "2026-12-26-finland-fly",
+      "seksjon": "verden",
+      "tema": "krig",
+      "tittel_tr": "Finlandiya: Bu kez bir Rus askeri uçağı hava sahamıza girmiş olabilir",
+      "tittel_no": "Finland mistenker at et russisk fly brøt grensen",
+      "tr": "Finlandiya, bir Rus askeri uçağının dün akşam Porvoo (Borgå) açıklarında ülkenin hava sahasını ihlal ettiğinden şüpheleniyor. Savunma Bakanı Antti Häkkänen, olayı ciddiye aldıklarını ve hemen soruşturma açıldığını söyledi. Soruşturmayı sınır muhafaza teşkilatı yürütüyor.\n\nBundan iki gün önce Finlandiya hava sahasına giren bir cisim savaş uçağıyla düşürülmüştü; büyük olasılıkla bir Rus seyir füzesiydi. Finlandiya dün Rusya'nın büyükelçisini çağırıp açıklama istedi. Cumhurbaşkanı Alexander Stubb, füzenin bilerek Finlandiya'ya yöneltildiğini düşünmek için şimdilik bir neden olmadığını söylüyor. Savunma Bakanlığı da iki olay arasında bağ kurmuyor.",
+      "bakgrunn": "Finlandiya'nın Rusya ile 1300 kilometreyi aşan bir kara sınırı var. Ülke 2023'te NATO'ya katıldı; Norveç'in hem komşusu hem müttefiki.",
+      "no": "Finland tror at et russisk militærfly fløy inn i landet uten lov. Det skjedde utenfor Borgå fredag kveld. Forsvarsministeren sier at dette er alvorlig. Grensevakten undersøker saken. To dager før skjøt Finland ned et objekt. Det var trolig et russisk missil.",
+      "ord": [
+        {
+          "no": "krenke",
+          "klasse": "verb",
+          "tr": "ihlal etmek",
+          "setning": "Et fly tilhørende det russiske forsvaret mistenkes for å ha krenket finsk luftrom utenfor Borgå fredag kveld.",
+          "form": "krenket",
+          "setning_tr": "Rus ordusuna ait bir uçağın cuma akşamı Porvoo açıklarında Finlandiya hava sahasını ihlal ettiğinden şüpheleniliyor."
+        },
+        {
+          "no": "luftrom",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "hava sahası",
+          "setning": "Den mistenkte krenkelsen skjer to dager etter at et objekt trengte inn i finsk luftrom lille julaften.",
+          "form": "luftrom",
+          "setning_tr": "Şüpheli ihlal, 23 Aralık'ta bir cismin Finlandiya hava sahasına girmesinden iki gün sonra yaşandı."
+        },
+        {
+          "no": "etterforske",
+          "klasse": "verb",
+          "tr": "soruşturmak",
+          "setning": "Den finske grensevakten har ansvar for å etterforske hendelsen og vil stå for eventuell videre kommunikasjon om saken.",
+          "form": "etterforske",
+          "setning_tr": "Olayı soruşturmaktan Finlandiya sınır muhafaza teşkilatı sorumlu; konuyla ilgili sonraki açıklamaları da o yapacak."
+        }
+      ],
+      "kilde": {
+        "navn": "VG",
+        "url": "https://www.vg.no/nyheter/i/6PkRno/mistenker-russisk-krenkelse-av-finsk-luftrom",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Finlandiya dün kimi çağırıp açıklama istedi?",
+        "svar": [
+          "Rusya'nın büyükelçisini",
+          "NATO genel sekreterini",
+          "Norveç başbakanını"
+        ],
+        "riktig": 0
+      },
+      "ilgili": [
+        "2026-12-25-finland-missil"
+      ],
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Pellinki_aerial_photo.jpg/960px-Pellinki_aerial_photo.jpg",
+        "kreditt": "Bernt Rostad from Oslo, Norway",
+        "lisens": "CC BY 2.0",
+        "lisens_url": "https://creativecommons.org/licenses/by/2.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Pellinki_aerial_photo.jpg",
+        "alt": "Porvoo açıklarındaki Pellinki adaları, uçaktan (arşiv)"
+      },
+      "publisert": "2026-12-25T21:37:28+01:00",
+      "eklendi": "2026-12-26T12:29:30+01:00"
     }
-   ],
-   "kilde": {
-    "navn": "NRK",
-    "url": "https://www.nrk.no/kultur/40-ar-siden-den-ble-sendt-pa-tv-for-forste-gang-1.15301312",
-    "abonnement": false
-   },
-   "quiz": {
-    "q": "1992'de NRK «Grevinnen og hovmesteren»i neden aynı gece iki kez yayınladı?",
-    "svar": [
-     "Yanlışlıkla erken başladı, izleyiciler telefona sarıldı",
-     "Oyuncular stüdyoya konuk oldu",
-     "Elektrikler kesildi"
-    ],
-    "riktig": 0
-   },
-   "publisert": "2026-12-26T06:30:00+01:00",
-   "bilde": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/1968_living_room_with_Telefunken_Opus_Studio_and_Philco_Predicta_Siesta_%281959%29.jpg/960px-1968_living_room_with_Telefunken_Opus_Studio_and_Philco_Predicta_Siesta_%281959%29.jpg",
-    "kreditt": "Yolanda",
-    "lisens": "CC BY 2.0",
-    "lisens_url": "https://creativecommons.org/licenses/by/2.0",
-    "side": "https://commons.wikimedia.org/wiki/File:1968_living_room_with_Telefunken_Opus_Studio_and_Philco_Predicta_Siesta_(1959).jpg",
-    "alt": "1960'lardan kalma televizyon ve mobilyalarla döşenmiş bir oturma odası, 1968 (arşiv)"
-   },
-   "eklendi": "2026-12-26T06:40:06+01:00"
-  },
-  {
-   "id": "2026-12-26-mitusov-vm",
-   "seksjon": "norge",
-   "tema": "sport",
-   "tittel_tr": "Bombadan kaçtı, bugün satrançta Norveç için oynuyor: Semen (20) İstanbul'daki Dünya Şampiyonası'nda",
-   "tittel_no": "Han flyktet fra Ukraina. Nå spiller han sjakk for Norge",
-   "tr": "Semen Mitusov, Şubat 2022'de Ukrayna'nın yıldırım satranç şampiyonu oldu. Birkaç gün sonra savaş başladı. Kramatorsk'ta mahallelerindeki bir eve bomba düşünce annesiyle birlikte yola çıktı. Şimdi 20 yaşında ve hızlı ile yıldırım satrançta Dünya Şampiyonası'nda ilk kez Norveç'i temsil ediyor. Turnuva İstanbul'da.\n\nKaçarken bile akıllarında satranç varmış: «Satranç okulu olan bir yer bulmak önemliydi» diyor. Kanada ile Norveç arasında kalmışlar, Kanada için belgeleri eksik olunca Norveç'i seçmişler. Bærum'da spor lisesi NTG'de, Magnus Carlsen'i de yetiştiren Simen Agdestein'ın öğrencisi olmuş. Agdestein'a göre geldiğinde tek kelime Norveççe bilmiyordu. NRK ise bugün Norveççesinin çok iyi olduğunu yazıyor; liseyi bitirmiş, bir buçuk yıldır da robot ve akıllı sistemler okuyor.\n\nİstanbul'a Carlsen'le aynı uçakta gitmiş. Memleketi Kramatorsk ise hâlâ cephenin hemen yanında. Orada arkadaşı kalmamış; büyükannesi ülkenin ortasındaki Poltava'ya sığınmış.",
-   "bakgrunn": "Hızlı satrançta (hurtigsjakk) her oyuncuya az süre veriliyor, yıldırımda (lynsjakk) daha da az. Şampiyona her yıl romjul'da, yani Noel ile yılbaşı arasında yapılıyor ve NRK'den canlı izlenebiliyor.",
-   "no": "Semen Mitusov er 20 år og kommer fra Ukraina. Han flyktet til Norge med moren sin i 2022. Nå spiller han sjakk for Norge i VM i Istanbul. Han gikk på en skole med sjakklinje i Bærum. Læreren hans var Simen Agdestein, som også har trent Magnus Carlsen. Semen snakker veldig godt norsk. Han studerer roboter og droner.",
-   "ord": [
-    {
-     "no": "flykte",
-     "klasse": "verb",
-     "tr": "kaçmak, sığınmak",
-     "setning": "Men da vi skulle flykte, var det viktig å finne et sted med en sjakkskole, forteller Mitusov.",
-     "form": "flykte",
-     "setning_tr": "«Ama kaçacağımız zaman satranç okulu olan bir yer bulmak önemliydi» diye anlatıyor Mitusov."
-    },
-    {
-     "no": "representere",
-     "klasse": "verb",
-     "tr": "temsil etmek",
-     "setning": "Nå skal den ukrainske flyktningen for første gang representere Norge i VM i hurtig- og lynsjakk.",
-     "form": "representere",
-     "setning_tr": "Şimdi Ukraynalı mülteci, hızlı ve yıldırım satranç dünya şampiyonasında ilk kez Norveç'i temsil edecek."
-    },
-    {
-     "no": "slektning",
-     "klasse": "subst",
-     "kjonn": "en",
-     "tr": "akraba",
-     "setning": "Semen Mitusov er glad for at verken han eller noen av slektningene lenger befinner seg i byen.",
-     "form": "slektningene",
-     "setning_tr": "Semen Mitusov, ne kendisi ne de akrabaları artık o şehirde olduğu için memnun."
-    },
-    {
-     "no": "forberedt",
-     "klasse": "adj",
-     "tr": "hazırlıklı",
-     "setning": "Jeg føler at jeg er godt forberedt, sier han beskjedent.",
-     "form": "forberedt",
-     "setning_tr": "«İyi hazırlandığımı hissediyorum» diyor alçakgönüllü bir sesle."
-    }
-   ],
-   "kilde": {
-    "navn": "NRK",
-    "url": "https://www.nrk.no/artikkel/ukraina-flyktningen-skal-spille-vm-for-norge-1536491",
-    "abonnement": false
-   },
-   "quiz": {
-    "q": "Semen Mitusov Norveç'i hangi sporda temsil ediyor?",
-    "svar": [
-     "Buz hokeyi",
-     "Satranç",
-     "Kayaklı koşu"
-    ],
-    "riktig": 1
-   },
-   "bilde": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/DGT_2010_digital_chess_clock.ajb.jpg/960px-DGT_2010_digital_chess_clock.ajb.jpg",
-    "kreditt": "Ajepbah",
-    "lisens": "CC BY-SA 3.0",
-    "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "side": "https://commons.wikimedia.org/wiki/File:DGT_2010_digital_chess_clock.ajb.jpg",
-    "alt": "Dijital bir satranç saati (arşiv)"
-   },
-   "publisert": "2026-12-25T22:24:35+01:00",
-   "eklendi": "2026-12-26T06:40:06+01:00"
-  },
-  {
-   "id": "2026-12-26-sms-svindel",
-   "seksjon": "norge",
-   "tema": "teknologi",
-   "tittel_tr": "Hastaneden çıktı, telefonuna «ödeme bilgini güncelle» mesajı geldi: Sahteydi",
-   "tittel_no": "Fikk falsk SMS etter time på sykehuset",
-   "tr": "20 yaşındaki bir kadın Vestfold'daki hastaneden eve döndü. Birkaç saat sonra sağlık kurumundan gelmiş gibi görünen bir SMS aldı: «Ödeme bilgilerinizi güncelleyin.» Kart bilgilerini yazdı, sayfa donunca dolandırıldığını anladı. Parayı çekmeye çalıştılar, ama bankanın güvenlik sistemi işlemi durdurdu. Banka kartını ve BankID'sini kapattı.\n\nMesaj, hastanelere SMS hizmeti veren Sveve şirketine yapılan siber saldırıyla aynı günlere denk geldi. NRK ikisi arasında bağlantı olduğuna dair bir onay alamadı; hastane de bunu ne doğruluyor ne yalanlıyor. Hastaneler şimdi hangi hastaların etkilendiğini araştırıyor ve bu kişilere kendileri ulaşacak. Agderposten'e göre etkilenenler arasında Sørlandet hastanesinin hastaları da var.\n\nHastanenin uyarısı net: Şifre, banka bilgisi ya da başka hassas bilgi SMS'teki bir linkten istenmez. Dolandırıcılık denemesi polise bildirilebilir. Helse Vest'e göre randevu, giriş ve ödeme mesajları bu saldırıdan etkilenmedi; sızan bilgiler dijital tedaviyle (e-behandling) ilgili.",
-   "bakgrunn": "Sveve'ye saldırı 19–20 Aralık'ta oldu, hastaneler bunu 25 Aralık'ta duyurdu. Şirketin müşterileri arasında belediyeler ve Kristiansand'daki Dyreparken de var. Şirket, saldırganların kendi sistemi üzerinden sahte SMS göndermesini engellediğini söylüyor.",
-   "no": "En kvinne på 20 år var på sykehuset. Etterpå fikk hun en SMS om betaling. Meldingen var falsk, men hun skrev inn kortnummeret sitt. Banken stoppet tyvene. Sykehuset sier at de aldri ber om passord eller bankinformasjon på SMS. Ikke trykk på lenker i slike meldinger. Pasienter som er rammet, får beskjed fra sykehuset.",
-   "ord": [
-    {
-     "no": "svindle",
-     "klasse": "verb",
-     "tr": "dolandırmak",
-     "setning": "Kort tid etter en time på Sykehuset Vestfold ble en ung kvinne forsøkt svindlet på SMS.",
-     "form": "svindlet",
-     "setning_tr": "Vestfold Hastanesi'ndeki randevusundan kısa süre sonra genç bir kadın SMS'le dolandırılmak istendi."
-    },
-    {
-     "no": "sperre",
-     "klasse": "verb",
-     "tr": "(kartı) kapatmak, bloke etmek",
-     "setning": "Rett før jeg klarte å sperre det, så hadde de prøvd å ta en utbetaling, men banken sitt svindlerprogram hadde stoppet det.",
-     "form": "sperre",
-     "setning_tr": "Tam kartı kapatmadan önce para çekmeyi denemişler, ama bankanın dolandırıcılık programı bunu durdurmuş."
-    },
-    {
-     "no": "lenke",
-     "klasse": "subst",
-     "kjonn": "en",
-     "tr": "link, bağlantı",
-     "setning": "De ber pasienter om ikke å oppgi passord, bankinformasjon eller andre sensitive personopplysninger gjennom lenker i SMS-meldinger.",
-     "form": "lenker",
-     "setning_tr": "Hastalardan, SMS'lerdeki linkler üzerinden şifre, banka bilgisi ya da başka hassas kişisel bilgi vermemelerini istiyorlar."
-    },
-    {
-     "no": "ramme",
-     "klasse": "verb",
-     "tr": "etkilemek, vurmak",
-     "setning": "Sykehuset Vestfold bekrefter at de er rammet av SMS-svindelforsøk.",
-     "form": "rammet",
-     "setning_tr": "Vestfold Hastanesi, SMS'le dolandırıcılık denemelerinden etkilendiğini doğruluyor."
-    }
-   ],
-   "kilde": {
-    "navn": "NRK",
-    "url": "https://www.nrk.no/artikkel/cecilie-20-ble-forsokt-svindlet-etter-sykehustime-1536946",
-    "abonnement": false
-   },
-   "quiz": {
-    "q": "Hastaneye göre SMS'teki linkten ne asla istenmez?",
-    "svar": [
-     "Randevuya gelip gelmeyeceğin",
-     "Şifre ve banka bilgisi",
-     "Hiçbiri, hepsi istenebilir"
-    ],
-    "riktig": 1
-   },
-   "ilgili": [
-    "2026-12-25-sveve-angrep",
-    "2026-12-24-datalekkasje"
-   ],
-   "bilde": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/S%C3%B8rlandet_Sykehus_Arendal_2.jpg/960px-S%C3%B8rlandet_Sykehus_Arendal_2.jpg",
-    "kreditt": "KEN",
-    "lisens": "CC BY 3.0",
-    "lisens_url": "https://creativecommons.org/licenses/by/3.0",
-    "side": "https://commons.wikimedia.org/wiki/File:S%C3%B8rlandet_Sykehus_Arendal_2.jpg",
-    "alt": "Arendal'daki Sørlandet hastanesi"
-   },
-   "publisert": "2026-12-25T18:39:40+01:00",
-   "eklendi": "2026-12-26T06:40:06+01:00"
-  },
-  {
-   "id": "2026-12-26-terrorsiktet-15",
-   "seksjon": "norge",
-   "tema": "krim",
-   "tittel_tr": "15 yaşındaki bir çocuk terör eylemi girişimi şüphesiyle tutuklandı",
-   "tittel_no": "15-åring er siktet for forsøk på terror",
-   "tr": "Sør-Øst polisi, terör eylemi girişimiyle suçlanan bir çocuğun yakalandığını doğruladı. NRK'ye göre çocuk 15 yaşında ve pazartesi günü mahkeme kararıyla tutuklandı. Güvenlik servisi PST soruşturmaya yardım ediyor.\n\nPolis de PST de çocuğun hangi ideolojiyle ilişkilendirildiğini söylemiyor. NRK avukatına henüz ulaşamadı. Suçlama, soruşturmanın sürdüğü anlamına geliyor; verilmiş bir mahkûmiyet yok.",
-   "bakgrunn": "PST kasımda Norveç'te terör girişimi olasılığını «mümkün»den «muhtemel»e yükseltti. Kripos ve PST son dönemde internette şiddeti yücelten gençlerin arttığını söyleyerek ailelere ve okullara dikkat çağrısı yapıyordu.",
-   "no": "Politiet har pågrepet en gutt på 15 år. Han er siktet for forsøk på en terrorhandling. Retten bestemte mandag at han skal sitte i varetekt. PST hjelper politiet med saken. Politiet sier ikke hvilken ideologi det handler om. Saken er fortsatt under etterforskning.",
-   "ord": [
-    {
-     "no": "siktet",
-     "klasse": "adj",
-     "tr": "suçlanan, şüpheli",
-     "setning": "Tenåringsgutt siktet for forsøk på terrorhandling",
-     "form": "siktet",
-     "setning_tr": "Ergen bir erkek çocuk terör eylemi girişimiyle suçlanıyor"
-    },
-    {
-     "no": "bekrefte",
-     "klasse": "verb",
-     "tr": "doğrulamak",
-     "setning": "PST bekrefter at de er involvert i etterforskingen.",
-     "form": "bekrefter",
-     "setning_tr": "PST, soruşturmada yer aldığını doğruluyor."
-    },
-    {
-     "no": "fare",
-     "klasse": "subst",
-     "kjonn": "en",
-     "tr": "tehlike, risk",
-     "setning": "PST oppjusterte i november faren for terrorforsøk i Norge fra «mulig» til «sannsynlig».",
-     "form": "faren",
-     "setning_tr": "PST kasımda Norveç'teki terör girişimi riskini «mümkün»den «muhtemel»e yükseltti."
-    }
-   ],
-   "kilde": {
-    "navn": "NRK",
-    "url": "https://www.nrk.no/artikkel/tenaringsgutt-siktet-for-forsok-pa-terrorhandling-1536944",
-    "abonnement": false
-   },
-   "quiz": {
-    "q": "PST kasımda terör girişimi olasılığını hangi düzeye çıkardı?",
-    "svar": [
-     "Muhtemel (sannsynlig)",
-     "Çok düşük",
-     "Kesin"
-    ],
-    "riktig": 0
-   },
-   "bilde": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Politidirektoratet_Norway.jpg/960px-Politidirektoratet_Norway.jpg",
-    "kreditt": "Photo: Kjetil Ree Architect: Ove Bang",
-    "lisens": "CC BY-SA 2.5",
-    "lisens_url": "https://creativecommons.org/licenses/by-sa/2.5",
-    "side": "https://commons.wikimedia.org/wiki/File:Politidirektoratet_Norway.jpg",
-    "alt": "Emniyet Müdürlüğü (Politidirektoratet), Oslo"
-   },
-   "publisert": "2026-12-25T18:47:25+01:00",
-   "eklendi": "2026-12-26T06:40:06+01:00"
-  },
-  {
-   "id": "2026-12-26-millionaer-arendal",
-   "seksjon": "agder",
-   "tema": "samfunn",
-   "yer": [
-    "arendal"
-   ],
-   "konular": [
-    "eglence"
-   ],
-   "tittel_tr": "Noel günü iki yeni milyoner: Østre Agder'den iki adama gecikmiş hediye",
-   "tittel_no": "To menn fra østre Agder ble millionærer 1. juledag",
-   "tr": "Østre Agder'den iki adam 25 Aralık'ta milyoner oldu, biri Arendal'dan. Agderposten buna «gecikmiş Noel hediyesi» diyor. Arendallı kazanan gazeteye «Biraz şoktayım» demiş. Şokta kim olmaz?",
-   "bakgrunn": "Haberin tamamı abonelere açık; açık bölümde hangi oyun olduğu yazmıyor. Norveç'te para ödüllü oyunları esas olarak devletin şirketi Norsk Tipping düzenliyor.",
-   "no": "To menn fra østre Agder fikk en fin overraskelse i jula. Begge ble millionærer 1. juledag. Den ene er fra Arendal. Han sier til avisen at han er litt i sjokk. Avisen kaller det en forsinket julegave.",
-   "ord": [
-    {
-     "no": "forsinket",
-     "klasse": "adj",
-     "tr": "gecikmiş",
-     "setning": "To menn fra østre Agder fikk en forsinket julegave 1. juledag.",
-     "form": "forsinket",
-     "setning_tr": "Østre Agder'den iki adam 25 Aralık'ta gecikmiş bir Noel hediyesi aldı."
-    },
-    {
-     "no": "julegave",
-     "klasse": "subst",
-     "kjonn": "en",
-     "tr": "Noel hediyesi",
-     "setning": "To menn fra østre Agder fikk en forsinket julegave 1. juledag.",
-     "form": "julegave",
-     "setning_tr": "Østre Agder'den iki adam 25 Aralık'ta gecikmiş bir Noel hediyesi aldı."
-    },
-    {
-     "no": "bli",
-     "klasse": "verb",
-     "tr": "olmak",
-     "setning": "De ble begge millionærer.",
-     "form": "ble",
-     "setning_tr": "İkisi de milyoner oldu."
-    }
-   ],
-   "kilde": {
-    "navn": "Agderposten",
-    "url": "https://www.agderposten.no/nyheter/n/9BEAj9/arendalitt-ble-millionaer-foerste-juledag-jeg-er-litt-i-sjokk",
-    "abonnement": true
-   },
-   "quiz": {
-    "q": "Østre Agder'den kaç kişi 25 Aralık'ta milyoner oldu?",
-    "svar": [
-     "Bir",
-     "İki",
-     "On iki"
-    ],
-    "riktig": 1
-   },
-   "bilde": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Pollen_4.jpg/960px-Pollen_4.jpg",
-    "kreditt": "KEN",
-    "lisens": "CC BY 3.0",
-    "lisens_url": "https://creativecommons.org/licenses/by/3.0",
-    "side": "https://commons.wikimedia.org/wiki/File:Pollen_4.jpg",
-    "alt": "Arendal, Pollen ve Trefoldighetskirken"
-   },
-   "publisert": "2026-12-25T20:36:45+01:00",
-   "eklendi": "2026-12-26T06:40:06+01:00"
-  },
-  {
-   "id": "2026-12-26-romjul-tur",
-   "seksjon": "agder",
-   "tema": "natur",
-   "yer": [
-    "arendal",
-    "grimstad",
-    "lillesand",
-    "tvedestrand",
-    "risor",
-    "froland"
-   ],
-   "tittel_tr": "Evde sıkıldınız mı? Romjul'da Agder'de ailece yapılabilecekler, çoğu bedava",
-   "tittel_no": "Dette kan familien gjøre i romjula",
-   "tr": "Romjul, yani Noel ile yılbaşı arasındaki günler başladı. Agderposten evde bunalan aileler için bir liste yaptı; en iyi yanı, çoğunun para istememesi.\n\nArendal'da stolpejakt var: haritaya bakıp doğadaki direkleri arıyorsunuz. Beş parkur 1 Ocak'a kadar açık. Yürüyüş için Arendal'da Hove, Spornes ve Bjellandstrand; Grimstad'da Groos ve Dømmesmoen; Risør'de Urheia ve Risørflekken; Lillesand'da Kaldvell; Tvedestrand'da Fagerhei, Heståsen ve Gjeving'deki kültür yolu; Froland'da Himmelsyna, Stimoen ve Frolands Verk öneriliyor. Hovden Fjellbad'ın yanındaki buz pisti de bedava, ışıkları 23.00'e kadar yanıyor.\n\nÜcretli seçenekler arasında Brokke'deki kayak merkezi var: hava izin verirse tatil boyunca her gün 10.00–16.00 arası açık. Deniz kenarındaki saunalar da bütün Noel boyunca çalışıyor; sonrasında buz gibi denize atlamak serbest, ama zorunlu değil.",
-   "bakgrunn": "Arendal'daki Myra buz pisti 25 Aralık'ta açıktı; belediye çok yağış olursa pistin kısa sürede kapanabileceğini söylüyor, gitmeden bakmakta yarar var. Norveç'te doğada yürümek herkese açık ve ücretsizdir; bu hakka «allemannsretten» denir.",
-   "no": "Mange vil ut på tur i romjula. I Arendal kan du gå på stolpejakt. Da leter du etter stolper i naturen med et kart. Fem turer er åpne til 1. januar. Det er gratis. Du kan også gå tur på Hove, på Dømmesmoen eller på Urheia. I Brokke kan du stå på ski, men det koster penger.",
-   "ord": [
-    {
-     "no": "åpen",
-     "klasse": "adj",
-     "tr": "açık",
-     "setning": "I Arendal er fem turer åpne frem til 1. januar.",
-     "form": "åpne",
-     "setning_tr": "Arendal'da beş parkur 1 Ocak'a kadar açık."
-    },
-    {
-     "no": "koste",
-     "klasse": "verb",
-     "tr": "(fiyatı) olmak, tutmak",
-     "setning": "Mens aktivitetene over krever inngangsbillett, finnes det også flere alternativer som ikke koster noe.",
-     "form": "koster",
-     "setning_tr": "Yukarıdaki etkinlikler giriş bileti isterken, hiç para tutmayan seçenekler de var."
-    },
-    {
-     "no": "lommebok",
-     "klasse": "subst",
-     "kjonn": "ei",
-     "tr": "cüzdan",
-     "setning": "Det er derfor ikke nødvendig å åpne lommeboka for å finne på noe 1. juledag.",
-     "form": "lommeboka",
-     "setning_tr": "Bu yüzden 25 Aralık'ta bir şeyler yapmak için cüzdanı açmak gerekmiyor."
-    },
-    {
-     "no": "klø",
-     "klasse": "verb",
-     "tr": "kaşınmak",
-     "setning": "Etter en rolig morgen klør det kanskje i små og stores kropper etter å komme seg ut av huset - om så bare for noen få timer.",
-     "form": "klør",
-     "setning_tr": "Sakin bir sabahtan sonra küçüğün de büyüğün de içi kıpır kıpır olabilir: birkaç saatliğine bile olsa evden çıkmak ister."
-    }
-   ],
-   "kilde": {
-    "navn": "Agderposten",
-    "url": "https://www.agderposten.no/nyheter/n/JnEARR/behov-for-en-luftetur-dette-kan-du-gjoere-med-familien-i-romjulen",
-    "abonnement": false
-   },
-   "quiz": {
-    "q": "Stolpejakt nedir?",
-    "svar": [
-     "Buz üstünde balık tutma",
-     "Haritayla doğadaki direkleri bulma",
-     "Kayakla atlama"
-    ],
-    "riktig": 1
-   },
-   "ilgili": [
-    "2026-12-24-apningstider-romjul",
-    "2026-12-24-bua-ski"
-   ],
-   "bilde": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Veien_fra_Stomn%C3%A5s_til_Furuly_-_panoramio.jpg/960px-Veien_fra_Stomn%C3%A5s_til_Furuly_-_panoramio.jpg",
-    "kreditt": "Espen Skibbuvollen",
-    "lisens": "CC BY 3.0",
-    "lisens_url": "https://creativecommons.org/licenses/by/3.0",
-    "side": "https://commons.wikimedia.org/wiki/File:Veien_fra_Stomn%C3%A5s_til_Furuly_-_panoramio.jpg",
-    "alt": "Agder'de orman yolu"
-   },
-   "publisert": "2026-12-25T09:37:21+01:00",
-   "eklendi": "2026-12-26T06:40:06+01:00"
-  },
-  {
-   "id": "2026-12-26-flyktninger-grimstad",
-   "seksjon": "agder",
-   "tema": "samfunn",
-   "yer": [
-    "grimstad",
-    "agder"
-   ],
-   "konular": [
-    "hak"
-   ],
-   "tittel_tr": "Grimstad 2027'de 50 mülteci alacak, ama 15 yaş altı refakatsiz çocuklara hayır dedi",
-   "tittel_no": "Grimstad sier ja til 50 flyktninger neste år",
-   "tr": "Grimstad belediye meclisi gelecek yıl 50 mülteci yerleştirmeyi kabul etti. GAT gazetesine göre meclis, 15 yaşından küçüklerin gönderilmesini istemiyor.\n\nGrimstad'dan 50 kişiyi isteyen, Entegrasyon ve Çeşitlilik Müdürlüğü IMDi. Bu sayının içinde refakatsiz, yani ailesi olmadan gelmiş beş çocuk da var. IMDi'nin listesinde Agder'in 2027 payı 510 kişi: Kristiansand'dan 120, Arendal'dan 60, Risør'den 18, Lillesand ve Tvedestrand'dan 10'ar kişi isteniyor.",
-   "bakgrunn": "IMDi 2027 için bütün ülkede 299 belediyeden toplam 8.680 mülteci yerleştirmesini istedi. Bu yıl sayı yaklaşık 10.500'dü. Son kararı belediye meclisleri verir: IMDi'nin istediği sayıyı kabul edebilir, azaltabilir ya da geri çevirebilirler. GAT'ın haberinin tamamı abonelere açık.",
-   "no": "Grimstad skal ta imot 50 flyktninger i 2027. Det har kommunestyret bestemt. Men kommunen vil ikke ha barn under 15 år som kommer alene. IMDi spør kommunene hvert år. Neste år trenger 8680 flyktninger et sted å bo. Agder er bedt om å ta imot 510 personer.",
-   "ord": [
-    {
-     "no": "ta imot",
-     "klasse": "uttrykk",
-     "tr": "kabul etmek, karşılamak",
-     "setning": "Kommunestyret sier ja til å ta imot 50 flyktninger neste år.",
-     "form": "ta imot",
-     "setning_tr": "Belediye meclisi gelecek yıl 50 mülteci kabul etmeye evet diyor."
-    },
-    {
-     "no": "ønske",
-     "klasse": "verb",
-     "tr": "istemek, dilemek",
-     "setning": "Men ingen under 15 år ønsker de å få tilsendt.",
-     "form": "ønsker",
-     "setning_tr": "Ama 15 yaşın altında kimsenin gönderilmesini istemiyorlar."
-    },
-    {
-     "no": "bosette",
-     "klasse": "verb",
-     "tr": "yerleştirmek",
-     "setning": "Integrerings- og mangfoldsdirektoratet (IMDi) ber kommunene bosette 8680 flyktninger i 2027.",
-     "form": "bosette",
-     "setning_tr": "IMDi, belediyelerden 2027'de 8.680 mülteci yerleştirmelerini istiyor."
-    },
-    {
-     "no": "nedgang",
-     "klasse": "subst",
-     "kjonn": "en",
-     "tr": "düşüş, azalma",
-     "setning": "Det er en liten nedgang fra årets nivå, men behovet er fortsatt høyt i historisk sammenheng.",
-     "form": "nedgang",
-     "setning_tr": "Bu yılın düzeyine göre küçük bir düşüş, ama ihtiyaç geçmişe bakınca hâlâ yüksek."
-    }
-   ],
-   "kilde": {
-    "navn": "Grimstad Adressetidende",
-    "url": "https://www.gat.no/nyheter/n/2v396B/vil-ikke-ta-imot-flyktninger-under-15-aar",
-    "abonnement": true
-   },
-   "quiz": {
-    "q": "Grimstad 2027'de kaç mülteci almayı kabul etti?",
-    "svar": [
-     "50",
-     "120",
-     "510"
-    ],
-    "riktig": 0
-   },
-   "ilgili": [
-    "2026-12-24-flyttegrense",
-    "2026-12-26-ema-familie"
-   ],
-   "bilde": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Grimstad_078.jpg/960px-Grimstad_078.jpg",
-    "kreditt": "Colliekar",
-    "lisens": "CC BY-SA 4.0",
-    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "side": "https://commons.wikimedia.org/wiki/File:Grimstad_078.jpg",
-    "alt": "Grimstad misafir limanı"
-   },
-   "publisert": "2026-12-22T17:45:00+01:00",
-   "eklendi": "2026-12-26T06:40:06+01:00"
-  },
-  {
-   "id": "2026-12-26-fyrverkeri-odderoya",
-   "seksjon": "agder",
-   "tema": "kultur",
-   "yer": [
-    "kristiansand"
-   ],
-   "tittel_tr": "Kristiansand'da yılbaşı havai fişekleri yine Odderøya'nın tepesinden",
-   "tittel_no": "Kristiansand sender opp fyrverkeri fra Odderøya",
-   "tr": "Kristiansand Belediyesi bu yıl da yılbaşı gecesi havai fişek gösterisi yapıyor. Fişekler tam gece yarısı Odderøya'nın tepesinden atılacak. Fædrelandsvennen'e göre gösteri belediyeye yaklaşık 125.000 krona mal oluyor.",
-   "bakgrunn": "Odderøya, şehir merkezinin hemen yanındaki eski askerî ada; bugün yürüyüş yolları ve kültür mekânlarıyla biliniyor. Haberin tamamı abonelere açık.",
-   "no": "Kristiansand kommune har fyrverkeri på nyttårsaften i år også. Rakettene blir sendt opp fra Odderøya. Det skjer klokka tolv om natten. Fyrverkeriet koster rundt 125.000 kroner.",
-   "ord": [
-    {
-     "no": "fyrverkeri",
-     "klasse": "subst",
-     "kjonn": "et",
-     "tr": "havai fişek",
-     "setning": "Kristiansand kommune bruker rundt 125.000 kroner på årets nyttårsfyrverkeri.",
-     "form": "nyttårsfyrverkeri",
-     "setning_tr": "Kristiansand Belediyesi bu yılki yılbaşı havai fişeklerine yaklaşık 125.000 kron harcıyor."
-    },
-    {
-     "no": "midnatt",
-     "klasse": "subst",
-     "kjonn": "en",
-     "tr": "gece yarısı",
-     "setning": "Ved midnatt skytes det opp fra toppen av Odderøya.",
-     "form": "midnatt",
-     "setning_tr": "Gece yarısı Odderøya'nın tepesinden atış yapılacak."
-    },
-    {
-     "no": "bruke",
-     "klasse": "verb",
-     "tr": "harcamak, kullanmak",
-     "setning": "Kristiansand kommune bruker rundt 125.000 kroner på årets nyttårsfyrverkeri.",
-     "form": "bruker",
-     "setning_tr": "Kristiansand Belediyesi bu yılki yılbaşı havai fişeklerine yaklaşık 125.000 kron harcıyor."
-    }
-   ],
-   "kilde": {
-    "navn": "Fædrelandsvennen",
-    "url": "https://www.fvn.no/nyheter/lokalt/n/GPQgB9/fortsetter-med-nyttaarsfyrverkeri-fra-odderoeya",
-    "abonnement": true
-   },
-   "quiz": {
-    "q": "Kristiansand'ın yılbaşı havai fişekleri nereden atılacak?",
-    "svar": [
-     "Dyreparken",
-     "Kvadraturen",
-     "Odderøya"
-    ],
-    "riktig": 2
-   },
-   "ilgili": [
-    "2026-12-23-fyrverkeri"
-   ],
-   "bilde": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Odder%C3%B8ya_-_Kristiansand%2C_Norway_2021-08-12_%2801%29.jpg/960px-Odder%C3%B8ya_-_Kristiansand%2C_Norway_2021-08-12_%2801%29.jpg",
-    "kreditt": "Ryan Hodnett",
-    "lisens": "CC BY-SA 4.0",
-    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "side": "https://commons.wikimedia.org/wiki/File:Odder%C3%B8ya_-_Kristiansand,_Norway_2021-08-12_(01).jpg",
-    "alt": "Kristiansand'daki Odderøya'nın kıyısı (arşiv, 2021)"
-   },
-   "publisert": "2026-12-25T19:30:01+01:00",
-   "eklendi": "2026-12-26T06:40:06+01:00"
-  },
-  {
-   "id": "2026-12-26-vinterplan-risor",
-   "seksjon": "agder",
-   "tema": "trafikk",
-   "yer": [
-    "risor"
-   ],
-   "tittel_tr": "Risør'de buzlu kaldırım kavgasına son: Belediye ve esnaftan ortak kış planı",
-   "tittel_no": "Risør har en ny plan for vinteren",
-   "tr": "Risør merkezinde kış demek, kar yığınları, kaygan kaldırımlar ve «burayı kim temizleyecek?» tartışması demekti. Belediye ile merkezdeki işletmeler şimdi ortak bir plan üzerinde anlaştı. Aust-Agder Blad'a göre plan, masrafın paylaşılmasını ve yeni kuralları içeriyor.",
-   "bakgrunn": "Risør'ün dar sokaklarında ve ahşap evlerinin arasında kar küremek zor. Yeni kuralların ayrıntısı haberin abonelere açık bölümünde; bu yüzden burada yazmıyoruz.",
-   "no": "Det kan være glatt på fortauene i Risør om vinteren. Mange har kranglet om hvem som skal måke snøen. Nå har kommunen og bedriftene i sentrum laget en felles plan. De skal dele på kostnadene. Det kommer også nye regler.",
-   "ord": [
-    {
-     "no": "fortau",
-     "klasse": "subst",
-     "kjonn": "et",
-     "tr": "kaldırım",
-     "setning": "Etter flere vintre med brøytekanter, glatte fortau og krangel om ansvarsfordeling, er Risør kommune og sentrumsaktørene nå klare med en felles plan for vinteren.",
-     "form": "fortau",
-     "setning_tr": "Kar yığınları, kaygan kaldırımlar ve sorumluluk tartışmasıyla geçen birkaç kıştan sonra Risør Belediyesi ve merkezdeki işletmeler kış için ortak bir planla hazır."
-    },
-    {
-     "no": "glatt",
-     "klasse": "adj",
-     "tr": "kaygan",
-     "setning": "Etter flere vintre med brøytekanter, glatte fortau og krangel om ansvarsfordeling, er Risør kommune og sentrumsaktørene nå klare med en felles plan for vinteren.",
-     "form": "glatte",
-     "setning_tr": "Kar yığınları, kaygan kaldırımlar ve sorumluluk tartışmasıyla geçen birkaç kıştan sonra Risør Belediyesi ve merkezdeki işletmeler kış için ortak bir planla hazır."
-    },
-    {
-     "no": "felles",
-     "klasse": "adj",
-     "tr": "ortak",
-     "setning": "Etter flere vintre med brøytekanter, glatte fortau og krangel om ansvarsfordeling, er Risør kommune og sentrumsaktørene nå klare med en felles plan for vinteren.",
-     "form": "felles",
-     "setning_tr": "Kar yığınları, kaygan kaldırımlar ve sorumluluk tartışmasıyla geçen birkaç kıştan sonra Risør Belediyesi ve merkezdeki işletmeler kış için ortak bir planla hazır."
-    }
-   ],
-   "kilde": {
-    "navn": "Aust Agder Blad",
-    "url": "https://www.austagderblad.no/spleiselag-og-nye-regler-skal-redde-vinteren-i-risor/s/80-6-21093",
-    "abonnement": true
-   },
-   "quiz": {
-    "q": "Risør'deki ortak plan ne için?",
-    "svar": [
-     "Yaz festivali",
-     "Kışın kar ve buz",
-     "Yeni otopark"
-    ],
-    "riktig": 1
-   },
-   "bilde": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Ris%C3%B8r_april_2023_%282%29.jpg/960px-Ris%C3%B8r_april_2023_%282%29.jpg",
-    "kreditt": "Peulle",
-    "lisens": "CC BY 4.0",
-    "lisens_url": "https://creativecommons.org/licenses/by/4.0",
-    "side": "https://commons.wikimedia.org/wiki/File:Ris%C3%B8r_april_2023_(2).jpg",
-    "alt": "Risør ve takımadalar (2023)"
-   },
-   "publisert": "2026-12-25T16:00:00+01:00",
-   "eklendi": "2026-12-26T06:40:06+01:00"
-  },
-  {
-   "id": "2026-12-26-eurospar-gjerstad",
-   "seksjon": "agder",
-   "tema": "samfunn",
-   "yer": [
-    "gjerstad"
-   ],
-   "konular": [
-    "eglence",
-    "is"
-   ],
-   "tittel_tr": "Müşteri sordu: «Denizatı var mı?» Gjerstad'ın ünlü marketinde genç olmak",
-   "tittel_no": "«Har dere sjøhest?» Unge på jobb i kjent butikk",
-   "tr": "Brokelandsheia'daki Eurospar'da bir müşteri 16 yaşındaki Ronja Eriksen-Solli'ye denizatı satıp satmadıklarını sormuş. Ronja biraz duraksamış, sonra «Yok, ama belki sizin için bulabiliriz» demiş. Müşteri gitmiş, konu da kapanmış.\n\nE18 kenarındaki bu market, yaklaşık 2.500 nüfuslu Gjerstad'ın en büyük işyerlerinden. Maaş listesinde 94 kişi var, 40 kadarı 23 yaşından küçük. Yirmi yaşındaki Agathe Samuelsen Moe ile Evelina Wester artık Bergen ve Oslo'da üniversitede okuyor, ama her tatilde kasaya geri dönüyorlar. Marketin eğlence komitesi de onlardan soruluyor. Agathe başladığında bölgeden kimseyi tanımıyormuş; bugün iyi arkadaşlarının bir kısmı oradan.\n\nMarketi Solstad kardeşler işletiyor. Tore Solstad'ın videolarını Facebook'ta 150.000 kadar kişi izliyor, sloganları «Biz tersini yaparız». Ciro 2016'da 86 milyon krondu, şimdi 230 milyon.",
-   "bakgrunn": "Norveç'te lise ve üniversite öğrencilerinin akşam, hafta sonu ve tatillerde çalışması çok yaygın; buna «deltidsjobb» ya da «ekstrajobb» denir. Haberdeki gençlerin anlattığı gibi, iş yalnızca para değil, çevre edinmenin ve dili kullanmanın da bir yolu.",
-   "no": "På Brokelandsheia i Gjerstad ligger en kjent butikk. 94 personer jobber der, og rundt 40 av dem er under 23 år. En kunde spurte om de solgte sjøhest! Det gjorde de ikke. Agathe og Evelina studerer nå i Bergen og Oslo. Men de jobber i butikken når de har ferie. De sier at de har fått mange venner der.",
-   "ord": [
-    {
-     "no": "sliten",
-     "klasse": "adj",
-     "tr": "yorgun",
-     "setning": "Man blir jo sliten etter åtte timer, men det er masse gøy, sier de.",
-     "form": "sliten",
-     "setning_tr": "«Sekiz saatten sonra insan yoruluyor tabii, ama çok eğlenceli» diyorlar."
-    },
-    {
-     "no": "trives",
-     "klasse": "verb",
-     "tr": "keyfi yerinde olmak, kendini iyi hissetmek",
-     "setning": "Vi trives, og det synes nok også, kanskje derfor så mange som spør oss hvordan det er å jobbe her, sier Evelina Wester.",
-     "form": "trives",
-     "setning_tr": "«Burada keyfimiz yerinde, herhâlde belli de oluyor; belki bu yüzden herkes burada çalışmanın nasıl olduğunu soruyor» diyor Evelina Wester."
-    },
-    {
-     "no": "kunde",
-     "klasse": "subst",
-     "kjonn": "en",
-     "tr": "müşteri",
-     "setning": "Så gikk kunden, og det ble ikke mer snakk om det.",
-     "form": "kunden",
-     "setning_tr": "Sonra müşteri gitti, konu da kapandı."
-    },
-    {
-     "no": "gøy",
-     "klasse": "adj",
-     "tr": "eğlenceli",
-     "setning": "Man blir jo sliten etter åtte timer, men det er masse gøy, sier de.",
-     "form": "gøy",
-     "setning_tr": "«Sekiz saatten sonra insan yoruluyor tabii, ama çok eğlenceli» diyorlar."
-    }
-   ],
-   "kilde": {
-    "navn": "Aust Agder Blad",
-    "url": "https://www.austagderblad.no/hektisk-og-morsomt-mange-som-spor-hvordan-det-er-a-jobbe-her/s/80-6-23448",
-    "abonnement": false
-   },
-   "quiz": {
-    "q": "Bir müşteri Eurospar'da ne satın almak istedi?",
-    "svar": [
-     "Denizatı",
-     "Timsah",
-     "Penguen"
-    ],
-    "riktig": 0
-   },
-   "bilde": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Meny_Supermarket%2C_Bergen_Storsenter_%28shopping_mall%29%2C_Bergen%2C_Norway%2C_2017-10-31_cereals_etc.jpg/960px-Meny_Supermarket%2C_Bergen_Storsenter_%28shopping_mall%29%2C_Bergen%2C_Norway%2C_2017-10-31_cereals_etc.jpg",
-    "kreditt": "Wolfmann",
-    "lisens": "CC BY-SA 4.0",
-    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "side": "https://commons.wikimedia.org/wiki/File:Meny_Supermarket,_Bergen_Storsenter_(shopping_mall),_Bergen,_Norway,_2017-10-31_cereals_etc.jpg",
-    "alt": "Meny marketinde raflar, Bergen"
-   },
-   "publisert": "2026-12-26T06:00:00+01:00",
-   "eklendi": "2026-12-26T06:40:06+01:00"
-  },
-  {
-   "id": "2026-12-26-kyiv-angrep",
-   "seksjon": "verden",
-   "tema": "krig",
-   "tittel_tr": "Noel ateşkesi bitti, bir saat sonra Kyiv'de patlamalar: En az 11 yaralı",
-   "tittel_no": "Nye angrep mot Kyiv etter våpenhvilen",
-   "tr": "Rusya ile Ukrayna arasındaki iki günlük Noel ateşkesi cuma akşamı Norveç saatiyle 22.00'de sona erdi. Yaklaşık bir saat sonra Kyiv'de patlamalar duyuldu. Yerel makamlara göre Rusya'nın füze saldırısında en az 11 kişi yaralandı.\n\nBelediye Başkanı Vitali Kliçko, önemli bir altyapı tesisinin ve bir apartmanın vurulduğunu, şehrin bir bölümünde suların kesildiğini söyledi. Gece 02.15 sularında yeni bir saldırı daha bildirildi.\n\nAnlaşmaya göre iki kısa ateşkes daha var: 31 Aralık–2 Ocak ve 6–8 Ocak. Ukrayna ve Avrupalı müttefikleri bunların tek ve kesintisiz bir araya dönüştürülmesini istemişti.",
-   "bakgrunn": "Bu, bayram dönemi için kararlaştırılan üç ayrı ateşkesin ilkiydi; çarşamba günü başlamıştı. Devlet Başkanı Zelenskyj, iki günlük üç ara yerine tek uzun bir ara önermişti.",
-   "no": "Våpenhvilen mellom Russland og Ukraina sluttet fredag kveld. En time senere kom det nye angrep mot Kyiv. Minst elleve personer ble skadd. En boligblokk ble truffet. Noen deler av byen mangler vann. Den neste våpenhvilen starter 31. desember.",
-   "ord": [
-    {
-     "no": "våpenhvile",
-     "klasse": "subst",
-     "kjonn": "en",
-     "tr": "ateşkes",
-     "setning": "Den neste våpenhvilen vil være fra 31. desember til 2. januar, og den siste fra 6. til 8. januar.",
-     "form": "våpenhvilen",
-     "setning_tr": "Bir sonraki ateşkes 31 Aralık–2 Ocak, sonuncusu 6–8 Ocak arasında olacak."
-    },
-    {
-     "no": "treffe",
-     "klasse": "verb",
-     "tr": "vurmak, isabet etmek",
-     "setning": "Ifølge Klitsjko skal kritisk infrastruktur og en boligbygning være truffet.",
-     "form": "truffet",
-     "setning_tr": "Kliçko'ya göre kritik altyapı ve bir apartman vuruldu."
-    },
-    {
-     "no": "skadd",
-     "klasse": "adj",
-     "tr": "yaralı",
-     "setning": "Minst elleve personer er skadd i russisk rakettangrep mot Kyiv natt til lørdag, opplyser lokale myndigheter.",
-     "form": "skadd",
-     "setning_tr": "Yerel makamların bildirdiğine göre cumartesiye bağlanan gece Rusya'nın Kyiv'e füze saldırısında en az on bir kişi yaralandı."
-    }
-   ],
-   "kilde": {
-    "navn": "NRK",
-    "url": "https://www.nrk.no/artikkel/nye-angrep-mot-kyiv-etter-at-julevapenhvilen-gikk-ut-1536954",
-    "abonnement": false
-   },
-   "quiz": {
-    "q": "Bir sonraki ateşkes ne zaman başlıyor?",
-    "svar": [
-     "27 Aralık",
-     "31 Aralık",
-     "6 Ocak"
-    ],
-    "riktig": 1
-   },
-   "ilgili": [
-    "2026-12-25-ukraina-vapenhvile-slutt",
-    "2026-12-24-ukraina-forlenge"
-   ],
-   "bilde": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Independence_square%2C_Kiev%2C_Ukraine.jpg/960px-Independence_square%2C_Kiev%2C_Ukraine.jpg",
-    "kreditt": "Noobuster007",
-    "lisens": "CC BY-SA 3.0",
-    "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "side": "https://commons.wikimedia.org/wiki/File:Independence_square,_Kiev,_Ukraine.jpg",
-    "alt": "Kyiv'deki Bağımsızlık Meydanı (arşiv, savaştan önce)"
-   },
-   "publisert": "2026-12-25T23:27:04+01:00",
-   "eklendi": "2026-12-26T06:40:06+01:00"
-  },
-  {
-   "id": "2026-12-26-nord-kypros",
-   "seksjon": "verden",
-   "tema": "politikk",
-   "tittel_tr": "Kuzey Kıbrıs'ta birleşmeyi destekleyen partiler hükümet kuruyor",
-   "tittel_no": "Ny regjering på Nord-Kypros vil samle øya",
-   "tr": "Kuzey Kıbrıs'ta adanın yeniden birleşmesini destekleyen partiler hükümet kurmak için anlaştı. Haberi, başbakan olması beklenen CTP lideri Sıla Usar İncirli duyurdu. CTP, 6 Aralık seçiminde meclisteki sandalyelerin yarısını kazanmıştı; şimdi sosyal demokrat TDP'nin üç temsilcisiyle anlaştı.\n\nHaberde bu değişikliğin, adanın birleşmesi için yeni görüşmeler umudu doğurduğu belirtiliyor. Son barış süreci dokuz yıl önce sonuçsuz kalmıştı.",
-   "bakgrunn": "Kıbrıs 1974'ten beri bölünmüş durumda: Yunanistan'daki cuntanın yandaşlarının yaptığı darbeden sonra Türkiye adanın kuzeyine asker çıkardı. Kuzey Kıbrıs'ı ayrı bir devlet olarak yalnızca Türkiye tanıyor.",
-   "no": "Kypros er en delt øy. På Nord-Kypros skal noen partier danne en ny regjering. Partiene vil at øya skal bli samlet igjen. CTP vant halvparten av plassene i valget 6. desember. Nå håper mange på nye samtaler. De siste samtalene stoppet for ni år siden.",
-   "ord": [
-    {
-     "no": "danne",
-     "klasse": "verb",
-     "tr": "kurmak, oluşturmak",
-     "setning": "Partier som støtter et gjenforent Kypros, er enige om å danne en ny regjering på Nord-Kypros etter valget.",
-     "form": "danne",
-     "setning_tr": "Yeniden birleşmiş bir Kıbrıs'ı destekleyen partiler, seçimden sonra Kuzey Kıbrıs'ta yeni bir hükümet kurmakta anlaştı."
-    },
-    {
-     "no": "regjering",
-     "klasse": "subst",
-     "kjonn": "en",
-     "tr": "hükümet",
-     "setning": "Partier som støtter et gjenforent Kypros, er enige om å danne en ny regjering på Nord-Kypros etter valget.",
-     "form": "regjering",
-     "setning_tr": "Yeniden birleşmiş bir Kıbrıs'ı destekleyen partiler, seçimden sonra Kuzey Kıbrıs'ta yeni bir hükümet kurmakta anlaştı."
-    },
-    {
-     "no": "halvpart",
-     "klasse": "subst",
-     "kjonn": "en",
-     "tr": "yarı, yarısı",
-     "setning": "Partiet vant halvparten av plassene i valget på nytt parlament i Nord-Kypros 6. desember.",
-     "form": "halvparten",
-     "setning_tr": "Parti, 6 Aralık'ta Kuzey Kıbrıs'taki yeni meclis seçiminde sandalyelerin yarısını kazandı."
-    }
-   ],
-   "kilde": {
-    "navn": "VG",
-    "url": "https://www.vg.no/nyheter/i/2v3xnB/nord-kypros-faar-regjering-som-stoetter-gjenforening",
-    "abonnement": false
-   },
-   "quiz": {
-    "q": "Kıbrıs hangi yıldan beri bölünmüş durumda?",
-    "svar": [
-     "1960",
-     "1974",
-     "1990"
-    ],
-    "riktig": 1
-   },
-   "bilde": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Kyrenia_Gate_at_North_Nicosia.jpg/960px-Kyrenia_Gate_at_North_Nicosia.jpg",
-    "kreditt": "ToprakM",
-    "lisens": "CC BY 4.0",
-    "lisens_url": "https://creativecommons.org/licenses/by/4.0",
-    "side": "https://commons.wikimedia.org/wiki/File:Kyrenia_Gate_at_North_Nicosia.jpg",
-    "alt": "Lefkoşa'nın kuzeyindeki tarihî Girne Kapısı (arşiv)"
-   },
-   "publisert": "2026-12-25T21:02:18+01:00",
-   "eklendi": "2026-12-26T06:40:06+01:00"
-  },
-  {
-   "id": "2026-12-26-varmerekord-2027",
-   "seksjon": "verden",
-   "tema": "vaer",
-   "tittel_tr": "2027 bütün sıcaklık rekorlarını kırabilir: «Büyük bir sıçrama olacak»",
-   "tittel_no": "2027 kan bli det varmeste året noen gang",
-   "tr": "İklim araştırmacıları 2027'nin ölçülmüş en sıcak yıl olmasını bekliyor. İngiltere'nin meteoroloji kurumu Met Office'e göre dünya, sanayi öncesi dönemden 1,70 derece daha sıcak olacak. Rekor şimdi 1,55 dereceyle 2024'te. Met Office'in en düşük tahmini bile (1,58) bu rekorun üstünde. Norveçli iklim araştırmacısı Bjørn Samset bunu «çok büyük bir sıçrama» diye niteliyor; rekorlar normalde küçük adımlarla kırılıyor.\n\nBunun iki nedeni var: küresel ısınma ve El Niño, yani Pasifik Okyanusu'nun yüzeyini ısıtan doğal hava olayı. NRK'ye göre bugünkü El Niño şimdiye kadar ölçülenlerin en güçlüsü. Kasımda dünya ortalaması 12 gün üst üste 2 derecenin üstünde kaldı.\n\nEtkileri şimdiden görülüyor. Brezilya Amazonları'nda kasımda 20.000'den fazla yangın çıktı, geçen yıldan yüzde 150 fazla. Ekvador ve Peru olağanüstü hâl ilan etti. Samset'e göre 50 milyona yakın insan, 2027'de açlık tehlikesi yüksek olan bölgelerde yaşıyor.",
-   "bakgrunn": "El Niño birkaç yılda bir geliyor ve hemen her yerde havayı değiştiriyor; en sıcak yıl genelde başladığı yılın ertesi oluyor. Paris Anlaşması'nda ülkeler ısınmayı uzun vadede 2 derecenin epey altında, mümkünse 1,5 derecede tutmayı hedeflemişti. Tek bir sıcak yıl, bu hedefin kesin olarak aşıldığı anlamına gelmiyor.",
-   "no": "Forskere tror at 2027 blir det varmeste året vi har målt. I dag er 2024 rekordåret. Verden blir varmere fordi klimaet endrer seg. I tillegg har vi en sterk El Niño nå. El Niño gjør vannet i Stillehavet varmere. Da endrer været seg i hele verden. Noen land får tørke, andre får mye regn. Forskerne er bekymret for mangel på mat.",
-   "ord": [
-    {
-     "no": "vente",
-     "klasse": "verb",
-     "tr": "beklemek",
-     "setning": "Den pågående El Niño ventes å ta slutt i mai/juni neste år.",
-     "form": "ventes",
-     "setning_tr": "Süren El Niño'nun gelecek yıl mayıs–haziranda sona ermesi bekleniyor."
-    },
-    {
-     "no": "hopp",
-     "klasse": "subst",
-     "kjonn": "et",
-     "tr": "sıçrama, atlayış",
-     "setning": "Det vil være et voldsomt hopp, sier klimaforsker Bjørn Samset ved Cicero.",
-     "form": "hopp",
-     "setning_tr": "«Çok büyük bir sıçrama olacak» diyor Cicero'dan iklim araştırmacısı Bjørn Samset."
-    },
-    {
-     "no": "tørke",
-     "klasse": "subst",
-     "kjonn": "en",
-     "tr": "kuraklık",
-     "setning": "Tørke i Amazonas førte i november til over 20.000 branner i den brasilianske delen av regnskogen, ifølge Brasils nasjonale instituttet for romforskning (INPE).",
-     "form": "Tørke",
-     "setning_tr": "Brezilya uzay araştırmaları enstitüsü INPE'ye göre Amazon'daki kuraklık, kasımda yağmur ormanının Brezilya bölümünde 20.000'den fazla yangına yol açtı."
-    }
-   ],
-   "kilde": {
-    "navn": "NRK",
-    "url": "https://www.nrk.no/artikkel/venter-at-2027-sprenger-varmerekorder-1535972",
-    "abonnement": false
-   },
-   "quiz": {
-    "q": "Şimdiye kadar ölçülmüş en sıcak yıl hangisi?",
-    "svar": [
-     "2016",
-     "2020",
-     "2024"
-    ],
-    "riktig": 2
-   },
-   "bilde": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Brann_ved_Randselva_i_Ringerike%2C_2025_%282%29.jpg/960px-Brann_ved_Randselva_i_Ringerike%2C_2025_%282%29.jpg",
-    "kreditt": "Ssu",
-    "lisens": "CC BY-SA 4.0",
-    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "side": "https://commons.wikimedia.org/wiki/File:Brann_ved_Randselva_i_Ringerike,_2025_(2).jpg",
-    "alt": "Norveç’te orman üzerinde yangın dumanı (Ringerike, 2025)"
-   },
-   "publisert": "2026-12-25T20:27:58+01:00",
-   "eklendi": "2026-12-26T06:40:06+01:00"
-  }
- ]
+  ]
 }
