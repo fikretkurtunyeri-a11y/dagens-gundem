@@ -71,16 +71,12 @@
       "etki": {
         "sorular": [
           {
-            "s": "Kimler için geçerli?",
-            "c": "Evlerin ve yazlıkların (hytte) elektrik tüketimi için. İşletmeler kapsam dışında. Elhub'a göre siparişi, elektrik faturasını alan ve Elhub Min side sayfasında sayacına erişimi olan kişi verebiliyor."
-          },
-          {
             "s": "2026'da Norgespris'im vardı, devam eder mi?",
             "c": "Hayır, kendiliğinden devam etmiyor. 2027 için yeniden sipariş vermek gerekiyor."
           },
           {
             "s": "Ne zaman, nereden sipariş veriliyor?",
-            "c": "Sipariş 5 Ocak 2027 saat 09.00'da Elhub Min side'da açılıyor. 5–20 Ocak arasında verilen siparişte fiyat 1 Ocak'tan itibaren geçerli. 20 Ocak'tan sonra verilen sipariş ise verildiği günden başlıyor."
+            "c": "Sipariş 5 Ocak 2027 saat 09.00'da Elhub Min side'da açılıyor. 5–20 Ocak arasında verilen siparişte fiyat 1 Ocak'tan itibaren geçerli. 20 Ocak'tan sonra verilen sipariş ise verildiği günden başlıyor. Elhub'a göre siparişi, elektrik faturasını alan ve Min side sayfasında sayacına erişimi olan kişi verebiliyor. Anlaşma evlerin ve yazlıkların (hytte) tüketimi için; işletmeler kapsam dışında."
           },
           {
             "s": "Ne kadar ve ne kadar süre bağlıyor?",
@@ -178,8 +174,8 @@
             "c": "Listede çocuk eki için artış var: 38 krondan 39 krona. Artış hem şu anda ödeme alanlar hem de 1 Ocak'tan sonra başvurusu kabul edilenler için geçerli."
           },
           {
-            "s": "Tiltakspenger kimler için?",
-            "c": "NAV'a göre bir iş piyasası önlemine (arbeidsmarkedstiltak) katılan ve 18 yaşını geçmiş kişilerin hakkı olabiliyor. Kvalifiseringsprogrammet'e katılanlar, NAV'dan başka bir ödeme alanlar ya da önlem sırasında çalışan olarak maaş alanlar kapsam dışında. Yeni tutar günde 327 kron, çocuk eki 58 kron; şu anki tutarlar 312 ve 56 kron."
+            "s": "Tiltakspenger ne kadar oluyor, şartları ne?",
+            "c": "Yeni tutar günde 327 kron, çocuk eki 58 kron; şu anki tutarlar 312 ve 56 kron. NAV'a göre bir iş piyasası önlemine (arbeidsmarkedstiltak) katılan ve 18 yaşını geçmiş kişilerin hakkı olabiliyor. Kvalifiseringsprogrammet'e katılanlar, NAV'dan başka bir ödeme alanlar ya da önlem sırasında çalışan olarak maaş alanlar kapsam dışında."
           },
           {
             "s": "Çocuk bakımı desteği herkese mi?",
@@ -432,12 +428,8 @@
       "etki": {
         "sorular": [
           {
-            "s": "Kimler için geçerli?",
-            "c": "Tarım, bahçe ve sera işlerinde çalışanlar için, 22 Aralık 2026'dan itibaren. Tutarlar 16 yaşından küçükler ve 70 yaşından büyükler için geçerli değil; onların ücreti anlaşmayla belirleniyor."
-          },
-          {
             "s": "Kadrolu çalışanın en düşük saat ücreti ne kadar?",
-            "c": "Vasıfsız çalışan için 193,30 kron, 18 yaşından küçükler için 162,90 kron. Meslek belgesi olan çalışana saatte 14,50 kron ek ödeniyor."
+            "c": "Vasıfsız çalışan için 193,30 kron, 18 yaşından küçükler için 162,90 kron. Meslek belgesi olan çalışana saatte 14,50 kron ek ödeniyor. Tutarlar 22 Aralık 2026'dan itibaren geçerli. 16 yaşından küçüklerin ve 70 yaşından büyüklerin ücreti ise anlaşmayla belirleniyor."
           },
           {
             "s": "Mevsimlik işçiysem?",
@@ -693,16 +685,12 @@
       "etki": {
         "sorular": [
           {
-            "s": "Hangi aileleri ilgilendiriyor?",
-            "c": "Tvedestrand barneskole'nin SFO'sunu kullananları ve çocuğu Bronsbu, Holt ya da Lyngbakken belediye kreşine giden aileleri."
-          },
-          {
             "s": "SFO'da ne, ne zaman değişiyor?",
-            "c": "1 Nisan 2027'den itibaren SFO 07.30–16.00 arasında açık. Tatil SFO'sunun günlük ücreti aynı gün 300 krondan 400 krona çıkıyor. SFO her yıl paskalya tatilinde kapalı olacak."
+            "c": "1 Nisan 2027'den itibaren Tvedestrand barneskole'nin SFO'su 07.30–16.00 arasında açık. Tatil SFO'sunun günlük ücreti aynı gün 300 krondan 400 krona çıkıyor. SFO her yıl paskalya tatilinde kapalı olacak."
           },
           {
             "s": "Kreş hangi günler kapalı olacak?",
-            "c": "Planlama günleri yılda 5'ten 7'ye çıkıyor. Tarihler henüz belli değil; belediye, kreşlerin tarihleri en kısa sürede duyuracağını yazıyor."
+            "c": "Bronsbu, Holt ve Lyngbakken belediye kreşlerinde planlama günleri yılda 5'ten 7'ye çıkıyor. Tarihler henüz belli değil; belediye, kreşlerin tarihleri en kısa sürede duyuracağını yazıyor."
           }
         ],
         "kaynaklar": [
@@ -722,7 +710,7 @@
       "tema": "okonomi",
       "tittel_tr": "Grimstad: Belediye konutlarının aralık kira faturaları hatalı",
       "tittel_no": "Feil på husleiefaktura i Grimstad",
-      "tr": "Grimstad belediyesi, belediye konutları ve 24 saat bakımlı konutlar için gönderilen aralık kira faturalarında hata olduğunu açıkladı. Faturalardaki KID numarası yanlış; bu yüzden normal yoldan ödenemiyor ve AvtaleGiro (otomatik ödeme) çalışmıyor. Belediye, doğru KID numaralı yeni faturaların 21 Aralık'ta gönderileceğini duyurdu.",
+      "tr": "Grimstad belediyesi, belediye konutları ve 24 saat bakımlı konutlar (heldøgns omsorgsbolig) için gönderilen aralık kira faturalarında hata olduğunu açıkladı. Faturalardaki KID numarası yanlış; bu yüzden normal yoldan ödenemiyor ve AvtaleGiro (otomatik ödeme) çalışmıyor. Belediye, doğru KID numaralı yeni faturaların 21 Aralık'ta gönderileceğini duyurdu.",
       "bakgrunn": "KID, ödemenin kime ve neye ait olduğunu gösteren numaradır; yanlışsa ödeme doğru yere ulaşmaz. Belediyeye göre hata ve gecikme, yeni bir bilgisayar sistemine geçişten kaynaklanıyor. Belediye konutunda oturanlar arasında mülteciler de olabiliyor. Sorusu olanlar belediyenin sayfasından iletişim bilgilerini bulabilir.",
       "no": "Noen som bor i kommunal bolig i Grimstad, har fått feil faktura. KID-nummeret på fakturaen for desember er feil. Derfor kan de ikke betale på vanlig måte. AvtaleGiro virker heller ikke. Kommunen sender ut nye fakturaer med riktig nummer.",
       "ord": [
@@ -785,10 +773,6 @@
       "eklendi": "2026-12-23T06:35:49+01:00",
       "etki": {
         "sorular": [
-          {
-            "s": "Kimleri ilgilendiriyor?",
-            "c": "Grimstad'da belediye konutunda ya da 24 saat bakımlı belediye konutunda (heldøgns omsorgsbolig) oturan ve aralık kira faturası alanları."
-          },
           {
             "s": "Eski fatura neden ödenemiyor?",
             "c": "Üzerindeki KID numarası yanlış. Bu yüzden normal yoldan ödenemiyor, AvtaleGiro da çalışmıyor."

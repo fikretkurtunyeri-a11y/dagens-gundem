@@ -1493,10 +1493,6 @@
       "etki": {
         "sorular": [
           {
-            "s": "TryggEst kimler için?",
-            "c": "18 yaşından büyük olup şiddet ya da istismar gören ve kendini korumakta zorlananlar için. Birinin böyle bir durumda olduğundan endişelenen herkes de arayabilir."
-          },
-          {
             "s": "Ne zaman ve nereye telefon edilir?",
             "c": "48 12 07 00, salı ve perşembe 10.00–14.00. Acil şiddet durumunda 112; polise başka konular için 02800."
           },
@@ -2022,7 +2018,7 @@
       "etki": {
         "sorular": [
           {
-            "s": "Kimler BSU'da biriktirebiliyor?",
+            "s": "Yaş sınırı ve şartlar ne?",
             "c": "Skatteetaten'e göre 33 yaşını doldurduğunuz yılın sonuna kadar para yatırılabiliyor; 34 yaşına girilen yıldan itibaren yatırılamıyor. Vergi indirimini yalnızca ev sahibi olmayanlar alıyor: 31 Aralık'ta bir evin tamamına ya da bir bölümüne sahip olana o yıl indirim yok."
           },
           {
