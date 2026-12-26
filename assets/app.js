@@ -770,6 +770,37 @@
         ${paragraf(o.tr)}
         ${almNo(o.no)}
         <div class="src"><a href="${esc(safeUrl(o.kilde.url))}" target="_blank" rel="noopener">Kaynak: ${esc(o.kilde.navn)} ↗</a>${o.haber ? `<a href="#/haber/${esc(o.haber)}">Sitemizdeki haber ›</a>` : ""}<a href="${esc(safeUrl(o.bilde.side))}" target="_blank" rel="noopener">Fotoğraf: ${esc(o.bilde.lisens)} ↗</a></div></div></details></li>`;
+  // Telefonda olaylar sağdan sola kaydırılan kartlardır, ayrıntıları açık gelir; geniş ekranda alt alta ve dokununca açılır.
+  function almKaydir(ol) {
+    if (!matchMedia("(max-width:759px)").matches) return;
+    const l = [...ol.children], sakin = matchMedia("(prefers-reduced-motion: reduce)").matches;
+    l.forEach(x => {
+      x.querySelector("details").open = true;
+      x.querySelector("summary").onclick = e => e.preventDefault(); // kartın yazısı kapanmasın
+      x.querySelector("summary").tabIndex = -1;
+    });
+    ol.classList.add("kaydir"); ol.tabIndex = 0; ol.setAttribute("aria-label", "Olaylar, yana kaydır");
+    ol.insertAdjacentHTML("beforebegin", `<div class="alm-sira"><p role="status"></p><button aria-label="Önceki olay">‹</button><button aria-label="Sonraki olay">›</button></div>`);
+    const ust = ol.previousElementSibling, [geri, ileri] = ust.querySelectorAll("button");
+    let i = -1, kare = 0, durdu = 0, son = 0;
+    // Uzun bir kartın altından yana geçen okur, yeni kartı başından görsün
+    const basaAl = () => {
+      const y = ust.getBoundingClientRect().top - 64;
+      if (son !== i && y < 0) kaydiran.scrollTo({ top: sayfaY() + y, behavior: sakin ? "instant" : "smooth" });
+      son = i;
+    };
+    const ciz = () => {
+      kare = 0;
+      const orta = ol.scrollLeft + ol.clientWidth / 2, k = l.reduce((a, x, n) => Math.abs(x.offsetLeft + x.offsetWidth / 2 - orta) < Math.abs(l[a].offsetLeft + l[a].offsetWidth / 2 - orta) ? n : a, 0);
+      if (k === i) return;
+      i = k; ust.querySelector("p").innerHTML = `<b>${i + 1}</b> / ${l.length}`;
+      geri.disabled = !i; ileri.disabled = i === l.length - 1;
+    };
+    const git = n => ol.scrollTo({ left: l[n].offsetLeft - (ol.clientWidth - l[n].offsetWidth) / 2, behavior: sakin ? "instant" : "smooth" });
+    geri.onclick = () => git(Math.max(0, i - 1)); ileri.onclick = () => git(Math.min(l.length - 1, i + 1));
+    ol.addEventListener("scroll", () => { kare = kare || requestAnimationFrame(ciz); clearTimeout(durdu); durdu = setTimeout(basaAl, 140); }, { passive: true });
+    ciz();
+  }
   const almKelime = k => `<section class="alm-bolum" id="alm-kelime"><h2>💬 Yılın kelimesi</h2><article class="alm-olay alm-soz-kart">${almFoto(k, true)}<div class="alm-ic"><p class="alm-soz" lang="nb">${esc(k.kelime)}</p>${paragraf(k.tr)}${almNo(k.no)}
         <h3>Listedeki öteki kelimeler</h3><ul class="alm-kelimeler">${k.liste.map(x => `<li><b lang="nb">${esc(x.no)}</b> ${esc(x.tr)}</li>`).join("")}</ul>
         <div class="src"><a href="${esc(safeUrl(k.kilde.url))}" target="_blank" rel="noopener">Kaynak: ${esc(k.kilde.navn)} ↗</a></div></div></article></section>`;
@@ -822,6 +853,7 @@
     app.insertAdjacentHTML("beforeend", devamView({ ...b, id: pay.id }, (await getFeed()).haberler.filter(a => !a.almanak)));
     okunduSay(pay.id);
     app.querySelectorAll("[data-git]").forEach(x => x.onclick = () => document.getElementById(x.dataset.git).scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" }));
+    almKaydir(app.querySelector(".alm-liste"));
     if (d.test) almTestKur(app.querySelector("#alm-test .quiz-box"), d.test, pay);
   }
   async function renderAlmanak() {

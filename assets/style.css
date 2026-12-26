@@ -819,6 +819,18 @@ details.bg{padding-bottom:1px}
 .alm-liste{display:grid;gap:14px;margin:18px 0 0;padding:0;list-style:none}
 .alm-liste > li{min-width:0}
 .alm-bolum .alm-liste{margin-top:0}
+.alm-sira{display:flex;align-items:center;gap:8px;margin-top:16px}
+.alm-sira p{flex:1;margin:0;font-size:16px;color:var(--muted)}
+.alm-sira p b{font-size:20px;color:var(--ink)}
+.alm-sira button{width:44px;height:44px;padding:0 0 3px;border:1px solid var(--line);border-radius:50%;background:var(--paper);color:var(--navy);font-size:26px;line-height:1;cursor:pointer}
+.alm-sira button:disabled{opacity:.35;cursor:default}
+.alm-liste.kaydir{position:relative;display:flex;gap:10px;margin:10px -14px 0;padding:0 14px 14px;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;scrollbar-width:none}
+.kaydir::-webkit-scrollbar{display:none}
+.kaydir > li{flex:none;width:calc(100% - 22px);scroll-snap-align:center;scroll-snap-stop:always}
+.kaydir details{height:100%}
+.kaydir summary{cursor:default}
+.kaydir summary::after{display:none}
+.kaydir .alm-bas{padding-right:16px}
 .alm-olay details,.alm-soz-kart{overflow:hidden;background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
 .alm-olay summary{position:relative;display:block;cursor:pointer;list-style:none}
 .alm-olay summary::-webkit-details-marker{display:none}
