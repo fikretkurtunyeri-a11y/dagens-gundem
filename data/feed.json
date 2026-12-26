@@ -1,6 +1,187 @@
 {
- "oppdatert": "2026-12-26T12:29:30+01:00",
+ "oppdatert": "2026-12-26T18:51:40+01:00",
  "haberler": [
+  {
+   "id": "2026-12-26-kvivik-frykt",
+   "seksjon": "agder",
+   "tema": "sport",
+   "tittel_tr": "Dünyanın en iyi kayakçılarından Kristiansandlı Tonje itiraf etti: «Tepede korkuyorum»",
+   "tittel_no": "Tonje fra Kristiansand lærte å leve med frykten",
+   "publisert": "2026-12-26T16:55:37+01:00",
+   "eklendi": "2026-12-26T18:51:40+01:00",
+   "dato": "2026-12-26",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Ski_Freeride_2020.jpg/960px-Ski_Freeride_2020.jpg",
+    "kreditt": "Ugo Vignal",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Ski_Freeride_2020.jpg",
+    "alt": "Kayalık bir yamaçta pist dışı kayak yapan biri (arşiv, Tonje Kvivik değil)"
+   },
+   "yer": [
+    "kristiansand",
+    "lillesand"
+   ]
+  },
+  {
+   "id": "2026-12-26-baneheia-forvaring",
+   "seksjon": "agder",
+   "tema": "rett",
+   "tittel_tr": "Baneheia davası: Savcılık, hükümlünün iki yıl daha içeride kalmasını istiyor",
+   "tittel_no": "Baneheia-saken: Påtalemyndigheten vil ha to år til med forvaring",
+   "publisert": "2026-12-26T16:32:11+01:00",
+   "eklendi": "2026-12-26T18:51:40+01:00",
+   "dato": "2026-12-26",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Kvadraturen-1.jpg/960px-Kvadraturen-1.jpg",
+    "kreditt": "Havstad112",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Kvadraturen-1.jpg",
+    "alt": "Kristiansand, Kvadraturen çatıları"
+   },
+   "yer": [
+    "kristiansand"
+   ]
+  },
+  {
+   "id": "2026-12-26-kyiv-varme",
+   "seksjon": "verden",
+   "tema": "krig",
+   "tittel_tr": "Kyiv'de en az 3000 apartman ısınamıyor: Saldırılar elektrik ve suyu vurdu",
+   "tittel_no": "Mange i Kyiv mangler varme og strøm",
+   "publisert": "2026-12-26T15:53:13+01:00",
+   "eklendi": "2026-12-26T18:51:40+01:00",
+   "dato": "2026-12-26",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Berezniaky%2C_Kiev%2C_Ukraine_-_panoramio_%2810%29.jpg/960px-Berezniaky%2C_Kiev%2C_Ukraine_-_panoramio_%2810%29.jpg",
+    "kreditt": "Maksym Kozlenko",
+    "lisens": "CC BY-SA 3.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Berezniaky,_Kiev,_Ukraine_-_panoramio_(10).jpg",
+    "alt": "Kyiv'in Berezniaky semtinde kışın apartmanlar (arşiv, savaştan önce)"
+   },
+   "ilgili": [
+    "2026-12-26-kyiv-angrep"
+   ]
+  },
+  {
+   "id": "2026-12-26-hestehov-tromso",
+   "seksjon": "norge",
+   "tema": "natur",
+   "tittel_tr": "Yılın en karanlık gününde bahar çiçeği: Tromsø'da öksürük otu takvimi şaşırdı",
+   "tittel_no": "Vårblomsten kom midt i mørketida",
+   "publisert": "2026-12-26T15:21:27+01:00",
+   "eklendi": "2026-12-26T18:51:40+01:00",
+   "dato": "2026-12-26",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/20150308Tussilago_farfara1.jpg/960px-20150308Tussilago_farfara1.jpg",
+    "kreditt": "AnRo0002",
+    "lisens": "CC0",
+    "lisens_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "side": "https://commons.wikimedia.org/wiki/File:20150308Tussilago_farfara1.jpg",
+    "alt": "Öksürük otu (hestehov) çiçekleri (arşiv)"
+   },
+   "konular": [
+    "eglence"
+   ],
+   "ilgili": [
+    "2026-12-26-varmerekord-2027"
+   ]
+  },
+  {
+   "id": "2026-12-26-irak-ambassade",
+   "seksjon": "verden",
+   "tema": "krig",
+   "tittel_tr": "Bağdat'ta gerilim: Milis, ABD büyükelçiliğinden 250 metre uzak durulmasını istedi",
+   "tittel_no": "Milits i Irak truer USAs ambassade i Bagdad",
+   "publisert": "2026-12-26T14:36:26+01:00",
+   "eklendi": "2026-12-26T18:51:40+01:00",
+   "dato": "2026-12-26",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/View_on_Green_zone%2C_Baghdad.jpg/960px-View_on_Green_zone%2C_Baghdad.jpg",
+    "kreditt": "MohammadHuzam",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:View_on_Green_zone,_Baghdad.jpg",
+    "alt": "Bağdat'ta Yeşil Bölge'ye bakış (arşiv)"
+   }
+  },
+  {
+   "id": "2026-12-26-vaer-romjul",
+   "seksjon": "norge",
+   "tema": "vaer",
+   "tittel_tr": "Yola çıkacaklar dikkat: Pazartesi dağ geçitlerinde kar, yılbaşına doğru soğuk",
+   "tittel_no": "Det blir kaldere, og mandag kommer det snø på fjellet",
+   "publisert": "2026-12-26T13:07:46+01:00",
+   "eklendi": "2026-12-26T18:51:40+01:00",
+   "dato": "2026-12-26",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/E134_Haukelifjell2.jpg/960px-E134_Haukelifjell2.jpg",
+    "kreditt": "Peter Fiskerstrand",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:E134_Haukelifjell2.jpg",
+    "alt": "Haukelifjell'de E134 dağ yolu (arşiv)"
+   },
+   "konular": [
+    "ulasim"
+   ],
+   "ilgili": [
+    "2026-12-25-vaer-agder"
+   ]
+  },
+  {
+   "id": "2026-12-26-carlsen-niemann",
+   "seksjon": "norge",
+   "tema": "sport",
+   "tittel_tr": "Carlsen ile Niemann İstanbul'da karşı karşıya: Masa berabere, sohbet yok",
+   "tittel_no": "Carlsen og Niemann spilte remis i Istanbul",
+   "publisert": "2026-12-26T12:39:10+01:00",
+   "eklendi": "2026-12-26T18:51:40+01:00",
+   "dato": "2026-12-26",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Magnus_Carlsen_in_2025.jpg/960px-Magnus_Carlsen_in_2025.jpg",
+    "kreditt": "Miroslav.vajdic",
+    "lisens": "CC BY 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Magnus_Carlsen_in_2025.jpg",
+    "alt": "Magnus Carlsen, 2025"
+   },
+   "ilgili": [
+    "2026-12-26-mitusov-vm",
+    "2026-12-23-carlsen-mrbeast"
+   ]
+  },
+  {
+   "id": "2026-12-26-risor-fk",
+   "seksjon": "agder",
+   "tema": "sport",
+   "tittel_tr": "Risør'ün futbol takımı geri dönüyor: Üç yıl sonra yeniden kendi formasıyla",
+   "tittel_no": "Risør får sitt eget fotballag igjen",
+   "publisert": "2026-12-26T11:00:00+01:00",
+   "eklendi": "2026-12-26T18:51:40+01:00",
+   "dato": "2026-12-26",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Ris%C3%B8r_april_2019_%281%29.jpg/960px-Ris%C3%B8r_april_2019_%281%29.jpg",
+    "kreditt": "Peulle",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Ris%C3%B8r_april_2019_(1).jpg",
+    "alt": "Risør, tepeden"
+   },
+   "yer": [
+    "risor"
+   ]
+  },
   {
    "id": "2026-12-26-julius-47",
    "seksjon": "agder",
