@@ -242,8 +242,8 @@ def load_numbers(issues):
     return konular
 
 
-ALM_FELT = ("gun", "sira", "ikon", "seksjon", "tema", "tittel_tr", "tittel_no", "giris", "bilde", "olaylar", "kisa_ad")
-ALM_OLAY = ("tarih", "ne_zaman", "tema", "tittel_tr", "tittel_no", "no", "bilde", "kilde")
+ALM_FELT = ("gun", "sira", "ikon", "seksjon", "tema", "tittel_tr", "tittel_no", "giris", "bilde", "olaylar")
+ALM_OLAY = ("tarih", "ne_zaman", "tema", "tittel_tr", "tittel_no", "tr", "no", "bilde", "kilde")
 
 
 def build_almanac(all_ids):
@@ -268,15 +268,13 @@ def build_almanac(all_ids):
         for o in d["olaylar"]:
             krev(o, ALM_OLAY, o.get("tittel_tr", "?"))
             validate_sources([o["kilde"]], f"{hvor} «{o['tittel_tr']}»")
-            if not o.get("tr") and not (o.get("ne") and o.get("kim")):
-                fail(f"{hvor} «{o['tittel_tr']}» må ha 'tr', eller 'ne' og 'kim'")
             if o.get("haber") and o["haber"] not in all_ids:
                 fail(f"{hvor} «{o['tittel_tr']}»: 'haber' {o['haber']} finnes ikke")
         if d.get("kelime"):
             krev(d["kelime"], ("kelime", "tema", "tr", "no", "liste", "bilde", "kilde"), "kelime")
         for v in d.get("veda", []):
             krev(v, ("ad", "tarih", "yas", "kim", "tema", "bilde"), v.get("ad", "?"))
-        for o in d["olaylar"] + d.get("kisa", []):  # plass på tidslinjen: "ne_zaman" er en dato i almanakkens år
+        for o in d["olaylar"] + d.get("kisa", []):  # rekkefølgen: "ne_zaman" er en dato i almanakkens år
             try:
                 ok = datetime.date.fromisoformat(o["ne_zaman"]).year == int(f.stem[:4]) and o["tarih"]
             except (KeyError, ValueError):

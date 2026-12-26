@@ -213,7 +213,7 @@
     "side": "https://commons.wikimedia.org/wiki/File:H%C3%B8yblokken_(2026).jpg",
     "alt": "Oslo'daki hükümet mahallesi, Høyblokken (2026)"
    },
-   "giris": "Oturum, NAV, iş, sağlık ve okul: Bu yıl hayatımıza dokunan on değişikliği seçtik. Her birinde iki kısa cevap var: Ne değişti, kimi ilgilendiriyor?"
+   "giris": "Oturum, NAV, iş, sağlık ve okul: Bu yıl hayatımıza dokunan on değişikliği seçtik."
   },
   {
    "gun": "2026-12-29",
@@ -257,8 +257,8 @@
    "ikon": "🎆",
    "seksjon": "verden",
    "tema": "nyheter",
-   "tittel_tr": "Büyük almanak: 2026’nın tamamı bir sayfada",
-   "tittel_no": "Hele 2026 på én side",
+   "tittel_tr": "Büyük almanak: Hoşça kal 2026",
+   "tittel_no": "Farvel, 2026",
    "bilde": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Orion%2C_the_Moon%2C_Earth_%28art002e016277%29.jpg/960px-Orion%2C_the_Moon%2C_Earth_%28art002e016277%29.jpg",
     "kreditt": "NASA Johnson Space Center",
@@ -267,7 +267,7 @@
     "side": "https://commons.wikimedia.org/wiki/File:Orion,_the_Moon,_Earth_(art002e016277).jpg",
     "alt": "Orion uzay aracı, Ay ve çok uzakta küçücük Dünya: Artemis II ekibinin yolculuğundan, Nisan 2026"
    },
-   "giris": "Aya giden dört kişi, Budapeşte’de değişen iktidar, gündüz vakti kararan gökyüzü… Dünyanın yılı ve almanağın bütün bölümleri tek bir zaman çizelgesinde; altında yılın kelimesi ve veda ettiklerimiz.\n\nEn sonda da küçük bir test var: Bu yılı ne kadar hatırlıyorsun? Şimdiden mutlu yıllar, godt nytt år!"
+   "giris": "Aya giden dört kişi, Budapeşte’de değişen iktidar, gündüz vakti kararan gökyüzü… Dünyanın yılı, yılın kelimesi ve veda ettiklerimiz bu sayfada. Almanağın öteki bölümlerine de en alttan ulaşabilirsin.\n\nEn sonda küçük bir test var: Bu yılı ne kadar hatırlıyorsun? Şimdiden mutlu yıllar, godt nytt år!"
   }
  ]
 }
