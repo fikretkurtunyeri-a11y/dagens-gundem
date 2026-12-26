@@ -242,8 +242,8 @@ def load_numbers(issues):
     return konular
 
 
-ALM_FELT = ("gun", "sira", "ikon", "seksjon", "tema", "tittel_tr", "tittel_no", "giris", "bilde", "olaylar", "kisa_ad")
-ALM_OLAY = ("tarih", "ne_zaman", "tema", "tittel_tr", "tittel_no", "no", "bilde", "kilde")
+ALM_FELT = ("gun", "sira", "ikon", "seksjon", "tema", "tittel_tr", "tittel_no", "giris", "bilde", "olaylar")
+ALM_OLAY = ("tarih", "ne_zaman", "tema", "tittel_tr", "tittel_no", "tr", "no", "bilde", "kilde")
 
 
 def build_almanac(all_ids):
@@ -268,8 +268,6 @@ def build_almanac(all_ids):
         for o in d["olaylar"]:
             krev(o, ALM_OLAY, o.get("tittel_tr", "?"))
             validate_sources([o["kilde"]], f"{hvor} «{o['tittel_tr']}»")
-            if not o.get("tr") and not (o.get("ne") and o.get("kim")):
-                fail(f"{hvor} «{o['tittel_tr']}» må ha 'tr', eller 'ne' og 'kim'")
             if o.get("haber") and o["haber"] not in all_ids:
                 fail(f"{hvor} «{o['tittel_tr']}»: 'haber' {o['haber']} finnes ikke")
         if d.get("kelime"):

@@ -6,7 +6,7 @@
  "tema": "rett",
  "tittel_tr": "Bizi ilgilendirenler: 2026’da değişen 10 kural",
  "tittel_no": "Ti nye regler i 2026",
- "giris": "Oturum, NAV, iş, sağlık ve okul: Bu yıl hayatımıza dokunan on değişikliği seçtik. Her birinde iki kısa cevap var: Ne değişti, kimi ilgilendiriyor?",
+ "giris": "Oturum, NAV, iş, sağlık ve okul: Bu yıl hayatımıza dokunan on değişikliği seçtik.",
  "bilde": {
   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/H%C3%B8yblokken_%282026%29.jpg/960px-H%C3%B8yblokken_%282026%29.jpg",
   "kreditt": "Jan-Tore Egge",
@@ -22,8 +22,7 @@
    "tema": "rett",
    "tittel_tr": "Çocukların oturum başvurusuna ücret geldi",
    "tittel_no": "Gebyr for barn som søker opphold",
-   "ne": "Oturum izni başvurusu yapan çocuklar için de ücret alınmaya başlandı. Çocuk ücreti, yetişkin ücretinin yarısı.",
-   "kim": "Çocuğu için oturum başvurusu yapan aileler. Hangi başvuruda ne kadar ödendiği UDI’nin ücret sayfasında yazıyor.",
+   "tr": "Oturum izni başvurusu yapan çocuklar için de ücret alınmaya başlandı. Çocuk ücreti, yetişkin ücretinin yarısı. Hangi başvuruda ne kadar ödendiği UDI’nin ücret sayfasında yazıyor.",
    "no": "Nå må også barn betale gebyr når de søker om opphold. Gebyret er halvparten av prisen for voksne.",
    "bilde": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Koh_Lipe%2C_Adang-Rawi_Archipelago%2C_Thailand_2025_-_Stack_of_passports.jpg/960px-Koh_Lipe%2C_Adang-Rawi_Archipelago%2C_Thailand_2025_-_Stack_of_passports.jpg",
@@ -44,8 +43,7 @@
    "tema": "utdanning",
    "tittel_tr": "Introduksjonsprogram daha çok işe dönük oldu",
    "tittel_no": "Mer arbeid i introduksjonsprogrammet",
-   "ne": "Hedefi işe hazırlanmak olan programda işe yönelik etkinlik haftada ortalama en az 15 saat olmalı; bu, liseyi bitirmiş olanlar için üç, ötekiler için altı ay sonra başlıyor. Lise eğitimi olmayan biri, hedefi meslek eğitimiyse 60 aya kadar programda kalabiliyor. Haftada en az 30 saatlik işi ya da iş teklifi olan kişi için programa katılma hakkı ve zorunluluğu yok.",
-   "kim": "Belediyeye yeni yerleşen ve programa başlayan mülteciler. 2026’dan önce başlamış olanlar programı bitirebiliyor.",
+   "tr": "Hedefi işe hazırlanmak olan programda işe yönelik etkinlik haftada ortalama en az 15 saat olmalı; bu, liseyi bitirmiş olanlar için üç, ötekiler için altı ay sonra başlıyor. Lise eğitimi olmayan biri, hedefi meslek eğitimiyse 60 aya kadar programda kalabiliyor. Haftada en az 30 saatlik işi ya da iş teklifi olan kişi için programa katılma hakkı ve zorunluluğu yok.\n\n2026’dan önce başlamış olanlar programı bitirebiliyor.",
    "no": "Deltakerne skal ha mer praksis og arbeid i programmet. Målet er at flere kommer i jobb.",
    "bilde": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Akademiet_Drammen_klasserom3.JPG/960px-Akademiet_Drammen_klasserom3.JPG",
@@ -66,8 +64,7 @@
    "tema": "rett",
    "tittel_tr": "Suriyelilerin dosyaları yeniden açıldı",
    "tittel_no": "UDI behandler syriske søknader igjen",
-   "ne": "UDI, Suriyelilerin iltica başvurularını yeniden incelemeye başladı. Suriye’ye dönüş yükümlülüğünü durduran 2011 tarihli karar da kaldırıldı: Kesinleşmiş ret kararı olan kişi artık Norveç’ten ayrılmak zorunda.",
-   "kim": "Suriye’den gelip iltica başvurusu yapanlar. Her başvuru tek tek değerlendiriliyor; ret kararına karşı UNE’ye itiraz edilebiliyor.",
+   "tr": "UDI, Suriyelilerin iltica başvurularını yeniden incelemeye başladı; her başvuru tek tek değerlendiriliyor. Suriye’ye dönüş yükümlülüğünü durduran 2011 tarihli karar da kaldırıldı: Kesinleşmiş ret kararı olan kişi artık Norveç’ten ayrılmak zorunda.\n\nRet kararına karşı UNE’ye itiraz edilebiliyor.",
    "no": "UDI behandler søknader fra syrere igjen. Hver søknad blir vurdert for seg.",
    "bilde": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/DamascusSkyline.jpg/960px-DamascusSkyline.jpg",
@@ -88,8 +85,7 @@
    "tema": "okonomi",
    "tittel_tr": "Çocuk parası arttı",
    "tittel_no": "Barnetrygden gikk opp",
-   "ne": "Barnetrygd çocuk başına ayda 2.012 kron oldu. Genişletilmiş çocuk parası (utvidet barnetrygd) ayda 2.572 kron, küçük çocuk eki (småbarnstillegg) 712 kron.",
-   "kim": "Barnetrygd alan bütün aileler. Genişletilmiş tutar, çocuğuna tek başına bakan ve NAV’ın şartlarını karşılayanlar için.",
+   "tr": "Barnetrygd çocuk başına ayda 2.012 kron oldu. Çocuğuna tek başına bakan ve NAV’ın şartlarını karşılayan ebeveynler için genişletilmiş çocuk parası (utvidet barnetrygd) ayda 2.572 kron, küçük çocuk eki (småbarnstillegg) 712 kron.",
    "no": "Barnetrygden er nå 2012 kroner i måneden for hvert barn.",
    "bilde": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Husev%C3%A5g_Husev%C3%A5g%C3%B8y_Nordfjord_tunliweb_14.jpg/960px-Husev%C3%A5g_Husev%C3%A5g%C3%B8y_Nordfjord_tunliweb_14.jpg",
@@ -110,8 +106,7 @@
    "tema": "rett",
    "tittel_tr": "Avrupa’nın yeni iltica kuralları başladı",
    "tittel_no": "Nye europeiske asylregler",
-   "ne": "AB’nin göç ve iltica paktının Norveç’in katıldığı bölümleri yürürlüğe girdi. Yeni gelenler için kimlik, parmak izi, sağlık ve güvenlik kontrolü içeren bir ön inceleme yapılıyor. Norveç’te bunun yeri Råde’deki ulusal varış merkezi.",
-   "kim": "Norveç’e yeni gelip iltica başvurusu yapanlar ve ülkeye izinsiz giren kişiler.",
+   "tr": "AB’nin göç ve iltica paktının Norveç’in katıldığı bölümleri yürürlüğe girdi. Yeni gelip iltica başvurusu yapanlar ve ülkeye izinsiz girenler için kimlik, parmak izi, sağlık ve güvenlik kontrolü içeren bir ön inceleme yapılıyor. Norveç’te bunun yeri Råde’deki ulusal varış merkezi.",
    "no": "Norge har fått nye regler for asylsøkere. Politiet tar fingeravtrykk og sjekker hvem personen er.",
    "bilde": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/161129-Dulles-OFO-Ops-GF-005_%2830519293034%29.jpg/960px-161129-Dulles-OFO-Ops-GF-005_%2830519293034%29.jpg",
@@ -132,8 +127,7 @@
    "tema": "okonomi",
    "tittel_tr": "Oto sektörüne asgari ücret geldi",
    "tittel_no": "Minstelønn i bilbransjen",
-   "ne": "Oto tamiri, bakımı, boyası ve lastik değişimi gibi işlerde yasal asgari ücret başladı. 6 Kasım’dan beri 18 yaşını doldurmuş yardımcı işçi saatte en az 223,50 kron alıyor.",
-   "kim": "Oto sektöründe çalışanlar. İstisnalar var; örneğin ağırlıklı olarak araç alıp satan şirketler ve benzin istasyonu işleri kapsam dışında.",
+   "tr": "Oto tamiri, bakımı, boyası ve lastik değişimi gibi işlerde yasal asgari ücret başladı. 6 Kasım’dan beri 18 yaşını doldurmuş yardımcı işçi saatte en az 223,50 kron alıyor.\n\nİstisnalar var; örneğin ağırlıklı olarak araç alıp satan şirketler ve benzin istasyonu işleri kapsam dışında.",
    "no": "Bilbransjen har fått minstelønn. En hjelpearbeider over 18 år skal ha minst 223,50 kroner i timen.",
    "bilde": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/A_car_is_being_detailed_with_high-pressure_water_spray_at_a_car_wash_location._The_weather_is_rainy%2C_creating_a_wet_environment_that_enhances_the_washing_process.jpg/960px-thumbnail.jpg",
@@ -154,8 +148,7 @@
    "tema": "rett",
    "tittel_tr": "Tek başına çocuk büyütenlerin desteği daraldı",
    "tittel_no": "Færre får overgangsstønad",
-   "ne": "Overgangsstønad ve ona bağlı destekler çoğu kişi için kademeli olarak kalkıyor. Yeni başvurularda hak, çocuğu 14 aydan küçük olanlar ve özel bakım gerektiren çocuğa tek başına bakanlar için sürüyor.",
-   "kim": "Çocuğuna tek başına bakan ve 1 Temmuz 2026’dan sonra ilk kez başvuranlar. Desteği önceden almış olanlara verilen hak geri alınmıyor.",
+   "tr": "Overgangsstønad ve ona bağlı destekler çoğu kişi için kademeli olarak kalkıyor. 1 Temmuz 2026’dan sonra ilk kez başvuranlarda hak, çocuğu 14 aydan küçük olanlar ve özel bakım gerektiren çocuğa tek başına bakanlar için sürüyor.\n\nDesteği önceden almış olanlara verilen hak geri alınmıyor.",
    "no": "Færre foreldre som er alene med barn, får overgangsstønad. De nye reglene gjelder for nye saker.",
    "bilde": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Walking_female_with_stroller_and_dogs.JPG/960px-Walking_female_with_stroller_and_dogs.JPG",
@@ -176,8 +169,7 @@
    "tema": "rett",
    "tittel_tr": "Ukraynalılar için kurallar değişti",
    "tittel_no": "Nye regler for flyktninger fra Ukraina",
-   "ne": "Toplu korumanın uzatılması reddedilirse artık itiraz edilemiyor. Bireysel koruma isteyen herkesle artık görüşme yapılmıyor. Aralıkta hükümet, düzeni Mart 2028’e kadar sürdüreceğini açıkladı ve toplam sürenin 5 yıldan 7 yıla çıkmasını önerdi. Bu öneri henüz yasa değil.",
-   "kim": "Norveç’te geçici toplu koruması olan ya da başvuran Ukraynalılar.",
+   "tr": "Norveç’teki geçici toplu korumanın uzatılması reddedilirse artık itiraz edilemiyor. Bireysel koruma isteyen herkesle artık görüşme yapılmıyor.\n\nAralıkta hükümet, düzeni Mart 2028’e kadar sürdüreceğini açıkladı ve toplam sürenin 5 yıldan 7 yıla çıkmasını önerdi. Bu öneri henüz yasa değil.",
    "no": "Mange fra Ukraina har midlertidig opphold i Norge. Regjeringen vil at ordningen skal fortsette til mars 2028.",
    "bilde": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/R%C3%A5dhuset_Ukrainean_colours.jpg/960px-R%C3%A5dhuset_Ukrainean_colours.jpg",
@@ -198,8 +190,7 @@
    "tema": "helse",
    "tittel_tr": "16 ve 17 yaşındakiler doktora para ödemiyor",
    "tittel_no": "Gratis lege til du er 18 år",
-   "ne": "Doktor, acil servis, mavi reçeteli ilaç ve hasta yolculuğu gibi hizmetlerde katkı payı (egenandel) muafiyeti 16 yaştan 18 yaşa çıktı.",
-   "kim": "16 ve 17 yaşındaki gençler ve aileleri. Muafiyet, frikort düzenine giren hizmetler için.",
+   "tr": "Doktor, acil servis, mavi reçeteli ilaç ve hasta yolculuğu gibi frikort düzenine giren hizmetlerde katkı payı (egenandel) muafiyeti 16 yaştan 18 yaşa çıktı.",
    "no": "Ungdommer på 16 og 17 år betaler ikke lenger egenandel hos legen.",
    "bilde": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Doctors_stethoscope_2.jpg/960px-Doctors_stethoscope_2.jpg",
@@ -220,8 +211,7 @@
    "tema": "utdanning",
    "tittel_tr": "Haftada 12 saat ücretsiz SFO artık yasal hak",
    "tittel_no": "Rett til 12 timer gratis SFO",
-   "ne": "Okul sonrası bakımda (SFO) haftada 12 ücretsiz saat yasayla güvence altına alındı.",
-   "kim": "1., 2. ve 3. sınıfa giden bütün çocuklar.",
+   "tr": "Okul sonrası bakımda (SFO) 1., 2. ve 3. sınıflar için haftada 12 ücretsiz saat yasayla güvence altına alındı.",
    "no": "Elever på 1. til 3. trinn har rett til 12 timer gratis SFO i uka.",
    "bilde": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/FRYAL_SKOLE_S%C3%B8ndre_Land_kommune%2C_Norway._Barn_leker_husker_vipper_sykler_Skoleg%C3%A5rd_uteomr%C3%A5de_Randsfjorden_Sol_%28School_Children_Sunny_%29_2021-06-02_IMG_2059.jpg/960px-thumbnail.jpg",
@@ -237,6 +227,5 @@
    }
   }
  ],
- "not": "Genel bilgidir, kurallar yeniden değişebilir. Kendi durumun için resmi sayfaya bak. Fotoğrafların bir kısmı olayın kendisini değil, o yeri ya da konuyu gösterir.",
- "kisa_ad": "📋 Kurallar"
+ "not": "Genel bilgidir, kurallar yeniden değişebilir. Kendi durumun için resmi sayfaya bak. Fotoğrafların bir kısmı olayın kendisini değil, o yeri ya da konuyu gösterir."
 }

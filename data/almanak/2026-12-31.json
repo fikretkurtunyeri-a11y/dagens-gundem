@@ -4,9 +4,9 @@
  "ikon": "🎆",
  "seksjon": "verden",
  "tema": "nyheter",
- "tittel_tr": "Büyük almanak: 2026’nın tamamı bir sayfada",
- "tittel_no": "Hele 2026 på én side",
- "giris": "Aya giden dört kişi, Budapeşte’de değişen iktidar, gündüz vakti kararan gökyüzü… Dünyanın yılı ve almanağın bütün bölümleri tek bir zaman çizelgesinde; altında yılın kelimesi ve veda ettiklerimiz.\n\nEn sonda da küçük bir test var: Bu yılı ne kadar hatırlıyorsun? Şimdiden mutlu yıllar, godt nytt år!",
+ "tittel_tr": "Büyük almanak: Hoşça kal 2026",
+ "tittel_no": "Farvel, 2026",
+ "giris": "Aya giden dört kişi, Budapeşte’de değişen iktidar, gündüz vakti kararan gökyüzü… Dünyanın yılı, yılın kelimesi ve veda ettiklerimiz bu sayfada. Almanağın öteki bölümlerine de en alttan ulaşabilirsin.\n\nEn sonda küçük bir test var: Bu yılı ne kadar hatırlıyorsun? Şimdiden mutlu yıllar, godt nytt år!",
  "bilde": {
   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Orion%2C_the_Moon%2C_Earth_%28art002e016277%29.jpg/960px-Orion%2C_the_Moon%2C_Earth_%28art002e016277%29.jpg",
   "kreditt": "NASA Johnson Space Center",
@@ -514,7 +514,6 @@
   }
  ],
  "not": "Fotoğrafların bir kısmı olayın kendisini değil, o yeri ya da konuyu gösterir.",
- "kisa_ad": "🌍 Dünya",
  "kisa": [
   {
    "tarih": "1 Ocak",

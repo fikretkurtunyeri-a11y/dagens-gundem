@@ -751,7 +751,7 @@
   }
 
   // ---------- Yıl almanağı ----------
-  // Bölümler data/almanak/<gün>.json; önceden yazılır, günü gelince gece yarısı kendiliğinden görünür. Her bölüm bir zaman çizelgesidir; son bölüm (yılın özeti) bütün bölümlerin olaylarını tek çizelgede toplar, veda, kelime ve test de taşır.
+  // Bölümler data/almanak/<gün>.json; önceden yazılır, günü gelince gece yarısı kendiliğinden görünür. Bölümler zaman çizelgesidir; son bölümde çizelge yoktur (Fikret istemedi): dünya olayları, kısa liste, yılın kelimesi, veda ve test.
   const ALM_GUN = 3; // son bölümden sonra büyük kart Öğren'de kaç gün daha durur
   const almListe = async () => ((await getIndex()).almanak || []).filter(b => b.gun <= bugunku()); // eskiden yeniye
   const almId = b => b.gun + "-almanak"; // haber gibi: #/haber/<gün>-almanak, h/<gün>-almanak.html
@@ -769,18 +769,15 @@
   // ---- zaman çizelgesi: ay şeridi (aya dokun ya da parmağını kaydır) + dokununca açılan olaylar ----
   const ALM_AYLAR = ["Oca", "Şub", "Mar", "Nis", "May", "Haz", "Tem", "Ağu", "Eyl", "Eki", "Kas", "Ara"];
   const almYer = t => { const [y, a, g] = t.split("-").map(Number); return (a - 1 + (g - .5) / new Date(y, a, 0).getDate()) / 12 * 100; }; // "2026-03-08" → şeritteki yeri (yüzde)
-  const almOlay = o => o.kisa
-    ? `<li class="alm-kisa" data-t="${esc(o.ne_zaman)}" data-b="${o.sira}"><span class="alm-tarih">${esc(o.tarih)}</span> ${esc(o.kisa)}</li>`
-    : `<li class="alm-olay" data-t="${esc(o.ne_zaman)}" data-b="${o.sira}"><details><summary>${almFoto(o)}<span class="alm-bas"><span class="alm-tarih">${esc(o.tarih)}</span><b>${esc(o.tittel_tr)}</b><i lang="nb">${esc(o.tittel_no)}</i></span></summary><div class="alm-ic">
-        ${o.tr ? paragraf(o.tr) : ""}${o.ne ? `<dl class="alm-kural"><dt>Ne değişti?</dt><dd>${esc(o.ne)}</dd><dt>Kimi ilgilendiriyor?</dt><dd>${esc(o.kim)}</dd></dl>` : ""}
+  const almOlay = o => `<li class="alm-olay" data-t="${esc(o.ne_zaman)}"><details><summary>${almFoto(o)}<span class="alm-bas"><span class="alm-tarih">${esc(o.tarih)}</span><b>${esc(o.tittel_tr)}</b><i lang="nb">${esc(o.tittel_no)}</i></span></summary><div class="alm-ic">
+        ${paragraf(o.tr)}
         ${almNo(o.no)}
         <div class="src"><a href="${esc(safeUrl(o.kilde.url))}" target="_blank" rel="noopener">Kaynak: ${esc(o.kilde.navn)} ↗</a>${o.haber ? `<a href="#/haber/${esc(o.haber)}">Sitemizdeki haber ›</a>` : ""}<a href="${esc(safeUrl(o.bilde.side))}" target="_blank" rel="noopener">Fotoğraf: ${esc(o.bilde.lisens)} ↗</a></div></div></details></li>`;
-  function almCizelge(olaylar, bolumler) {
+  function almCizelge(olaylar) {
     const aylar = ALM_AYLAR.map((ad, i) => ({ ad, l: olaylar.filter(o => Number(o.ne_zaman.slice(5, 7)) === i + 1) }));
-    return `<section class="alm-cizelge${bolumler ? " toplu" : ""}" aria-label="Zaman çizelgesi">
-      ${bolumler ? `<div class="alm-git" role="group" aria-label="Bölüm seç"><button class="chip on" data-bolum="">Hepsi</button>${bolumler.map(b => `<button class="chip" data-bolum="${b.sira}">${esc(b.kisa_ad)}</button>`).join("")}</div>` : ""}
+    return `<section class="alm-cizelge" aria-label="Zaman çizelgesi">
       <p class="alm-ipucu">Bir aya dokun ya da parmağını şeritte kaydır. Ayrıntı için olaya dokun.</p>
-      <div class="alm-serit"><div class="alm-cizgi">${olaylar.map(o => `<i class="${o.kisa ? "kucuk" : ""}" data-b="${o.sira}" style="left:${almYer(o.ne_zaman).toFixed(2)}%"></i>`).join("")}<b class="alm-igne"></b></div>
+      <div class="alm-serit"><div class="alm-cizgi">${olaylar.map(o => `<i style="left:${almYer(o.ne_zaman).toFixed(2)}%"></i>`).join("")}<b class="alm-igne"></b></div>
         <div class="alm-aylar">${aylar.map((a, i) => `<button data-ay="${i + 1}" aria-label="${esc(AYLAR[i])}">${a.ad}</button>`).join("")}</div><output class="alm-balon" hidden></output></div>
       ${aylar.map((a, i) => a.l.length ? `<div class="alm-ayi" data-ayi="${i + 1}"><h2>${esc(AYLAR[i])} <i lang="nb">${esc(MANEDER[i])}</i></h2><ol>${a.l.map(almOlay).join("")}</ol></div>` : "").join("")}
     </section>`;
@@ -789,7 +786,6 @@
     const serit = kutu.querySelector(".alm-serit"), igne = kutu.querySelector(".alm-igne"), balon = kutu.querySelector(".alm-balon");
     const noktalar = [...kutu.querySelectorAll(".alm-cizgi i")], maddeler = [...kutu.querySelectorAll("li[data-t]")]; // ikisi de aynı sırada
     const aylar = [...kutu.querySelectorAll("[data-ay]")], sakin = matchMedia("(prefers-reduced-motion: reduce)").matches;
-    const acik = () => maddeler.filter(m => !m.hidden);
     const pay = () => parseFloat(getComputedStyle(serit).top) + serit.offsetHeight + 14; // üstte yapışık duran şeridin altı
     const git = (m, yumusak) => kaydiran.scrollTo({ top: sayfaY() + m.getBoundingClientRect().top - pay(), behavior: yumusak && !sakin ? "smooth" : "instant" });
     const goster = m => {
@@ -797,35 +793,29 @@
       aylar.forEach(a => a.classList.toggle("on", Number(a.dataset.ay) === Number(m.dataset.t.slice(5, 7))));
       noktalar.forEach((n, i) => n.classList.toggle("on", maddeler[i] === m));
     };
-    const suz = () => aylar.forEach(a => { a.disabled = !acik().some(m => Number(m.dataset.t.slice(5, 7)) === Number(a.dataset.ay)); });
+    aylar.forEach(a => { a.disabled = !maddeler.some(m => Number(m.dataset.t.slice(5, 7)) === Number(a.dataset.ay)); });
     let kare = 0, surukle = null, yutulan = 0;
     const izle = () => {
       if (!kutu.isConnected) { kaydiran.removeEventListener("scroll", izle); return; }
       if (kare || (surukle && surukle.m)) return;
-      kare = requestAnimationFrame(() => { kare = 0; const y = pay() + 30, l = acik(), ust = (m, i) => (i && l[i - 1].parentElement === m.parentElement ? m : m.closest(".alm-ayi")).getBoundingClientRect().top; goster(l.filter((m, i) => ust(m, i) <= y).pop() || l[0]); }); // ayın ilk olayı, ay başlığıyla birlikte sayılır
+      kare = requestAnimationFrame(() => { kare = 0; const y = pay() + 30, l = maddeler, ust = (m, i) => (i && l[i - 1].parentElement === m.parentElement ? m : m.closest(".alm-ayi")).getBoundingClientRect().top; goster(l.filter((m, i) => ust(m, i) <= y).pop() || l[0]); }); // ayın ilk olayı, ay başlığıyla birlikte sayılır
     };
     kaydiran.addEventListener("scroll", izle, { passive: true });
     aylar.forEach(a => a.onclick = () => {
       if (Date.now() - yutulan < 400) return; // parmak kaydırıldıysa bu bir dokunuş değildir
-      const m = acik().find(x => Number(x.dataset.t.slice(5, 7)) === Number(a.dataset.ay));
+      const m = maddeler.find(x => Number(x.dataset.t.slice(5, 7)) === Number(a.dataset.ay));
       if (m) git(m.closest(".alm-ayi"), true);
     });
-    kutu.querySelectorAll("[data-bolum]").forEach(d => d.onclick = () => {
-      kutu.querySelectorAll("[data-bolum]").forEach(x => { x.classList.toggle("on", x === d); x.setAttribute("aria-pressed", x === d); });
-      maddeler.forEach((m, i) => { m.hidden = noktalar[i].hidden = !!d.dataset.bolum && m.dataset.b !== d.dataset.bolum; });
-      kutu.querySelectorAll(".alm-ayi").forEach(a => { a.hidden = !a.querySelector("li:not([hidden])"); });
-      suz(); goster(acik()[0]);
-    });
     // Şeritte kaydırma: en yakın olayın adı balonda, bırakınca o olay açılır
-    const bul = x => { const r = serit.querySelector(".alm-cizgi").getBoundingClientRect(), y = (x - r.left) / r.width * 100; return acik().reduce((a, b) => Math.abs(almYer(b.dataset.t) - y) < Math.abs(almYer(a.dataset.t) - y) ? b : a); };
+    const bul = x => { const r = serit.querySelector(".alm-cizgi").getBoundingClientRect(), y = (x - r.left) / r.width * 100; return maddeler.reduce((a, b) => Math.abs(almYer(b.dataset.t) - y) < Math.abs(almYer(a.dataset.t) - y) ? b : a); };
     serit.addEventListener("pointerdown", e => { if (e.button === 0) surukle = { x: e.clientX, m: null }; });
     serit.addEventListener("pointermove", e => {
       if (!surukle || (!surukle.m && Math.abs(e.clientX - surukle.x) < 8)) return;
       if (!surukle.m) serit.setPointerCapture(e.pointerId);
-      const m = surukle.m = bul(e.clientX), b = m.querySelector("b");
+      const m = surukle.m = bul(e.clientX);
       goster(m);
       balon.hidden = false;
-      balon.textContent = m.querySelector(".alm-tarih").textContent + ": " + (b ? b.textContent : m.lastChild.textContent.trim());
+      balon.textContent = m.querySelector(".alm-tarih").textContent + ": " + m.querySelector("b").textContent;
     });
     const birak = e => {
       const m = surukle && surukle.m;
@@ -833,13 +823,12 @@
       if (!m) return;
       yutulan = Date.now();
       if (e.type === "pointercancel") return izle();
-      const d = m.querySelector("details");
-      if (d) d.open = true;
+      m.querySelector("details").open = true;
       git(m, false);
     };
     serit.addEventListener("pointerup", birak);
     serit.addEventListener("pointercancel", birak);
-    suz(); goster(maddeler[0]);
+    goster(maddeler[0]);
   }
   const almKelime = k => `<section class="alm-bolum" id="alm-kelime"><h2>💬 Yılın kelimesi</h2><article class="alm-olay alm-soz-kart">${almFoto(k, true)}<div class="alm-ic"><p class="alm-soz" lang="nb">${esc(k.kelime)}</p>${paragraf(k.tr)}${almNo(k.no)}
         <h3>Listedeki öteki kelimeler</h3><ul class="alm-kelimeler">${k.liste.map(x => `<li><b lang="nb">${esc(x.no)}</b> ${esc(x.tr)}</li>`).join("")}</ul>
@@ -875,15 +864,13 @@
     const liste = await almListe(), b = liste.find(x => x.gun === gun);
     if (!b) { app.innerHTML = back + `<p>Bu bölüm henüz yayında değil. <a href="#/almanak">Almanağın bölümleri</a></p>`; return; }
     const d = await getJSON(`data/almanak/${gun}.json`), pay = { id: almId(b), tittel_tr: `${gun.slice(0, 4)} Almanağı: ${d.tittel_tr}` }, diger = liste.filter(x => x !== b);
-    const toplu = !!d.kisa; // son bölüm: bütün yıl tek çizelgede
-    const parcalar = toplu ? await Promise.all(liste.map(x => x.gun === gun ? d : getJSON(`data/almanak/${x.gun}.json`))) : [d];
-    const olaylar = parcalar.flatMap(x => [...x.olaylar, ...(x.kisa || [])].map(o => ({ ...o, sira: x.sira }))).sort((a, b) => a.ne_zaman.localeCompare(b.ne_zaman));
-    const git = [["alm-kelime", "💬 Yılın kelimesi", d.kelime], ["alm-veda", "🕯️ Veda", d.veda], ["alm-test", "🧠 Test", d.test]].filter(x => x[2]);
+    const son = !!d.kisa, olaylar = d.olaylar.slice().sort((a, b) => a.ne_zaman.localeCompare(b.ne_zaman)); // son bölümde zaman çizelgesi yok
+    const git = [["alm-dunya", "🌍 Dünya", son], ["alm-kelime", "💬 Yılın kelimesi", d.kelime], ["alm-veda", "🕯️ Veda", d.veda], ["alm-test", "🧠 Test", d.test]].filter(x => x[2]);
     app.innerHTML = `${geriBar(pay)}<div class="alm sec-almanak">
       <header class="alm-kapak">${almFoto(d, true)}<div class="alm-ic"><small>${esc(d.ikon)} ${almYil(d)} Almanağı · ${d.sira}. bölüm</small><h1>${esc(d.tittel_tr)}</h1><p class="no-title" lang="nb">${esc(d.tittel_no)}</p>${paragraf(d.giris)}</div></header>
       ${git.length ? `<nav class="alm-git" aria-label="Bu sayfada">${git.map(x => `<button class="chip" data-git="${x[0]}">${x[1]}</button>`).join("")}</nav>` : ""}
-      ${toplu ? `<h2 class="alm-ara">🗓️ ${almYil(d)} zaman çizelgesi</h2>` : ""}
-      ${almCizelge(olaylar, toplu ? parcalar : null)}
+      ${son ? `<section class="alm-bolum" id="alm-dunya"><h2>🌍 Dünyada ${almYil(d)}</h2><ol class="alm-liste">${olaylar.map(almOlay).join("")}</ol>
+        <details class="alm-kisa"><summary>Yılın öteki olayları, kısa kısa</summary><ul>${d.kisa.map(k => `<li><b>${esc(k.tarih)}</b> ${esc(k.kisa)}</li>`).join("")}</ul></details></section>` : almCizelge(olaylar)}
       ${d.not ? `<p class="d-not">${esc(d.not)}</p>` : ""}
       ${d.kelime ? almKelime(d.kelime) : ""}${d.veda ? almVeda(d.veda) : ""}
       ${d.test ? `<section class="alm-bolum" id="alm-test"><h2>🧠 ${almYil(d)}’yı ne kadar hatırlıyorsun?</h2><div class="quiz-box"></div></section>` : ""}
@@ -894,7 +881,7 @@
     app.insertAdjacentHTML("beforeend", devamView({ ...b, id: pay.id }, (await getFeed()).haberler.filter(a => !a.almanak)));
     okunduSay(pay.id);
     app.querySelectorAll("[data-git]").forEach(x => x.onclick = () => document.getElementById(x.dataset.git).scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" }));
-    almCizelgeKur(app.querySelector(".alm-cizelge"));
+    if (!son) almCizelgeKur(app.querySelector(".alm-cizelge"));
     if (d.test) almTestKur(app.querySelector("#alm-test .quiz-box"), d.test, pay);
   }
   async function renderAlmanak() {
