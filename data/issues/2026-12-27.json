@@ -1,7 +1,7 @@
 {
   "dato": "2026-12-27",
   "nummer": 7,
-  "oppdatert": "2026-12-27T06:36+01:00",
+  "oppdatert": "2026-12-27T12:28+01:00",
   "leder_tr": "Havai fişek satışı başlıyor ama yılbaşı gecesi 18.00'den önce atmak yasak; Agder'de nerede hiç atılamadığını günün dosyasında topladık. Kristiansand–Mandal gişesi ise 1 Ocak'ta yarı fiyata iniyor.",
   "leder_no": "Nå kan du kjøpe fyrverkeri, men du må vente til nyttårsaften. Fra 1. januar blir det halv pris i bommen mellom Kristiansand og Mandal.",
   "prat": [
@@ -832,11 +832,11 @@
         "kristiansand",
         "agder"
       ],
-      "tittel_tr": "Åseral'da ağır trafik kazası: Araçtaki üç kişi Kristiansand'da hastanede",
-      "tittel_no": "Tre personer på sykehus etter ulykke i Åseral",
-      "tr": "Åseral'da dün saat 16.30'da ağır bir trafik kazası oldu. Kazaya tek bir araç karıştı, içinde üç kişi vardı. Polis bir saat sonra üçünün de araçtan çıkarıldığını, ambulansla acil servise götürüldüklerini bildirdi. Fædrelandsvennen'e göre üçü de Kristiansand'dan. Durumlarıyla ilgili yeni bilgi yok; polis dosya açtı.",
+      "tittel_tr": "Åseral'daki ağır trafik kazası: Üç yaralı da hayati tehlikeyi atlattı",
+      "tittel_no": "Tre personer er utenfor livsfare etter ulykke i Åseral",
+      "tr": "Åseral'da dün saat 16.30'da ağır bir trafik kazası oldu. Kazaya tek bir araç karıştı, içinde üç kişi vardı. Polis bir saat sonra üçünün de araçtan çıkarıldığını, ambulansla acil servise götürüldüklerini bildirdi. Fædrelandsvennen'e göre üçü de Kristiansand'dan. Bu sabahki bilgiye göre üçü de hayati tehlikeyi atlattı. Polis kazanın nasıl olduğunu araştırıyor.",
       "bakgrunn": "Åseral, Agder'in iç kesiminde, kayak merkeziyle bilinen küçük bir dağ belediyesi. Yol durumunu Statens vegvesen'in 175 numaralı telefonu ve internet sayfası gösteriyor.",
-      "no": "Det var en alvorlig trafikkulykke i Åseral lørdag. Tre personer satt i bilen. Alle tre ble kjørt til sykehus i Kristiansand. Ingen andre biler var med i ulykken. Politiet undersøker hva som skjedde.",
+      "no": "Det var en alvorlig trafikkulykke i Åseral lørdag. Tre personer satt i bilen. Alle tre ble kjørt til sykehus i Kristiansand. Ingen andre biler var med i ulykken. Søndag er alle tre utenfor livsfare. Politiet undersøker hva som skjedde.",
       "ord": [
         {
           "no": "ulykke",
@@ -888,7 +888,8 @@
         "alt": "Åseral'ın havadan görünüşü (arşiv)"
       },
       "publisert": "2026-12-26T16:49:53+01:00",
-      "eklendi": "2026-12-27T06:36+01:00"
+      "eklendi": "2026-12-27T06:36+01:00",
+      "oppdatert": "12:28"
     },
     {
       "id": "2026-12-27-zambia-skoler",
@@ -1298,6 +1299,591 @@
       ],
       "publisert": "2026-12-26T18:51:17+01:00",
       "eklendi": "2026-12-27T06:36+01:00"
+    },
+    {
+      "id": "2026-12-27-skatt-frist",
+      "seksjon": "norge",
+      "tema": "okonomi",
+      "konular": [
+        "hak"
+      ],
+      "tittel_tr": "Vergiyi azaltmak için son dört gün: BSU, bağış ve emeklilik birikimi 31 Aralık'a kadar",
+      "tittel_no": "Siste dager for å få lavere skatt for 2026",
+      "tr": "Yıl bitmeden yapılan bazı ödemeler 2026 vergisini düşürüyor. Vergi dairesi Skatteetaten'in kurallarına göre üç ödeme türünde yılın bitmesi önemli: gençlerin ev birikimi BSU, onaylı kuruluşlara bağış ve bireysel emeklilik birikimi IPS.\n\nBSU'ya bu yıl en fazla 27.500 kron yatırılabiliyor. Yatırılan paranın yüzde 10'u doğrudan vergiden düşüyor, yani en fazla 2.750 kron. Hak, 33 yaşına girilen yılın sonuna kadar sürüyor. 31 Aralık'ta kendi evi olan ise bu indirimi alamıyor.\n\nBağışta alt sınır kuruluş başına yılda 500 kron, üst sınır toplam 25.000 kron. IPS'te de bu yıl en fazla 25.000 kron indirime sayılıyor. Sendika aidatında ise üst sınır 8.700 kron. Bu üçünde tutar vergiden değil, vergisi hesaplanan gelirden düşülüyor; yani 1.000 kron bağış, vergiyi 1.000 kron azaltmıyor.",
+      "bakgrunn": "Norveç'te vergi yılı takvim yılıyla aynı. Yıl içindeki ödemeler ilkbaharda gelen vergi beyannamesinde (skattemelding) görünür; orada rakamları kontrol etmek gerekir. Yeterli geliri olmayan, vergi ödemeyen kişi BSU indiriminden yararlanamıyor. Bu genel bilgidir; kendi durumunuz için Skatteetaten'in sayfasına bakın.",
+      "no": "Året er snart slutt. Noen betalinger før nyttår kan gi lavere skatt for 2026. Unge kan spare til bolig i BSU. Du kan sette inn 27 500 kroner i året. Du får 10 prosent av beløpet i lavere skatt. Men du får ikke fradrag hvis du eier en bolig. Du kan også få fradrag for gaver til godkjente organisasjoner. Gaven må være på minst 500 kroner.",
+      "ord": [
+        {
+          "no": "fradrag",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "indirim, vergiden düşülen tutar",
+          "setning": "Det gis ikke fradrag for sparing i BSU for skattepliktige som eier bolig.",
+          "form": "fradrag",
+          "setning_tr": "Evi olan vergi mükelleflerine BSU birikimi için indirim verilmiyor."
+        },
+        {
+          "no": "overstige",
+          "klasse": "verb",
+          "tr": "aşmak, geçmek",
+          "setning": "Innbetalt sparebeløp kan ikke overstige 27 500 kroner per inntektsår.",
+          "form": "overstige",
+          "setning_tr": "Yatırılan birikim, gelir yılı başına 27.500 kronu aşamaz."
+        },
+        {
+          "no": "kreve",
+          "klasse": "verb",
+          "tr": "talep etmek, istemek",
+          "setning": "Det kan kreves fradrag for innbetalt fagforeningskontingent, jf. sktl. § 6-20.",
+          "form": "kreves",
+          "setning_tr": "Ödenen sendika aidatı için indirim talep edilebilir (vergi yasası, madde 6-20)."
+        },
+        {
+          "no": "gave",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "hediye, bağış",
+          "setning": "Det gis maksimalt fradrag for gaver med til sammen 25 000 kroner årlig.",
+          "form": "gaver",
+          "setning_tr": "Bağışlar için yılda toplam en fazla 25.000 kron indirim veriliyor."
+        }
+      ],
+      "kilde": {
+        "navn": "Skatteetaten",
+        "url": "https://www.skatteetaten.no/en/rettskilder/type/uttalelser/uttalelser/forskuddsutskrivingen-2026/",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "2026'da BSU'ya yılda en fazla ne kadar yatırılabiliyor?",
+        "svar": [
+          "15.000 kron",
+          "27.500 kron",
+          "50.000 kron"
+        ],
+        "riktig": 1
+      },
+      "publisert": "2026-12-27T12:28:00+01:00",
+      "etki": {
+        "sorular": [
+          {
+            "s": "Son gün ne zaman?",
+            "c": "IPS'te Skatteetaten açıkça söylüyor: Ödeme gelir yılı bitmeden, yani 31 Aralık'a kadar yapılmış olmalı. BSU'da da paranın bu yıl hesaba yatmış olması ve bankanın bunu Skatteetaten'e bildirmesi gerekiyor. Bankaların havale için kendi son saatleri olabilir."
+          },
+          {
+            "s": "BSU'da yaş sınırı ve şart ne?",
+            "c": "İndirim, 33 yaşına girilen yıl dahil o yıla kadar alınabiliyor. 31 Aralık'ta bir evin tamamına ya da bir bölümüne sahip olan indirim alamıyor. Vergi ödeyecek kadar geliri olmayan kişide indirim hakkı yanıyor. Hesapta toplam en fazla 300.000 kron biriktirilebiliyor."
+          },
+          {
+            "s": "Hangi bağışlar sayılıyor?",
+            "c": "Yalnızca Skatteetaten'in onayladığı kuruluşlara ve inanç topluluklarına yapılan para bağışları. Aynı kuruluşa yıl içinde en az 500 kron verilmiş olmalı ve kuruluş bunu Skatteetaten'e bildirmeli. Toplam üst sınır 25.000 kron."
+          },
+          {
+            "s": "IPS'e yatan para ne zaman geri alınır?",
+            "c": "Para uzun süre bağlı kalıyor: Skatteetaten'e göre 62 yaşından sonra çekilebiliyor. Ödemeler en az 10 yıla yayılıyor ve en az 80 yaşına kadar sürüyor. Çekilen para sermaye geliri olarak vergilendiriliyor."
+          }
+        ],
+        "kaynaklar": [
+          {
+            "navn": "Skatteetaten: BSU 2026",
+            "url": "https://www.skatteetaten.no/en/rates/deduction-for-young-peoples-housing-savings-bsu/"
+          },
+          {
+            "navn": "Skatteetaten: Bağışlar",
+            "url": "https://www.skatteetaten.no/en/person/taxes/get-the-taxes-right/gift-and-inheritance/gift-to-organisation/"
+          },
+          {
+            "navn": "Skatteetaten: Bireysel emeklilik (IPS)",
+            "url": "https://www.skatteetaten.no/en/person/taxes/get-the-taxes-right/employment-benefits-and-pensions/pension-and-disability-benefit/a-new-scheme-concerning-tax-favourable-individual-pension-saving/"
+          }
+        ]
+      },
+      "ilgili": [
+        "2026-12-25-bsu"
+      ],
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Grythengen-dill-dall_02.jpg/960px-Grythengen-dill-dall_02.jpg",
+        "kreditt": "Øyvind Holmstad",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Grythengen-dill-dall_02.jpg",
+        "alt": "Norveç bozuk paraları"
+      },
+      "eklendi": "2026-12-27T12:28+01:00"
+    },
+    {
+      "id": "2026-12-27-dart-dekker",
+      "seksjon": "norge",
+      "tema": "sport",
+      "konular": [
+        "eglence"
+      ],
+      "tittel_tr": "Aşk için Norveç'e taşındı, gündüz depoda çalışıyor, bugün dart Dünya Şampiyonası'nda tur maçında",
+      "tittel_no": "Flyttet for kjærligheten – nå er han Norges darthåp",
+      "tr": "Cor Dekker 39 yaşında, Hollanda doğumlu ve Askim'de bir depoda çalışıyor. Boş zamanında ok atıyor, hem de epey iyi: Dart Dünya Şampiyonası'nda dünya 16 numarası Chris Dobey'i eleyip Norveç'e bu turnuvadaki ilk galibiyetini getirdi. Kendisi turnuvaya 80. sırada girmişti. Sonra Ian White'ı da 3–1 yendi ve son 32'ye kaldı.\n\nHer şey 10 yaşında annesinin doğum gününde hediye ettiği dart tahtasıyla başladı. Elektronik dart Avrupa Şampiyonası'nda bugünkü eşiyle tanıştı. Sayısız mesaj ve uçak yolculuğundan sonra birinin taşınması gerekti; 2012'de Dekker taşındı.\n\nBugün saat 15.15'te rakibi, doğduğu ülkeden Kevin Doets. Dekker ise Norveç bayrağıyla oynuyor: «Burada doğup büyümesem de Norveç'i temsil etmek bir onur.» Şimdiden 35.000 pound, yani yaklaşık 450.000 kron kazandı. Dartta sabit maaş yok, o yüzden depodaki iş şimdilik duruyor.",
+      "bakgrunn": "Dekker geçen yıl bu şampiyonada oynayan ilk Norveçli olmuştu. Bugün kazanırsa son 16'ya kalacak; orada dünya bir numarası ve son şampiyon Luke Littler ile karşılaşabilir.",
+      "no": "Cor Dekker er 39 år og kommer fra Nederland. Han flyttet til Norge i 2012 fordi han ble forelsket. Nå bor han i Askim og jobber på et lager. Han er også veldig god i dart. I VM slo han nummer 16 i verden. Det var Norges første seier i dart-VM. I dag møter han en spiller fra Nederland. Dekker sier at det er en ære å spille for Norge.",
+      "ord": [
+        {
+          "no": "ære",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "onur, şeref",
+          "setning": "– Det er en ære å representere Norge, selv om jeg ikke er født og oppvokst her.",
+          "form": "ære",
+          "setning_tr": "«Burada doğup büyümesem de Norveç'i temsil etmek bir onur.»"
+        },
+        {
+          "no": "flytte",
+          "klasse": "verb",
+          "tr": "taşınmak",
+          "setning": "Cor Dekker (39) flyttet fra Nederland for kjærligheten.",
+          "form": "flyttet",
+          "setning_tr": "Cor Dekker (39) aşk için Hollanda'dan taşındı."
+        },
+        {
+          "no": "lønn",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "maaş, ücret",
+          "setning": "– I dart har du ikke noen fast lønn.",
+          "form": "lønn",
+          "setning_tr": "«Dartta sabit bir maaşın yok.»"
+        },
+        {
+          "no": "avslappet",
+          "klasse": "adj",
+          "tr": "rahat, gevşemiş",
+          "setning": "– Jeg følte meg som underdog, og det gjorde meg mer avslappet, forteller Dekker til VG.",
+          "form": "avslappet",
+          "setning_tr": "Dekker VG'ye «Kendimi favori olmayan taraf gibi hissettim, bu da beni rahatlattı» diyor."
+        }
+      ],
+      "kilde": {
+        "navn": "VG",
+        "url": "https://www.vg.no/sport/i/0v472o/dart-sensasjonen-cor-dekker-39-en-aere-aa-representere-norge",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Cor Dekker neden Norveç'e taşındı?",
+        "svar": [
+          "Depodaki iş için",
+          "Aşk için",
+          "Dart kulübü çağırdığı için"
+        ],
+        "riktig": 1
+      },
+      "publisert": "2026-12-27T10:17:00+01:00",
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/The_Jolly_Tanners_dartboard_Staplefield_West_Sussex.jpg/960px-The_Jolly_Tanners_dartboard_Staplefield_West_Sussex.jpg",
+        "kreditt": "Acabashi",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:The_Jolly_Tanners_dartboard_Staplefield_West_Sussex.jpg",
+        "alt": "Bir dart tahtası (arşiv)"
+      },
+      "eklendi": "2026-12-27T12:28+01:00"
+    },
+    {
+      "id": "2026-12-27-bilskader",
+      "seksjon": "norge",
+      "tema": "trafikk",
+      "tittel_tr": "Direksiyon başındakiler dikkat: 27 Aralık, Noel döneminin en çok kaza yaşanan günü",
+      "tittel_no": "27. desember er julens verste dag for bilskader",
+      "tr": "Noel'in ilk iki günü yollar sakin geçiyor, üçüncü gün her şey bir anda başlıyor. Sigorta şirketi Frende'ye göre 27 Aralık, Noel döneminde araba hasarının en çok olduğu gün. Geçen yıl bugün 1667 hasar bildirildi; bu, her 51 saniyede bir çarpma demek. Toplam fatura yaklaşık 48 milyon kron oldu.\n\nŞirketten Roger Ytre-Hauge'ye göre bir neden, insanların evde oturmaktan sıkılması. Kimi aile ziyaretinden dönüyor, kimi kulübeye gidiyor. Üstüne karanlık, çabuk değişen hava, kaygan yol ve camı yarım kazınmış arabalar ekleniyor.\n\nTavsiyesi basit: Soğukta ve kaygan yolda öndeki araçla arayı aç, yola odaklan. Yalnızca sensörlere ve kameralara güvenme, kendi gözünü de kullan.",
+      "bakgrunn": "Yarın dağ geçitlerinde kar bekleniyor, dönüş yolu bazı yerlerde daha da zorlaşabilir. Yol durumunu Statens vegvesen'in 175 numaralı telefonu ve internet sayfası gösteriyor.",
+      "no": "I dag er det 27. desember. Det er den verste dagen i jula for bilskader. I fjor var det 1667 skader denne dagen. Mange kjører hjem fra familien eller drar på hytta. Det er mørkt, og veiene kan være glatte. Hold god avstand til bilen foran. Skrap hele ruta før du kjører.",
+      "ord": [
+        {
+          "no": "skade",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "hasar; yaralanma",
+          "setning": "I fjor ble det meldt 1667 skader på norske veier 27. desember.",
+          "form": "skader",
+          "setning_tr": "Geçen yıl 27 Aralık'ta Norveç yollarında 1667 hasar bildirildi."
+        },
+        {
+          "no": "avstand",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "mesafe, ara",
+          "setning": "Hold god avstand til bilen foran når det er kaldt og glatt.",
+          "form": "avstand",
+          "setning_tr": "Hava soğuk ve yol kayganken öndeki arabayla arayı aç."
+        },
+        {
+          "no": "skifte",
+          "klasse": "verb",
+          "tr": "değişmek",
+          "setning": "– Sola har akkurat snudd, det er mørkt store deler av dagen, og været skifter fort.",
+          "form": "skifter",
+          "setning_tr": "«Güneş daha yeni döndü, günün büyük bölümü karanlık ve hava çabuk değişiyor.»"
+        },
+        {
+          "no": "rolig",
+          "klasse": "adj",
+          "tr": "sakin",
+          "setning": "– 1. og 2. juledag har vært svært rolige, men så braker det løs igjen, sier han.",
+          "form": "rolige",
+          "setning_tr": "«Noel'in birinci ve ikinci günü çok sakin geçti, ama sonra yine kıyamet kopuyor» diyor."
+        }
+      ],
+      "kilde": {
+        "navn": "Agderposten",
+        "url": "https://www.agderposten.no/nyheter/n/pMp2x1/3-juledag-er-julens-verste-dag-for-bilskader",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Sigorta şirketine göre geçen yıl 27 Aralık'ta kaç hasar bildirildi?",
+        "svar": [
+          "167",
+          "1667",
+          "16.670"
+        ],
+        "riktig": 1
+      },
+      "publisert": "2026-12-27T09:03:10+01:00",
+      "ilgili": [
+        "2026-12-26-vaer-romjul"
+      ],
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/E18_at_Harebakken_Arendal.jpg/960px-E18_at_Harebakken_Arendal.jpg",
+        "kreditt": "Karl Ragnar Gjertsen Krg",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:E18_at_Harebakken_Arendal.jpg",
+        "alt": "Arendal, Harebakken'de E18, yol kenarında kar (2009)"
+      },
+      "eklendi": "2026-12-27T12:28+01:00"
+    },
+    {
+      "id": "2026-12-27-politinatt-agder",
+      "seksjon": "agder",
+      "tema": "krim",
+      "yer": [
+        "arendal",
+        "kristiansand",
+        "agder"
+      ],
+      "tittel_tr": "Agder'de hareketli gece: Sekiz kişi nezarette, on kişi merkezden uzaklaştırıldı",
+      "tittel_no": "Travel natt for politiet i Agder",
+      "tr": "Noel'in ikinci gününü pazara bağlayan gece Agder polisi yoğun çalıştı. Gece hayatındaki olaylar yüzünden on kişi bulunduğu yerden uzaklaştırıldı, sekiz kişi nezarete alındı. Polise göre olayların çoğu Arendal, Kristiansand ve Farsund'daydı.\n\nEvje'de polis bir mekândaki kavga ihbarına gitti; orada bir kişi polise karşı şiddetten gözaltına alındı. Kimse yaralanmadı.\n\nAynı gece Kristiansand'da Tollbodgata'da bir otobüs durağa çarptı, yaralanan olmadı. Birkeland yakınında da bir araba tarlaya çıktı. Sürücü kontrol için hastaneye götürüldü, ağır yaralı görünmüyordu.",
+      "bakgrunn": "«Bortvist» sözü polis haberlerinde sık geçer: Polis, huzuru bozan kişiye belirli bir süre o bölgeden uzak durmasını emreder. Agder polisi olayları kısa notlarla internetteki «politiloggen» sayfasında yayınlıyor.",
+      "no": "Politiet i Agder hadde mye å gjøre natt til søndag. Ti personer ble bortvist. Åtte personer ble satt i arrest. Det var mest bråk i Arendal, Kristiansand og Farsund. På Evje var det en slåsskamp på et serveringssted. En person ble pågrepet der. I Kristiansand kjørte en buss inn i et busskur. Ingen ble skadet.",
+      "ord": [
+        {
+          "no": "travel",
+          "klasse": "adj",
+          "tr": "yoğun, hareketli",
+          "setning": "Som forventet har det vært tidvis travelt, stort sett grunnet ordensforstyrrelser i forbindelse med uteliv.",
+          "form": "travelt",
+          "setning_tr": "Beklendiği gibi zaman zaman yoğundu; çoğu gece hayatıyla ilgili düzen bozma olaylarıydı."
+        },
+        {
+          "no": "busskur",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "kapalı otobüs durağı",
+          "setning": "Vi er på stedet etter at en rutebuss har kjørt inn i et busskur.",
+          "form": "busskur",
+          "setning_tr": "Bir otobüsün durağa çarpması üzerine olay yerindeyiz."
+        },
+        {
+          "no": "pågripe",
+          "klasse": "verb",
+          "tr": "gözaltına almak, yakalamak",
+          "setning": "På Evje ble en person pågrepet for vold mot politiet.",
+          "form": "pågrepet",
+          "setning_tr": "Evje'de bir kişi polise karşı şiddetten gözaltına alındı."
+        }
+      ],
+      "kilde": {
+        "navn": "Agder politidistrikt",
+        "url": "https://www.politiet.no/politiloggen/hendelse/26vb4t/agder-politidistrikt-andre-hendelser-agder-politidistrikt",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "«Bortvist» ne demek?",
+        "svar": [
+          "Uzaklaştırılmış",
+          "Yaralanmış",
+          "Kaybolmuş"
+        ],
+        "riktig": 0
+      },
+      "publisert": "2026-12-27T05:10:00+01:00",
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Arendal_Tyholmn.JPG/960px-Arendal_Tyholmn.JPG",
+        "kreditt": "Krg",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Arendal_Tyholmn.JPG",
+        "alt": "Arendal, Tyholmen (arşiv)"
+      },
+      "eklendi": "2026-12-27T12:28+01:00"
+    },
+    {
+      "id": "2026-12-27-rus-hus-kristiansand",
+      "seksjon": "agder",
+      "tema": "samfunn",
+      "yer": [
+        "kristiansand"
+      ],
+      "tittel_tr": "Kristiansand: Bağımlılıkla yaşayanlar için sıcak bir ev aranıyor, 2,5 milyon kron hazır",
+      "tittel_no": "Skal finne et hus til mennesker med rusutfordringer",
+      "tr": "Kristiansand'da uyuşturucu ya da alkol bağımlılığı olan insanlar için bir buluşma yeri planlanıyor. Bunun için 2,5 milyon kron ayrıldı, şimdi uygun bir ev aranıyor. Orada yemek yenebilecek, ısınılabilecek ve yardım alınabilecek.\n\nHaberin devamı Fædrelandsvennen'in abonelerine açık.",
+      "bakgrunn": "Bu tür yerlere Norveççede «lavterskeltilbud» deniyor, yani «eşiği alçak hizmet»: Randevu ya da sevk gibi engeller olabildiğince azdır.",
+      "no": "Mennesker med rusproblemer i Kristiansand skal få et nytt sted. Der kan de spise, varme seg og få hjelp. Prosjektet får 2,5 millioner kroner. Nå leter de etter et hus.",
+      "ord": [
+        {
+          "no": "varme seg",
+          "klasse": "verb",
+          "tr": "ısınmak",
+          "setning": "Nå starter jakten på et hus, slik at mennesker med rusutfordringer får et sted å spise, varme seg og få hjelp.",
+          "form": "varme seg",
+          "setning_tr": "Şimdi bir ev aranıyor; böylece bağımlılık sorunu yaşayanların yemek yiyeceği, ısınacağı ve yardım alacağı bir yeri olacak."
+        },
+        {
+          "no": "jakt",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "av; arayış",
+          "setning": "Nå starter jakten på et hus.",
+          "form": "jakten",
+          "setning_tr": "Şimdi ev arayışı başlıyor."
+        },
+        {
+          "no": "inntrykk",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "izlenim, etki",
+          "setning": "Får millioner: – Har gjort inntrykk",
+          "form": "inntrykk",
+          "setning_tr": "Milyonlar alıyor: «Bizi etkiledi»"
+        }
+      ],
+      "kilde": {
+        "navn": "Fædrelandsvennen",
+        "url": "https://www.fvn.no/nyheter/lokalt/n/nLw05o/faar-2-5-millioner-har-gjort-inntrykk",
+        "abonnement": true
+      },
+      "quiz": {
+        "q": "«Varme seg» ne demek?",
+        "svar": [
+          "Isınmak",
+          "Yıkanmak",
+          "Uyumak"
+        ],
+        "riktig": 0
+      },
+      "publisert": "2026-12-27T12:11:19+01:00",
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Kristiansand_r%C3%A5dhus.jpg/960px-Kristiansand_r%C3%A5dhus.jpg",
+        "kreditt": "Ssu",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Kristiansand_r%C3%A5dhus.jpg",
+        "alt": "Kristiansand belediye binası (arşiv)"
+      },
+      "eklendi": "2026-12-27T12:28+01:00"
+    },
+    {
+      "id": "2026-12-27-odderoya-oppgradering",
+      "seksjon": "agder",
+      "tema": "kultur",
+      "yer": [
+        "kristiansand"
+      ],
+      "tittel_tr": "Kristiansand: Gönüllüler bağışlarla Odderøya'yı yeniliyor",
+      "tittel_no": "Frivillige pusser opp på Odderøya",
+      "tr": "Kristiansand merkezinin hemen yanındaki Odderøya bu yıl birçok yerinden yenilendi. İşi yapan, gönüllülerin derneği Odderøyas venner, yani «Odderøya'nın dostları». Para, toplamı birkaç yüz bin kronu bulan bağışlardan geldi.\n\nHangi işlerin yapıldığının ayrıntısı Fædrelandsvennen'in abonelerine açık.",
+      "bakgrunn": "Odderøya uzun yıllar askeri bölgeydi; eski top mevzileri hâlâ duruyor. Bugün herkese açık bir yürüyüş alanı. Kristiansand'ın yılbaşı havai fişekleri de bu yıl buradan atılacak.",
+      "no": "Odderøya ligger ved sentrum i Kristiansand. Foreningen Odderøyas venner tar vare på øya. I år har de fått flere hundre tusen kroner i gaver. Pengene har de brukt til å gjøre øya finere. Mange går tur på Odderøya.",
+      "ord": [
+        {
+          "no": "oppgradering",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "yenileme, iyileştirme",
+          "setning": "Flere hundre tusen kroner i pengegaver har gjort det mulig for Odderøyas venner å gjennomføre en rekke oppgraderinger på øya i år.",
+          "form": "oppgraderinger",
+          "setning_tr": "Birkaç yüz bin kronluk bağış, Odderøyas venner'in bu yıl adada bir dizi yenileme yapmasını mümkün kıldı."
+        },
+        {
+          "no": "gjennomføre",
+          "klasse": "verb",
+          "tr": "gerçekleştirmek, uygulamak",
+          "setning": "Flere hundre tusen kroner i pengegaver har gjort det mulig for Odderøyas venner å gjennomføre en rekke oppgraderinger på øya i år.",
+          "form": "gjennomføre",
+          "setning_tr": "Birkaç yüz bin kronluk bağış, Odderøyas venner'in bu yıl adada bir dizi yenileme yapmasını mümkün kıldı."
+        },
+        {
+          "no": "øy",
+          "klasse": "subst",
+          "kjonn": "ei",
+          "tr": "ada",
+          "setning": "Flere hundre tusen kroner i pengegaver har gjort det mulig for Odderøyas venner å gjennomføre en rekke oppgraderinger på øya i år.",
+          "form": "øya",
+          "setning_tr": "Birkaç yüz bin kronluk bağış, Odderøyas venner'in bu yıl adada bir dizi yenileme yapmasını mümkün kıldı."
+        }
+      ],
+      "kilde": {
+        "navn": "Fædrelandsvennen",
+        "url": "https://www.fvn.no/nyheter/lokalt/n/3B633X/odderoeya-rustes-opp-pengene-har-faatt-bein-aa-gaa-paa",
+        "abonnement": true
+      },
+      "quiz": {
+        "q": "Odderøya'daki yenilemenin parası nereden geldi?",
+        "svar": [
+          "Bağışlardan",
+          "Giriş ücretinden",
+          "Ordudan"
+        ],
+        "riktig": 0
+      },
+      "publisert": "2026-12-27T11:06:37+01:00",
+      "ilgili": [
+        "2026-12-26-fyrverkeri-odderoya"
+      ],
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Odder%C3%B8ya_fyrstasjon_01.jpg/960px-Odder%C3%B8ya_fyrstasjon_01.jpg",
+        "kreditt": "Millars",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Odder%C3%B8ya_fyrstasjon_01.jpg",
+        "alt": "Denizden Odderøya ve kıyısındaki fener binaları (arşiv)"
+      },
+      "eklendi": "2026-12-27T12:28+01:00"
+    },
+    {
+      "id": "2026-12-27-libanon-angrep",
+      "seksjon": "verden",
+      "tema": "krig",
+      "tittel_tr": "İsrail Beyrut yakınını vurdu: Hizbullah'ın askeri lideri ve iki kişi öldü",
+      "tittel_no": "Tre drept i israelsk angrep mot Libanon",
+      "tr": "İsrail dün akşam Lübnan'ın başkenti Beyrut'un güneydoğusunda bir yerleşim bölgesini vurdu. Lübnan makamlarına göre üç kişi öldü, iki kişi yaralandı. Hizbullah, askeri kanadının başındaki Bilal Abu Issa'nın öldüğünü bu sabah doğruladı.\n\nBu, İsrail'de yeni hükümet kurulduktan sonra Lübnan'a yapılan ilk saldırı. İsrail bu sabah da Suriye sınırına yakın Bekaa vadisindeki Nabi Chit için boşaltma emri verdi ve kısa süre sonra orayı vurduğunu açıkladı. Lübnan Cumhurbaşkanı Aoun saldırıyı kınadı ve «tehlikeli bir tırmanma» dedi.",
+      "bakgrunn": "İsrail ile Hizbullah arasında Kasım 2024'te ateşkes ilan edildi, ama İsrail o tarihten sonra da saldırılar düzenledi. Abu Issa bu göreve Kasım 2025'te, selefi Haytham Ali Tabatabai öldürülünce gelmişti.",
+      "no": "Israel angrep et boligområde ved Beirut lørdag kveld. Tre personer ble drept, og to ble skadet. En av de drepte var militær leder i Hizbollah. Hizbollah har bekreftet det. Søndag angrep Israel et nytt sted i Libanon. Libanons president sier at situasjonen er farlig.",
+      "ord": [
+        {
+          "no": "angrep",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "saldırı",
+          "setning": "Totalt tre personer ble drept i angrepet, og to skal ha blitt skadet, opplyser libanesiske myndigheter.",
+          "form": "angrepet",
+          "setning_tr": "Lübnan makamları saldırıda toplam üç kişinin öldüğünü, iki kişinin yaralandığını bildirdi."
+        },
+        {
+          "no": "fordømme",
+          "klasse": "verb",
+          "tr": "kınamak",
+          "setning": "Libanons president Aoun fordømmer det israelske angrepet mot Hizbollah-toppen Abu Issa lørdag kveld.",
+          "form": "fordømmer",
+          "setning_tr": "Lübnan Cumhurbaşkanı Aoun, İsrail'in cumartesi akşamı Hizbullah lideri Abu Issa'ya düzenlediği saldırıyı kınıyor."
+        },
+        {
+          "no": "boligområde",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "yerleşim bölgesi",
+          "setning": "Angrepet traff et boligområde sørøst for Beirut.",
+          "form": "boligområde",
+          "setning_tr": "Saldırı Beyrut'un güneydoğusunda bir yerleşim bölgesini vurdu."
+        }
+      ],
+      "kilde": {
+        "navn": "NRK",
+        "url": "https://www.nrk.no/nyheter/tre-personer-drept-i-israelsk-angrep-mot-libanon-1.18098509",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "«Fordømme» ne demek?",
+        "svar": [
+          "Kutlamak",
+          "Kınamak",
+          "Unutmak"
+        ],
+        "riktig": 1
+      },
+      "publisert": "2026-12-27T09:42:55+01:00",
+      "ilgili": [
+        "2026-12-25-gaza-julaften"
+      ],
+      "bilde": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Beirutcity.jpg",
+        "kreditt": "Yoniw",
+        "lisens": "CC BY-SA 3.0",
+        "lisens_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "side": "https://commons.wikimedia.org/wiki/File:Beirutcity.jpg",
+        "alt": "Beyrut'un havadan görünüşü (arşiv)"
+      },
+      "eklendi": "2026-12-27T12:28+01:00"
+    },
+    {
+      "id": "2026-12-27-brasil-varme",
+      "seksjon": "verden",
+      "tema": "vaer",
+      "tittel_tr": "Brezilya'da 40 derecede Noel: São Paulo tarihinin en sıcak bayramını yaşadı",
+      "tittel_no": "Den varmeste jula noen gang i São Paulo",
+      "tr": "Güney yarımkürede Noel yaza denk geliyor, ama bu kadarı Brezilya için bile fazla. 12 milyon nüfuslu São Paulo tarihinin en sıcak Noel'ini yaşadı: 25 Aralık'ta 36,6 derece ölçüldü. Rio de Janeiro'da dün 40,7 derece görüldü. Binlerce kişi sıcağa bağlı şikâyetlerle doktora gitti.\n\nSivil savunma, rekorların bu hafta yeniden kırılabileceği uyarısını yapıyor. NRK'ya göre komşu Bolivya'da da sıcak dalgasında 13 kişi hayatını kaybetti.",
+      "bakgrunn": "Sıcağı artıran nedenlerden biri El Niño: Büyük Okyanus'ta yüzey suyunun ısınmasıyla dünyanın birçok yerinde havayı değiştiren doğal olay. İklim değişikliği de sıcak dalgalarını güçlendiriyor.",
+      "no": "I Brasil er det sommer i desember. I år var jula veldig varm. I São Paulo var det 36,6 grader første juledag. Det er rekord for byen. I Rio de Janeiro var det over 40 grader. Tusenvis av mennesker måtte til legen. Det kan bli enda varmere denne uka.",
+      "ord": [
+        {
+          "no": "hetebølge",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "sıcak dalgası",
+          "setning": "Hetebølge i Brasils storbyer",
+          "form": "Hetebølge",
+          "setning_tr": "Brezilya'nın büyük şehirlerinde sıcak dalgası"
+        },
+        {
+          "no": "advare",
+          "klasse": "verb",
+          "tr": "uyarmak",
+          "setning": "Sivilforsvaret advarer om at rekordene kan slås igjen til uka.",
+          "form": "advarer",
+          "setning_tr": "Sivil savunma, rekorların bu hafta yeniden kırılabileceği uyarısını yapıyor."
+        },
+        {
+          "no": "innbygger",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "(bir yerde) oturan kişi, nüfus",
+          "setning": "I Brasils og Latin-Amerikas største by São Paulo, har 12 millioner innbyggere nettopp gjennomlevd den varmeste jula i byens historie.",
+          "form": "innbyggere",
+          "setning_tr": "Brezilya'nın ve Latin Amerika'nın en büyük şehri São Paulo'da 12 milyon kişi, şehrin tarihindeki en sıcak Noel'i yeni geride bıraktı."
+        }
+      ],
+      "kilde": {
+        "navn": "NRK",
+        "url": "https://www.nrk.no/nyheter/hetebolge-i-brasils-storbyer-1.18098499",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Rio de Janeiro'da dün en yüksek sıcaklık kaç dereceydi?",
+        "svar": [
+          "30,7",
+          "36,6",
+          "40,7"
+        ],
+        "riktig": 2
+      },
+      "publisert": "2026-12-27T08:24:30+01:00",
+      "ilgili": [
+        "2026-12-26-varmerekord-2027"
+      ],
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Aerial_view_of_Copacabana_beach.jpg/960px-Aerial_view_of_Copacabana_beach.jpg",
+        "kreditt": "Gustavo Facci from Argentina",
+        "lisens": "CC BY-SA 2.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Copacabana_beach.jpg",
+        "alt": "Rio de Janeiro'da Copacabana plajının havadan görünüşü (arşiv)"
+      },
+      "eklendi": "2026-12-27T12:28+01:00"
     }
   ]
 }

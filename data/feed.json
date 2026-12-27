@@ -1,6 +1,191 @@
 {
- "oppdatert": "2026-12-27T06:36+01:00",
+ "oppdatert": "2026-12-27T12:28+01:00",
  "haberler": [
+  {
+   "id": "2026-12-27-skatt-frist",
+   "seksjon": "norge",
+   "tema": "okonomi",
+   "tittel_tr": "Vergiyi azaltmak için son dört gün: BSU, bağış ve emeklilik birikimi 31 Aralık'a kadar",
+   "tittel_no": "Siste dager for å få lavere skatt for 2026",
+   "publisert": "2026-12-27T12:28:00+01:00",
+   "eklendi": "2026-12-27T12:28+01:00",
+   "dato": "2026-12-27",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Grythengen-dill-dall_02.jpg/960px-Grythengen-dill-dall_02.jpg",
+    "kreditt": "Øyvind Holmstad",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Grythengen-dill-dall_02.jpg",
+    "alt": "Norveç bozuk paraları"
+   },
+   "konular": [
+    "hak"
+   ],
+   "ilgili": [
+    "2026-12-25-bsu"
+   ],
+   "etki": true
+  },
+  {
+   "id": "2026-12-27-rus-hus-kristiansand",
+   "seksjon": "agder",
+   "tema": "samfunn",
+   "tittel_tr": "Kristiansand: Bağımlılıkla yaşayanlar için sıcak bir ev aranıyor, 2,5 milyon kron hazır",
+   "tittel_no": "Skal finne et hus til mennesker med rusutfordringer",
+   "publisert": "2026-12-27T12:11:19+01:00",
+   "eklendi": "2026-12-27T12:28+01:00",
+   "dato": "2026-12-27",
+   "abonnement": true,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Kristiansand_r%C3%A5dhus.jpg/960px-Kristiansand_r%C3%A5dhus.jpg",
+    "kreditt": "Ssu",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Kristiansand_r%C3%A5dhus.jpg",
+    "alt": "Kristiansand belediye binası (arşiv)"
+   },
+   "yer": [
+    "kristiansand"
+   ]
+  },
+  {
+   "id": "2026-12-27-odderoya-oppgradering",
+   "seksjon": "agder",
+   "tema": "kultur",
+   "tittel_tr": "Kristiansand: Gönüllüler bağışlarla Odderøya'yı yeniliyor",
+   "tittel_no": "Frivillige pusser opp på Odderøya",
+   "publisert": "2026-12-27T11:06:37+01:00",
+   "eklendi": "2026-12-27T12:28+01:00",
+   "dato": "2026-12-27",
+   "abonnement": true,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Odder%C3%B8ya_fyrstasjon_01.jpg/960px-Odder%C3%B8ya_fyrstasjon_01.jpg",
+    "kreditt": "Millars",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Odder%C3%B8ya_fyrstasjon_01.jpg",
+    "alt": "Denizden Odderøya ve kıyısındaki fener binaları (arşiv)"
+   },
+   "yer": [
+    "kristiansand"
+   ],
+   "ilgili": [
+    "2026-12-26-fyrverkeri-odderoya"
+   ]
+  },
+  {
+   "id": "2026-12-27-dart-dekker",
+   "seksjon": "norge",
+   "tema": "sport",
+   "tittel_tr": "Aşk için Norveç'e taşındı, gündüz depoda çalışıyor, bugün dart Dünya Şampiyonası'nda tur maçında",
+   "tittel_no": "Flyttet for kjærligheten – nå er han Norges darthåp",
+   "publisert": "2026-12-27T10:17:00+01:00",
+   "eklendi": "2026-12-27T12:28+01:00",
+   "dato": "2026-12-27",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/The_Jolly_Tanners_dartboard_Staplefield_West_Sussex.jpg/960px-The_Jolly_Tanners_dartboard_Staplefield_West_Sussex.jpg",
+    "kreditt": "Acabashi",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:The_Jolly_Tanners_dartboard_Staplefield_West_Sussex.jpg",
+    "alt": "Bir dart tahtası (arşiv)"
+   },
+   "konular": [
+    "eglence"
+   ]
+  },
+  {
+   "id": "2026-12-27-libanon-angrep",
+   "seksjon": "verden",
+   "tema": "krig",
+   "tittel_tr": "İsrail Beyrut yakınını vurdu: Hizbullah'ın askeri lideri ve iki kişi öldü",
+   "tittel_no": "Tre drept i israelsk angrep mot Libanon",
+   "publisert": "2026-12-27T09:42:55+01:00",
+   "eklendi": "2026-12-27T12:28+01:00",
+   "dato": "2026-12-27",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Beirutcity.jpg",
+    "kreditt": "Yoniw",
+    "lisens": "CC BY-SA 3.0",
+    "lisens_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "side": "https://commons.wikimedia.org/wiki/File:Beirutcity.jpg",
+    "alt": "Beyrut'un havadan görünüşü (arşiv)"
+   },
+   "ilgili": [
+    "2026-12-25-gaza-julaften"
+   ]
+  },
+  {
+   "id": "2026-12-27-bilskader",
+   "seksjon": "norge",
+   "tema": "trafikk",
+   "tittel_tr": "Direksiyon başındakiler dikkat: 27 Aralık, Noel döneminin en çok kaza yaşanan günü",
+   "tittel_no": "27. desember er julens verste dag for bilskader",
+   "publisert": "2026-12-27T09:03:10+01:00",
+   "eklendi": "2026-12-27T12:28+01:00",
+   "dato": "2026-12-27",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/E18_at_Harebakken_Arendal.jpg/960px-E18_at_Harebakken_Arendal.jpg",
+    "kreditt": "Karl Ragnar Gjertsen Krg",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:E18_at_Harebakken_Arendal.jpg",
+    "alt": "Arendal, Harebakken'de E18, yol kenarında kar (2009)"
+   },
+   "ilgili": [
+    "2026-12-26-vaer-romjul"
+   ]
+  },
+  {
+   "id": "2026-12-27-brasil-varme",
+   "seksjon": "verden",
+   "tema": "vaer",
+   "tittel_tr": "Brezilya'da 40 derecede Noel: São Paulo tarihinin en sıcak bayramını yaşadı",
+   "tittel_no": "Den varmeste jula noen gang i São Paulo",
+   "publisert": "2026-12-27T08:24:30+01:00",
+   "eklendi": "2026-12-27T12:28+01:00",
+   "dato": "2026-12-27",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Aerial_view_of_Copacabana_beach.jpg/960px-Aerial_view_of_Copacabana_beach.jpg",
+    "kreditt": "Gustavo Facci from Argentina",
+    "lisens": "CC BY-SA 2.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Copacabana_beach.jpg",
+    "alt": "Rio de Janeiro'da Copacabana plajının havadan görünüşü (arşiv)"
+   },
+   "ilgili": [
+    "2026-12-26-varmerekord-2027"
+   ]
+  },
+  {
+   "id": "2026-12-27-politinatt-agder",
+   "seksjon": "agder",
+   "tema": "krim",
+   "tittel_tr": "Agder'de hareketli gece: Sekiz kişi nezarette, on kişi merkezden uzaklaştırıldı",
+   "tittel_no": "Travel natt for politiet i Agder",
+   "publisert": "2026-12-27T05:10:00+01:00",
+   "eklendi": "2026-12-27T12:28+01:00",
+   "dato": "2026-12-27",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Arendal_Tyholmn.JPG/960px-Arendal_Tyholmn.JPG",
+    "kreditt": "Krg",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Arendal_Tyholmn.JPG",
+    "alt": "Arendal, Tyholmen (arşiv)"
+   },
+   "yer": [
+    "arendal",
+    "kristiansand",
+    "agder"
+   ]
+  },
   {
    "id": "2026-12-27-fyrverkeri-regler",
    "seksjon": "agder",
@@ -296,8 +481,8 @@
    "id": "2026-12-27-aseral-ulykke",
    "seksjon": "agder",
    "tema": "trafikk",
-   "tittel_tr": "Åseral'da ağır trafik kazası: Araçtaki üç kişi Kristiansand'da hastanede",
-   "tittel_no": "Tre personer på sykehus etter ulykke i Åseral",
+   "tittel_tr": "Åseral'daki ağır trafik kazası: Üç yaralı da hayati tehlikeyi atlattı",
+   "tittel_no": "Tre personer er utenfor livsfare etter ulykke i Åseral",
    "publisert": "2026-12-26T16:49:53+01:00",
    "eklendi": "2026-12-27T06:36+01:00",
    "dato": "2026-12-27",
@@ -310,6 +495,7 @@
     "side": "https://commons.wikimedia.org/wiki/File:Vest-Agder_IMG_4018_Aaseral.jpg",
     "alt": "Åseral'ın havadan görünüşü (arşiv)"
    },
+   "oppdatert": "12:28",
    "yer": [
     "kristiansand",
     "agder"
