@@ -1,6 +1,342 @@
 {
- "oppdatert": "2026-12-26T18:51:40+01:00",
+ "oppdatert": "2026-12-27T06:36+01:00",
  "haberler": [
+  {
+   "id": "2026-12-27-fyrverkeri-regler",
+   "seksjon": "agder",
+   "tema": "samfunn",
+   "tittel_tr": "Havai fişek satışı bugün başlayabiliyor: Ne zaman, nerede atılır, Agder'de nerede yasak?",
+   "tittel_no": "Fyrverkeri på nyttårsaften: Dette er reglene",
+   "publisert": "2026-12-27T06:30:00+01:00",
+   "eklendi": "2026-12-27T06:36+01:00",
+   "dato": "2026-12-27",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/New_Years_Eve%2C_Skien.jpg/960px-New_Years_Eve%2C_Skien.jpg",
+    "kreditt": "Ernst Vikne",
+    "lisens": "CC BY-SA 2.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "side": "https://commons.wikimedia.org/wiki/File:New_Years_Eve,_Skien.jpg",
+    "alt": "Skien'de bir yılbaşı gecesi, karlı evlerin üstünde havai fişekler (arşiv)"
+   },
+   "yer": [
+    "kristiansand",
+    "lillesand",
+    "arendal",
+    "grimstad",
+    "risor"
+   ],
+   "ilgili": [
+    "2026-12-23-fyrverkeri",
+    "2026-12-26-fyrverkeri-odderoya"
+   ],
+   "dosya": 5
+  },
+  {
+   "id": "2026-12-27-romjul",
+   "seksjon": "norge",
+   "tema": "jul",
+   "tittel_tr": "Bugün romjul başladı: Rom içkisiyle ilgisi yok, zencefilli evi parçalamakla var",
+   "tittel_no": "Hva er egentlig romjul?",
+   "publisert": "2026-12-27T06:30:00+01:00",
+   "eklendi": "2026-12-27T06:36+01:00",
+   "dato": "2026-12-27",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Christmas_homemade_gingerbread_house_%2851783650622%29.jpg/960px-Christmas_homemade_gingerbread_house_%2851783650622%29.jpg",
+    "kreditt": "Jernej Furman from Maribor, Slovenia",
+    "lisens": "CC BY 2.0",
+    "lisens_url": "https://creativecommons.org/licenses/by/2.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Christmas_homemade_gingerbread_house_(51783650622).jpg",
+    "alt": "Mutfak tezgâhında ev yapımı bir zencefilli ev (arşiv)"
+   },
+   "konular": [
+    "eglence"
+   ],
+   "ilgili": [
+    "2026-12-24-apningstider-romjul",
+    "2026-12-25-rode-dager"
+   ]
+  },
+  {
+   "id": "2026-12-27-norskprove-mars",
+   "seksjon": "norge",
+   "tema": "utdanning",
+   "tittel_tr": "Norveççe sınavı martta: Kayıt yalnızca beş gün açık, 25–29 Ocak",
+   "tittel_no": "Norskprøven i mars: Påmeldingen er åpen bare fem dager",
+   "publisert": "2026-12-27T06:30:00+01:00",
+   "eklendi": "2026-12-27T06:36+01:00",
+   "dato": "2026-12-27",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Bod%C3%B8_bibliotek_interior_01.jpg/960px-Bod%C3%B8_bibliotek_interior_01.jpg",
+    "kreditt": "Alicia Fagerving",
+    "lisens": "CC BY-SA 3.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Bod%C3%B8_bibliotek_interior_01.jpg",
+    "alt": "Bodø'daki Stormen kütüphanesi"
+   },
+   "konular": [
+    "hak"
+   ],
+   "ilgili": [
+    "2026-12-23-innvandrerkvinner-jobb"
+   ],
+   "etki": true
+  },
+  {
+   "id": "2026-12-27-cuba-overgir",
+   "seksjon": "verden",
+   "tema": "politikk",
+   "tittel_tr": "Küba lideri: «ABD saldırırsa teslim olmayacağız»",
+   "tittel_no": "Cubas president: Vi overgir oss ikke",
+   "publisert": "2026-12-27T05:59:25+01:00",
+   "eklendi": "2026-12-27T06:36+01:00",
+   "dato": "2026-12-27",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Havana%2C_Cuba_%2824672752927%29.jpg/960px-Havana%2C_Cuba_%2824672752927%29.jpg",
+    "kreditt": "Pedro Szekely from Los Angeles, USA",
+    "lisens": "CC BY-SA 2.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Havana,_Cuba_(24672752927).jpg",
+    "alt": "Havana'dan bir görünüm (arşiv)"
+   },
+   "ilgili": [
+    "2026-12-25-trump-cuba"
+   ]
+  },
+  {
+   "id": "2026-12-27-zambia-skoler",
+   "seksjon": "agder",
+   "tema": "samfunn",
+   "tittel_tr": "Arendal'a mülteci olarak geldi, memleketinde iki okul yaptırdı",
+   "tittel_no": "Kom som flyktning til Arendal – bygget to skoler i hjemlandet",
+   "publisert": "2026-12-27T04:00:00+01:00",
+   "eklendi": "2026-12-27T06:36+01:00",
+   "dato": "2026-12-27",
+   "abonnement": true,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Lusaka-Zambia%2C_Pestalozzi_school.jpg/960px-Lusaka-Zambia%2C_Pestalozzi_school.jpg",
+    "kreditt": "SuSanA Secretariat",
+    "lisens": "CC BY 2.0",
+    "lisens_url": "https://creativecommons.org/licenses/by/2.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Lusaka-Zambia,_Pestalozzi_school.jpg",
+    "alt": "Lusaka'da, Zambiya'nın başkentinde bir okul (arşiv; haberdeki okul değil)"
+   },
+   "yer": [
+    "arendal"
+   ]
+  },
+  {
+   "id": "2026-12-27-robot-nina",
+   "seksjon": "verden",
+   "tema": "krig",
+   "tittel_tr": "88 yaşındaki Nina cephe hattından uzaktan kumandalı bir robotla çıkarıldı",
+   "tittel_no": "Nina (88) ble reddet av en robot",
+   "publisert": "2026-12-27T00:53:25+01:00",
+   "eklendi": "2026-12-27T06:36+01:00",
+   "dato": "2026-12-27",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/UA_self-propelled_gurney_04.jpg/960px-UA_self-propelled_gurney_04.jpg",
+    "kreditt": "АрміяInform",
+    "lisens": "CC BY 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:UA_self-propelled_gurney_04.jpg",
+    "alt": "Ukrayna yapımı uzaktan kumandalı bir sedye aracı (arşiv; haberdeki araç değil)"
+   },
+   "ilgili": [
+    "2026-12-25-ukraina-vapenhvile-slutt"
+   ]
+  },
+  {
+   "id": "2026-12-27-sondeled-brann",
+   "seksjon": "agder",
+   "tema": "krim",
+   "tittel_tr": "Søndeled'de ev gece yanarak çöktü, içeride kimsenin olmadığı sanılıyor",
+   "tittel_no": "Hus brant ned i Søndeled",
+   "publisert": "2026-12-26T23:02:38+01:00",
+   "eklendi": "2026-12-27T06:36+01:00",
+   "dato": "2026-12-27",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Fire_engine_truck_%28brannbil%29_Scania_380_Ziegler_Vestfold_interkommunale_brannvesen_T%C3%B8nsberg_Norway_2019-08-23_IMG_0149_2.jpg/960px-Fire_engine_truck_%28brannbil%29_Scania_380_Ziegler_Vestfold_interkommunale_brannvesen_T%C3%B8nsberg_Norway_2019-08-23_IMG_0149_2.jpg",
+    "kreditt": "Wolfmann",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Fire_engine_truck_(brannbil)_Scania_380_Ziegler_Vestfold_interkommunale_brannvesen_T%C3%B8nsberg_Norway_2019-08-23_IMG_0149_2.jpg",
+    "alt": "Tønsberg'de itfaiye aracı (2019)"
+   },
+   "yer": [
+    "risor"
+   ]
+  },
+  {
+   "id": "2026-12-27-karaterobot",
+   "seksjon": "norge",
+   "tema": "teknologi",
+   "tittel_tr": "Robot oturma odasında karate yaptı, mesafeyi sahibi yanlış hesapladı: 100 milyon kişi izledi",
+   "tittel_no": "Karateroboten ble en hit på internett",
+   "publisert": "2026-12-26T20:09:44+01:00",
+   "eklendi": "2026-12-27T06:36+01:00",
+   "dato": "2026-12-27",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Unitree_G1.jpg/960px-Unitree_G1.jpg",
+    "kreditt": "Sayanesy",
+    "lisens": "CC0",
+    "lisens_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "side": "https://commons.wikimedia.org/wiki/File:Unitree_G1.jpg",
+    "alt": "İnsansı bir robot, Unitree G1 (arşiv; haberdeki robot değil)"
+   },
+   "konular": [
+    "eglence"
+   ]
+  },
+  {
+   "id": "2026-12-27-esjef-russland",
+   "seksjon": "norge",
+   "tema": "politikk",
+   "tittel_tr": "Norveç istihbaratının yeni başkanı: «2027'de daha tehlikeli bir Rusya göreceğiz»",
+   "tittel_no": "E-sjefen: Russland blir farligere",
+   "publisert": "2026-12-26T19:40:42+01:00",
+   "eklendi": "2026-12-27T06:36+01:00",
+   "dato": "2026-12-27",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Storskog_2015_21702.jpg/960px-Storskog_2015_21702.jpg",
+    "kreditt": "juergend2 from Berlin, Deutschland",
+    "lisens": "CC BY-SA 2.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Storskog_2015_21702.jpg",
+    "alt": "Norveç-Rusya sınırındaki Storskog sınır kapısı (2015)"
+   },
+   "ilgili": [
+    "2026-12-26-finland-fly",
+    "2026-12-25-finland-missil"
+   ]
+  },
+  {
+   "id": "2026-12-27-hani-industri",
+   "seksjon": "agder",
+   "tema": "okonomi",
+   "tittel_tr": "Sekiz yaşında at sırtında Irak'tan kaçtı, şimdi Kristiansand'da en büyük rakibini satın aldı",
+   "tittel_no": "Flyktet som barn – nå er han industrileder",
+   "publisert": "2026-12-26T19:23:37+01:00",
+   "eklendi": "2026-12-27T06:36+01:00",
+   "dato": "2026-12-27",
+   "abonnement": true,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Kristiansand_havn_overview_2013.jpg/960px-Kristiansand_havn_overview_2013.jpg",
+    "kreditt": "Steinar Kristiansen",
+    "lisens": "CC BY-SA 3.0 no",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0/no/deed.en",
+    "side": "https://commons.wikimedia.org/wiki/File:Kristiansand_havn_overview_2013.jpg",
+    "alt": "Kristiansand limanı havadan (2013)"
+   },
+   "yer": [
+    "kristiansand"
+   ],
+   "konular": [
+    "is"
+   ]
+  },
+  {
+   "id": "2026-12-27-drone-sjakk",
+   "seksjon": "verden",
+   "tema": "sport",
+   "tittel_tr": "Satranç şampiyonasında dron vızıldadı, Norveçli oyuncu sapan getirecek",
+   "tittel_no": "Drone forstyrret sjakkspillerne i VM",
+   "publisert": "2026-12-26T18:51:17+01:00",
+   "eklendi": "2026-12-27T06:36+01:00",
+   "dato": "2026-12-27",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Raindropchess1.jpg/960px-Raindropchess1.jpg",
+    "kreditt": "Superbear2000",
+    "lisens": "CC0",
+    "lisens_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "side": "https://commons.wikimedia.org/wiki/File:Raindropchess1.jpg",
+    "alt": "Satranç tahtası ve taşları (arşiv)"
+   },
+   "konular": [
+    "eglence"
+   ],
+   "ilgili": [
+    "2026-12-26-carlsen-niemann",
+    "2026-12-26-mitusov-vm"
+   ]
+  },
+  {
+   "id": "2026-12-27-halv-bompris-e39",
+   "seksjon": "agder",
+   "tema": "trafikk",
+   "tittel_tr": "Kristiansand–Mandal arası gişe ücreti 1 Ocak'ta yarıya iniyor",
+   "tittel_no": "Halv bompris på E39 fra 1. januar",
+   "publisert": "2026-12-26T18:00:00+01:00",
+   "eklendi": "2026-12-27T06:36+01:00",
+   "dato": "2026-12-27",
+   "abonnement": true,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Trysfjordenbrua2.jpg/960px-Trysfjordenbrua2.jpg",
+    "kreditt": "Kristin Jona",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Trysfjordenbrua2.jpg",
+    "alt": "E39'un yeni bölümündeki Trysfjord köprüsü (arşiv)"
+   },
+   "yer": [
+    "kristiansand",
+    "lillesand",
+    "agder"
+   ]
+  },
+  {
+   "id": "2026-12-27-aseral-ulykke",
+   "seksjon": "agder",
+   "tema": "trafikk",
+   "tittel_tr": "Åseral'da ağır trafik kazası: Araçtaki üç kişi Kristiansand'da hastanede",
+   "tittel_no": "Tre personer på sykehus etter ulykke i Åseral",
+   "publisert": "2026-12-26T16:49:53+01:00",
+   "eklendi": "2026-12-27T06:36+01:00",
+   "dato": "2026-12-27",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Vest-Agder_IMG_4018_Aaseral.jpg/960px-Vest-Agder_IMG_4018_Aaseral.jpg",
+    "kreditt": "Bjoertvedt",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Vest-Agder_IMG_4018_Aaseral.jpg",
+    "alt": "Åseral'ın havadan görünüşü (arşiv)"
+   },
+   "yer": [
+    "kristiansand",
+    "agder"
+   ]
+  },
+  {
+   "id": "2026-12-27-prismatch",
+   "seksjon": "norge",
+   "tema": "okonomi",
+   "tittel_tr": "«İnternette daha ucuz mu? Söyleyin, indirelim»: Küçük mağazalar müşteriyi böyle tutmaya çalışıyor",
+   "tittel_no": "Små butikker vil matche prisen på nett",
+   "publisert": "2026-12-26T11:21:34+01:00",
+   "eklendi": "2026-12-27T06:36+01:00",
+   "dato": "2026-12-27",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Clothing_shop_in_Norway_%289296976203%29.jpg/960px-Clothing_shop_in_Norway_%289296976203%29.jpg",
+    "kreditt": "rob Stoeltje from loenen, netherlands",
+    "lisens": "CC BY 2.0",
+    "lisens_url": "https://creativecommons.org/licenses/by/2.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Clothing_shop_in_Norway_(9296976203).jpg",
+    "alt": "Norveç'te bir mağazada desenli yün hırkalar (arşiv)"
+   },
+   "ilgili": [
+    "2026-12-24-coop-data"
+   ]
+  },
   {
    "id": "2026-12-26-kvivik-frykt",
    "seksjon": "agder",

@@ -58,7 +58,7 @@ O günün `dosya`sı için **öneri** (Fikret'in listesinde yoktu, bu hazırlık
 - Ne değişiyor: çocuğun yararına değilse başvuru reddedilebilir; çocuk reşit olup kendi ailesini kurduysa anne, baba ve kardeşlerin hakkı kalkar; reşit olmayan kardeşin başvurusunda yalnızca bir ebeveyn Norveç'te izin aldıysa ülkedeki öteki ebeveynin onayı gerekir.
 - Kaynak: [regjeringen.no, 18 Aralık 2026](https://www.regjeringen.no/no/aktuelt/strengere-regler-for-familiegjenforening-med-barn/id3197836/). Geçiş kuralı (daha önce yapılmış başvurular) sayfada yazmıyor: «yazmıyor» de, tahmin etme. UDI'nin sayfasına da bak. Dosyaya yetecek kaynak yoksa `etki` ile normal haber yap.
 
-## 27 Aralık Pazar – Romjul nedir?
+## 27 Aralık Pazar – Romjul nedir? – YAYINLANDI
 Kısa, neşeli açıklama. `"seksjon": "norge"`, tema `jul`, `"konular": ["eglence"]`.
 - Romjul: 27–31 Aralık, üçüncü Noel gününden yılbaşı arifesine kadar. «Romhelg» ve «mellomjul» da denir. Eski Norsça rúmheilagr'dan: rúmr burada «serbest, yasaya bağlı olmayan», yani kutsal gün sayılması zorunlu olmayan günler. Kelimenin «rom» içkisiyle ilgisi yok. [SNL](https://snl.no/romjul)
 - Gelenekler: Advent'te yapılan zencefilli evi yemek, aile ziyareti, hediye değiştirmek için yeniden açılan mağazalar, eskiden kılık değiştirip kapı kapı gezmek («julebukk»). Aynı kaynak.

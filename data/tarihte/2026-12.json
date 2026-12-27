@@ -358,5 +358,77 @@
         "url": "https://fide.com/news/2156"
       }
     }
+  ],
+  "2026-12-29": [
+    {
+      "yil": "1785",
+      "yer": "norge",
+      "tur": "ilginc",
+      "ikon": "✍️",
+      "tittel_tr": "Kendi mezar şiirini de yazan şair öldü",
+      "tittel_no": "Dikteren Johan Herman Wessel døde",
+      "tr": "Vestby'de doğan şair Johan Herman Wessel, Kopenhag'da 43 yaşında öldü. Komik şiirleri bugün de okunuyor. En ünlüsünde kasabanın tek demircisi suç işler, onun yerine iki fırıncıdan biri cezalandırılır. Norveççedeki «å rette baker for smed» (suçlunun yerine başkasını cezalandırmak) deyimi buradan geliyor. Kendisi için yazdığı mezar şiiri de kısaydı: Yedi, içti, hiç neşeli olmadı.",
+      "no": "Johan Herman Wessel skrev morsomme dikt. Et dikt handler om en smed og en baker. Derfor sier vi «å rette baker for smed».",
+      "kilde": {
+        "navn": "Store norske leksikon",
+        "url": "https://snl.no/Johan_Herman_Wessel"
+      }
+    },
+    {
+      "yil": "1800",
+      "yer": "dunya",
+      "tur": "ilginc",
+      "ikon": "🛞",
+      "tittel_tr": "Lastiğin mucidi Charles Goodyear doğdu",
+      "tittel_no": "Charles Goodyear ble født",
+      "tr": "Charles Goodyear, ABD'nin New Haven kentinde doğdu. O yıllarda kauçuk sıcakta eriyor, soğukta çatlıyordu. Anlatılana göre 1839'da kükürtlü kauçuk sıcak sobaya düştü ve dayanıklı lastiğin yolu açıldı. Goodyear 1860'ta borç içinde öldü. Bugünkü lastik şirketi onun adını taşıyor, ama kendisiyle hiçbir bağı yoktu.",
+      "no": "Charles Goodyear fant ut hvordan gummi kan bli sterk. Han døde med mye gjeld. Dekkfirmaet Goodyear har navnet hans, men han eide det aldri.",
+      "kilde": {
+        "navn": "Linda Hall Library",
+        "url": "https://www.lindahall.org/about/news/scientist-of-the-day/charles-goodyear/"
+      }
+    },
+    {
+      "yil": "1859",
+      "yer": "norge",
+      "tur": "ciddi",
+      "ikon": "🥛",
+      "tittel_tr": "Stavanger'de «içkiye hayır» diyen dernek kuruldu",
+      "tittel_no": "Det Norske Totalavholdsselskap ble stiftet",
+      "tr": "Alkolü tamamen bırakmayı savunan Det Norske Totalavholdsselskap Stavanger'de kuruldu. Öncülerinden biri Asbjørn Kloster'di. Norveç'in bugün yaşayan en eski içki karşıtı örgütü. 2015'ten beri adı DNT – Edru Livsstil, yani «ayık yaşam».",
+      "no": "I 1859 startet en forening mot alkohol i Stavanger. Den finnes fortsatt. I dag heter den DNT – Edru Livsstil.",
+      "kilde": {
+        "navn": "Store norske leksikon",
+        "url": "https://snl.no/DNT_-_Edru_Livsstil"
+      }
+    },
+    {
+      "yil": "1974",
+      "yer": "norge",
+      "tur": "ilginc",
+      "ikon": "⛷️",
+      "tittel_tr": "21 kez Norveç şampiyonu olan kayakçı doğdu",
+      "tittel_no": "Andrine Flemmen ble født",
+      "tr": "Alp disiplini kayakçısı Andrine Flemmen Molde'de doğdu. 1999 Dünya Şampiyonası'nda büyük slalomda gümüş madalya aldı, üç kez dünya kupası yarışı kazandı. 1994–2004 arasında 21 Norveç şampiyonluğu topladı; bu, kadınlarda rekor.",
+      "no": "Andrine Flemmen er fra Molde. Hun tok sølv i storslalåm i VM i 1999. Hun har vunnet 21 norske mesterskap.",
+      "kilde": {
+        "navn": "Store norske leksikon",
+        "url": "https://snl.no/Andrine_Flemmen"
+      }
+    },
+    {
+      "yil": "2022",
+      "yer": "dunya",
+      "tur": "ciddi",
+      "ikon": "⚽",
+      "tittel_tr": "Futbolun kralı Pelé öldü",
+      "tittel_no": "Fotballkongen Pelé døde",
+      "tr": "Brezilyalı futbolcu Pelé 82 yaşında öldü. Üç Dünya Kupası kazandı: 1958, 1962 ve 1970. Çocukken ayakkabı boyuyor, içi kâğıt dolu çorapla top oynuyordu.",
+      "no": "Pelé fra Brasil ble 82 år. Han vant VM i fotball tre ganger. Som barn spilte han med en sokk full av papir.",
+      "kilde": {
+        "navn": "PBS News",
+        "url": "https://www.pbs.org/newshour/arts/pele-brazils-mighty-king-of-the-beautiful-game-dies-at-82"
+      }
+    }
   ]
 }

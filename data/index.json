@@ -1,6 +1,40 @@
 {
- "latest": "2026-12-26",
+ "latest": "2026-12-27",
  "issues": [
+  {
+   "dato": "2026-12-27",
+   "nummer": 7,
+   "leder_tr": "Havai fişek satışı başlıyor ama yılbaşı gecesi 18.00'den önce atmak yasak; Agder'de nerede hiç atılamadığını günün dosyasında topladık. Kristiansand–Mandal gişesi ise 1 Ocak'ta yarı fiyata iniyor.",
+   "anket": {
+    "soru": "Sitede hangi haberleri daha çok görmek istersin?",
+    "soru_no": "Hvilke nyheter vil du se mer av?",
+    "secenekler": [
+     {
+      "tr": "Agder'den yerel haberler",
+      "no": "Lokale nyheter fra Agder"
+     },
+     {
+      "tr": "Hak, iş, NAV ve UDI",
+      "no": "Rettigheter, jobb, NAV og UDI"
+     },
+     {
+      "tr": "Dünya haberleri",
+      "no": "Nyheter fra verden"
+     },
+     {
+      "tr": "Eğlenceli haberler",
+      "no": "Morsomme nyheter"
+     }
+    ]
+   },
+   "kose": {
+    "id": "2026-12-27-kose",
+    "tittel_tr": "«Noel yardımını kim hak ediyor?» Danimarka bunu tartışıyor",
+    "tittel_no": "Vil nekte muslimer julehjelp",
+    "yazar": "Joakim Reigstad",
+    "gazete": "NRK"
+   }
+  },
   {
    "dato": "2026-12-26",
    "nummer": 6,
@@ -172,6 +206,7 @@
   }
  ],
  "tarihte": [
+  "2026-12-29",
   "2026-12-28",
   "2026-12-27",
   "2026-12-26",

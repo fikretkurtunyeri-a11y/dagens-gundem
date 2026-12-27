@@ -1,4 +1,102 @@
 {
+"2026-12-27": [
+{
+"ikon": "🏠",
+"tema_tr": "Zencefilli evi kırdınız mı?",
+"tema_no": "Har dere knust pepperkakehuset?",
+"forklaring": "Romjul'un en gürültülü geleneği: Aralık boyunca süs diye duran zencefilli ev parçalanıp yeniyor. Yapmadıysan da sorabilirsin, herkesin bir çökme hikâyesi var.",
+"setninger": [
+{
+"no": "Har dere knust pepperkakehuset ennå?",
+"tr": "Zencefilli evi kırdınız mı?"
+},
+{
+"no": "Vårt hus raste sammen før jul.",
+"tr": "Bizimki Noel'den önce çöktü."
+},
+{
+"no": "Smaker det godt etter fire uker?",
+"tr": "Dört haftadan sonra tadı güzel mi?"
+},
+{
+"no": "God romjul!",
+"tr": "İyi romjul'lar!"
+}
+]
+},
+{
+"ikon": "🤖",
+"tema_tr": "Karate yapan robotu gördün mü?",
+"tema_no": "Har du sett karateroboten?",
+"forklaring": "Florø'daki bir salonda tekme atan robotun videosunu 100 milyondan fazla kişi izledi. «Evinde robot ister misin?» sorusu sohbeti kendiliğinden yürütür.",
+"setninger": [
+{
+"no": "Har du sett videoen av roboten fra Florø?",
+"tr": "Florø'daki robotun videosunu gördün mü?"
+},
+{
+"no": "Den sparket midt i stua!",
+"tr": "Salonun ortasında tekme attı!"
+},
+{
+"no": "Jeg vil gjerne ha en robot som vasker.",
+"tr": "Temizlik yapan bir robotum olsun isterdim."
+},
+{
+"no": "Jeg synes det er litt skummelt.",
+"tr": "Bana biraz ürkütücü geliyor."
+}
+]
+},
+{
+"ikon": "🚗",
+"tema_tr": "E39'da gişe yarı fiyat",
+"tema_no": "Halv pris på E39",
+"forklaring": "Agder'de herkesin gişeler hakkında bir fikri var. 1 Ocak'ta Kristiansand–Mandal arası ucuzluyor; yeni yoldan mı eski yoldan mı gittiğini sormak yeterli.",
+"setninger": [
+{
+"no": "Kjører du den nye eller den gamle veien til Mandal?",
+"tr": "Mandal'a yeni yoldan mı eski yoldan mı gidiyorsun?"
+},
+{
+"no": "Bommen er altfor dyr, synes jeg.",
+"tr": "Bence gişe çok pahalı."
+},
+{
+"no": "Fra nyttår blir det halv pris.",
+"tr": "Yeni yıldan itibaren yarı fiyat olacak."
+},
+{
+"no": "Den nye veien er tryggere.",
+"tr": "Yeni yol daha güvenli."
+}
+]
+},
+{
+"ikon": "🛍️",
+"tema_tr": "Mağaza mı internet mi?",
+"tema_no": "Butikk eller nett?",
+"forklaring": "Romjul indirim zamanı. Küçük mağazaların internetle yarışı güncel bir konu; herkes alışverişini nerede yaptığını anlatmayı sever.",
+"setninger": [
+{
+"no": "Handler du mest på nett eller i butikk?",
+"tr": "Daha çok internetten mi mağazadan mı alışveriş yapıyorsun?"
+},
+{
+"no": "Jeg vil prøve klærne først.",
+"tr": "Kıyafetleri önce denemek isterim."
+},
+{
+"no": "Fant du noe på romjulssalget?",
+"tr": "Romjul indiriminde bir şey buldun mu?"
+},
+{
+"no": "Det er hyggelig å støtte små butikker.",
+"tr": "Küçük mağazaları desteklemek güzel."
+}
+]
+}
+],
 "2026-12-26": [
 {
 "ikon": "📺",

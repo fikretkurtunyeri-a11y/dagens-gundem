@@ -2651,5 +2651,35 @@
    "side": "https://commons.wikimedia.org/wiki/File:Pellinki_aerial_photo.jpg",
    "alt": "Porvoo açıklarındaki Pellinki adaları, uçaktan (arşiv)"
   }
+ },
+ {
+  "id": "trysfjord-koprusu",
+  "yer": [
+   "agder"
+  ],
+  "uygun": "E39, gişe, otoyol, köprü, Kristiansand–Mandal",
+  "bilde": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Trysfjordenbrua2.jpg/960px-Trysfjordenbrua2.jpg",
+   "kreditt": "Kristin Jona",
+   "lisens": "CC BY-SA 4.0",
+   "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "side": "https://commons.wikimedia.org/wiki/File:Trysfjordenbrua2.jpg",
+   "alt": "E39'un yeni bölümündeki Trysfjord köprüsü (arşiv)"
+  }
+ },
+ {
+  "id": "aseral-hava",
+  "yer": [
+   "agder"
+  ],
+  "uygun": "Åseral, iç Agder, dağ, orman",
+  "bilde": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Vest-Agder_IMG_4018_Aaseral.jpg/960px-Vest-Agder_IMG_4018_Aaseral.jpg",
+   "kreditt": "Bjoertvedt",
+   "lisens": "CC BY-SA 4.0",
+   "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "side": "https://commons.wikimedia.org/wiki/File:Vest-Agder_IMG_4018_Aaseral.jpg",
+   "alt": "Åseral'ın havadan görünüşü (arşiv)"
+  }
  }
 ]

@@ -1,0 +1,1303 @@
+{
+  "dato": "2026-12-27",
+  "nummer": 7,
+  "oppdatert": "2026-12-27T06:36+01:00",
+  "leder_tr": "Havai fişek satışı başlıyor ama yılbaşı gecesi 18.00'den önce atmak yasak; Agder'de nerede hiç atılamadığını günün dosyasında topladık. Kristiansand–Mandal gişesi ise 1 Ocak'ta yarı fiyata iniyor.",
+  "leder_no": "Nå kan du kjøpe fyrverkeri, men du må vente til nyttårsaften. Fra 1. januar blir det halv pris i bommen mellom Kristiansand og Mandal.",
+  "prat": [
+    {
+      "ikon": "🏠",
+      "tema_tr": "Zencefilli evi kırdınız mı?",
+      "tema_no": "Har dere knust pepperkakehuset?",
+      "forklaring": "Romjul'un en gürültülü geleneği: Aralık boyunca süs diye duran zencefilli ev parçalanıp yeniyor. Yapmadıysan da sorabilirsin, herkesin bir çökme hikâyesi var.",
+      "setninger": [
+        {
+          "no": "Har dere knust pepperkakehuset ennå?",
+          "tr": "Zencefilli evi kırdınız mı?"
+        },
+        {
+          "no": "Vårt hus raste sammen før jul.",
+          "tr": "Bizimki Noel'den önce çöktü."
+        },
+        {
+          "no": "Smaker det godt etter fire uker?",
+          "tr": "Dört haftadan sonra tadı güzel mi?"
+        },
+        {
+          "no": "God romjul!",
+          "tr": "İyi romjul'lar!"
+        }
+      ]
+    },
+    {
+      "ikon": "🤖",
+      "tema_tr": "Karate yapan robotu gördün mü?",
+      "tema_no": "Har du sett karateroboten?",
+      "forklaring": "Florø'daki bir salonda tekme atan robotun videosunu 100 milyondan fazla kişi izledi. «Evinde robot ister misin?» sorusu sohbeti kendiliğinden yürütür.",
+      "setninger": [
+        {
+          "no": "Har du sett videoen av roboten fra Florø?",
+          "tr": "Florø'daki robotun videosunu gördün mü?"
+        },
+        {
+          "no": "Den sparket midt i stua!",
+          "tr": "Salonun ortasında tekme attı!"
+        },
+        {
+          "no": "Jeg vil gjerne ha en robot som vasker.",
+          "tr": "Temizlik yapan bir robotum olsun isterdim."
+        },
+        {
+          "no": "Jeg synes det er litt skummelt.",
+          "tr": "Bana biraz ürkütücü geliyor."
+        }
+      ]
+    },
+    {
+      "ikon": "🚗",
+      "tema_tr": "E39'da gişe yarı fiyat",
+      "tema_no": "Halv pris på E39",
+      "forklaring": "Agder'de herkesin gişeler hakkında bir fikri var. 1 Ocak'ta Kristiansand–Mandal arası ucuzluyor; yeni yoldan mı eski yoldan mı gittiğini sormak yeterli.",
+      "setninger": [
+        {
+          "no": "Kjører du den nye eller den gamle veien til Mandal?",
+          "tr": "Mandal'a yeni yoldan mı eski yoldan mı gidiyorsun?"
+        },
+        {
+          "no": "Bommen er altfor dyr, synes jeg.",
+          "tr": "Bence gişe çok pahalı."
+        },
+        {
+          "no": "Fra nyttår blir det halv pris.",
+          "tr": "Yeni yıldan itibaren yarı fiyat olacak."
+        },
+        {
+          "no": "Den nye veien er tryggere.",
+          "tr": "Yeni yol daha güvenli."
+        }
+      ]
+    },
+    {
+      "ikon": "🛍️",
+      "tema_tr": "Mağaza mı internet mi?",
+      "tema_no": "Butikk eller nett?",
+      "forklaring": "Romjul indirim zamanı. Küçük mağazaların internetle yarışı güncel bir konu; herkes alışverişini nerede yaptığını anlatmayı sever.",
+      "setninger": [
+        {
+          "no": "Handler du mest på nett eller i butikk?",
+          "tr": "Daha çok internetten mi mağazadan mı alışveriş yapıyorsun?"
+        },
+        {
+          "no": "Jeg vil prøve klærne først.",
+          "tr": "Kıyafetleri önce denemek isterim."
+        },
+        {
+          "no": "Fant du noe på romjulssalget?",
+          "tr": "Romjul indiriminde bir şey buldun mu?"
+        },
+        {
+          "no": "Det er hyggelig å støtte små butikker.",
+          "tr": "Küçük mağazaları desteklemek güzel."
+        }
+      ]
+    }
+  ],
+  "anket": {
+    "soru": "Sitede hangi haberleri daha çok görmek istersin?",
+    "soru_no": "Hvilke nyheter vil du se mer av?",
+    "secenekler": [
+      {
+        "tr": "Agder'den yerel haberler",
+        "no": "Lokale nyheter fra Agder"
+      },
+      {
+        "tr": "Hak, iş, NAV ve UDI",
+        "no": "Rettigheter, jobb, NAV og UDI"
+      },
+      {
+        "tr": "Dünya haberleri",
+        "no": "Nyheter fra verden"
+      },
+      {
+        "tr": "Eğlenceli haberler",
+        "no": "Morsomme nyheter"
+      }
+    ]
+  },
+  "kose": {
+    "id": "2026-12-27-kose",
+    "tur": "Korrespondentbrev",
+    "tema": "samfunn",
+    "yazar": "Joakim Reigstad",
+    "yazar_kim": "NRK'nin Kuzey ülkeleri muhabiri",
+    "tittel_tr": "«Noel yardımını kim hak ediyor?» Danimarka bunu tartışıyor",
+    "tittel_no": "Vil nekte muslimer julehjelp",
+    "tr": "Danimarka'da her aralık aynı soru dönüyor: Noel kutlamayan biri Noel yardımı (julehjelp) alabilir mi? NRK muhabiri Joakim Reigstad, bu yıl siyasetçi Inger Støjberg'in bir videosuna takılmış. Støjberg ve birkaç parti, kutlamayanların bu yardımı istememesi gerektiğini savunuyor.\n\nReigstad önce sistemi anlatıyor: Yardım daha çok çocuklu ailelere veriliyor, başvuruda gelir soruluyor, çoğu zaman market hediye kartı geliyor. Benzer bir Ramazan yardımı da var. Bu yüzden Støjberg'e hak verenlerin olacağını kabul ediyor, ama tartışmanın tonundan rahatsız.\n\nSonra soruyu tersine çeviriyor: Noel nedir ki? Yahudiler, Budistler, Hindular ve Yehova Şahitleri de kutlamıyor; kökeni ise pagan bir bayram. Yazara göre aralık, inancı ne olursa olsun herkes için pahalı bir ay. Kimin «yeterince Noelci» olduğunu denetleyecek bir polis kurulamayacağına göre, iş sonunda dürüstlüğe kalıyor.",
+    "alinti": {
+      "no": "Vi trenger neppe innføre et julepoliti som sjekker om du er julete nok til å få hjelp.",
+      "tr": "Yardım alacak kadar Noelci olup olmadığını denetleyen bir Noel polisi kurmamıza herhalde gerek yok."
+    },
+    "no": "Noen politikere i Danmark sier at folk som ikke feirer jul, ikke bør få julehjelp. Joakim Reigstad i NRK skriver om denne debatten. Mange familier med lite penger søker om hjelp i desember. Han spør hva det betyr å feire jul. Desember er dyrt for alle, skriver han. Han mener at systemet må bygge på ærlighet.",
+    "bakgrunn": "Reigstad muhabir olarak yazıyor; hem yardımı sınırlamak isteyenlere hem de buna karşı çıkanlara yer veriyor. Tartışma, Danimarka'da göç konusunun sertleştiği bir sonbaharın ardından geldi. Karşı görüş: Sınırlamayı savunanlara göre bu yardım yalnızca Noel'i kutlayanlar için. Bu tartışma Danimarka'yla ilgili; Norveç'te Noel yardımının koşullarını her kuruluş kendisi belirliyor.",
+    "ord": [
+      {
+        "no": "feire",
+        "klasse": "verb",
+        "tr": "kutlamak",
+        "setning": "Likevel er det mange som ikke feirer jul.",
+        "form": "feirer",
+        "setning_tr": "Yine de Noel'i kutlamayan çok kişi var."
+      },
+      {
+        "no": "ærlighet",
+        "klasse": "subst",
+        "kjonn": "en",
+        "tr": "dürüstlük",
+        "setning": "Det må nok uansett baseres på ærlighet.",
+        "form": "ærlighet",
+        "setning_tr": "Bu, her durumda dürüstlüğe dayanmak zorunda."
+      },
+      {
+        "no": "dyr",
+        "klasse": "adj",
+        "tr": "pahalı",
+        "setning": "Og man kan alltids argumentere for at desember er en dyr måned for alle, uansett hvilken gud man eventuelt tror på.",
+        "form": "dyr",
+        "setning_tr": "Kaldı ki, hangi tanrıya inanırsa inansın, aralığın herkes için pahalı bir ay olduğu her zaman söylenebilir."
+      },
+      {
+        "no": "nekte",
+        "klasse": "verb",
+        "tr": "reddetmek, vermemek",
+        "setning": "Men de som tar til orde for å nekte muslimer julehjelp får støtte fra kanskje litt uventet hold.",
+        "form": "nekte",
+        "setning_tr": "Ama Müslümanlara Noel yardımı verilmemesini savunanlar, belki biraz beklenmedik bir yerden destek alıyor."
+      }
+    ],
+    "kilde": {
+      "navn": "NRK",
+      "url": "https://www.nrk.no/artikkel/vil-nekte-muslimer-julehjelp-1536270",
+      "abonnement": false
+    },
+    "bilde": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Christianborgs_slot.jpg/960px-Christianborgs_slot.jpg",
+      "kreditt": "Jonaseckerbom",
+      "lisens": "CC BY-SA 4.0",
+      "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "side": "https://commons.wikimedia.org/wiki/File:Christianborgs_slot.jpg",
+      "alt": "Kopenhag'da Danimarka parlamentosunun bulunduğu Christiansborg (arşiv)"
+    },
+    "publisert": "2026-12-26T09:25:23+01:00"
+  },
+  "artikler": [
+    {
+      "id": "2026-12-27-fyrverkeri-regler",
+      "seksjon": "agder",
+      "tema": "samfunn",
+      "yer": [
+        "kristiansand",
+        "lillesand",
+        "arendal",
+        "grimstad",
+        "risor"
+      ],
+      "tittel_tr": "Havai fişek satışı bugün başlayabiliyor: Ne zaman, nerede atılır, Agder'de nerede yasak?",
+      "tittel_no": "Fyrverkeri på nyttårsaften: Dette er reglene",
+      "tr": "Norveç'te havai fişek yılda yalnızca beş gün satılabiliyor: 27–31 Aralık. Ama bugün alınan fişek bugün atılamıyor. İzinsiz atılabilecek tek zaman, yılbaşı gecesi 18.00 ile 02.00 arası.\n\nBazı yerlerde o saatlerde bile yasak. Kristiansand'da Kvadraturen, Lillesand'da bütün şehir merkezi yasak bölge. Arendal ve Grimstad'ın da kendi yasak bölgeleri var. Geçen yılbaşında ülkede 34 kişi havai fişekten yaralandı.",
+      "bakgrunn": "Havai fişek Norveç'te her yıl tartışılıyor. 117 belediyede özel kullanımın sınırlanması ya da yasaklanması için halk önerisi açıldı. Buradaki bilgiler belediyelerin, itfaiyenin ve sivil savunma müdürlüğü DSB'nin sayfalarından derlendi. Kendi sokağınızın yasak bölgede olup olmadığını görmek için belediyenizin haritasına bakmanız gerekir.",
+      "no": "Butikkene kan selge fyrverkeri fra 27. til 31. desember. Men du kan bare bruke det på nyttårsaften, fra klokka 18.00 til 02.00. Noen steder er det forbudt hele tiden. I Kristiansand er det forbudt i Kvadraturen. I Lillesand er det forbudt i sentrum. Bruk briller og hold god avstand.",
+      "ord": [
+        {
+          "no": "følge opp",
+          "klasse": "verb",
+          "tr": "takip etmek, üzerine gitmek",
+          "setning": "Politiet følger opp ulovlig bruk av fyrverkeri.",
+          "form": "følger opp",
+          "setning_tr": "Polis, yasa dışı havai fişek kullanımını takip ediyor."
+        },
+        {
+          "no": "ulovlig",
+          "klasse": "adj",
+          "tr": "yasa dışı",
+          "setning": "Politiet følger opp ulovlig bruk av fyrverkeri.",
+          "form": "ulovlig",
+          "setning_tr": "Polis, yasa dışı havai fişek kullanımını takip ediyor."
+        },
+        {
+          "no": "boligfelt",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "konut sitesi, evlerin olduğu mahalle",
+          "setning": "Bor du i et boligfelt bør du finne en åpen plass til oppskytingen.",
+          "form": "boligfelt",
+          "setning_tr": "Bir konut bölgesinde oturuyorsan, fişek atmak için açık bir alan bulmalısın."
+        },
+        {
+          "no": "oppskyting",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "(havai fişek, roket) atma, fırlatma",
+          "setning": "Bor du i et boligfelt bør du finne en åpen plass til oppskytingen.",
+          "form": "oppskytingen",
+          "setning_tr": "Bir konut bölgesinde oturuyorsan, fişek atmak için açık bir alan bulmalısın."
+        }
+      ],
+      "kilde": {
+        "navn": "Kristiansandsregionen brann og redning",
+        "url": "https://www.kbr.no/aktueltsak/husk-at-det-er-forbudssoner-for-fyrverkeri",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Havai fişek yılbaşı gecesi hangi saatler arasında atılabiliyor?",
+        "svar": [
+          "16.00–24.00",
+          "18.00–02.00",
+          "22.00–04.00"
+        ],
+        "riktig": 1
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/New_Years_Eve%2C_Skien.jpg/960px-New_Years_Eve%2C_Skien.jpg",
+        "kreditt": "Ernst Vikne",
+        "lisens": "CC BY-SA 2.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "side": "https://commons.wikimedia.org/wiki/File:New_Years_Eve,_Skien.jpg",
+        "alt": "Skien'de bir yılbaşı gecesi, karlı evlerin üstünde havai fişekler (arşiv)"
+      },
+      "publisert": "2026-12-27T06:30:00+01:00",
+      "ilgili": [
+        "2026-12-23-fyrverkeri",
+        "2026-12-26-fyrverkeri-odderoya"
+      ],
+      "dosya": {
+        "bolumler": [
+          {
+            "baslik": "Bugün al, perşembeye kadar bekle",
+            "metin": "Havai fişek mağazada, kasanın başında bir görevliyle satılıyor; internetten satışı yasak. İzin verilen günler 27–31 Aralık. Grimstad Adressetidende'ye göre Grimstad'da da birkaç mağaza itfaiyeden izin aldı, ama satış noktası geçen yıllara göre az. Bugün pazar olduğu için birçok yer yarın açılacak.\nAtmak için ise tek bir genel izin var: 31 Aralık saat 18.00'den 1 Ocak saat 02.00'ye kadar. Bunun dışında her kullanım için polisten ve itfaiyeden izin almak gerekiyor. Yani romjul'da bahçede «bir tane deneyelim» demek kurala aykırı."
+          },
+          {
+            "baslik": "Agder'de nerede yasak?",
+            "metin": "Bölgenin itfaiyesi KBR'nin listesi şöyle:\nKristiansand: Kvadraturen, Kuholmen/Lahelle, Vest-Agder müzesinin çevresi, Ny-Hellesund, Søgne'de Høllen ve Lunde.\nLillesand: şehir merkezi, Brekkestø, Ågerøya, Høvåg kilisesi ve papaz evi, Møglestu, Gamle Hellesund ve Sandøya, Ulvøysund, Saltholmen, Tollboden ve Langholmsund.\nVennesla: ilçe merkezi.\nArendal ve Grimstad: ikisinin de yasak bölgeler için yönetmeliği var. Haritalarını açamadığımız için burada sokak adı yazmıyoruz; yönetmelikler Lovdata'da, belediyeye de sorabilirsiniz.\nRisør: Belediye meclisi eski ahşap merkez için bir yasak hazırladı, ama 24 Eylül'de son kararı erteledi. Yeni ulusal kurallar bekleniyor.\nTvedestrand için böyle bir yönetmelik bulamadık."
+          },
+          {
+            "baslik": "Yasak bölgede değilsem her yer serbest mi?",
+            "metin": "Hayır. Evlerin sık olduğu yerlerde, kuru ormanın ya da kolay tutuşan başka şeylerin yakınında da havai fişek atılamıyor. Bölgenin itfaiyesi, konut mahallesinde oturanlara açık bir alan bulmalarını söylüyor.\nBu yasakların önemli bir nedeni yangın tehlikesi. Güney Norveç'in beyaz ahşap evleri birbirine çok yakın; tek bir kıvılcım bütün sokağa yayılabiliyor. Ateşi yakan kişi, olacaklardan da sorumlu. Polis yasa dışı kullanımın üzerine gittiğini belirtiyor."
+          },
+          {
+            "baslik": "Yaş sınırı ne?",
+            "metin": "DSB'ye göre havai fişeğin çoğunu almak ve atmak için 18 yaşını doldurmuş olmak gerekiyor. İtfaiye de fişeklerin çocuklardan uzak tutulmasını istiyor. Hangi ürün için hangi yaşın geçerli olduğu paketin üzerinde yazıyor.\nYalnızca yaş değil, ürün de önemli: Çubuklu roketler Norveç'te tamamen yasak. Oslo belediyesinin hatırlattığı bir kural daha var: Özel kişiler yurt dışından havai fişek getiremiyor. Danimarka ya da İsveç'ten bagajda taşımak serbest değil."
+          },
+          {
+            "baslik": "Geçen yılbaşı: 34 yaralı, onu gözünden",
+            "metin": "DSB'nin kayıtlarına göre geçen yılbaşında 34 kişi yaralandı. On kişi gözünden yaralandı, ikisinin durumu ağırdı. Yani her üç yaralıdan neredeyse biri gözünden yaralanmış. Öteki 24 yaralıdan onu 18 yaşından küçüktü; dördü altı yaşında ya da daha küçüktü.\nYaralananlar yalnızca ateşi yakanlar değil, izleyenler de. Bu yüzden öneri basit: Dışarı kaç kişi çıkacaksa o kadar koruyucu gözlük alın. Bazı ürünlerde izleyenlerin en az 25 metre, bazılarında 8 metre uzakta durması gerekiyor; mesafe etikette yazıyor. Ayrıca: talimatı gündüz, ışık varken okuyun; ateşi içki içmemiş bir yetişkin yaksın. Fişek kutusunu sert ve düz bir zemine sabitleyin, devrilirse izleyenlere doğru patlayabilir. Maytap (stjerneskudd) yakan çocuk da gözlük takmalı."
+          },
+          {
+            "baslik": "Patlamadı ya da elde kaldı: Ne yapmalı?",
+            "metin": "Fitili yanan ama patlamayan fişeği ikinci kez yakmayın, üzerine hiç eğilmeyin. Bergen belediyesine göre bozuk ya da kullanılmamış fişek satıcıya geri götürülüyor; itfaiye, polis ve atık istasyonları kabul etmiyor. DSB de satıcıların kullanılmamış ürünü geri almak zorunda olduğunu yazıyor.\nKBR'nin önerisi: Patlamayan fişeğin yanına en az yarım saat gitmeyin ya da üzerine bolca su dökün. Sonra etrafı toplayın. Yangında 110, yaralanmada 113 aranıyor."
+          },
+          {
+            "baslik": "Patlama sesinden korkanlar için",
+            "metin": "Savaş görmüş insanlar için bu ses eğlence olmayabilir. Helsenorge, savaştan kaçmış çocuklara duygularının ve tepkilerinin normal olduğunu söylemeyi öneriyor. Sesin ne zaman başlayacağını önceden anlatmak da işe yarayabilir: En yoğun an gece yarısı, izin 02.00'de bitiyor.\nHayvanlar için Dyrebeskyttelsen'in önerileri: Köpeği gündüz gezdirin ve tasmadan bırakmayın, kediyi erkenden içeri alın, perdeyi çekip radyo ya da televizyon açın, korkan hayvanı yalnız bırakmayın. Çok korkan hayvan için veterinere yılbaşından önce danışmak gerekiyor."
+          },
+          {
+            "baslik": "Bundan sonra yasak gelir mi?",
+            "metin": "Storting bu yıl hükümetten, belediyelere özel havai fişeği sınırlama ya da yasaklama yetkisi vermesini istedi. Risør'ün beklediği yeni ulusal kurallar henüz çıkmadı. Yani bu yılbaşında yalnızca var olan yasak bölgeler ve ülke genelindeki saat sınırı geçerli. DSB'nin araştırmasına göre halkın yüzde 52'si havai fişek yaralanmalarından endişeli, yüzde 53'ü ise güvensiz bir durum yaşamış; tartışma gelecek yıl da sürecek gibi görünüyor.\nKendiniz atmak istemiyorsanız Kristiansand Belediyesi'nin gösterisi tam gece yarısı Odderøya'nın tepesinden yapılıyor."
+          }
+        ],
+        "no": "Du kan kjøpe fyrverkeri fra 27. til 31. desember. Men du kan ikke bruke det med en gang. Du må vente til nyttårsaften klokka 18.00. Klokka 02.00 er det slutt. De fleste typer har 18-års grense. Raketter med pinne er forbudt i Norge. Noen byer har soner der alt fyrverkeri er forbudt. I Kristiansand gjelder det Kvadraturen, og i Lillesand gjelder det sentrum. Grunnen er at gamle trehus lett kan ta fyr. I fjor ble 34 personer skadet på nyttårsaften. Ti av dem fikk skader i øynene. Derfor bør alle bruke briller, også de som bare ser på. Mange dyr blir redde, så hold dem inne. Noen mennesker som har opplevd krig, liker heller ikke lyden.",
+        "kaynaklar": [
+          {
+            "navn": "KBR (itfaiye): Husk at det er forbudssoner for fyrverkeri",
+            "url": "https://www.kbr.no/aktueltsak/husk-at-det-er-forbudssoner-for-fyrverkeri"
+          },
+          {
+            "navn": "Lillesand kommune: Forbudssoner for bruk av fyrverkeri",
+            "url": "https://www.lillesand.kommune.no/1757.html"
+          },
+          {
+            "navn": "DSB: Veiledning om håndtering av fyrverkeri",
+            "url": "https://dsb.no/lover/farlige-stoffer/fyrverkeri/veiledning-om-handtering-av-fyrverkeri/ExportWord"
+          },
+          {
+            "navn": "DSB: Halvparten er bekymret for skader fra fyrverkeri",
+            "url": "https://www.dsb.no/aktuelt/halvparten-av-befolkningen-er-bekymret-for-skader-fra-fyrverkeri/"
+          },
+          {
+            "navn": "Standard Norge / NTB: Skal du bare se på fyrverkeriet?",
+            "url": "https://kommunikasjon.ntb.no/pressemelding/19178459/skal-du-bare-se-pa-fyrverkeriet-da-bor-du-ogsa-ta-pa-brillene?publisherId=89994&lang=no"
+          },
+          {
+            "navn": "Risør kommune: Oppfølging av politiske vedtak 2026",
+            "url": "https://www.risor.kommune.no/_f/p1/ifc8cde2e-2666-454e-911c-b297bb894b2b/oppfolging-av-politiske-vedtak-2026.pdf"
+          },
+          {
+            "navn": "Bergen kommune: Fyrverkerireglene",
+            "url": "https://www.bergen.kommune.no/innbyggerhjelpen/brannvern-samfunnssikkerhet-og-beredskap/brann-og-redning/fyrverkeri/fyrverkerireglene"
+          },
+          {
+            "navn": "Oslo kommune: Fyrverkeri i Oslo",
+            "url": "https://www.oslo.kommune.no/brannvern-ildsted-og-feiing/fyrverkeri-i-oslo/"
+          },
+          {
+            "navn": "Agderposten (NTB): Slik beskytter du dyrene",
+            "url": "https://www.agderposten.no/nyheter/n/AR3w5z/slik-beskytter-du-dyrene"
+          },
+          {
+            "navn": "Helsenorge: Talk to children who have fled from war",
+            "url": "https://helsenorge.no/en/psykisk-helse/talk-to-children-who-have-fled-from-war"
+          }
+        ]
+      },
+      "eklendi": "2026-12-27T06:36+01:00"
+    },
+    {
+      "id": "2026-12-27-romjul",
+      "seksjon": "norge",
+      "tema": "jul",
+      "konular": [
+        "eglence"
+      ],
+      "tittel_tr": "Bugün romjul başladı: Rom içkisiyle ilgisi yok, zencefilli evi parçalamakla var",
+      "tittel_no": "Hva er egentlig romjul?",
+      "tr": "Noel bitti, yeni yıl gelmedi, kimse günlerden ne olduğunu bilmiyor. Norveçlilerin bu arada kalmış günler için bir kelimesi var: romjul. Bugün başlıyor, 31 Aralık'ta bitiyor. «Romhelg» ve «mellomjul» diyenler de var.\n\nKelimenin «rom» içkisiyle bir ilgisi yok. Eski Norsçadaki «rúmheilagr»dan geliyor; «rúmr» geniş, serbest demek. Büyük kutsal günlerde yasaya göre dinlenmek gerekiyordu, bu günler ise o kadar katı değildi. Yani romjul, kelimenin aslında da rahat günler.\n\nGelenekler de rahat: Aralık boyunca kimseye elletilmeyen zencefilli ev (pepperkakehus) sonunda parçalanıp yeniyor. Mağazalar açılınca beğenilmeyen kazak değiştiriliyor. Bir zamanlar kılık değiştirip kapı kapı dolaşmak da yaygındı; adı «julebukk», bugün daha az görülüyor.",
+      "bakgrunn": "Romjul tatil sayılmıyor: 25–26 Aralık ve 1 Ocak resmi tatil, aradaki günler normal iş günü. Daha kısa çalışmak ya da izin, ancak iş yerindeki anlaşmayla mümkün. Bu yıl 27 Aralık pazara denk geldiği için birçok dükkân yarın açılıyor. Soran olursa «God romjul!» demek yeterli.",
+      "no": "Romjul er dagene mellom jul og nyttår. Den begynner 27. desember og slutter 31. desember. Ordet har ingenting med drikken rom å gjøre. Det gamle ordet betyr «rommelig» eller «fri». Mange knuser og spiser pepperkakehuset i romjula. Andre bytter julegaver i butikken. Men romjula er ikke ferie for alle. De fleste dagene er vanlige arbeidsdager.",
+      "ord": [
+        {
+          "no": "knuse",
+          "klasse": "verb",
+          "tr": "kırmak, parçalamak",
+          "setning": "En vanlig romjulstradisjon i Norge er å knuse og spise pepperkakehus",
+          "form": "knuse",
+          "setning_tr": "Norveç'te yaygın bir romjul geleneği, zencefilli evi parçalayıp yemektir."
+        },
+        {
+          "no": "pepperkakehus",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "zencefilli kurabiyeden ev",
+          "setning": "En vanlig romjulstradisjon i Norge er å knuse og spise pepperkakehus",
+          "form": "pepperkakehus",
+          "setning_tr": "Norveç'te yaygın bir romjul geleneği, zencefilli evi parçalayıp yemektir."
+        },
+        {
+          "no": "bytte",
+          "klasse": "verb",
+          "tr": "değiştirmek",
+          "setning": "I romjulen åpner butikkene igjen, og mange benytter derfor denne perioden til å bytte julegaver.",
+          "form": "bytte",
+          "setning_tr": "Romjul'da mağazalar yeniden açılıyor, bu yüzden birçok kişi bu dönemi Noel hediyelerini değiştirmek için kullanıyor."
+        },
+        {
+          "no": "romjul",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "Noel ile yılbaşı arasındaki günler",
+          "setning": "Romjul er perioden mellom julehelgen og nyttår",
+          "form": "Romjul",
+          "setning_tr": "Romjul, Noel günleriyle yılbaşı arasındaki dönemdir."
+        }
+      ],
+      "kilde": {
+        "navn": "Store norske leksikon",
+        "url": "https://snl.no/romjul",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "«Romjul» kelimesindeki «rom» nereden geliyor?",
+        "svar": [
+          "Rom içkisinden",
+          "Eski Norsçada «geniş, serbest» anlamındaki kelimeden",
+          "Roma şehrinden"
+        ],
+        "riktig": 1
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Christmas_homemade_gingerbread_house_%2851783650622%29.jpg/960px-Christmas_homemade_gingerbread_house_%2851783650622%29.jpg",
+        "kreditt": "Jernej Furman from Maribor, Slovenia",
+        "lisens": "CC BY 2.0",
+        "lisens_url": "https://creativecommons.org/licenses/by/2.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Christmas_homemade_gingerbread_house_(51783650622).jpg",
+        "alt": "Mutfak tezgâhında ev yapımı bir zencefilli ev (arşiv)"
+      },
+      "publisert": "2026-12-27T06:30:00+01:00",
+      "ilgili": [
+        "2026-12-24-apningstider-romjul",
+        "2026-12-25-rode-dager"
+      ],
+      "eklendi": "2026-12-27T06:36+01:00"
+    },
+    {
+      "id": "2026-12-27-norskprove-mars",
+      "seksjon": "norge",
+      "tema": "utdanning",
+      "konular": [
+        "hak"
+      ],
+      "tittel_tr": "Norveççe sınavı martta: Kayıt yalnızca beş gün açık, 25–29 Ocak",
+      "tittel_no": "Norskprøven i mars: Påmeldingen er åpen bare fem dager",
+      "tr": "A1–B2 düzeyindeki bir sonraki Norveççe sınavı (norskprøve) 8–12 Mart 2027'de yapılıyor. Kayıt 25 Ocak Pazartesi saat 09.00'da açılıyor, 29 Ocak Cuma 23.59'da kapanıyor. Bilgi, sınavı yöneten HK-dir kurumunun sayfasında.\n\nÜcreti belediye belirliyor: tek bölüm yaklaşık 400 krondan, bütün sınav 2.500 krona kadar. Norveççe eğitimi hakkı ve zorunluluğu olanlar bütün bölümlere bir kez ücretsiz girebiliyor; onların kaydını sınav yeri yapıyor. Bu yılın kış sınavına girenler için de tarih belli: Sonuçlar 7 Ocak'ta açıklanıyor.",
+      "bakgrunn": "Norskprøve dört bölümden oluşuyor: okuma, dinleme, yazma ve konuşma. Sonuç; vatandaşlık ve kalıcı oturum başvurularında, işte ve eğitimde istenebiliyor. Hangi düzeyin gerektiği başvuruya göre değişiyor; kendi durumunuz için UDI'nin ve HK-dir'in sayfalarına bakmanız gerekir.",
+      "no": "Neste norskprøve er fra 8. til 12. mars 2027. Du kan melde deg på fra 25. januar til 29. januar. Kommunen bestemmer prisen. Hele prøven kan koste opptil 2500 kroner. Noen kan ta prøven gratis én gang. Da er det prøvestedet som melder deg på. Resultatet fra vinterens prøve kommer 7. januar.",
+      "ord": [
+        {
+          "no": "påmelding",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "kayıt, başvuru",
+          "setning": "Påmeldingen åpner mandag 25. januar 2027 kl 9.00 og stenger fredag 29. januar 2027 kl 23.59.",
+          "form": "Påmeldingen",
+          "setning_tr": "Kayıt 25 Ocak 2027 Pazartesi 09.00'da açılıyor ve 29 Ocak 2027 Cuma 23.59'da kapanıyor."
+        },
+        {
+          "no": "stenge",
+          "klasse": "verb",
+          "tr": "kapanmak, kapatmak",
+          "setning": "Påmeldingen åpner mandag 25. januar 2027 kl 9.00 og stenger fredag 29. januar 2027 kl 23.59.",
+          "form": "stenger",
+          "setning_tr": "Kayıt 25 Ocak 2027 Pazartesi 09.00'da açılıyor ve 29 Ocak 2027 Cuma 23.59'da kapanıyor."
+        },
+        {
+          "no": "tilhøre",
+          "klasse": "verb",
+          "tr": "-e ait olmak, bağlı olmak",
+          "setning": "Flere prøvesteder arrangerer prøven kun for de som tilhører kommunen.",
+          "form": "tilhører",
+          "setning_tr": "Birçok sınav yeri, sınavı yalnızca o belediyeye bağlı olanlar için düzenliyor."
+        },
+        {
+          "no": "prøvested",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "sınav yeri",
+          "setning": "Flere prøvesteder arrangerer prøven kun for de som tilhører kommunen.",
+          "form": "prøvesteder",
+          "setning_tr": "Birçok sınav yeri, sınavı yalnızca o belediyeye bağlı olanlar için düzenliyor."
+        }
+      ],
+      "kilde": {
+        "navn": "HK-dir",
+        "url": "https://prove.hkdir.no/norskprove-a1-b2/meld-deg-pa-norsk-a1-b2",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Mart 2027 Norveççe sınavına kayıt ne zaman?",
+        "svar": [
+          "4–8 Ocak",
+          "25–29 Ocak",
+          "15–19 Şubat"
+        ],
+        "riktig": 1
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Bod%C3%B8_bibliotek_interior_01.jpg/960px-Bod%C3%B8_bibliotek_interior_01.jpg",
+        "kreditt": "Alicia Fagerving",
+        "lisens": "CC BY-SA 3.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Bod%C3%B8_bibliotek_interior_01.jpg",
+        "alt": "Bodø'daki Stormen kütüphanesi"
+      },
+      "publisert": "2026-12-27T06:30:00+01:00",
+      "etki": {
+        "sorular": [
+          {
+            "s": "Sınav ne zaman?",
+            "c": "8–12 Mart 2027. HK-dir, bazı belediyelerin bölümleri farklı günlerde yaptığını yazıyor; kesin günü belediyenizin sınav yerinden öğrenebilirsiniz."
+          },
+          {
+            "s": "Kaydı kaçırırsam ne olur?",
+            "c": "Kayıt 29 Ocak Cuma 23.59'da kapanıyor. HK-dir ilkbahardan sonra yaz 2027 sınavını da listeliyor, ama onun kesin tarihi henüz sayfada yok."
+          },
+          {
+            "s": "Ücretsiz girebilir miyim?",
+            "c": "Norveççe eğitimi hakkı ve zorunluluğu (rett og plikt) olanlar bütün bölümlere bir kez ücretsiz giriyor ve kaydı sınav yeri yapıyor. Ötekiler kendisi kaydoluyor ve ödüyor."
+          },
+          {
+            "s": "Başka belediyede sınava girebilir miyim?",
+            "c": "Her yerde değil. Birçok sınav yeri yalnızca kendi belediyesine bağlı olanları alıyor. Sınava yurt dışında girilemiyor."
+          },
+          {
+            "s": "Sonuca itiraz edebilir miyim?",
+            "c": "Evet. 7 Ocak'ta açıklanacak kış 2026 sonuçları için son itiraz günü 4 Şubat 2027."
+          }
+        ],
+        "kaynaklar": [
+          {
+            "navn": "HK-dir: Meld deg på norskprøven",
+            "url": "https://prove.hkdir.no/norskprove-a1-b2/meld-deg-pa-norsk-a1-b2"
+          },
+          {
+            "navn": "HK-dir: Når er prøven?",
+            "url": "https://prove.hkdir.no/nn-NO/norskprove-a1-b2/nar-er-proven-a1-b2"
+          }
+        ]
+      },
+      "ilgili": [
+        "2026-12-23-innvandrerkvinner-jobb"
+      ],
+      "eklendi": "2026-12-27T06:36+01:00"
+    },
+    {
+      "id": "2026-12-27-prismatch",
+      "seksjon": "norge",
+      "tema": "okonomi",
+      "tittel_tr": "«İnternette daha ucuz mu? Söyleyin, indirelim»: Küçük mağazalar müşteriyi böyle tutmaya çalışıyor",
+      "tittel_no": "Små butikker vil matche prisen på nett",
+      "tr": "Rachel Therese Benestad yaklaşık 20 yıldır Drammen'in merkezinde giyim mağazası işletiyor. Bir akşam koltukta telefonuna yağan indirim mesajlarına bakarken canına tak etmiş ve müşterilerine yazmış: Aynı ürünü internette daha ucuza bulursanız bana o fiyatı eşitleme şansı verin.\n\nBuna «prismatch» deniyor: Mağaza, başka yerdeki daha düşük fiyatı kabul ediyor. Benestad'a göre eskiden yılda iki kez, yazdan ve Noel'den sonra indirim olurdu; şimdi zincirler ve internet mağazaları bütün yıl indirimde. Küçük mağaza ise sürekli indirimle para kazanamıyor.\n\nEkonomi profesörü Tor Wallin Andreassen bunun tek başına yeteceğinden emin değil. Ona göre müşteri, nedenini anlarsa ve iyi hizmet alırsa biraz fazla ödemeyi kabul ediyor. İnternet alışverişi mağazalardan hızlı büyüyor, ama işveren örgütü NHO'ya göre alışverişin yaklaşık yüzde 80'i hâlâ mağazada yapılıyor.",
+      "bakgrunn": "Prismatch bir hak değil, mağazanın kendi kararı; her mağaza yapmak zorunda değil. Norveç'te dükkânda pazarlık pek alışılmış değil, ama fiyat eşitleme sormak ayıp sayılmıyor. İnternetteki fiyatı telefonda göstermek işi kolaylaştırıyor. Romjul, indirimlerin en yoğun olduğu dönemlerden biri.",
+      "no": "Rachel har en klesbutikk i Drammen. Mange kunder handler på nett fordi det er billigere. Nå sier hun til kundene: Finner du samme vare billigere på nett, kan du si fra. Da prøver hun å gi samme pris. Det heter prismatch. Men butikker må ikke gjøre dette. Eksperter mener at god service også er viktig.",
+      "ord": [
+        {
+          "no": "kunde",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "müşteri",
+          "setning": "Benestad er tydelig på hva hun kan tilby kundene som nettbutikkene ikke kan konkurrere mot, nemlig personlig hjelp.",
+          "form": "kundene",
+          "setning_tr": "Benestad, internet mağazalarının yarışamayacağı neyi sunabileceğini net söylüyor: kişisel yardım."
+        },
+        {
+          "no": "konkurrere",
+          "klasse": "verb",
+          "tr": "rekabet etmek, yarışmak",
+          "setning": "Vi små, fysiske butikker konkurrerer hver eneste dag med store aktører, kampanjer og tilbud som stadig dukker opp på skjermen.",
+          "form": "konkurrerer",
+          "setning_tr": "Biz küçük mağazalar her gün büyük şirketlerle, kampanyalarla ve ekranda durmadan beliren tekliflerle yarışıyoruz."
+        },
+        {
+          "no": "vare",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "ürün, mal",
+          "setning": "Finner du en vare hos Timalu til en lavere pris på nett?",
+          "form": "vare",
+          "setning_tr": "Timalu'daki bir ürünü internette daha düşük fiyata mı buldun?"
+        },
+        {
+          "no": "salg",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "indirim, satış",
+          "setning": "Nå er det jo salg hele året, sier Benestad.",
+          "form": "salg",
+          "setning_tr": "Artık bütün yıl indirim var, diyor Benestad."
+        }
+      ],
+      "kilde": {
+        "navn": "NRK",
+        "url": "https://www.nrk.no/artikkel/fikk-nok-av-evig-nettsalg-na-kan-kundene-be-om-lavere-pris-i-butikken-1535263",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "«Prismatch» ne demek?",
+        "svar": [
+          "Mağazanın, başka yerdeki daha düşük fiyatı eşitlemesi",
+          "İki ürün alana üçüncünün bedava olması",
+          "Ürünün fiyatının her gün değişmesi"
+        ],
+        "riktig": 0
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Clothing_shop_in_Norway_%289296976203%29.jpg/960px-Clothing_shop_in_Norway_%289296976203%29.jpg",
+        "kreditt": "rob Stoeltje from loenen, netherlands",
+        "lisens": "CC BY 2.0",
+        "lisens_url": "https://creativecommons.org/licenses/by/2.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Clothing_shop_in_Norway_(9296976203).jpg",
+        "alt": "Norveç'te bir mağazada desenli yün hırkalar (arşiv)"
+      },
+      "ilgili": [
+        "2026-12-24-coop-data"
+      ],
+      "publisert": "2026-12-26T11:21:34+01:00",
+      "eklendi": "2026-12-27T06:36+01:00"
+    },
+    {
+      "id": "2026-12-27-esjef-russland",
+      "seksjon": "norge",
+      "tema": "politikk",
+      "tittel_tr": "Norveç istihbaratının yeni başkanı: «2027'de daha tehlikeli bir Rusya göreceğiz»",
+      "tittel_no": "E-sjefen: Russland blir farligere",
+      "tr": "Norveç dış istihbaratının yeni başkanı Lars S. Lervik, göreve başlamasından üç ay sonra ilk röportajını NRK'ye verdi. 2027 için tarifi şöyle: Geçen yıla göre büyük bir kırılma yok, ama durum yavaş yavaş kötüleşiyor.\n\nLervik'e göre baskı altındaki Rusya, Ukrayna'ya desteği azaltmak ve Avrupa'da bölünme yaratmak için daha çok yola başvuruyor. Norveç'in sabotaja hazır olması gerektiğini söylüyor. Almanya'da bir Ukrayna kargo uçağında bulunan patlayıcılı dron gibi bir olayın Norveç'te de yaşanabileceğini kabul ediyor.\n\nSosyal medyada kuşku yayma ve toplumdaki gerginlikleri körükleme denemelerine de dikkat çekiyor. Kuzeyde ise Rusya'nın, Ukrayna savaşı bitince askerî gücünü belirgin biçimde artırmasını bekliyor.",
+      "bakgrunn": "Norveç'te üç güvenlik kurumu her yıl tehdit raporu yayımlıyor: dış istihbarat (Etterretningstjenesten), iç güvenlik polisi PST ve siber güvenlik kurumu NSM. Bu yılki raporlar 9 Şubat 2027'de açıklanacak. Norveç'in Rusya ile kuzeyde 200 kilometreye yakın kara sınırı var. Rusya, Almanya'daki olayla ilgisi olduğunu reddediyor.",
+      "no": "Lars S. Lervik er ny sjef for etterretningstjenesten. Han sier at Russland blir farligere neste år. Endringen er ikke stor, men situasjonen blir litt verre hele tiden. Norge må være klar for sabotasje. Russland prøver også å skape uro på sosiale medier. Den nye trusselrapporten kommer 9. februar.",
+      "ord": [
+        {
+          "no": "etterretningstjeneste",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "istihbarat servisi",
+          "setning": "Etterretningstjenesten, PST og NSM legger hvert år frem sin årlige trusselvurdering.",
+          "form": "Etterretningstjenesten",
+          "setning_tr": "İstihbarat servisi, PST ve NSM her yıl tehdit değerlendirmelerini açıklıyor."
+        },
+        {
+          "no": "trussel",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "tehdit",
+          "setning": "Etterretningstjenestens oppgave er å oppdage trusler mot Norge fra utlandet.",
+          "form": "trusler",
+          "setning_tr": "İstihbarat servisinin görevi, yurt dışından Norveç'e yönelen tehditleri ortaya çıkarmak."
+        },
+        {
+          "no": "oppdage",
+          "klasse": "verb",
+          "tr": "fark etmek, ortaya çıkarmak",
+          "setning": "Etterretningstjenestens oppgave er å oppdage trusler mot Norge fra utlandet.",
+          "form": "oppdage",
+          "setning_tr": "İstihbarat servisinin görevi, yurt dışından Norveç'e yönelen tehditleri ortaya çıkarmak."
+        },
+        {
+          "no": "forverring",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "kötüleşme",
+          "setning": "Det er ingen vesentlig endring fra i fjor men en gradvis forverring.",
+          "form": "forverring",
+          "setning_tr": "Geçen yıla göre önemli bir değişiklik yok, ama yavaş yavaş bir kötüleşme var."
+        }
+      ],
+      "kilde": {
+        "navn": "NRK",
+        "url": "https://www.nrk.no/artikkel/e-sjefen-russland-blir-farligere-1536834",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Lervik 2027 için ne diyor?",
+        "svar": [
+          "Rusya tehdidi bitiyor",
+          "Durum yavaş yavaş kötüleşiyor",
+          "Norveç sınırı kapanacak"
+        ],
+        "riktig": 1
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Storskog_2015_21702.jpg/960px-Storskog_2015_21702.jpg",
+        "kreditt": "juergend2 from Berlin, Deutschland",
+        "lisens": "CC BY-SA 2.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Storskog_2015_21702.jpg",
+        "alt": "Norveç-Rusya sınırındaki Storskog sınır kapısı (2015)"
+      },
+      "ilgili": [
+        "2026-12-26-finland-fly",
+        "2026-12-25-finland-missil"
+      ],
+      "publisert": "2026-12-26T19:40:42+01:00",
+      "eklendi": "2026-12-27T06:36+01:00"
+    },
+    {
+      "id": "2026-12-27-karaterobot",
+      "seksjon": "norge",
+      "tema": "teknologi",
+      "konular": [
+        "eglence"
+      ],
+      "nynorsk": true,
+      "tittel_tr": "Robot oturma odasında karate yaptı, mesafeyi sahibi yanlış hesapladı: 100 milyon kişi izledi",
+      "tittel_no": "Karateroboten ble en hit på internett",
+      "tr": "Florølu girişimci Njål Hopen Eliasson, evinin salonunda robotunun «karate modunu» göstermek istedi. Robotun üç metrelik yere ihtiyacı var sanıyordu. Meğer beş metreymiş. Robot tekmelemeye başladığında oda bitmişti ama program bitmemişti.\n\nEşe dosta gösterilecek küçük bir videoydu. Eliasson'a göre 26 Aralık'ta 100 milyon izlenmeyi geçti; ESPN ve Disney de paylaşmak istediğini yazmış.\n\nŞirketi, kiralık daireleri yönetenlere yapay zekâ yardımcıları geliştiriyor. Hedef, 18–24 ay içinde daireleri robotlara temizletmek. NRK, önce karate modunu kapatmanın iyi olup olmayacağını sormuş. Cevap gülerek gelmiş: Evet, karate modu olmayacak.",
+      "bakgrunn": "Videonun bir de sevimsiz yanı var: Eliasson, robotlara öfkelenen kişilerden 50'ye yakın ölüm tehdidi aldığını söylüyor. Bu tür insansı robotlar artık şirketlerin satın alabileceği ürünler, ama ev işlerini kendi başlarına yapabilmeleri hâlâ deneme aşamasında. Haber nynorsk yazılmış; kelimelerde bokmål biçimi esas alındı.",
+      "no": "Njål fra Florø har en robot hjemme. Han ville vise venner at roboten kan karate. Han trodde at roboten trengte tre meter plass. Men den trengte fem meter! Roboten begynte å sparke midt i stua. Nå har over 100 millioner sett videoen. Snart skal roboter vaske leiligheter, men da uten karate.",
+      "ord": [
+        {
+          "no": "avstand",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "mesafe, uzaklık",
+          "setning": "Problemet var at han bomma på avstanden.",
+          "form": "avstanden",
+          "setning_tr": "Sorun şuydu: Mesafeyi tutturamadı."
+        },
+        {
+          "no": "bomme",
+          "klasse": "verb",
+          "tr": "ıskalamak, tutturamamak",
+          "setning": "Problemet var at han bomma på avstanden.",
+          "form": "bomma",
+          "setning_tr": "Sorun şuydu: Mesafeyi tutturamadı."
+        },
+        {
+          "no": "sparke",
+          "klasse": "verb",
+          "tr": "tekmelemek",
+          "setning": "Så då den byrja å sparke, var det rett og slett fordi avstanden var for kort, seier Eliasson.",
+          "form": "sparke",
+          "setning_tr": "Yani tekmelemeye başladığında, bunun nedeni düpedüz mesafenin fazla kısa olmasıydı, diyor Eliasson."
+        },
+        {
+          "no": "leilighet (nyn. leilegheit)",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "daire, apartman dairesi",
+          "setning": "Han understrekar at når Airbnb-leilegheiter blir vaska, er det dessutan ingen folk i leilegheitene.",
+          "form": "leilegheitene",
+          "setning_tr": "Airbnb daireleri temizlenirken içeride zaten kimse olmadığını vurguluyor."
+        }
+      ],
+      "kilde": {
+        "navn": "NRK",
+        "url": "https://www.nrk.no/artikkel/karateroboten-gjekk-verda-rundt-1536987",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Robotun karate yapması için kaç metre gerekiyordu?",
+        "svar": [
+          "Üç",
+          "Beş",
+          "On"
+        ],
+        "riktig": 1
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Unitree_G1.jpg/960px-Unitree_G1.jpg",
+        "kreditt": "Sayanesy",
+        "lisens": "CC0",
+        "lisens_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "side": "https://commons.wikimedia.org/wiki/File:Unitree_G1.jpg",
+        "alt": "İnsansı bir robot, Unitree G1 (arşiv; haberdeki robot değil)"
+      },
+      "publisert": "2026-12-26T20:09:44+01:00",
+      "eklendi": "2026-12-27T06:36+01:00"
+    },
+    {
+      "id": "2026-12-27-sondeled-brann",
+      "seksjon": "agder",
+      "tema": "krim",
+      "yer": [
+        "risor"
+      ],
+      "tittel_tr": "Søndeled'de ev gece yanarak çöktü, içeride kimsenin olmadığı sanılıyor",
+      "tittel_no": "Hus brant ned i Søndeled",
+      "tr": "Risør belediyesine bağlı Søndeled'de dün gece bir ev tamamen yandı. Polis saat 23.00'te evin alevler içinde olduğunu bildirdi; yarım saat sonra bina çöktü. İlk bilgilere göre yangın sırasında evde kimse yoktu.\n\nPolis gece 01.00'den sonra yerden ayrıldı, itfaiye sabaha kadar nöbet tuttu. Yangının nedeni henüz bilinmiyor; polis soruşturma açtı.",
+      "bakgrunn": "Aralık ve ocak, Norveç'te ev yangınlarının en sık olduğu aylar arasında: mum, soba ve mutfak birlikte çalışıyor. Yangında aranacak numara 110. Duman dedektörünün pilini romjul'da denemek iyi bir alışkanlık.",
+      "no": "Et hus brant ned i Søndeled lørdag kveld. Søndeled ligger i Risør kommune. Etter en halv time falt huset sammen. Politiet tror ikke at det var folk i huset. Ingen vet hvorfor det begynte å brenne. Politiet skal etterforske saken.",
+      "ord": [
+        {
+          "no": "rase sammen",
+          "klasse": "uttrykk",
+          "tr": "çökmek, yıkılmak",
+          "setning": "En halv time senere blir det rapportert om at bygget har rast sammen.",
+          "form": "rast sammen",
+          "setning_tr": "Yarım saat sonra binanın çöktüğü bildiriliyor."
+        },
+        {
+          "no": "bygg",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "bina",
+          "setning": "En halv time senere blir det rapportert om at bygget har rast sammen.",
+          "form": "bygget",
+          "setning_tr": "Yarım saat sonra binanın çöktüğü bildiriliyor."
+        },
+        {
+          "no": "rykke ut",
+          "klasse": "verb",
+          "tr": "(acil ekipler) olay yerine çıkmak",
+          "setning": "Nødetatene har rykket ut til melding om brann i bolig i Søndeled i Risør kommune lørdag kveld.",
+          "form": "rykket ut",
+          "setning_tr": "Acil ekipler, cumartesi akşamı Risør belediyesindeki Søndeled'de ev yangını ihbarı üzerine yola çıktı."
+        }
+      ],
+      "kilde": {
+        "navn": "NRK Agder",
+        "url": "https://www.nrk.no/nyheter/kraftig-boligbrann-i-sondeled--1.18098485",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Norveç'te yangında hangi numara aranır?",
+        "svar": [
+          "110",
+          "112",
+          "113"
+        ],
+        "riktig": 0
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Fire_engine_truck_%28brannbil%29_Scania_380_Ziegler_Vestfold_interkommunale_brannvesen_T%C3%B8nsberg_Norway_2019-08-23_IMG_0149_2.jpg/960px-Fire_engine_truck_%28brannbil%29_Scania_380_Ziegler_Vestfold_interkommunale_brannvesen_T%C3%B8nsberg_Norway_2019-08-23_IMG_0149_2.jpg",
+        "kreditt": "Wolfmann",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Fire_engine_truck_(brannbil)_Scania_380_Ziegler_Vestfold_interkommunale_brannvesen_T%C3%B8nsberg_Norway_2019-08-23_IMG_0149_2.jpg",
+        "alt": "Tønsberg'de itfaiye aracı (2019)"
+      },
+      "publisert": "2026-12-26T23:02:38+01:00",
+      "eklendi": "2026-12-27T06:36+01:00"
+    },
+    {
+      "id": "2026-12-27-aseral-ulykke",
+      "seksjon": "agder",
+      "tema": "trafikk",
+      "yer": [
+        "kristiansand",
+        "agder"
+      ],
+      "tittel_tr": "Åseral'da ağır trafik kazası: Araçtaki üç kişi Kristiansand'da hastanede",
+      "tittel_no": "Tre personer på sykehus etter ulykke i Åseral",
+      "tr": "Åseral'da dün saat 16.30'da ağır bir trafik kazası oldu. Kazaya tek bir araç karıştı, içinde üç kişi vardı. Polis bir saat sonra üçünün de araçtan çıkarıldığını, ambulansla acil servise götürüldüklerini bildirdi. Fædrelandsvennen'e göre üçü de Kristiansand'dan. Durumlarıyla ilgili yeni bilgi yok; polis dosya açtı.",
+      "bakgrunn": "Åseral, Agder'in iç kesiminde, kayak merkeziyle bilinen küçük bir dağ belediyesi. Yol durumunu Statens vegvesen'in 175 numaralı telefonu ve internet sayfası gösteriyor.",
+      "no": "Det var en alvorlig trafikkulykke i Åseral lørdag. Tre personer satt i bilen. Alle tre ble kjørt til sykehus i Kristiansand. Ingen andre biler var med i ulykken. Politiet undersøker hva som skjedde.",
+      "ord": [
+        {
+          "no": "ulykke",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "kaza",
+          "setning": "Ulykken betegnes som alvorlig, opplyste operasjonsleder André Mørch i Agder politidistrikt.",
+          "form": "Ulykken",
+          "setning_tr": "Agder polisinden operasyon şefi André Mørch, kazanın ağır olarak değerlendirildiğini söyledi."
+        },
+        {
+          "no": "kjøretøy",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "araç, taşıt",
+          "setning": "Kun ett kjøretøy var involvert i hendelsen.",
+          "form": "kjøretøy",
+          "setning_tr": "Olaya yalnızca bir araç karıştı."
+        },
+        {
+          "no": "opplyse",
+          "klasse": "verb",
+          "tr": "bildirmek, bilgi vermek",
+          "setning": "Klokken 16.46 opplyste politiet at ambulanse hadde ankommet ulykkesstedet.",
+          "form": "opplyste",
+          "setning_tr": "Polis 16.46'da ambulansın kaza yerine vardığını bildirdi."
+        }
+      ],
+      "kilde": {
+        "navn": "NRK Agder",
+        "url": "https://www.nrk.no/artikkel/alvorlig-trafikkulykke-i-aseral-tre-personer-involvert-1536980",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "«Kun ett kjøretøy var involvert» ne demek?",
+        "svar": [
+          "Kazaya üç araç karıştı",
+          "Kazaya yalnızca bir araç karıştı",
+          "Araçta kimse yoktu"
+        ],
+        "riktig": 1
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Vest-Agder_IMG_4018_Aaseral.jpg/960px-Vest-Agder_IMG_4018_Aaseral.jpg",
+        "kreditt": "Bjoertvedt",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Vest-Agder_IMG_4018_Aaseral.jpg",
+        "alt": "Åseral'ın havadan görünüşü (arşiv)"
+      },
+      "publisert": "2026-12-26T16:49:53+01:00",
+      "eklendi": "2026-12-27T06:36+01:00"
+    },
+    {
+      "id": "2026-12-27-zambia-skoler",
+      "seksjon": "agder",
+      "tema": "samfunn",
+      "yer": [
+        "arendal"
+      ],
+      "tittel_tr": "Arendal'a mülteci olarak geldi, memleketinde iki okul yaptırdı",
+      "tittel_no": "Kom som flyktning til Arendal – bygget to skoler i hjemlandet",
+      "tr": "Daniel Kaba (45) Arendal'a 21 yıl önce mülteci olarak geldi. Sonra memleketinde iki okul yaptırdı. Agderposten'e göre bu Noel'i Zambiya'da, Norveçli eşi Kristine Kaba ve çocuklarıyla geçiriyor. Haberin tamamı abonelere açık.",
+      "bakgrunn": "Agderposten'in portresi, bölgemize mülteci olarak gelen birinin yıllar sonra memleketinde ne kurduğunu anlatıyor. Biz yalnızca gazetenin herkese açık giriş bölümünü okuduk; okulların yeri ve nasıl yapıldığı haberin abonelere açık kısmında.",
+      "no": "Daniel Kaba kom til Arendal som flyktning for 21 år siden. Senere bygget han to skoler i hjemlandet. Denne jula er familien i Zambia. Kona og barna er også med. Hele saken er bare for abonnenter.",
+      "ord": [
+        {
+          "no": "flyktning",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "mülteci",
+          "setning": "Han kom til Arendal som flyktning for 21 år siden.",
+          "form": "flyktning",
+          "setning_tr": "Arendal'a 21 yıl önce mülteci olarak geldi."
+        },
+        {
+          "no": "hjemland",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "memleket, ana vatan",
+          "setning": "Kom som flyktning og bygget to skoler i hjemlandet – nå er familien tilbake",
+          "form": "hjemlandet",
+          "setning_tr": "Mülteci olarak geldi, memleketinde iki okul yaptırdı – şimdi aile geri döndü"
+        },
+        {
+          "no": "bygge",
+          "klasse": "verb",
+          "tr": "inşa etmek, yapmak",
+          "setning": "Kom som flyktning og bygget to skoler i hjemlandet – nå er familien tilbake",
+          "form": "bygget",
+          "setning_tr": "Mülteci olarak geldi, memleketinde iki okul yaptırdı – şimdi aile geri döndü"
+        }
+      ],
+      "kilde": {
+        "navn": "Agderposten",
+        "url": "https://www.agderposten.no/magasin/n/Oy3PEq/kom-som-flyktning-til-arendal-og-bygget-to-skoler-i-hjemlandet-naa-er-familien-tilbake",
+        "abonnement": true
+      },
+      "quiz": {
+        "q": "Daniel Kaba memleketinde ne yaptırdı?",
+        "svar": [
+          "Bir hastane",
+          "İki okul",
+          "Bir futbol sahası"
+        ],
+        "riktig": 1
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Lusaka-Zambia%2C_Pestalozzi_school.jpg/960px-Lusaka-Zambia%2C_Pestalozzi_school.jpg",
+        "kreditt": "SuSanA Secretariat",
+        "lisens": "CC BY 2.0",
+        "lisens_url": "https://creativecommons.org/licenses/by/2.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Lusaka-Zambia,_Pestalozzi_school.jpg",
+        "alt": "Lusaka'da, Zambiya'nın başkentinde bir okul (arşiv; haberdeki okul değil)"
+      },
+      "publisert": "2026-12-27T04:00:00+01:00",
+      "eklendi": "2026-12-27T06:36+01:00"
+    },
+    {
+      "id": "2026-12-27-hani-industri",
+      "seksjon": "agder",
+      "tema": "okonomi",
+      "yer": [
+        "kristiansand"
+      ],
+      "konular": [
+        "is"
+      ],
+      "tittel_tr": "Sekiz yaşında at sırtında Irak'tan kaçtı, şimdi Kristiansand'da en büyük rakibini satın aldı",
+      "tittel_no": "Flyktet som barn – nå er han industrileder",
+      "tr": "Hani sekiz yaşındayken Irak'taki diktatörlükten, at sırtında dağları aşarak Türkiye'ye kaçtı. Aradan yaklaşık kırk yıl geçti; bugün Kristiansand'da bir sanayi şirketinin başında. Fædrelandsvennen'e göre en büyük rakibini satın aldı ve şirketi Sørlandet'in en büyüğü oldu. Haberin tamamı abonelere açık.",
+      "bakgrunn": "Yalnızca gazetenin herkese açık girişini okuyabildik; şirketin rakamları abonelere açık bölümde. Norveç'te şirket kurmak isteyenler için devletin ücretsiz rehberi Altinn sayfasında, birçok belediyede de yeni girişimcilere danışmanlık veriliyor.",
+      "no": "Hani flyktet fra Irak da han var åtte år. Han kom til Tyrkia på en hest over fjellene. Nå er han leder for en bedrift i Kristiansand. Han har kjøpt den største konkurrenten. Hele saken er bare for abonnenter.",
+      "ord": [
+        {
+          "no": "flykte",
+          "klasse": "verb",
+          "tr": "kaçmak",
+          "setning": "Som 8-åring flyktet Hani fra diktatorregimet i Irak, på en hesterygg gjennom fjellene til Tyrkia.",
+          "form": "flyktet",
+          "setning_tr": "Hani 8 yaşındayken Irak'taki diktatörlükten, at sırtında dağlardan geçerek Türkiye'ye kaçtı."
+        },
+        {
+          "no": "konkurrent",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "rakip",
+          "setning": "Fire tiår senere er han industrileder i Kristiansand og har kjøpt opp sin største konkurrent.",
+          "form": "konkurrent",
+          "setning_tr": "Kırk yıl sonra Kristiansand'da bir sanayi yöneticisi ve en büyük rakibini satın aldı."
+        },
+        {
+          "no": "tiår",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "on yıl",
+          "setning": "Fire tiår senere er han industrileder i Kristiansand og har kjøpt opp sin største konkurrent.",
+          "form": "tiår",
+          "setning_tr": "Kırk yıl sonra Kristiansand'da bir sanayi yöneticisi ve en büyük rakibini satın aldı."
+        }
+      ],
+      "kilde": {
+        "navn": "Fædrelandsvennen",
+        "url": "https://www.fvn.no/nyheter/okonomi/n/oM6ylj/er-blitt-stoerst-paa-soerlandet-man-maa-ta-noen-risikoer",
+        "abonnement": true
+      },
+      "quiz": {
+        "q": "«Fire tiår senere» kaç yıl sonra demek?",
+        "svar": [
+          "4 yıl",
+          "14 yıl",
+          "40 yıl"
+        ],
+        "riktig": 2
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Kristiansand_havn_overview_2013.jpg/960px-Kristiansand_havn_overview_2013.jpg",
+        "kreditt": "Steinar Kristiansen",
+        "lisens": "CC BY-SA 3.0 no",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0/no/deed.en",
+        "side": "https://commons.wikimedia.org/wiki/File:Kristiansand_havn_overview_2013.jpg",
+        "alt": "Kristiansand limanı havadan (2013)"
+      },
+      "publisert": "2026-12-26T19:23:37+01:00",
+      "eklendi": "2026-12-27T06:36+01:00"
+    },
+    {
+      "id": "2026-12-27-halv-bompris-e39",
+      "seksjon": "agder",
+      "tema": "trafikk",
+      "yer": [
+        "kristiansand",
+        "lillesand",
+        "agder"
+      ],
+      "tittel_tr": "Kristiansand–Mandal arası gişe ücreti 1 Ocak'ta yarıya iniyor",
+      "tittel_no": "Halv bompris på E39 fra 1. januar",
+      "tr": "E39'da Kristiansand ile Mandal arasındaki geçiş ücreti 1 Ocak'tan itibaren yarıya iniyor. Lillesands-Posten'in haberine göre amaç, yol ucuzlayınca daha çok kişinin otoyolu seçip seçmediğini görmek. Haberin tamamı abonelere açık.\n\nNRK'nin 16 Aralık'taki açık haberine göre AutoPASS'lı benzinli bir araç bu yol için bugün 110 kron ödüyor. Yeni yol pahalı olduğu için birçok sürücü eski yoldan gidiyor. Storting denemeyi kabul etti ama para ayırmadı; Agder il meclisi 100 milyon krona kadar kendisi karşılamayı onayladı. İlk etap hazirana kadar. O zaman kaç sürücünün otoyola geçtiğine bakılacak ve devam edip etmeyeceğine karar verilecek.",
+      "bakgrunn": "Para, bölgenin elektrikten kazandığı gelirden geliyor: Elektrik pahalı olunca il yönetiminin su gücü geliri de artıyor. Yeni yol dört şeritli ve eskisinden daha güvenli sayılıyor. AutoPASS sözleşmesi olmayan sürücüler genelde indirimsiz ücret ödüyor.",
+      "no": "Fra 1. januar blir det billigere å kjøre på E39. Det gjelder veien mellom Kristiansand og Mandal. I dag koster turen 110 kroner for en bensinbil med Autopass. Nå blir prisen halvert. Mange kjører på den gamle veien fordi den nye er dyr. Politikerne vil se om flere velger den nye veien. Prøven varer først til juni.",
+      "ord": [
+        {
+          "no": "bompris",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "yol/köprü geçiş ücreti",
+          "setning": "Fra 1. januar blir det halv bompris på E39 mellom Kristiansand og Mandal.",
+          "form": "bompris",
+          "setning_tr": "1 Ocak'tan itibaren E39'da Kristiansand ile Mandal arasında geçiş ücreti yarıya iniyor."
+        },
+        {
+          "no": "velge",
+          "klasse": "verb",
+          "tr": "seçmek",
+          "setning": "Målet er å se om flere velger motorveien når det blir billigere å kjøre der.",
+          "form": "velger",
+          "setning_tr": "Amaç, orada araba kullanmak ucuzlayınca daha çok kişinin otoyolu seçip seçmediğini görmek."
+        },
+        {
+          "no": "motorvei",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "otoyol",
+          "setning": "Målet er å se om flere velger motorveien når det blir billigere å kjøre der.",
+          "form": "motorveien",
+          "setning_tr": "Amaç, orada araba kullanmak ucuzlayınca daha çok kişinin otoyolu seçip seçmediğini görmek."
+        }
+      ],
+      "kilde": {
+        "navn": "Lillesands-Posten",
+        "url": "https://www.lp.no/nyheter/n/Vx1Bzl/faar-halv-bompris-flere-til-aa-velge-ny-vei",
+        "abonnement": true
+      },
+      "quiz": {
+        "q": "Denemenin ilk etabı ne zamana kadar sürüyor?",
+        "svar": [
+          "Şubata kadar",
+          "Hazirana kadar",
+          "2028'e kadar"
+        ],
+        "riktig": 1
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Trysfjordenbrua2.jpg/960px-Trysfjordenbrua2.jpg",
+        "kreditt": "Kristin Jona",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Trysfjordenbrua2.jpg",
+        "alt": "E39'un yeni bölümündeki Trysfjord köprüsü (arşiv)"
+      },
+      "publisert": "2026-12-26T18:00:00+01:00",
+      "eklendi": "2026-12-27T06:36+01:00"
+    },
+    {
+      "id": "2026-12-27-cuba-overgir",
+      "seksjon": "verden",
+      "tema": "politikk",
+      "tittel_tr": "Küba lideri: «ABD saldırırsa teslim olmayacağız»",
+      "tittel_no": "Cubas president: Vi overgir oss ikke",
+      "tr": "Küba Devlet Başkanı Miguel Díaz-Canel, ülkesinin ABD'den gelecek bir saldırıya teslim olmayacağını söyledi. Devlet gazetesi Granma'ya göre dün Villa Clara eyaletinde yaptığı konuşmada böyle bir senaryoya hazırlandıklarını belirtti.\n\nTrump Noel arifesinde, Küba'ya karşı askerî operasyon başlatıp başlatmayacağına birkaç hafta içinde karar vereceğini açıklamıştı. AFP'nin incelediği uçuş verileri, ABD'nin 20'den fazla askerî uçağı Küba'ya yaklaştırdığını gösteriyor. ABD ordusundan bir sözcü ise BBC'ye bölgedeki hareketliliğin süren tatbikatların parçası olduğunu söyledi.\n\nABD bu yıl Küba'ya yaptırımları ağırlaştırdı ve yakıt ablukası koydu. Adada ekonomi ve elektrik sorunu daha da büyüdü.",
+      "bakgrunn": "Küba 1959 devriminden beri tek partiyle yönetiliyor ve ABD ile ilişkisi o günden beri gergin. 1962'de adaya Sovyet füzeleri yerleştirilmek istenmesi dünyayı nükleer savaşın eşiğine getirmişti. Trump, Küba'da yönetimin değişmesini istediğini birkaç kez söyledi.",
+      "no": "Cubas president sier at landet ikke vil overgi seg. USA truer med å starte en militæroperasjon. Trump vil bestemme seg om noen uker. USA har flyttet over 20 militærfly nærmere Cuba. USA sier at det er en øvelse. Folk på Cuba har allerede lite strøm og drivstoff.",
+      "ord": [
+        {
+          "no": "overgi seg",
+          "klasse": "verb",
+          "tr": "teslim olmak",
+          "setning": "Cubas president Miguel Díaz-Canel sier at landet hans ikke kommer til å overgi seg hvis USA skulle gå til angrep.",
+          "form": "overgi seg",
+          "setning_tr": "Küba Devlet Başkanı Miguel Díaz-Canel, ABD saldırırsa ülkesinin teslim olmayacağını söylüyor."
+        },
+        {
+          "no": "angrep",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "saldırı",
+          "setning": "Cubas president Miguel Díaz-Canel sier at landet hans ikke kommer til å overgi seg hvis USA skulle gå til angrep.",
+          "form": "angrep",
+          "setning_tr": "Küba Devlet Başkanı Miguel Díaz-Canel, ABD saldırırsa ülkesinin teslim olmayacağını söylüyor."
+        },
+        {
+          "no": "utfordring",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "zorluk",
+          "setning": "Vi er klar over utfordringene vi står overfor og den økende trusselen mot landet.",
+          "form": "utfordringene",
+          "setning_tr": "Karşı karşıya olduğumuz zorlukların ve ülkeye yönelik artan tehdidin farkındayız."
+        }
+      ],
+      "kilde": {
+        "navn": "NRK Urix",
+        "url": "https://www.nrk.no/artikkel/cubas-president-vi-overgir-oss-ikke-til-usa-1536995",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "ABD ordusu uçakların hareketini nasıl açıkladı?",
+        "svar": [
+          "Tatbikat",
+          "Yardım uçuşu",
+          "Hava durumu"
+        ],
+        "riktig": 0
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Havana%2C_Cuba_%2824672752927%29.jpg/960px-Havana%2C_Cuba_%2824672752927%29.jpg",
+        "kreditt": "Pedro Szekely from Los Angeles, USA",
+        "lisens": "CC BY-SA 2.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Havana,_Cuba_(24672752927).jpg",
+        "alt": "Havana'dan bir görünüm (arşiv)"
+      },
+      "ilgili": [
+        "2026-12-25-trump-cuba"
+      ],
+      "publisert": "2026-12-27T05:59:25+01:00",
+      "eklendi": "2026-12-27T06:36+01:00"
+    },
+    {
+      "id": "2026-12-27-robot-nina",
+      "seksjon": "verden",
+      "tema": "krig",
+      "tittel_tr": "88 yaşındaki Nina cephe hattından uzaktan kumandalı bir robotla çıkarıldı",
+      "tittel_no": "Nina (88) ble reddet av en robot",
+      "tr": "Ukrayna'nın Harkiv bölgesindeki Kalynove köyünden dört sivil, Noel arifesinde uzaktan kumandalı bir kara robotuyla çıkarıldı. Aralarında 88 yaşındaki Nina Posunko da vardı. Golf arabası büyüklüğündeki araç 20 kilometrelik yolu iki saatten uzun sürede gitti; askerler yolculuğu dronlardan izledi. Haberi AP aktardı.\n\nDört kişiye kurşun geçirmez yelek ve üzerinde «insanlar» yazan beyaz kask verildi. Tahliye, ABD'nin arabuluculuğuyla ilan edilen iki günlük ateşkeste çatışmalar azaldığında yapılabildi.\n\nPosunko'nun evi 6 Aralık'ta vurulmuş, oğluyla birlikte bodruma sığınmıştı. Oğlu köyde kalmayı seçti. Harkiv ve Donetsk'te yüzlerce kişi hâlâ tahliye edilmeyi bekliyor.",
+      "bakgrunn": "Dronlar cephenin iki yanında 30 kilometreye kadar uzanan bir alanı çok tehlikeli hale getirdi; sıradan araçlar bu yolu en az yarım yıldır kullanmıyor. Robotlar genelde yiyecek ve mühimmat götürüp yaralı ve ölüleri getiriyor. Ukrayna ve Rusya, Noel ateşkesini bozmakla birbirini suçladı.",
+      "no": "Nina Posunko er 88 år. Hun bodde i en landsby nær fronten i Ukraina. På julaften ble hun og tre andre reddet av en robot. Roboten ble styrt fra et annet sted. Turen var 20 kilometer og tok over to timer. Sønnen hennes ville ikke dra. Mange hundre mennesker venter fortsatt på hjelp.",
+      "ord": [
+        {
+          "no": "landsby",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "köy",
+          "setning": "Sønnen ble igjen i landsbyen.",
+          "form": "landsbyen",
+          "setning_tr": "Oğlu köyde kaldı."
+        },
+        {
+          "no": "bli igjen",
+          "klasse": "verb",
+          "tr": "geride kalmak",
+          "setning": "Sønnen ble igjen i landsbyen.",
+          "form": "ble igjen",
+          "setning_tr": "Oğlu köyde kaldı."
+        },
+        {
+          "no": "størrelse",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "büyüklük, boy",
+          "setning": "Roboten var på størrelse med en golfbil.",
+          "form": "størrelse",
+          "setning_tr": "Robot bir golf arabası büyüklüğündeydi."
+        },
+        {
+          "no": "våpenhvile",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "ateşkes",
+          "setning": "Oppdraget ble gjennomført under en USA-fremforhandlet todagers våpenhvile i julen.",
+          "form": "våpenhvile",
+          "setning_tr": "Görev, ABD'nin arabuluculuk ettiği iki günlük Noel ateşkesi sırasında yapıldı."
+        }
+      ],
+      "kilde": {
+        "navn": "VG",
+        "url": "https://www.vg.no/nyheter/i/6PkRRO/nina-88-reddet-av-robot-fra-frontlinjen",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Robot kaç kilometre yol gitti?",
+        "svar": [
+          "5",
+          "20",
+          "60"
+        ],
+        "riktig": 1
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/UA_self-propelled_gurney_04.jpg/960px-UA_self-propelled_gurney_04.jpg",
+        "kreditt": "АрміяInform",
+        "lisens": "CC BY 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:UA_self-propelled_gurney_04.jpg",
+        "alt": "Ukrayna yapımı uzaktan kumandalı bir sedye aracı (arşiv; haberdeki araç değil)"
+      },
+      "ilgili": [
+        "2026-12-25-ukraina-vapenhvile-slutt"
+      ],
+      "publisert": "2026-12-27T00:53:25+01:00",
+      "eklendi": "2026-12-27T06:36+01:00"
+    },
+    {
+      "id": "2026-12-27-drone-sjakk",
+      "seksjon": "verden",
+      "tema": "sport",
+      "konular": [
+        "eglence"
+      ],
+      "nynorsk": true,
+      "tittel_tr": "Satranç şampiyonasında dron vızıldadı, Norveçli oyuncu sapan getirecek",
+      "tittel_no": "Drone forstyrret sjakkspillerne i VM",
+      "tr": "İstanbul'daki Hızlı Satranç Dünya Şampiyonası'nda salon sessizdi, satrancın olması gerektiği gibi. Sonra tepeden bir vızıltı geldi: Yayın için uçurulan bir dron, ilk turun başında oyuncuların başının üstünde dolaşıyordu.\n\nNorveçli Johan-Sebastian Christiansen'e göre ses uçak gibiydi ve bu, başına gelen «en aptalca şey»di. Dron bir daha gelirse çözümü hazır: Yanında sapan getirip onu düşürecek. Fabiano Caruana ile Levon Aronian da şaşırdı. Magnus Carlsen omzunun üstünden bir bakıp ne olduğunu anlayamadığını söyledi.\n\nBaşhakem Ivan Syrový durumu kabul etti: Güzel görüntü çekiyor ama çok gürültülü, bir daha görmek istemiyoruz. Uluslararası federasyon FIDE ise hiçbir oyuncunun şikâyet etmediğini savunuyor.",
+      "bakgrunn": "Hızlı satrançta oyuncu başına yaklaşık 15 dakika var, bu yüzden kaybedilen her saniye önemli. Turnuva Norveç'te televizyondan canlı yayımlanıyor; satranç burada romjul geleneğine dönüştü. Haber nynorsk yazılmış, kelimelerde bokmål biçimi de var.",
+      "no": "VM i hurtigsjakk er i Istanbul. I første runde fløy en drone over spillerne. Den bråkte veldig mye. Johan-Sebastian Christiansen ble irritert. Han sier at han skal ta med sprettert neste gang. Dommeren vil ikke se dronen igjen.",
+      "ord": [
+        {
+          "no": "bråk",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "gürültü, patırtı",
+          "setning": "Det var for mykje bråk, så vi vil ikkje sjå han her igjen, seier han vidare.",
+          "form": "bråk",
+          "setning_tr": "Çok fazla gürültü vardı, onu burada bir daha görmek istemiyoruz, diye devam ediyor."
+        },
+        {
+          "no": "forstyrre",
+          "klasse": "verb",
+          "tr": "rahatsız etmek",
+          "setning": "Den lagar fine bilete, men spelarane kan ikkje bli forstyrra av så mykje bråk, seier Syrový til NRK.",
+          "form": "forstyrra",
+          "setning_tr": "Güzel görüntüler çekiyor, ama oyuncular bu kadar gürültüyle rahatsız edilemez, diyor Syrový NRK'ye."
+        },
+        {
+          "no": "sprettert",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "sapan",
+          "setning": "Då skal eg ha med ein sprettert og skyte han ned, seier han.",
+          "form": "sprettert",
+          "setning_tr": "O zaman yanıma bir sapan alıp onu düşüreceğim, diyor."
+        }
+      ],
+      "kilde": {
+        "navn": "NRK",
+        "url": "https://www.nrk.no/artikkel/reagerte-sterkt-pa-drone-i-vm-dummaste-eg-har-vore-med-pa-1536983",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Christiansen, dron yine gelirse yanında ne getireceğini söyledi?",
+        "svar": [
+          "Kulaklık",
+          "Şemsiye",
+          "Sapan"
+        ],
+        "riktig": 2
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Raindropchess1.jpg/960px-Raindropchess1.jpg",
+        "kreditt": "Superbear2000",
+        "lisens": "CC0",
+        "lisens_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "side": "https://commons.wikimedia.org/wiki/File:Raindropchess1.jpg",
+        "alt": "Satranç tahtası ve taşları (arşiv)"
+      },
+      "ilgili": [
+        "2026-12-26-carlsen-niemann",
+        "2026-12-26-mitusov-vm"
+      ],
+      "publisert": "2026-12-26T18:51:17+01:00",
+      "eklendi": "2026-12-27T06:36+01:00"
+    }
+  ]
+}
