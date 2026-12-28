@@ -1,6 +1,192 @@
 {
- "oppdatert": "2026-12-28T12:33:07+01:00",
+ "oppdatert": "2026-12-28T18:51:55+01:00",
  "haberler": [
+  {
+   "id": "2026-12-28-elbil-rekord",
+   "seksjon": "norge",
+   "tema": "okonomi",
+   "tittel_tr": "Yılbaşından önce elektrikli araba koşusu: Norveç'te satış rekoru kırıldı",
+   "tittel_no": "Rekord i bilsalg før elbilene blir dyrere",
+   "publisert": "2026-12-28T18:33:40+01:00",
+   "eklendi": "2026-12-28T18:51:55+01:00",
+   "dato": "2026-12-28",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Norway_Tesla_supercharging_station.jpg/960px-Norway_Tesla_supercharging_station.jpg",
+    "kreditt": "nakhon100",
+    "lisens": "CC BY 2.0",
+    "lisens_url": "https://creativecommons.org/licenses/by/2.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Norway_Tesla_supercharging_station.jpg",
+    "alt": "Norveç'te bir şarj istasyonunda elektrikli arabalar (arşiv)"
+   },
+   "yer": [
+    "kristiansand"
+   ]
+  },
+  {
+   "id": "2026-12-28-anda-dolly",
+   "seksjon": "agder",
+   "tema": "natur",
+   "tittel_tr": "Arendal'da günler süren kurtarma operasyonu: Kayalıkta mahsur kalan, bir ördekti",
+   "tittel_no": "Anda Dolly ble reddet fra et svaberg i Arendal",
+   "publisert": "2026-12-28T17:24:08+01:00",
+   "eklendi": "2026-12-28T18:51:55+01:00",
+   "dato": "2026-12-28",
+   "abonnement": true,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/2_white_ducks.jpg/960px-2_white_ducks.jpg",
+    "kreditt": "Fitrah 9131",
+    "lisens": "CC BY-SA 3.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "side": "https://commons.wikimedia.org/wiki/File:2_white_ducks.jpg",
+    "alt": "İki beyaz evcil ördek (arşiv; Dolly değil)"
+   },
+   "yer": [
+    "arendal"
+   ],
+   "konular": [
+    "eglence"
+   ]
+  },
+  {
+   "id": "2026-12-28-pave-hund",
+   "seksjon": "verden",
+   "tema": "kultur",
+   "tittel_tr": "Vatikan'ın en yeni sakini dört ayaklı: Papa Leo'nun Max adında bir köpeği oldu",
+   "tittel_no": "Paven har fått hund",
+   "publisert": "2026-12-28T17:03:55+01:00",
+   "eklendi": "2026-12-28T18:51:55+01:00",
+   "dato": "2026-12-28",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Puppy_Chow_Chow_%28%EC%B0%A8%EC%9A%B0%EC%B0%A8%EC%9A%B0%29.jpg/960px-Puppy_Chow_Chow_%28%EC%B0%A8%EC%9A%B0%EC%B0%A8%EC%9A%B0%29.jpg",
+    "kreditt": "Seongbin Im",
+    "lisens": "CC BY-SA 2.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Puppy_Chow_Chow_(%EC%B0%A8%EC%9A%B0%EC%B0%A8%EC%9A%B0).jpg",
+    "alt": "Açık renkli genç bir chow chow (arşiv; Max değil)"
+   },
+   "konular": [
+    "eglence"
+   ]
+  },
+  {
+   "id": "2026-12-28-kvandal-hoppuka",
+   "seksjon": "norge",
+   "tema": "sport",
+   "tittel_tr": "Kadınların ilk Hoppuka'sında ilk zafer Norveç'in: Eirin Maria Kvandal kazandı",
+   "tittel_no": "Kvandal vant det første rennet i hoppuka",
+   "publisert": "2026-12-28T16:39:21+01:00",
+   "eklendi": "2026-12-28T18:51:55+01:00",
+   "dato": "2026-12-28",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Eirin_Maria_Kvandal_W_2nd_run_Lillehammer_22-11-26_%286%29.jpg/960px-Eirin_Maria_Kvandal_W_2nd_run_Lillehammer_22-11-26_%286%29.jpg",
+    "kreditt": "Tournasol7",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Eirin_Maria_Kvandal_W_2nd_run_Lillehammer_22-11-26_(6).jpg",
+    "alt": "Eirin Maria Kvandal, Lillehammer'deki yarışta (22 Kasım 2026)"
+   }
+  },
+  {
+   "id": "2026-12-28-putin-finland-missil",
+   "seksjon": "verden",
+   "tema": "krig",
+   "tittel_tr": "Putin kabul etti: Finlandiya'da düşürülen füze Rus füzesiydi, «teknik arıza» oldu",
+   "tittel_no": "Putin sier at missilet i Finland var russisk",
+   "publisert": "2026-12-28T16:18:53+01:00",
+   "eklendi": "2026-12-28T18:51:55+01:00",
+   "dato": "2026-12-28",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Helsinki_Presidential_Palace.jpg/960px-Helsinki_Presidential_Palace.jpg",
+    "kreditt": "Ad Meskens",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Helsinki_Presidential_Palace.jpg",
+    "alt": "Helsinki'deki cumhurbaşkanlığı sarayı (2018)"
+   },
+   "ilgili": [
+    "2026-12-25-finland-missil",
+    "2026-12-23-finland-drone"
+   ]
+  },
+  {
+   "id": "2026-12-28-cuba-bryter-usa",
+   "seksjon": "verden",
+   "tema": "krig",
+   "tittel_tr": "Küba, ABD ile diplomatik ilişkilerini kesti ve BM'yi acil toplantıya çağırdı",
+   "tittel_no": "Cuba bryter forbindelsene med USA",
+   "publisert": "2026-12-28T15:26:21+01:00",
+   "eklendi": "2026-12-28T18:51:55+01:00",
+   "dato": "2026-12-28",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/United_Nations_Headquarters_-_Security_Council_chamber%2C_angled_view.jpg/960px-United_Nations_Headquarters_-_Security_Council_chamber%2C_angled_view.jpg",
+    "kreditt": "Jdforrester",
+    "lisens": "CC BY 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:United_Nations_Headquarters_-_Security_Council_chamber,_angled_view.jpg",
+    "alt": "BM Güvenlik Konseyi'nin New York'taki toplantı salonu, boşken (arşiv)"
+   },
+   "ilgili": [
+    "2026-12-28-usa-angrep-cuba",
+    "2026-12-27-cuba-overgir"
+   ]
+  },
+  {
+   "id": "2026-12-28-sirdal-ulykke",
+   "seksjon": "agder",
+   "tema": "trafikk",
+   "tittel_tr": "Sirdal'da iki araba çarpıştı: Altı kişi karıştı, sebep büyük olasılıkla buzlanma",
+   "tittel_no": "To biler kolliderte på glatt vei i Sirdal",
+   "publisert": "2026-12-28T14:58:19+01:00",
+   "eklendi": "2026-12-28T18:51:55+01:00",
+   "dato": "2026-12-28",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/NLA_IMG_9975.jpg/960px-NLA_IMG_9975.jpg",
+    "kreditt": "Bjoertvedt",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:NLA_IMG_9975.jpg",
+    "alt": "Norveç Hava Ambulansı'nın helikopteri (arşiv)"
+   },
+   "yer": [
+    "agder"
+   ],
+   "ilgili": [
+    "2026-12-28-fjelloverganger-stengt",
+    "2026-12-27-aseral-ulykke"
+   ]
+  },
+  {
+   "id": "2026-12-28-fyrverkeri-grimstad",
+   "seksjon": "agder",
+   "tema": "nyheter",
+   "tittel_tr": "Grimstad: Eski ahşap evlerin arasında havai fişek yılbaşı gecesi de yasak",
+   "tittel_no": "Forbudt med fyrverkeri ved de gamle trehusene i Grimstad",
+   "publisert": "2026-12-28T11:16:00+01:00",
+   "eklendi": "2026-12-28T18:51:55+01:00",
+   "dato": "2026-12-28",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/FV420_Grimstad.jpg/960px-FV420_Grimstad.jpg",
+    "kreditt": "Jan-Tore Egge",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:FV420_Grimstad.jpg",
+    "alt": "Grimstad merkezinde evler (2011)"
+   },
+   "yer": [
+    "grimstad"
+   ],
+   "ilgili": [
+    "2026-12-27-fyrverkeri-regler",
+    "2026-12-23-fyrverkeri"
+   ]
+  },
   {
    "id": "2026-12-28-uke-53",
    "seksjon": "norge",

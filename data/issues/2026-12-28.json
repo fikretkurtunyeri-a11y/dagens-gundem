@@ -1,7 +1,7 @@
 {
   "dato": "2026-12-28",
   "nummer": 8,
-  "oppdatert": "2026-12-28T12:33:07+01:00",
+  "oppdatert": "2026-12-28T18:51:55+01:00",
   "leder_tr": "Yılbaşında hastalanan nereyi arar, ne kadar öder? Günün dosyası bunu anlatıyor. Ayrıca hediye değiştirmenin kuralları, yarınki kreş grevi görüşmesi ve Agder'in doğusu için buz uyarısı var.",
   "leder_no": "Hva gjør du hvis du blir syk i romjulen? Vi forklarer det i dag. Pass også på glatte veier øst i Agder.",
   "prat": [
@@ -1810,6 +1810,593 @@
       },
       "publisert": "2026-12-28T05:41:22+01:00",
       "eklendi": "2026-12-28T12:33:07+01:00"
+    },
+    {
+      "id": "2026-12-28-elbil-rekord",
+      "seksjon": "norge",
+      "tema": "okonomi",
+      "yer": [
+        "kristiansand"
+      ],
+      "nynorsk": true,
+      "tittel_tr": "Yılbaşından önce elektrikli araba koşusu: Norveç'te satış rekoru kırıldı",
+      "tittel_no": "Rekord i bilsalg før elbilene blir dyrere",
+      "tr": "Norveç'te bir yılda hiç bu kadar çok yeni otomobil satılmamıştı. Bu sabah saat 09.00 sularında, 2025'ten kalan 179.550 araçlık rekor geçildi. Rakamı yol trafiği bilgi kurumu OFV açıkladı.\n\nAcelenin nedeni vergi: Elektrikli arabalardaki KDV muafiyetinin sınırı yılbaşında düşüyor. NRK'nin haberine göre 300.000 krondan pahalı bir elektrikli arabayı yılbaşından önce alan 37.500 kron tasarruf ediyor. Ama sipariş vermek yetmiyor, arabanın yeni yıldan önce tescil edilmiş olması gerekiyor. Tescil yetişmezse aradaki fark alıcıya kalabiliyor.\n\nKristiansand'daki Toyota Sør'de bu yüzden Noel tatili yapabilen az. Satış müdürü Fredrik Løkke, arabaları yıl bitmeden tescil ettirmek için büyük baskı olduğunu söylüyor. En çok satan marka yine Tesla; onu Toyota, Volkswagen, Volvo ve BMW izliyor. OFV'nin yöneticisi Geir Inge Stokke, yeni yılda satışların birden durmasını bekliyor.",
+      "bakgrunn": "Norveç, elektrikli araba satışını yıllarca vergi muafiyetiyle destekledi. Şimdi bu destek adım adım azalıyor. Otomobil kulübü NAF'a göre muafiyet sınırı 300.000 krondan 150.000 krona iniyor, 2028'de ise tamamen kalkıyor. Sınırın üstünde kalan tutar için yüzde 25 KDV ödeniyor. Kesin kurallar için Skatteetaten'in sayfasına bakmak gerekiyor.",
+      "no": "Det er satt ny rekord i bilsalg i Norge. Aldri før har folk kjøpt så mange nye personbiler på ett år. Mange vil kjøpe elbil før nyttår. Etter nyttår må man betale mer moms for elbiler. Man kan spare 37.500 kroner på en elbil som koster over 300.000 kroner. Men bilen må være registrert før nyttår. En bilbutikk i Kristiansand har det veldig travelt i jula.",
+      "ord": [
+        {
+          "no": "avgift (nyn. avgift)",
+          "klasse": "subst",
+          "tr": "vergi, harç",
+          "setning": "Bilbransjen jobbar på høggir for å registrere bilane før dei nye avgiftsreglane trer i kraft.",
+          "form": "avgiftsreglane",
+          "setning_tr": "Otomobil sektörü, yeni vergi kuralları yürürlüğe girmeden arabaları tescil ettirmek için son hızla çalışıyor.",
+          "kjonn": "en"
+        },
+        {
+          "no": "spare",
+          "klasse": "verb",
+          "tr": "tasarruf etmek, biriktirmek",
+          "setning": "Skal du kjøpe ein elbil til over 300.000, sparer du 37.500 om du kjøper den før nyttår.",
+          "form": "sparer",
+          "setning_tr": "300.000 krondan pahalı bir elektrikli araba alacaksan, yılbaşından önce alırsan 37.500 kron tasarruf edersin."
+        },
+        {
+          "no": "rekord",
+          "klasse": "subst",
+          "tr": "rekor",
+          "setning": "Rundt kl. 09.00 måndag morgon blei det sett ny bilrekord i Noreg.",
+          "form": "bilrekord",
+          "setning_tr": "Pazartesi sabahı saat 09.00 sularında Norveç'te yeni bir otomobil rekoru kırıldı.",
+          "kjonn": "en"
+        },
+        {
+          "no": "dyr (nyn. dyr)",
+          "klasse": "adj",
+          "tr": "pahalı",
+          "setning": "Stortinget varsla allereie i 2025 at det blir dyrare å kjøpe elbil.",
+          "form": "dyrare",
+          "setning_tr": "Storting, elektrikli araba almanın pahalılaşacağını daha 2025'te duyurmuştu."
+        }
+      ],
+      "kilde": {
+        "navn": "NRK Sørlandet",
+        "url": "https://www.nrk.no/artikkel/rekordar-for-nye-bilar-men-snart-kan-det-bli-brabrems-1537079",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Elektrikli arabada eski KDV sınırından yararlanmak için yılbaşından önce ne yapılmış olmalı?",
+        "svar": [
+          "Araba sipariş edilmiş olmalı",
+          "Araba tescil edilmiş olmalı",
+          "Arabanın ilk servisi yapılmış olmalı"
+        ],
+        "riktig": 1
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Norway_Tesla_supercharging_station.jpg/960px-Norway_Tesla_supercharging_station.jpg",
+        "kreditt": "nakhon100",
+        "lisens": "CC BY 2.0",
+        "lisens_url": "https://creativecommons.org/licenses/by/2.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Norway_Tesla_supercharging_station.jpg",
+        "alt": "Norveç'te bir şarj istasyonunda elektrikli arabalar (arşiv)"
+      },
+      "publisert": "2026-12-28T18:33:40+01:00",
+      "eklendi": "2026-12-28T18:51:55+01:00"
+    },
+    {
+      "id": "2026-12-28-kvandal-hoppuka",
+      "seksjon": "norge",
+      "tema": "sport",
+      "tittel_tr": "Kadınların ilk Hoppuka'sında ilk zafer Norveç'in: Eirin Maria Kvandal kazandı",
+      "tittel_no": "Kvandal vant det første rennet i hoppuka",
+      "tr": "Mosjøenli kayakla atlamacı Eirin Maria Kvandal, Almanya'nın Oberstdorf kentinde yapılan yarışı kazandı. Bu sıradan bir galibiyet değil: Ünlü Alman–Avusturya atlama haftası Hoppuka'da bu yıl ilk kez erkeklerin yanında kadınlar da yarışıyor. Yani kadınların ilk Hoppuka yarışının birincisi artık bir Norveçli.\n\nKvandal 134 ve 131,5 metre atladı, Sloven Nika Prevc'i 3,6 puanla geçti. Japon Nozomi Maruyama üçüncü oldu. Kvandal yarıştan sonra «Tarif edilemez, ne olduğunu anlamıyorum» dedi. Gyda Westvold Hansen altıncı, Heidi Dyhre Traaserud dokuzuncu, Ingvild Synnøve Midtskogen onuncu oldu.\n\nSırada Garmisch-Partenkirchen, Innsbruck ve Bischofshofen var. Dört yarışın toplamında birinci olan altın kartalı alıyor.",
+      "bakgrunn": "Hoppuka, romjul ve yılbaşı günlerinde Almanya ile Avusturya'da yapılan dört yarıştan oluşuyor. Norveç'te birçok aile bu yarışları her yıl televizyondan izliyor; özellikle 1 Ocak'taki atlama bir yılbaşı geleneği. Kvandal için bu, Dünya Kupası'ndaki 13. galibiyet oldu.",
+      "no": "Eirin Maria Kvandal vant hopprennet i Oberstdorf i Tyskland. Det er første gang kvinnene også har hoppuke. Kvandal hoppet 134 meter og 131,5 meter. Nika Prevc fra Slovenia ble nummer to. Kvandal kommer fra Mosjøen. Nå er det tre renn igjen. Den beste til sammen vinner en gullørn.",
+      "ord": [
+        {
+          "no": "seier",
+          "klasse": "subst",
+          "tr": "galibiyet, zafer",
+          "setning": "Det var Mosjøen-jentas 13. seier i verdenscupen.",
+          "form": "seier",
+          "setning_tr": "Bu, Mosjøenli sporcunun Dünya Kupası'ndaki 13. galibiyetiydi.",
+          "kjonn": "en"
+        },
+        {
+          "no": "juble",
+          "klasse": "verb",
+          "tr": "sevinçle bağırmak, coşmak",
+          "setning": "Hun jublet av glede foran tusenvis av tilskuere.",
+          "form": "jublet",
+          "setning_tr": "Binlerce seyircinin önünde sevinçten coştu."
+        },
+        {
+          "no": "ubeskrivelig",
+          "klasse": "adj",
+          "tr": "tarif edilemez",
+          "setning": "– Det er ubeskrivelig.",
+          "form": "ubeskrivelig",
+          "setning_tr": "«Tarif edilemez.»"
+        },
+        {
+          "no": "tilskuer",
+          "klasse": "subst",
+          "tr": "seyirci",
+          "setning": "Hun jublet av glede foran tusenvis av tilskuere.",
+          "form": "tilskuere",
+          "setning_tr": "Binlerce seyircinin önünde sevinçten coştu.",
+          "kjonn": "en"
+        }
+      ],
+      "kilde": {
+        "navn": "VG",
+        "url": "https://www.vg.no/sport/i/53naEW/eirin-maria-kvandal-vant-historisk-hoppukerenn",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Bu yılki Hoppuka'yı tarihî yapan ne?",
+        "svar": [
+          "Yarışların Norveç'te yapılması",
+          "İlk kez kadınların da yarışması",
+          "Yarış sayısının ikiye inmesi"
+        ],
+        "riktig": 1
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Eirin_Maria_Kvandal_W_2nd_run_Lillehammer_22-11-26_%286%29.jpg/960px-Eirin_Maria_Kvandal_W_2nd_run_Lillehammer_22-11-26_%286%29.jpg",
+        "kreditt": "Tournasol7",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Eirin_Maria_Kvandal_W_2nd_run_Lillehammer_22-11-26_(6).jpg",
+        "alt": "Eirin Maria Kvandal, Lillehammer'deki yarışta (22 Kasım 2026)"
+      },
+      "publisert": "2026-12-28T16:39:21+01:00",
+      "eklendi": "2026-12-28T18:51:55+01:00"
+    },
+    {
+      "id": "2026-12-28-fyrverkeri-grimstad",
+      "seksjon": "agder",
+      "tema": "nyheter",
+      "yer": [
+        "grimstad"
+      ],
+      "tittel_tr": "Grimstad: Eski ahşap evlerin arasında havai fişek yılbaşı gecesi de yasak",
+      "tittel_no": "Forbudt med fyrverkeri ved de gamle trehusene i Grimstad",
+      "tr": "Grimstad Belediyesi bugün yılbaşı için hatırlatma yaptı: Merkezdeki eski ahşap ev bölgesinin bazı kısımlarında havai fişek atmak yasak. Yasak yılbaşı gecesi de geçerli. Yasak bölge, belediyenin haberindeki haritada mavi renkle gösteriliyor.\n\nDiğer yerlerde izin verilen süre 31 Aralık saat 18.00 ile 1 Ocak saat 02.00 arası. Bunun dışında itfaiyeden önceden özel izin almak gerekiyor. Yasak bölgenin dışında olmak da yetmiyor: İtfaiyeden Helge Hansen, insanlardan ve binalardan uzak, açık bir yer seçilmesini istiyor.\n\nHavai fişeklerin çoğu için yaş sınırı 18, maytap için 16. Belediyenin öğütleri: Yalnızca seyrederken bile koruyucu gözlük tak, patlamayan fişeği yeniden yakma ve fişek işini alkol almamış bir yetişkine bırak.",
+      "bakgrunn": "Agder'in kıyı kentlerinde ahşap evler birbirine çok yakın; tek kıvılcım bütün sokağı tehlikeye atabilir. Bu yüzden birçok belediyenin kendi yasak bölgesi var. Kendi sokağının durumunu görmek isteyen, belediyenin sayfasındaki haritaya bakabilir.",
+      "no": "Du kan ikke skyte opp fyrverkeri overalt i Grimstad. Det er forbudt i deler av sentrum, der de gamle trehusene står. Forbudet gjelder også på nyttårsaften. Andre steder er det lov fra klokka 18 på nyttårsaften til klokka 02 på natta. Velg et åpent sted, langt fra hus og mennesker. Bruk alltid vernebriller. Kommunen har et kart som viser hvor det er forbudt.",
+      "ord": [
+        {
+          "no": "fyrverkeri",
+          "klasse": "subst",
+          "tr": "havai fişek",
+          "setning": "Det er forbudt å bruke fyrverkeri innenfor den blå sonen på kartet:",
+          "form": "fyrverkeri",
+          "setning_tr": "Haritadaki mavi bölgenin içinde havai fişek kullanmak yasak.",
+          "kjonn": "et"
+        },
+        {
+          "no": "avstand",
+          "klasse": "subst",
+          "tr": "mesafe, uzaklık",
+          "setning": "– Velg et åpent sted der du kan holde god avstand til mennesker og bygninger.",
+          "form": "avstand",
+          "setning_tr": "«İnsanlardan ve binalardan yeterince uzak durabileceğin açık bir yer seç.»",
+          "kjonn": "en"
+        },
+        {
+          "no": "tenne",
+          "klasse": "verb",
+          "tr": "yakmak, ateşlemek",
+          "setning": "Ikke tenn på nytt dersom fyrverkeriet ikke går av.",
+          "form": "tenn",
+          "setning_tr": "Havai fişek patlamazsa yeniden yakma."
+        },
+        {
+          "no": "edru",
+          "klasse": "adj",
+          "tr": "ayık, alkol almamış",
+          "setning": "La en edru voksen håndtere fyrverkeriet.",
+          "form": "edru",
+          "setning_tr": "Havai fişekle ayık bir yetişkin ilgilensin."
+        }
+      ],
+      "kilde": {
+        "navn": "Grimstad kommune",
+        "url": "https://www.grimstad.kommune.no/nyheter/skal-du-skyte-opp-fyrverkeri-dette-ma-du-vite.51818.aspx",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Grimstad'da havai fişek nerede yılbaşı gecesi de yasak?",
+        "svar": [
+          "Eski ahşap ev bölgesinin bazı kısımlarında",
+          "Bütün belediyede",
+          "Yalnızca okulların yanında"
+        ],
+        "riktig": 0
+      },
+      "publisert": "2026-12-28T11:16:00+01:00",
+      "ilgili": [
+        "2026-12-27-fyrverkeri-regler",
+        "2026-12-23-fyrverkeri"
+      ],
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/FV420_Grimstad.jpg/960px-FV420_Grimstad.jpg",
+        "kreditt": "Jan-Tore Egge",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:FV420_Grimstad.jpg",
+        "alt": "Grimstad merkezinde evler (2011)"
+      },
+      "eklendi": "2026-12-28T18:51:55+01:00"
+    },
+    {
+      "id": "2026-12-28-sirdal-ulykke",
+      "seksjon": "agder",
+      "tema": "trafikk",
+      "yer": [
+        "agder"
+      ],
+      "tittel_tr": "Sirdal'da iki araba çarpıştı: Altı kişi karıştı, sebep büyük olasılıkla buzlanma",
+      "tittel_no": "To biler kolliderte på glatt vei i Sirdal",
+      "tr": "Sirdal'da bu öğleden sonra iki arabanın karıştığı bir kaza oldu. Arabalarda ikisi çocuk altı kişi vardı. Polise göre iki kişi kontrol için ambulansla götürüldü.\n\nKaza, saat 14.48'de Fylkesvei 450 üzerindeki Hunnebu'dan bildirildi. Haberi ilk veren, arabalardaki otomatik acil çağrı sistemi eCall oldu. Olay yerine hava ambulansı da çağrıldı. Polis, arabalardan birinin karşı şeride geçtiğini ve nedenin büyük olasılıkla kaygan yol olduğunu söylüyor. Yol önce iki yönde de durdu, uzun kuyruklar oluştu.\n\nDağa çıkacaklar için hava kolaylaşmıyor: Fædrelandsvennen'e göre çarşambaya kadar Agder dağlarına çok kar yağacak, Sirdal'da 50 santimetreyi bulabilir.",
+      "bakgrunn": "Sirdal, Agder'in en sevilen kayak bölgelerinden biri ve romjul'da yollar kalabalık oluyor. eCall, ağır bir çarpmada acil çağrı merkezini kendiliğinden arayan ve arabanın yerini bildiren bir sistem. Yolların güncel durumu Statens vegvesen'in sitesinde ve 175 numaralı telefonda öğrenilebiliyor.",
+      "no": "To biler var med i en ulykke i Sirdal mandag ettermiddag. Det var seks personer i bilene, og to av dem var barn. En ambulanse kjørte to personer til undersøkelse. Politiet sier at den ene bilen kom over i feil kjørefelt. Veien var trolig glatt. Det blir mye snø i fjellet de neste dagene. Kjør forsiktig!",
+      "ord": [
+        {
+          "no": "glatt",
+          "klasse": "adj",
+          "tr": "kaygan",
+          "setning": "– Årsaken er trolig glatt kjørebane, opplyser han.",
+          "form": "glatt",
+          "setning_tr": "«Nedeni büyük olasılıkla kaygan yol» diyor."
+        },
+        {
+          "no": "årsak",
+          "klasse": "subst",
+          "tr": "neden, sebep",
+          "setning": "– Årsaken er trolig glatt kjørebane, opplyser han.",
+          "form": "Årsaken",
+          "setning_tr": "«Nedeni büyük olasılıkla kaygan yol» diyor.",
+          "kjonn": "en"
+        },
+        {
+          "no": "kjørefelt",
+          "klasse": "subst",
+          "tr": "şerit",
+          "setning": "Ifølge operasjonsleder Paulsrud har én av bilene kommet over i motgående kjørefelt.",
+          "form": "kjørefelt",
+          "setning_tr": "Operasyon sorumlusu Paulsrud’a göre arabalardan biri karşı şeride geçmiş.",
+          "kjonn": "et"
+        },
+        {
+          "no": "rykke ut",
+          "klasse": "uttrykk",
+          "tr": "(acil ekip için) olay yerine çıkmak",
+          "setning": "Flere nødetater rykket ut til stedet, og luftambulanse ble tilkalt.",
+          "form": "rykket ut",
+          "setning_tr": "Birçok acil ekip olay yerine çıktı, hava ambulansı da çağrıldı."
+        }
+      ],
+      "kilde": {
+        "navn": "NRK Sørlandet",
+        "url": "https://www.nrk.no/artikkel/trafikkulykke-i-sirdal-1537082",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Sirdal'daki kazayı ilk bildiren neydi?",
+        "svar": [
+          "Yoldan geçen bir kamyoncu",
+          "Arabadaki otomatik acil çağrı sistemi",
+          "Kayak merkezinin görevlisi"
+        ],
+        "riktig": 1
+      },
+      "ilgili": [
+        "2026-12-28-fjelloverganger-stengt",
+        "2026-12-27-aseral-ulykke"
+      ],
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/NLA_IMG_9975.jpg/960px-NLA_IMG_9975.jpg",
+        "kreditt": "Bjoertvedt",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:NLA_IMG_9975.jpg",
+        "alt": "Norveç Hava Ambulansı'nın helikopteri (arşiv)"
+      },
+      "publisert": "2026-12-28T14:58:19+01:00",
+      "eklendi": "2026-12-28T18:51:55+01:00"
+    },
+    {
+      "id": "2026-12-28-anda-dolly",
+      "seksjon": "agder",
+      "tema": "natur",
+      "yer": [
+        "arendal"
+      ],
+      "konular": [
+        "eglence"
+      ],
+      "tittel_tr": "Arendal'da günler süren kurtarma operasyonu: Kayalıkta mahsur kalan, bir ördekti",
+      "tittel_no": "Anda Dolly ble reddet fra et svaberg i Arendal",
+      "tr": "Arendal'da küçük bir kayalıkta, karanlıkta, tek başına biri duruyordu: tüylü, yalnız ve şaşkın. Adı Dolly, mesleği ördek.\n\nAgderposten'in haberine göre bir Facebook paylaşımından sonra bir aile yardıma koştu. Kurtarma işi birkaç gün sürdü ama mutlu bitti: Dolly hayatta. Operasyonun ayrıntıları abonelere açık haberde.",
+      "bakgrunn": "«Svaberg», Sørlandet kıyısının simgesi olan düz ve cilalı gibi kaygan kaya demek. Yazın insanlar üzerinde güneşlenir; aralık ayında ise ördekler için bile pek konforlu bir yer değil.",
+      "no": "Anda Dolly sto alene på et svaberg i Arendal. Det var mørkt. En familie så et innlegg på Facebook og ville hjelpe. Det tok flere dager å redde henne. Men det gikk bra til slutt. Dolly overlevde!",
+      "ord": [
+        {
+          "no": "and",
+          "klasse": "subst",
+          "tr": "ördek",
+          "setning": "Etter en flere dager lang redningsaksjon sørget familien for at anda Dolly overlevde.",
+          "form": "anda",
+          "setning_tr": "Günler süren kurtarma çalışmasından sonra aile, ördek Dolly’nin hayatta kalmasını sağladı.",
+          "kjonn": "en"
+        },
+        {
+          "no": "overleve",
+          "klasse": "verb",
+          "tr": "hayatta kalmak",
+          "setning": "Etter en flere dager lang redningsaksjon sørget familien for at anda Dolly overlevde.",
+          "form": "overlevde",
+          "setning_tr": "Günler süren kurtarma çalışmasından sonra aile, ördek Dolly’nin hayatta kalmasını sağladı."
+        },
+        {
+          "no": "svaberg",
+          "klasse": "subst",
+          "tr": "kıyıdaki düz, çıplak kaya",
+          "setning": "På et lite svaberg i Arendal sto en liten fjærkledd skikkelse alene i mørket.",
+          "form": "svaberg",
+          "setning_tr": "Arendal'da küçük bir kayalıkta, küçük tüylü bir siluet karanlıkta tek başına duruyordu.",
+          "kjonn": "et"
+        }
+      ],
+      "kilde": {
+        "navn": "Agderposten",
+        "url": "https://www.agderposten.no/nyheter/n/R1y032/reddet-ensom-og-forvirret-and-paa-svaberg",
+        "abonnement": true
+      },
+      "quiz": {
+        "q": "Arendal'daki kayalıktan kim kurtarıldı?",
+        "svar": [
+          "Bir kedi",
+          "Bir ördek",
+          "Bir kayıkçı"
+        ],
+        "riktig": 1
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/2_white_ducks.jpg/960px-2_white_ducks.jpg",
+        "kreditt": "Fitrah 9131",
+        "lisens": "CC BY-SA 3.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "side": "https://commons.wikimedia.org/wiki/File:2_white_ducks.jpg",
+        "alt": "İki beyaz evcil ördek (arşiv; Dolly değil)"
+      },
+      "publisert": "2026-12-28T17:24:08+01:00",
+      "eklendi": "2026-12-28T18:51:55+01:00"
+    },
+    {
+      "id": "2026-12-28-cuba-bryter-usa",
+      "seksjon": "verden",
+      "tema": "krig",
+      "tittel_tr": "Küba, ABD ile diplomatik ilişkilerini kesti ve BM'yi acil toplantıya çağırdı",
+      "tittel_no": "Cuba bryter forbindelsene med USA",
+      "tr": "Küba, ABD'nin gece yaptığı hava saldırısından sonra Washington ile diplomatik ilişkilerini kesti. Kararı Dışişleri Bakanı Bruno Rodríguez açıkladı. Reuters'a göre Küba, ABD'den geri gönderilen göçmenleri taşıyan uçuşları da durdurdu. Küba'nın BM büyükelçisi, hem Güvenlik Konseyi'nin hem Genel Kurul'un acilen toplanmasını istedi.\n\nBaşkan Trump, Florida'daki basın toplantısında Havana limanındaki silahların tamamen yok edildiğini savundu. Bunu bağımsız kaynaklar doğrulamadı. Trump, kısa bir süre için görüşmeye açık olduklarını, ama Küba karşılık verirse ülkenin «tam bir yıkımla» karşılaşacağını söyledi. Dışişleri Bakanı Rubio'nun Kübalı yetkililerle konuştuğunu da öne sürdü; Rodríguez ise hiçbir görüşme olmadığını belirtti.\n\nNorveç Dışişleri Bakanı Espen Barth Eide, saldırının uluslararası hukuka uygun olmadığını söyledi. Fransa Cumhurbaşkanı Macron da saldırıyı hukuk ihlali saydı. AB iki tarafı da gerilimi düşürmeye çağırdı. Norveç Dışişleri, Küba'daki Norveç vatandaşlarından kendilerini kaydettirmelerini istiyor.",
+      "bakgrunn": "NRK'ye göre ABD, 1961'deki başarısız Domuzlar Körfezi çıkarmasından bu yana Küba'ya askeri saldırı yapmamıştı. Bu saldırı, Venezuela ve İran'dan sonra Trump'ın bu yılki üçüncü büyük askeri hamlesi. Küba'da gıda, ilaç ve yakıt sıkıntısı var. Birkaç gün sonra Kongre'de çoğunluk Demokratlara geçiyor; onlar saldırıdan önce kendilerine danışılmadığını söylüyor.",
+      "no": "Cuba bryter de diplomatiske forbindelsene med USA. Det skjer etter at USA bombet havnen i Havanna. Cuba vil at FN skal ha et hastemøte. President Trump sier at han vil snakke med Cuba. Men han sier også at USA kan angripe igjen. Norges utenriksminister Espen Barth Eide sier at angrepet ikke følger folkeretten. Nordmenn på Cuba bør registrere seg hos UD.",
+      "ord": [
+        {
+          "no": "forbindelse",
+          "klasse": "subst",
+          "tr": "ilişki, bağlantı",
+          "setning": "Jeg erklærer, på vegne av regjeringen Cuba, at de diplomatiske forbindelsene brytes med Amerikas forente stater, sier Rodriguez.",
+          "form": "forbindelsene",
+          "setning_tr": "Rodríguez, «Küba hükümeti adına, Amerika Birleşik Devletleri ile diplomatik ilişkilerin kesildiğini ilan ediyorum» diyor.",
+          "kjonn": "en"
+        },
+        {
+          "no": "avvise",
+          "klasse": "verb",
+          "tr": "reddetmek",
+          "setning": "Donald Trump sier Cuba skal være villige til å snakke, men dette avviser det cubanske regimet.",
+          "form": "avviser",
+          "setning_tr": "Donald Trump, Küba'nın görüşmeye istekli olduğunu söylüyor, ama Küba rejimi bunu reddediyor."
+        },
+        {
+          "no": "villig",
+          "klasse": "adj",
+          "tr": "istekli, razı",
+          "setning": "Donald Trump sier Cuba skal være villige til å snakke, men dette avviser det cubanske regimet.",
+          "form": "villige",
+          "setning_tr": "Donald Trump, Küba'nın görüşmeye istekli olduğunu söylüyor, ama Küba rejimi bunu reddediyor."
+        },
+        {
+          "no": "advarsel",
+          "klasse": "subst",
+          "tr": "uyarı",
+          "setning": "Samtidig kommer presidenten med en advarsel til Cuba:",
+          "form": "advarsel",
+          "setning_tr": "Başkan aynı zamanda Küba'ya bir uyarıda bulunuyor:",
+          "kjonn": "en"
+        }
+      ],
+      "kilde": {
+        "navn": "NRK",
+        "url": "https://www.nrk.no/artikkel/trump-etter-angrepet-pa-cuba-usa-er-klare-til-a-ga-til-angrep-igjen-1537084",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Küba saldırıdan sonra ne yaptı?",
+        "svar": [
+          "ABD ile diplomatik ilişkilerini kesti",
+          "ABD'nin şartlarını kabul etti",
+          "Havana limanını ABD'ye açtı"
+        ],
+        "riktig": 0
+      },
+      "ilgili": [
+        "2026-12-28-usa-angrep-cuba",
+        "2026-12-27-cuba-overgir"
+      ],
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/United_Nations_Headquarters_-_Security_Council_chamber%2C_angled_view.jpg/960px-United_Nations_Headquarters_-_Security_Council_chamber%2C_angled_view.jpg",
+        "kreditt": "Jdforrester",
+        "lisens": "CC BY 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:United_Nations_Headquarters_-_Security_Council_chamber,_angled_view.jpg",
+        "alt": "BM Güvenlik Konseyi'nin New York'taki toplantı salonu, boşken (arşiv)"
+      },
+      "publisert": "2026-12-28T15:26:21+01:00",
+      "eklendi": "2026-12-28T18:51:55+01:00"
+    },
+    {
+      "id": "2026-12-28-putin-finland-missil",
+      "seksjon": "verden",
+      "tema": "krig",
+      "tittel_tr": "Putin kabul etti: Finlandiya'da düşürülen füze Rus füzesiydi, «teknik arıza» oldu",
+      "tittel_no": "Putin sier at missilet i Finland var russisk",
+      "tr": "Rusya Devlet Başkanı Vladimir Putin, 23 Aralık'ta Finlandiya'nın düşürdüğü füzenin Rusya'ya ait olduğunu kabul etti. Finlandiya Cumhurbaşkanı Alexander Stubb ile bugün telefonda konuşan Putin'e göre füze, teknik bir arıza yüzünden sınırı geçti.\n\nFin makamlarının ilk incelemesi de olayın kaza olduğunu gösteriyor. Ama herkes ikna olmuş değil. Norveç Savunma Yüksekokulu'ndan araştırmacı Fabian Hoffmann, NRK'ye olayın büyük olasılıkla bilerek yapıldığını söyledi: Füze yüksekten ve düz bir çizgide uçmuş, Ukrayna'ya atılan füzelere benzemiyormuş. Amerikan düşünce kuruluşu ISW de aynı görüşte. Hoffmann, hata olasılığının tamamen dışlanamayacağını da ekliyor.",
+      "bakgrunn": "Finlandiya, İkinci Dünya Savaşı'ndan beri ilk kez düşman saydığı bir hedefe ateş açmıştı. Hoffmann'a göre Rusya NATO'yu denemek ve Avrupa'yı Ukrayna'ya destekten caydırmak istemiş olabilir. Norveç de Finlandiya gibi NATO üyesi ve Rusya'nın komşusu.",
+      "no": "Finland skjøt ned et missil 23. desember. Nå sier Russlands president Putin at missilet var russisk. Han snakket med Finlands president på telefon. Putin sier at det var en teknisk feil. En norsk forsker tror ikke på det. Han mener at Russland trolig gjorde det med vilje. Men han er ikke helt sikker.",
+      "ord": [
+        {
+          "no": "med vilje",
+          "klasse": "uttrykk",
+          "tr": "bilerek, kasten",
+          "setning": "– Vi kan ikke utelukke at det skjedde ved en feil, men foreløpige bevis peker mot at det skjedde med vilje, sier han til NRK.",
+          "form": "med vilje",
+          "setning_tr": "NRK'ye «Bir hata sonucu olduğunu dışlayamayız, ama ilk kanıtlar bilerek yapıldığına işaret ediyor» diyor."
+        },
+        {
+          "no": "uhell",
+          "klasse": "subst",
+          "tr": "kaza, aksilik",
+          "setning": "Finland sier foreløpige undersøkelser tyder på at missilet havnet i landet ved et uhell.",
+          "form": "uhell",
+          "setning_tr": "Finlandiya, ilk incelemelerin füzenin ülkeye kazayla girdiğini gösterdiğini söylüyor.",
+          "kjonn": "et"
+        },
+        {
+          "no": "innrømme",
+          "klasse": "verb",
+          "tr": "kabul etmek, itiraf etmek",
+          "setning": "President Vladimir Putin i Russland har, ifølge den finske kringkasteren Yle, innrømmet at missilet var russisk og at det skjedde ved en feil.",
+          "form": "innrømmet",
+          "setning_tr": "Fin yayın kuruluşu Yle'ye göre Rusya Devlet Başkanı Vladimir Putin, füzenin Rus füzesi olduğunu ve bunun bir hata sonucu yaşandığını kabul etti."
+        },
+        {
+          "no": "foreløpig",
+          "klasse": "adj",
+          "tr": "şimdilik, geçici, ilk",
+          "setning": "Finland sier foreløpige undersøkelser tyder på at missilet havnet i landet ved et uhell.",
+          "form": "foreløpige",
+          "setning_tr": "Finlandiya, ilk incelemelerin füzenin ülkeye kazayla girdiğini gösterdiğini söylüyor."
+        }
+      ],
+      "kilde": {
+        "navn": "NRK",
+        "url": "https://www.nrk.no/artikkel/forsker-usannsynlig-at-russisk-missil-krysset-finsk-luftrom-ved-et-uhell-1537018",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Putin'e göre füze neden Finlandiya'ya girdi?",
+        "svar": [
+          "Tatbikat yüzünden",
+          "Teknik arıza yüzünden",
+          "Fırtına yüzünden"
+        ],
+        "riktig": 1
+      },
+      "ilgili": [
+        "2026-12-25-finland-missil",
+        "2026-12-23-finland-drone"
+      ],
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Helsinki_Presidential_Palace.jpg/960px-Helsinki_Presidential_Palace.jpg",
+        "kreditt": "Ad Meskens",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Helsinki_Presidential_Palace.jpg",
+        "alt": "Helsinki'deki cumhurbaşkanlığı sarayı (2018)"
+      },
+      "publisert": "2026-12-28T16:18:53+01:00",
+      "eklendi": "2026-12-28T18:51:55+01:00"
+    },
+    {
+      "id": "2026-12-28-pave-hund",
+      "seksjon": "verden",
+      "tema": "kultur",
+      "konular": [
+        "eglence"
+      ],
+      "nynorsk": true,
+      "tittel_tr": "Vatikan'ın en yeni sakini dört ayaklı: Papa Leo'nun Max adında bir köpeği oldu",
+      "tittel_no": "Paven har fått hund",
+      "tr": "Papa Leo'nun artık küçük, beyaz ve bol tüylü bir ev arkadaşı var. İtalyan basınına göre chow chow cinsi köpeğin adı Max. Vatikan basın ofisi Max'in bir hediye olduğunu doğruladı: Bakımı ise rahibelerde.\n\nİşin ilginç yanı, Max'in aslında bir yasağa takılması gerekirdi. 1978'de ölen Papa Paul, Vatikan'ın resmi binalarında evcil hayvanı yasaklamıştı. Hayvansever papalar yine de olmuş: Papa Pius saka kuşu beslemiş, kedilere düşkün Papa Benedikt ise görevi bıraktıktan sonra Vatikan bahçesindeki kedileri doyurmuş.",
+      "bakgrunn": "Papa Leo, Mayıs 2025'te seçildi ve Papa Frans'ın yerine geçti. Chow chow, Çin kökenli eski bir köpek cinsi; aslan yelesini andıran tüyleri ve mavi-siyah diliyle tanınıyor.",
+      "no": "Pave Leo har fått en hund. Hunden er liten og hvit og heter Max. Den er en gave til paven. Nonner i Vatikanet passer på hunden. Det er uvanlig at en pave har kjæledyr. En tidligere pave sa faktisk nei til dyr i Vatikanets bygninger. Men Max får bo der.",
+      "ord": [
+        {
+          "no": "kjæledyr",
+          "klasse": "subst",
+          "tr": "evcil hayvan",
+          "setning": "Det er uvanleg at paven har kjæledyr, men pave Pius som døydde i 1958, skal ha hatt gullfinkar.",
+          "form": "kjæledyr",
+          "setning_tr": "Papanın evcil hayvanı olması alışılmadık bir şey, ama 1958’de ölen Papa Pius’un saka kuşları varmış.",
+          "kjonn": "et"
+        },
+        {
+          "no": "passe (nyn. passe)",
+          "klasse": "verb",
+          "tr": "bakmak, göz kulak olmak",
+          "setning": "Hunden er ei gåve, og blir passa av nonner, opplyser Vatikanets pressekontor.",
+          "form": "passa",
+          "setning_tr": "Vatikan basın ofisi, köpeğin bir hediye olduğunu ve ona rahibelerin baktığını bildiriyor."
+        },
+        {
+          "no": "gave (nyn. gåve)",
+          "klasse": "subst",
+          "tr": "hediye",
+          "setning": "Hunden er ei gåve, og blir passa av nonner, opplyser Vatikanets pressekontor.",
+          "form": "gåve",
+          "setning_tr": "Vatikan basın ofisi, köpeğin bir hediye olduğunu ve ona rahibelerin baktığını bildiriyor.",
+          "kjonn": "en"
+        },
+        {
+          "no": "uvanlig (nyn. uvanleg)",
+          "klasse": "adj",
+          "tr": "alışılmadık",
+          "setning": "Det er uvanleg at paven har kjæledyr, men pave Pius som døydde i 1958, skal ha hatt gullfinkar.",
+          "form": "uvanleg",
+          "setning_tr": "Papanın evcil hayvanı olması alışılmadık bir şey, ama 1958’de ölen Papa Pius’un saka kuşları varmış."
+        }
+      ],
+      "kilde": {
+        "navn": "NRK",
+        "url": "https://www.nrk.no/nyheter/pave-leo-har-fatt-seg-hund-1.18098714",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Papa Leo'nun köpeğine kim bakıyor?",
+        "svar": [
+          "Rahibeler",
+          "İsviçreli muhafızlar",
+          "Bir veteriner okulu"
+        ],
+        "riktig": 0
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Puppy_Chow_Chow_%28%EC%B0%A8%EC%9A%B0%EC%B0%A8%EC%9A%B0%29.jpg/960px-Puppy_Chow_Chow_%28%EC%B0%A8%EC%9A%B0%EC%B0%A8%EC%9A%B0%29.jpg",
+        "kreditt": "Seongbin Im",
+        "lisens": "CC BY-SA 2.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Puppy_Chow_Chow_(%EC%B0%A8%EC%9A%B0%EC%B0%A8%EC%9A%B0).jpg",
+        "alt": "Açık renkli genç bir chow chow (arşiv; Max değil)"
+      },
+      "publisert": "2026-12-28T17:03:55+01:00",
+      "eklendi": "2026-12-28T18:51:55+01:00"
     }
   ]
 }
