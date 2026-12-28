@@ -1,6 +1,37 @@
 {
- "latest": "2026-12-27",
+ "latest": "2026-12-28",
  "issues": [
+  {
+   "dato": "2026-12-28",
+   "nummer": 8,
+   "leder_tr": "Yılbaşında hastalanan nereyi arar, ne kadar öder? Günün dosyası bunu anlatıyor. Ayrıca hediye değiştirmenin kuralları, yarınki kreş grevi görüşmesi ve Agder'in doğusu için buz uyarısı var.",
+   "anket": {
+    "soru": "Beğenmediğin bir hediyeyi ne yaparsın?",
+    "soru_no": "Hva gjør du med en gave du ikke liker?",
+    "secenekler": [
+     {
+      "tr": "Mağazada değiştiririm",
+      "no": "Jeg bytter den i butikken"
+     },
+     {
+      "tr": "Başkasına veririm ya da satarım",
+      "no": "Jeg gir den bort eller selger den"
+     },
+     {
+      "tr": "Saklarım, bir şey söylemem",
+      "no": "Jeg beholder den og sier ingenting"
+     }
+    ],
+    "haber": "2026-12-28-bytte-gave"
+   },
+   "kose": {
+    "id": "2026-12-28-kose",
+    "tittel_tr": "Herkesin herkesi gördüğü şehir",
+    "tittel_no": "Byen hvor alle ser alle",
+    "yazar": "Nils H. Sødal",
+    "gazete": "Fædrelandsvennen"
+   }
+  },
   {
    "dato": "2026-12-27",
    "nummer": 7,
@@ -206,6 +237,7 @@
   }
  ],
  "tarihte": [
+  "2026-12-30",
   "2026-12-29",
   "2026-12-28",
   "2026-12-27",

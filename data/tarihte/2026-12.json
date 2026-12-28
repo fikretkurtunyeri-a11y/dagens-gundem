@@ -430,5 +430,77 @@
         "url": "https://www.pbs.org/newshour/arts/pele-brazils-mighty-king-of-the-beautiful-game-dies-at-82"
       }
     }
+  ],
+  "2026-12-30": [
+    {
+      "yil": "1899",
+      "yer": "norge",
+      "tur": "ilginc",
+      "ikon": "🧭",
+      "tittel_tr": "Vikinglerin Amerika'daki izini bulan adam doğdu",
+      "tittel_no": "Helge Ingstad ble født",
+      "tr": "Helge Ingstad, Trøndelag'daki Meråker'de doğdu. 1926'da Kanada'nın kuzeyine gidip yaklaşık dört yıl kürk avcısı olarak yaşadı. 1960'ta Kanada'nın doğu kıyısını tarayıp Newfoundland'ın kuzey ucunda eski bir yerleşimin kalıntılarını buldu. Eşi Anne Stine ile 1961–1968 arasında L'Anse aux Meadows'da yaptıkları kazılar, İskandinavların orada 1000 yılı civarında bulunduğunu gösterdi. Ingstad 101 yaşında öldü.",
+      "no": "Helge Ingstad var eventyrer. Han og kona Anne Stine fant spor etter vikinger i Canada. Sporene er omtrent 1000 år gamle.",
+      "kilde": {
+        "navn": "Store norske leksikon",
+        "url": "https://snl.no/Helge_Ingstad"
+      }
+    },
+    {
+      "yil": "1927",
+      "yer": "dunya",
+      "tur": "ilginc",
+      "ikon": "🚇",
+      "tittel_tr": "Tokyo metrosu açıldı: Beş dakikalık yol için iki saat kuyruk",
+      "tittel_no": "T-banen i Tokyo åpnet",
+      "tr": "Tokyo'da Ueno ile Asakusa arasında ilk metro hattı açıldı. Hat yalnızca 2,2 kilometreydi ve dört istasyonu vardı. Yolcular turnikeye 10 senlik bir demir para atıyordu. Yolculuk beş dakika sürüyordu, ama meraklılar bunun için iki saate kadar sıra bekledi. Hat bugün Ginza hattının bir parçası.",
+      "no": "I 1927 fikk Tokyo sin første T-bane. Turen tok fem minutter. Men folk ventet i kø i opptil to timer.",
+      "kilde": {
+        "navn": "Old Tokyo",
+        "url": "https://www.oldtokyo.com/opening-of-the-chikatetsu-tokyo-underground-railway-co-december-1927/"
+      }
+    },
+    {
+      "yil": "1968",
+      "yer": "norge",
+      "tur": "ciddi",
+      "ikon": "🌍",
+      "tittel_tr": "BM'nin ilk genel sekreteri Trygve Lie öldü",
+      "tittel_no": "Trygve Lie døde på Geilo",
+      "tr": "Birleşmiş Milletler'in ilk genel sekreteri bir Norveçliydi: Trygve Lie. Oslo'da doğdu, savaş yıllarında dışişleri bakanı oldu, Şubat 1946'da BM'nin başına geçti. 1953'te görevi İsveçli Dag Hammarskjöld'e bıraktı. Sonra Norveç'e dönüp valilik ve bakanlık yaptı. Geilo'da 72 yaşında öldü.",
+      "no": "Trygve Lie var fra Norge. Han var den første generalsekretæren i FN. Han hadde jobben fra 1946 til 1953.",
+      "kilde": {
+        "navn": "Store norske leksikon",
+        "url": "https://snl.no/Trygve_Lie"
+      }
+    },
+    {
+      "yil": "1984",
+      "yer": "dunya",
+      "tur": "ilginc",
+      "ikon": "🏀",
+      "tittel_tr": "LeBron James, Tiger Woods ile aynı gün doğdu",
+      "tittel_no": "LeBron James og Tiger Woods har samme bursdag",
+      "tr": "Basketbolcu LeBron James 30 Aralık 1984'te doğdu. Golfün en büyük isimlerinden Tiger Woods ise tam dokuz yıl önce, 30 Aralık 1975'te doğmuştu. İkisi de yıllarca dünyanın en çok kazanan sporcuları arasında yer aldı: Woods, Forbes'un listesinde 2001'den 2011'e kadar birinciydi, James ise 2014'te üçüncü oldu.",
+      "no": "LeBron James spiller basketball. Tiger Woods spiller golf. Begge har bursdag 30. desember.",
+      "kilde": {
+        "navn": "Rappler",
+        "url": "https://www.rappler.com/sports/by-sport/basketball/79468-nba-star-lebron-golf-icon-woods-celebrate-birthdays"
+      }
+    },
+    {
+      "yil": "2020",
+      "yer": "norge",
+      "tur": "ciddi",
+      "ikon": "🕯️",
+      "tittel_tr": "Gjerdrum'da toprak kaydı, on kişi öldü",
+      "tittel_no": "Leirskredet i Gjerdrum",
+      "tr": "Gece saat dörde doğru, Oslo'nun kuzeyindeki Gjerdrum'da büyük bir toprak kayması oldu. Ask köyünde 31 konut yıkıldı, on kişi hayatını kaybetti. Yaklaşık bin kişi evinden çıkarıldı. Helikopterler ilk saatlerde 13 kişiyi kurtardı. Bölgenin altında «kvikkleire» denen, bozulunca sıvı gibi akan bir kil var.",
+      "no": "Natt til 30. desember 2020 gikk det et stort leirskred i Gjerdrum. Ti mennesker døde. Omtrent tusen personer måtte forlate hjemmene sine.",
+      "kilde": {
+        "navn": "Lokalhistoriewiki",
+        "url": "https://lokalhistoriewiki.no/wiki/Gjerdrumskredet_2020"
+      }
+    }
   ]
 }

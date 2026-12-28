@@ -67,7 +67,7 @@ Kısa, neşeli açıklama. `"seksjon": "norge"`, tema `jul`, `"konular": ["eglen
 
 Tekrarlama: 24 Aralık'ın köşe yazısı ABD ve romjul hakkındaydı, Lillesand ve Tvedestrand'ın belediye/NAV saatleri de o gün verildi (`2026-12-24-apningstider-romjul`; `ilgili` ile bağla). Burada kelimenin hikâyesi ve gelenekler öne çıksın. O gün `anket` pazar kuralına göre site hakkında.
 
-## 28 Aralık Pazartesi – Hediyeyi değiştirmek: Fiş yoksa ne olur?
+## 28 Aralık Pazartesi – Hediyeyi değiştirmek: Fiş yoksa ne olur? – YAYINLANDI
 Noel'den sonraki ilk iş günü. `"seksjon": "norge"`, tema `okonomi`, `"konular": ["hak"]`, `etki` ile (3–5 soru). Resmi kaynak Forbrukerrådet.
 - Mağazadan alınan, kusursuz ürünü değiştirmek yasal hak **değil**; çoğu mağaza gönüllü olarak değiştiriyor ve şartı kendi koyuyor. Değiştirme fişi (byttelapp) ya da kasa fişi sakla; mağazalar çoğu zaman istiyor.
 - Süre mağazaya göre değişiyor: bazısı romjul'da bitiyor, bazısı ocakta, bazı zincirlerde altı aya kadar. Ürün genelde kullanılmamış, etiketi üstünde olmalı. [Forbrukerrådet](https://www.forbrukerradet.no/siste-nytt/traff-ikke-julegavene-blink-her-er-bytteradene/), [NTB/Adresseavisen, 17 Aralık 2026](https://www.adressa.no/nyheter/innenriks/i/Lo1omP/forbrukerraadet-husk-aa-sjekk-byttevilkaar-i-julegavehandelen)

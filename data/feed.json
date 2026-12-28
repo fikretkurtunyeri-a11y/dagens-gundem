@@ -1,6 +1,336 @@
 {
- "oppdatert": "2026-12-27T18:52:44+01:00",
+ "oppdatert": "2026-12-28T06:38:36+01:00",
  "haberler": [
+  {
+   "id": "2026-12-28-legevakt-fastlege",
+   "seksjon": "norge",
+   "tema": "helse",
+   "tittel_tr": "Yılbaşında hastalanırsan: Hangi numara, ne kadar ücret, tercüman nasıl istenir?",
+   "tittel_no": "Syk i romjulen? Her får du hjelp",
+   "publisert": "2026-12-28T06:30:00+01:00",
+   "eklendi": "2026-12-28T06:38:36+01:00",
+   "dato": "2026-12-28",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/S%C3%B8rlandet_Sykehus_Arendal_1.jpg/960px-S%C3%B8rlandet_Sykehus_Arendal_1.jpg",
+    "kreditt": "KEN",
+    "lisens": "CC BY 3.0",
+    "lisens_url": "https://creativecommons.org/licenses/by/3.0",
+    "side": "https://commons.wikimedia.org/wiki/File:S%C3%B8rlandet_Sykehus_Arendal_1.jpg",
+    "alt": "Arendal'daki Sørlandet hastanesi (arşiv)"
+   },
+   "konular": [
+    "hak"
+   ],
+   "ilgili": [
+    "2026-12-27-legevakt-ko",
+    "2026-12-23-tolk"
+   ],
+   "dosya": 5
+  },
+  {
+   "id": "2026-12-28-bytte-gave",
+   "seksjon": "norge",
+   "tema": "okonomi",
+   "tittel_tr": "Kazak küçük, tava üçüncü: Hediyeyi değiştirmek hak mı, iyilik mi?",
+   "tittel_no": "Kan du bytte julegaven?",
+   "publisert": "2026-12-28T06:30:00+01:00",
+   "eklendi": "2026-12-28T06:38:36+01:00",
+   "dato": "2026-12-28",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/St._Olavs_gate%2C_2023.jpg/960px-St._Olavs_gate%2C_2023.jpg",
+    "kreditt": "Ssu",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:St._Olavs_gate,_2023.jpg",
+    "alt": "Trondheim'de Noel ışıklarıyla süslü bir alışveriş caddesi (2023, arşiv)"
+   },
+   "konular": [
+    "hak"
+   ],
+   "ilgili": [
+    "2026-12-27-prismatch"
+   ],
+   "etki": true
+  },
+  {
+   "id": "2026-12-28-burgerking-lillesand",
+   "seksjon": "agder",
+   "tema": "mat",
+   "tittel_tr": "Lillesand'a Burger King planı: Görüş bildirmek için son gün 8 Ocak",
+   "tittel_no": "Burger King kan komme til Lillesand",
+   "publisert": "2026-12-28T06:00:00+01:00",
+   "eklendi": "2026-12-28T06:38:36+01:00",
+   "dato": "2026-12-28",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Tingsaker_Familiecamping%2C_4790_Lillesand.jpg/960px-Tingsaker_Familiecamping%2C_4790_Lillesand.jpg",
+    "kreditt": "Valle12",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Tingsaker_Familiecamping,_4790_Lillesand.jpg",
+    "alt": "Lillesand, Tingsaker bölgesi havadan (arşiv)"
+   },
+   "yer": [
+    "lillesand"
+   ]
+  },
+  {
+   "id": "2026-12-28-kunstsilo-samisk",
+   "seksjon": "agder",
+   "tema": "kultur",
+   "tittel_tr": "Londra'daki Sami sergisi baharda Kristiansand'a geliyor",
+   "tittel_no": "Samisk utstilling kommer til Kunstsilo",
+   "publisert": "2026-12-28T05:18:53+01:00",
+   "eklendi": "2026-12-28T06:38:36+01:00",
+   "dato": "2026-12-28",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Kunstsilo_art_museum_Kristiansand_6.jpg/960px-Kunstsilo_art_museum_Kristiansand_6.jpg",
+    "kreditt": "kallerna",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Kunstsilo_art_museum_Kristiansand_6.jpg",
+    "alt": "Kristiansand’daki Kunstsilo müzesi"
+   },
+   "yer": [
+    "kristiansand"
+   ]
+  },
+  {
+   "id": "2026-12-28-larry-axel",
+   "seksjon": "verden",
+   "tema": "politikk",
+   "tittel_tr": "Downing Street'te diplomatik kriz: Kedi Larry'ye bir köpek komşu geliyor",
+   "tittel_no": "Katten Larry kan få en hund som nabo",
+   "publisert": "2026-12-28T04:05:27+01:00",
+   "eklendi": "2026-12-28T06:38:36+01:00",
+   "dato": "2026-12-28",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Larry_and_the_Olympic_rings_%287648756592%29.jpg/960px-Larry_and_the_Olympic_rings_%287648756592%29.jpg",
+    "kreditt": "The Department for Culture, Media and Sport",
+    "lisens": "CC BY 2.0",
+    "lisens_url": "https://creativecommons.org/licenses/by/2.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Larry_and_the_Olympic_rings_(7648756592).jpg",
+    "alt": "Kedi Larry, Downing Street'in bahçesinde çiçeklerden yapılmış olimpiyat halkalarının önünde (2012)"
+   },
+   "konular": [
+    "eglence"
+   ]
+  },
+  {
+   "id": "2026-12-28-raadhus-arendal",
+   "seksjon": "agder",
+   "tema": "politikk",
+   "tittel_tr": "Arendal Belediyesi kendi belediye binasının sahibi görünmüyor",
+   "tittel_no": "Arendal kommune står ikke som eier av rådhuset",
+   "publisert": "2026-12-28T04:00:00+01:00",
+   "eklendi": "2026-12-28T06:38:36+01:00",
+   "dato": "2026-12-28",
+   "abonnement": true,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Arendal_kulturr%C3%A5dhus_2015.jpg/960px-Arendal_kulturr%C3%A5dhus_2015.jpg",
+    "kreditt": "logopop",
+    "lisens": "CC BY-SA 3.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Arendal_kulturr%C3%A5dhus_2015.jpg",
+    "alt": "Arendal kültür ve belediye binası (2015)"
+   },
+   "yer": [
+    "arendal"
+   ]
+  },
+  {
+   "id": "2026-12-28-serbia-valg",
+   "seksjon": "verden",
+   "tema": "valg",
+   "tittel_tr": "Sırbistan'da öğrencilerin adayı kazandı: Yeni cumhurbaşkanı bir kimya profesörü",
+   "tittel_no": "Studentenes kandidat vant i Serbia",
+   "publisert": "2026-12-28T02:11:05+01:00",
+   "eklendi": "2026-12-28T06:38:36+01:00",
+   "dato": "2026-12-28",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Bg_0375_Zvezna-Skup%C5%A1%C4%8Dina.jpg/960px-Bg_0375_Zvezna-Skup%C5%A1%C4%8Dina.jpg",
+    "kreditt": "Stebunik",
+    "lisens": "CC0",
+    "lisens_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "side": "https://commons.wikimedia.org/wiki/File:Bg_0375_Zvezna-Skup%C5%A1%C4%8Dina.jpg",
+    "alt": "Belgrad'da Sırbistan parlamentosunun binası (arşiv)"
+   }
+  },
+  {
+   "id": "2026-12-28-glatt-ostre-agder",
+   "seksjon": "agder",
+   "tema": "vaer",
+   "tittel_tr": "Bu akşam yollara dikkat: Agder'in doğusunda görünmez buz uyarısı",
+   "tittel_no": "Det kan bli svært glatt i kveld",
+   "publisert": "2026-12-27T23:00:02+01:00",
+   "eklendi": "2026-12-28T06:38:36+01:00",
+   "dato": "2026-12-28",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Froland_IMG_1900_lille_homedal.JPG/960px-Froland_IMG_1900_lille_homedal.JPG",
+    "kreditt": "Bjoertvedt",
+    "lisens": "CC BY-SA 3.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Froland_IMG_1900_lille_homedal.JPG",
+    "alt": "Froland kışın (arşiv)"
+   },
+   "yer": [
+    "agder"
+   ],
+   "ilgili": [
+    "2026-12-26-vaer-romjul"
+   ]
+  },
+  {
+   "id": "2026-12-28-vindkraft-stotte",
+   "seksjon": "norge",
+   "tema": "energi",
+   "tittel_tr": "Rüzgâr türbinlerine destek sekiz yılda yarıya düştü",
+   "tittel_no": "Færre vil ha vindkraft",
+   "publisert": "2026-12-27T22:04:24+01:00",
+   "eklendi": "2026-12-28T06:38:36+01:00",
+   "dato": "2026-12-28",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Tonstad_vindpark_Ramsli.jpg/960px-Tonstad_vindpark_Ramsli.jpg",
+    "kreditt": "PeltonMan",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Tonstad_vindpark_Ramsli.jpg",
+    "alt": "Agder'deki Tonstad rüzgâr parkı, bir gölün ardındaki tepede (arşiv)"
+   },
+   "ilgili": [
+    "2026-12-23-norgespris"
+   ]
+  },
+  {
+   "id": "2026-12-28-rus-ulykker",
+   "seksjon": "norge",
+   "tema": "trafikk",
+   "tittel_tr": "Ağır kazalardaki her beş sürücüden biri: Alkol kadar uyku ilacı da sorun",
+   "tittel_no": "Hver femte sjåfør i alvorlige ulykker var påvirket",
+   "publisert": "2026-12-27T19:38:34+01:00",
+   "eklendi": "2026-12-28T06:38:36+01:00",
+   "dato": "2026-12-28",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Alcosensor3.JPG/960px-Alcosensor3.JPG",
+    "kreditt": "J. Pelkonen",
+    "lisens": "CC BY 3.0",
+    "lisens_url": "https://creativecommons.org/licenses/by/3.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Alcosensor3.JPG",
+    "alt": "Alkolmetre tutan bir el; göstergede 0,00 yazıyor (arşiv)"
+   },
+   "ilgili": [
+    "2026-12-27-bilskader"
+   ]
+  },
+  {
+   "id": "2026-12-28-laavebrann-arendal",
+   "seksjon": "agder",
+   "tema": "krim",
+   "tittel_tr": "Arendal: Bir ahır yanıp kül oldu, alevler yandaki binaya da sıçradı",
+   "tittel_no": "Låve brant ned i Arendal",
+   "publisert": "2026-12-27T19:35:34+01:00",
+   "eklendi": "2026-12-28T06:38:36+01:00",
+   "dato": "2026-12-28",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/SCANIA_Fire_rescue_truck_BRANNBIL_Mannskapsbil_Brann-_og_redningskj%C3%B8ret%C3%B8y_2017_Vestfold_interkommunale_brannvesen_Brannvesenet_C-1.1.1._LJ_80130_Tj%C3%B8me_NORWAY_2021-07-12_IMG_8587.jpg/960px-thumbnail.jpg",
+    "kreditt": "Wolfmann",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:SCANIA_Fire_rescue_truck_BRANNBIL_Mannskapsbil_Brann-_og_redningskj%C3%B8ret%C3%B8y_2017_Vestfold_interkommunale_brannvesen_Brannvesenet_C-1.1.1._LJ_80130_Tj%C3%B8me_NORWAY_2021-07-12_IMG_8587.jpg",
+    "alt": "Norveç itfaiye aracı (2021, arşiv)"
+   },
+   "yer": [
+    "arendal"
+   ],
+   "ilgili": [
+    "2026-12-26-brann-strommen",
+    "2026-12-27-sondeled-brann"
+   ]
+  },
+  {
+   "id": "2026-12-28-smabruk-gjerstad",
+   "seksjon": "agder",
+   "tema": "samfunn",
+   "tittel_tr": "40 tavuk, iki üç yaşında çocuk, sıfır mutfak: Gjerstad'da ilk Noel",
+   "tittel_no": "Feiret jul uten kjøkken på Gjerstad",
+   "publisert": "2026-12-27T06:00:00+01:00",
+   "eklendi": "2026-12-28T06:38:36+01:00",
+   "dato": "2026-12-28",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Gjerstadvatnet_2.jpg/960px-Gjerstadvatnet_2.jpg",
+    "kreditt": "Jan-Tore Egge",
+    "lisens": "CC BY-SA 3.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Gjerstadvatnet_2.jpg",
+    "alt": "Gjerstad'da göl ve karşı kıyıdaki evler (arşiv)"
+   },
+   "yer": [
+    "gjerstad"
+   ],
+   "konular": [
+    "eglence"
+   ]
+  },
+  {
+   "id": "2026-12-28-promille-tvedestrand",
+   "seksjon": "agder",
+   "tema": "rett",
+   "tittel_tr": "Tvedestrand: 1,36 promille ile yoldan çıktı, 21 gün hapis ve 68.000 kron ceza",
+   "tittel_no": "Dømt for promillekjøring i Tvedestrand",
+   "publisert": "2026-12-26T12:53:21+01:00",
+   "eklendi": "2026-12-28T06:38:36+01:00",
+   "dato": "2026-12-28",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Fra_Tvedestrand_sentrum_02.jpg/960px-Fra_Tvedestrand_sentrum_02.jpg",
+    "kreditt": "Maritta85",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Fra_Tvedestrand_sentrum_02.jpg",
+    "alt": "Tvedestrand merkezi (arşiv)"
+   },
+   "yer": [
+    "tvedestrand"
+   ],
+   "ilgili": [
+    "2026-12-28-rus-ulykker"
+   ]
+  },
+  {
+   "id": "2026-12-28-barnehage-samtaler",
+   "seksjon": "norge",
+   "tema": "utdanning",
+   "tittel_tr": "Kreş grevi: Taraflar yarın görüşüyor, anlaşma olmazsa 4 Ocak'ta 864 kişi grevde",
+   "tittel_no": "Barnehagestreiken: Partene møtes i morgen",
+   "publisert": "2026-12-22T16:37:00+01:00",
+   "eklendi": "2026-12-28T06:38:36+01:00",
+   "dato": "2026-12-28",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Husev%C3%A5g_Husev%C3%A5g%C3%B8y_Nordfjord_tunliweb_14.jpg/960px-Husev%C3%A5g_Husev%C3%A5g%C3%B8y_Nordfjord_tunliweb_14.jpg",
+    "kreditt": "Svein-Magne Tunli - tunliweb.no",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Husev%C3%A5g_Husev%C3%A5g%C3%B8y_Nordfjord_tunliweb_14.jpg",
+    "alt": "Husevåg'da eski bir okulun bahçesinde salıncaklar (arşiv)"
+   },
+   "konular": [
+    "is"
+   ],
+   "ilgili": [
+    "2026-12-22-barnehagestreik"
+   ]
+  },
   {
    "id": "2026-12-27-birkeland-studio",
    "seksjon": "agder",

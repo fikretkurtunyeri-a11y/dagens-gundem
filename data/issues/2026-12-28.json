@@ -1,0 +1,1264 @@
+{
+  "dato": "2026-12-28",
+  "nummer": 8,
+  "oppdatert": "2026-12-28T06:38:36+01:00",
+  "leder_tr": "Yılbaşında hastalanan nereyi arar, ne kadar öder? Günün dosyası bunu anlatıyor. Ayrıca hediye değiştirmenin kuralları, yarınki kreş grevi görüşmesi ve Agder'in doğusu için buz uyarısı var.",
+  "leder_no": "Hva gjør du hvis du blir syk i romjulen? Vi forklarer det i dag. Pass også på glatte veier øst i Agder.",
+  "prat": [
+    {
+      "ikon": "🎁",
+      "tema_tr": "Hediyeni değiştirdin mi?",
+      "tema_no": "Må du bytte noe?",
+      "forklaring": "Bugün mağazalarda değiştirme günü. Yanlış beden kazak ya da ikinci ekmek kızartma makinesi, herkesin gülerek anlatacağı bir konu.",
+      "setninger": [
+        {
+          "no": "Må du bytte noen julegaver?",
+          "tr": "Değiştirmen gereken hediye var mı?"
+        },
+        {
+          "no": "Ja, genseren var altfor liten.",
+          "tr": "Evet, kazak fazlasıyla küçüktü."
+        },
+        {
+          "no": "Husk byttelappen!",
+          "tr": "Değiştirme fişini unutma!"
+        },
+        {
+          "no": "Jeg fikk to like bøker.",
+          "tr": "Aynı kitaptan iki tane geldi."
+        }
+      ]
+    },
+    {
+      "ikon": "🧊",
+      "tema_tr": "Yollar buz gibi",
+      "tema_no": "Så glatt det er!",
+      "forklaring": "Bu akşam Agder'in doğusunda yollar kayganlaşabilir. Norveç'te sohbet açmanın en garantili yolu hâlâ hava ve yol durumu.",
+      "setninger": [
+        {
+          "no": "Pass på, det er kjempeglatt ute!",
+          "tr": "Dikkat et, dışarısı çok kaygan!"
+        },
+        {
+          "no": "Har du pigger under skoene?",
+          "tr": "Ayakkabında çivi var mı?"
+        },
+        {
+          "no": "Jeg holdt på å falle i dag.",
+          "tr": "Bugün az kalsın düşüyordum."
+        },
+        {
+          "no": "Kjør forsiktig hjem!",
+          "tr": "Eve dikkatli sür!"
+        }
+      ]
+    },
+    {
+      "ikon": "🐈",
+      "tema_tr": "Kedi mi, köpek mi?",
+      "tema_no": "Hund eller katt?",
+      "forklaring": "İngiltere başbakanının köpeği, ünlü kedi Larry'nin evine taşınabilir. «Sen kedici misin, köpekçi mi?» sorusuna kimse cevapsız kalmaz.",
+      "setninger": [
+        {
+          "no": "Er du hundemenneske eller kattemenneske?",
+          "tr": "Köpekçi misin, kedici mi?"
+        },
+        {
+          "no": "Har du hørt om katten Larry?",
+          "tr": "Kedi Larry'yi duydun mu?"
+        },
+        {
+          "no": "Jeg er litt redd for store hunder.",
+          "tr": "Büyük köpeklerden biraz korkarım."
+        },
+        {
+          "no": "Katter gjør som de vil.",
+          "tr": "Kediler canlarının istediğini yapar."
+        }
+      ]
+    },
+    {
+      "ikon": "🌬️",
+      "tema_tr": "Rüzgâr türbinleri: evet mi, hayır mı?",
+      "tema_no": "Hva synes du om vindmøller?",
+      "forklaring": "Karada rüzgâr enerjisine destek yüzde 65'ten 34'e düştü. Agder'de de çok tartışılan bir konu; fikrini söylemeden önce karşındakini dinlemek iyi bir başlangıç.",
+      "setninger": [
+        {
+          "no": "Hva synes du om vindmøller?",
+          "tr": "Rüzgâr türbinleri hakkında ne düşünüyorsun?"
+        },
+        {
+          "no": "Vi trenger strøm, men naturen er også viktig.",
+          "tr": "Elektriğe ihtiyacımız var, ama doğa da önemli."
+        },
+        {
+          "no": "Jeg har ikke bestemt meg ennå.",
+          "tr": "Henüz karar vermedim."
+        },
+        {
+          "no": "Er det noen vindmøller der du bor?",
+          "tr": "Senin oturduğun yerde türbin var mı?"
+        }
+      ]
+    }
+  ],
+  "anket": {
+    "soru": "Beğenmediğin bir hediyeyi ne yaparsın?",
+    "soru_no": "Hva gjør du med en gave du ikke liker?",
+    "secenekler": [
+      {
+        "tr": "Mağazada değiştiririm",
+        "no": "Jeg bytter den i butikken"
+      },
+      {
+        "tr": "Başkasına veririm ya da satarım",
+        "no": "Jeg gir den bort eller selger den"
+      },
+      {
+        "tr": "Saklarım, bir şey söylemem",
+        "no": "Jeg beholder den og sier ingenting"
+      }
+    ],
+    "haber": "2026-12-28-bytte-gave"
+  },
+  "kose": {
+    "id": "2026-12-28-kose",
+    "tur": "Kronikk",
+    "tema": "samfunn",
+    "yazar": "Nils H. Sødal",
+    "yazar_kim": "Agder Üniversitesi'nde sanat profesörü",
+    "tittel_tr": "Herkesin herkesi gördüğü şehir",
+    "tittel_no": "Byen hvor alle ser alle",
+    "tr": "Güneyin en büyük enerji sorunu elektrik faturası mı? Nils H. Sødal'a göre belki de değil. Agder Üniversitesi profesörü, «Velkommen til familien» filmini izledikten sonra asıl enerjinin başka yere gittiğini düşünmüş: Sørlandet'te doğup büyüyen birçok kişi, kendini ve başkalarını gözetlemekle yoruluyor.\n\nFilmde Noel için toplanan aile kimsenin keyfini çıkaramadığı bir sofrada oturuyor, çünkü herkes ötekinin tepkisini tartıyor. Yazar bunu tanıdık buluyor. Bir arkadaşının teyzesi, aile kahkahaya boğulunca «Eyvah, şimdi de eğlendik» dermiş. Sødal'a göre sevinç bile önce bir iç denetimden geçiyor, izin çıkana kadar da an kaçıyor.\n\nEskiden bu bakış dindarlıktan geliyordu, diyor yazar; bugün yerini ev fiyatı, tekne boyu ve araba markası aldı. Düşünür Foucault'nun hapishane örneğini hatırlatıyor: Gözetlenebileceğini bilen insan, sonunda kendi gardiyanı oluyor. Sødal'a göre evde tek başına dinlenirken bile komşu akılda oturmaya devam ediyor.",
+    "alinti": {
+      "no": "Tidligere var man redd for ikke å komme til himmelen.",
+      "tr": "Eskiden insan cennete gidememekten korkardı."
+    },
+    "no": "Nils H. Sødal er professor i Agder. Han har sett en film om en familie på Sørlandet. Han mener at mange her bruker mye energi på å passe på seg selv og andre. De tenker hele tiden på hva naboen mener. Før handlet det om religion. Nå handler det mer om hus, båt og bil, skriver han.",
+    "bakgrunn": "Sørlandet, Norveç'in «İncil kuşağı» diye anılan bölgesinde; sade ve göze batmayan yaşam ideali burada güçlü bir gelenek. Yazar da kendini bu kültürün içinden biri olarak anlatıyor ve bir filmden yola çıkıyor, bir araştırmadan değil. Karşı görüş de mümkün: Aynı yakınlık, komşuların birbirini kollaması anlamına da geliyor. Yeni gelen biri için yazı, buradaki mesafeli tavrın soğukluk değil çekingenlik olabileceğini düşündürüyor.",
+    "ord": [
+      {
+        "no": "overvåke",
+        "klasse": "verb",
+        "tr": "gözetlemek, izlemek",
+        "setning": "Den konstante muligheten for å bli observert er nok til at de begynner å overvåke seg selv.",
+        "form": "overvåke",
+        "setning_tr": "Sürekli gözlenme ihtimali, kendilerini gözetlemeye başlamaları için yetiyor."
+      },
+      {
+        "no": "redd",
+        "klasse": "adj",
+        "tr": "korkmuş, korkan",
+        "setning": "Tidligere var man redd for ikke å komme til himmelen.",
+        "form": "redd",
+        "setning_tr": "Eskiden insan cennete gidememekten korkardı."
+      },
+      {
+        "no": "trussel",
+        "klasse": "subst",
+        "kjonn": "en",
+        "tr": "tehdit",
+        "setning": "I en sterkt regulerende kultur blir den spontane livsimpulsen fort en trussel.",
+        "form": "trussel",
+        "setning_tr": "Sıkı denetleyen bir kültürde içten gelen yaşama isteği kolayca bir tehdide dönüşür."
+      }
+    ],
+    "kilde": {
+      "navn": "Fædrelandsvennen",
+      "url": "https://www.fvn.no/mening/kronikk/o/JnEqgm/byen-hvor-alle-ser-alle",
+      "abonnement": false
+    },
+    "bilde": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Gravanekanalen_16.jpg/960px-Gravanekanalen_16.jpg",
+      "kreditt": "Carsten R D",
+      "lisens": "CC BY-SA 4.0",
+      "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "side": "https://commons.wikimedia.org/wiki/File:Gravanekanalen_16.jpg",
+      "alt": "Kristiansand’da Gravane kanalı ve balık rıhtımı (arşiv)"
+    },
+    "publisert": "2026-12-21T11:11:03+01:00"
+  },
+  "artikler": [
+    {
+      "id": "2026-12-28-legevakt-fastlege",
+      "seksjon": "norge",
+      "tema": "helse",
+      "konular": [
+        "hak"
+      ],
+      "tittel_tr": "Yılbaşında hastalanırsan: Hangi numara, ne kadar ücret, tercüman nasıl istenir?",
+      "tittel_no": "Syk i romjulen? Her får du hjelp",
+      "tr": "Bugün fastlege muayenehaneleri Noel'den sonra yeniden açılıyor, ama perşembe akşamı yılbaşı, cuma da resmi tatil. Norveç'in büyük acil doktor servisleri (legevakt) Noel boyunca doldu taştı; Oslo'da bazı hastalar bir günden uzun bekledi.\n\nServislerin ortak ricası şu: Gelmeden önce 116 117'yi arayın. Kimin nereye başvuracağını, 2026 ücretlerini ve ücretsiz tercüman hakkını resmi sayfalardan derledik.",
+      "bakgrunn": "Norveç'te hastaneye ya da acil servise doğrudan gitmek yerine genelde önce telefon edilir. Bu düzen, başka bir sağlık sisteminden gelenleri şaşırtabiliyor. Buradaki bilgiler Helsenorge, Helfo, belediye sayfaları ve VG'den alındı; genel bilgidir, tıbbi tavsiye değildir. Kendi durumunuz için Helsenorge'ye bakın ya da 116 117'yi arayın.",
+      "no": "Legen din heter fastlege. Ring fastlegen først når kontoret er åpent. Når kontoret er stengt, kan du ringe legevakten på 116 117. Det er gratis å ringe. Ring 113 hvis det er fare for livet. Du kan få gratis tolk.",
+      "ord": [
+        {
+          "no": "tilgjengelig",
+          "klasse": "adj",
+          "tr": "ulaşılabilir, müsait",
+          "setning": "Ring legevakt 116 117 når fastlegen ikke er tilgjengelig og hjelpen ikke kan vente.",
+          "form": "tilgjengelig",
+          "setning_tr": "Fastlege'ye ulaşılamıyorsa ve yardım bekleyemiyorsa 116 117'den legevakt'ı ara."
+        },
+        {
+          "no": "anbefale",
+          "klasse": "verb",
+          "tr": "tavsiye etmek, önermek",
+          "setning": "Det anbefales at du ringer legevakten for vurdering før du eventuelt avtaler å møte opp.",
+          "form": "anbefales",
+          "setning_tr": "Gitmeyi kararlaştırmadan önce, değerlendirme için legevakt'ı araman öneriliyor."
+        },
+        {
+          "no": "råd",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "tavsiye, öğüt",
+          "setning": "Ofte kan gode råd på telefon være tilstrekkelig.",
+          "form": "råd",
+          "setning_tr": "Çoğu zaman telefonda verilen iyi tavsiyeler yeterli olabiliyor."
+        },
+        {
+          "no": "egenandel",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "hastanın kendi ödediği pay, katılım payı",
+          "setning": "Når du bruker tjenester fra legevakt må du betale en egenandel hvis du ikke har frikort.",
+          "form": "egenandel",
+          "setning_tr": "Legevakt hizmetinden yararlanınca, frikort'un yoksa katılım payı ödemen gerekiyor."
+        }
+      ],
+      "kilde": {
+        "navn": "Helsenorge",
+        "url": "https://www.helsenorge.no/hjelpetilbud-i-kommunene/legevakt/",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Fastlege kapalıyken, hayati olmayan ama bekleyemeyecek bir durumda hangi numara aranıyor?",
+        "svar": [
+          "113",
+          "116 117",
+          "112"
+        ],
+        "riktig": 1
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/S%C3%B8rlandet_Sykehus_Arendal_1.jpg/960px-S%C3%B8rlandet_Sykehus_Arendal_1.jpg",
+        "kreditt": "KEN",
+        "lisens": "CC BY 3.0",
+        "lisens_url": "https://creativecommons.org/licenses/by/3.0",
+        "side": "https://commons.wikimedia.org/wiki/File:S%C3%B8rlandet_Sykehus_Arendal_1.jpg",
+        "alt": "Arendal'daki Sørlandet hastanesi (arşiv)"
+      },
+      "publisert": "2026-12-28T06:30:00+01:00",
+      "ilgili": [
+        "2026-12-27-legevakt-ko",
+        "2026-12-23-tolk"
+      ],
+      "dosya": {
+        "bolumler": [
+          {
+            "baslik": "Üç numara, üç ayrı durum",
+            "metin": "Fastlege, yani kendi aile doktorunuz, muayenehane açıkken ilk adres. Helsenorge'ye göre acil bir durumda çoğu zaman aynı gün araya alabiliyor. Reçete yenileme, hastalık raporu (sykmelding) ve uzun süredir bilinen şikâyetler de fastlege'nin işi.\n116 117, legevakt'ın numarası. Fastlege'ye ulaşılamıyorsa ve durum bekleyemiyorsa aranıyor. Günün her saati açık, aramak ücretsiz ve sizi en yakın servise bağlıyor.\n113 ise ambulans. Hayati tehlikede, ağır kazada, ani ve ciddi hastalıkta aranıyor; Helsenorge'ye göre 113'te Norveççe ya da İngilizce konuşabiliyorsunuz."
+          },
+          {
+            "baslik": "Hangi belirtide 113?",
+            "metin": "Helsenorge şu durumlarda hiç beklemeden 113'ü aramayı söylüyor: yüzün bir tarafının aniden sarkması, kolda ani güçsüzlük, konuşmanın birden bozulması, açıklanamayan ani denge kaybı, bilincin kapanması ya da bulanıklaşması ve beş dakikadan uzun süren göğüs ağrısı.\nLegevakt'ın baktığı durumlara örnekler ise şöyle: özellikle çocuklarda yüksek ateş, orta derecede nefes darlığı, hızla kötüleşen hastalık, halsiz ve tepkisiz görünen çocuk ya da yetişkin, ağır ruhsal sıkıntı, hamilelikte sorun şüphesi, dikiş gerektiren kesikler ve kırık şüphesi."
+          },
+          {
+            "baslik": "Neden önce telefon?",
+            "metin": "Helsenorge gitmeden önce aramayı öneriyor, çünkü çoğu zaman telefondaki tavsiye yetiyor. Telefonda adınız, adresiniz, şikâyetiniz, eski hastalıklarınız ve kullandığınız ilaçlar sorulabiliyor; ilaç listesini elinizin altında tutmak işi hızlandırır.\nServiste sıra geliş saatine göre değil, aciliyete göre işliyor. Sizden sonra gelen biri önce alınabilir. Oslo'da telefonda değerlendirilen bazı hastalar, sıraları yaklaşana kadar evde bekleyebiliyor. VG'nin görüştüğü Trondheim'daki yöneticinin özeti güzel: Legevakt herkes için, ama her şey için değil.\nBu yılki kalabalığın başlıca nedeni solunum yolu enfeksiyonları. Başka hastalığı olmayan biri için çoğu zaman dinlenmek ve bol sıvı almak yetiyor. Durum kötüleşirse ya da emin değilseniz yeniden arayabilirsiniz; bunun için de ücret ödenmiyor."
+          },
+          {
+            "baslik": "Agder'de nereye gidiliyor?",
+            "metin": "Arendal ve Grimstad'da oturanların legevakt'ı aynı yerde: Arendal'daki Sørlandet hastanesinde. İki belediyenin sayfasına göre acil durumda da saat önemli. Mesai saatlerinde, yaklaşık 08.00–15.00 arasında, acil durumlara da fastlege bakıyor; sonrasında legevakt devreye giriyor.\nKristiansand'da legevakt Egsveien'de. Hangi servise bağlı olduğunuzu bilmiyorsanız adres aramanız gerekmiyor: 116 117 sizi en yakın servise bağlıyor. Yurt dışındaysanız ya da yabancı bir hattan arıyorsanız bu kısa numara yerine servisin sekiz haneli numarası gerekiyor."
+          },
+          {
+            "baslik": "Ne kadar ödeniyor?",
+            "metin": "2026 rakamlarıyla legevakt'ta muayene gündüz 179, akşam 301 kron. Doktor aile hekimliği uzmanıysa 235 ve 357 kron. Bandaj ve malzeme ayrıca ödenebiliyor.\n18 yaşından küçükler ödemiyor; 16 ve 17 yaşındakiler için bu kural 1 Ağustos 2026'da başladı. Hastaneye yatış da ücretsiz. Helsenorge, katılım payını ödeyemeyenin de yardım alacağını yazıyor.\nParası yetmeyenler için resmi sayfadaki adres NAV; sığınma merkezinde kalanlar merkezin çalışanlarına başvuruyor.\nMuayene ücretlerinin 1 Ocak'tan sonraki tutarlarını sayfada göremedik; gitmeden önce Helsenorge'den bakmakta yarar var."
+          },
+          {
+            "baslik": "Frikort: 3278 krondan sonrası bedava",
+            "metin": "Bir takvim yılı içinde ödediğiniz onaylı katılım payları 3278 krona ulaşınca frikort alıyorsunuz ve yılın geri kalanında bu payları ödemiyorsunuz. Örnek: 301 kronluk on akşam muayenesi 3010 kron eder, sınıra yine de varmaz. Helfo'ya göre sınır 2027'de de aynı. Başvuru gerekmiyor; sistem ödemeleri kendisi topluyor, fazla ödediğinizi de geri veriyor.\nHesap takvim yılına göre tutulduğu için 1 Ocak'ta sıfırdan başlıyor. D numarası olan sığınmacılar da frikort alabiliyor. Henüz numarası olmayanların makbuzlarını saklaması gerekiyor."
+          },
+          {
+            "baslik": "Mülteciler, sığınmacılar ve ücretsiz tercüman",
+            "metin": "Helsenorge'ye göre mültecilerin de sığınmacıların da fastlege hakkı var. Hastaneye yatmak ücretsiz. Sağlık çalışanlarının sır saklama yükümlülüğü bulunuyor: Anlattıklarınızı izniniz olmadan başkalarıyla paylaşmıyorlar. Yani şikâyetinizi rahatça, eksiksiz anlatabilirsiniz.\nNorveççeniz derdinizi anlatmaya ya da söyleneni anlamaya yetmiyorsa, sağlık hizmetinde tercüman hakkınız var. Tercümanı siz değil, sağlık kurumu ayarlıyor ve ücretini siz ödemiyorsunuz. İstisna, kendiniz ödediğiniz diş tedavisi: Orada tercümanın ücreti de size ait.\nHelsenorge'ye göre çocuklar tercümanlık yapmamalı, akrabalar da nitelikli tercümanın yerini tutmamalı. Randevu alırken baştan söylemek en kolayı. Tercüman telefonla ya da ekrandan da bağlanabiliyor."
+          },
+          {
+            "baslik": "Telefonda işe yarayan cümleler",
+            "metin": "«Hei, jeg trenger hjelp.» Merhaba, yardıma ihtiyacım var.\n«Jeg trenger tolk.» Tercümana ihtiyacım var.\n«Barnet mitt har høy feber.» Çocuğumun ateşi yüksek.\n«Det gjør vondt her.» Burası ağrıyor.\n«Det startet i går.» Dün başladı.\n«Kan du snakke litt saktere?» Biraz daha yavaş konuşabilir misiniz?\n«Når kan jeg komme?» Ne zaman gelebilirim?"
+          }
+        ],
+        "no": "Mange blir syke i romjulen. Når kontoret er åpent, ringer du fastlegen først. Når det er stengt, kan du ringe legevakten. Nummeret er 116 117, og det er åpent hele døgnet. Ring før du går dit. Ofte får du gode råd på telefon. Hvis det er fare for livet, ringer du 113. På legevakten må de sykeste få hjelp først. Derfor kan andre vente lenge. En time på kvelden koster vanligvis 301 kroner i 2026. Barn under 18 år betaler ikke. Når du har betalt 3278 kroner på ett år, får du frikort. Du kan også be om tolk, og det er gratis. Barn skal ikke være tolk for foreldrene sine.",
+        "kaynaklar": [
+          {
+            "navn": "Helsenorge: Legevakt 116 117",
+            "url": "https://www.helsenorge.no/hjelpetilbud-i-kommunene/legevakt/"
+          },
+          {
+            "navn": "Helsenorge: User fees at the family doctor (2026)",
+            "url": "https://www.helsenorge.no/en/payment-for-health-services/user-fees-at-the-family-doctor/"
+          },
+          {
+            "navn": "Helsenorge: Where to get help (mülteciler ve sığınmacılar)",
+            "url": "https://www.helsenorge.no/en/foreigners-in-norway/refugees-and-asylum-seekers/where-to-get-help/"
+          },
+          {
+            "navn": "Helsenorge: Your health rights as refugee",
+            "url": "https://www.helsenorge.no/en/foreigners-in-norway/refugees-and-asylum-seekers/your-health-rights-as-refugee/"
+          },
+          {
+            "navn": "Helsenorge: Interpreter",
+            "url": "https://www.helsenorge.no/en/health-rights-in-norway/interpreter/"
+          },
+          {
+            "navn": "Helfo: Egenandelstak for helsetjenester",
+            "url": "https://www.helfo.no/regelverk/egenandeler-for-helsetjenester"
+          },
+          {
+            "navn": "Arendal kommune: Healthcare",
+            "url": "https://www.arendal.kommune.no/welcome/services/healthcare"
+          },
+          {
+            "navn": "Grimstad kommune: Healthcare",
+            "url": "https://grimstad.kommune.no/politikk-og-organisasjon/welcome-to-grimstad/our-services/healthcare"
+          },
+          {
+            "navn": "VG: Stor pågang på legevaktene",
+            "url": "https://www.vg.no/nyheter/i/ezPgvK/legevaktene-har-stor-paagang-i-julen"
+          }
+        ]
+      },
+      "eklendi": "2026-12-28T06:38:36+01:00"
+    },
+    {
+      "id": "2026-12-28-bytte-gave",
+      "seksjon": "norge",
+      "tema": "okonomi",
+      "konular": [
+        "hak"
+      ],
+      "tittel_tr": "Kazak küçük, tava üçüncü: Hediyeyi değiştirmek hak mı, iyilik mi?",
+      "tittel_no": "Kan du bytte julegaven?",
+      "tr": "Noel'den sonraki ilk iş günü, değiştirme kuyruğunun da ilk günü. Ama Norveç'te mağazadan alınan sağlam bir ürünü değiştirmek yasal hak değil. Tüketici kurumu Forbrukerrådet'e göre çoğu mağaza bunu yine de yapıyor ve şartını kendi koyuyor.\n\nBu yüzden değiştirme fişi (byttelapp) ya da kasa fişi önemli. Süre de mağazaya göre değişiyor: Bazılarında bu hafta bitiyor, bazılarında ocakta, birkaç zincirde altı aya kadar uzuyor. Ürün genelde kullanılmamış olmalı; etiketi koparmak ya da paketi açmak şansı azaltıyor.\n\nÜrün bozuk ya da eksikse iş değişiyor. O zaman mağazanın iyi niyetine kalmıyorsunuz: Şikâyet hakkı (reklamasjon) yasada var ve en az iki yıl geçerli.",
+      "bakgrunn": "Norveç'te üç kavram sık karışıyor. «Bytterett» mağazanın gönüllü verdiği değiştirme imkânı. «Angrerett» internetten alışverişte 14 günlük cayma hakkı. «Reklamasjon» ise bozuk ürün için yasal hak. Bu genel bilgidir; kendi durumunuz için Forbrukerrådet'in sayfasına ve mağazanın şartlarına bakmanız gerekir.",
+      "no": "Mange vil bytte julegaver i dag. Men du har ikke rett til å bytte en vare som er i orden. Butikken bestemmer selv reglene. Ta med byttelapp eller kvittering. Ikke bruk varen før du bytter den. Er varen ødelagt, har du rett til å klage i minst to år.",
+      "ord": [
+        {
+          "no": "bytte",
+          "klasse": "verb",
+          "tr": "değiştirmek",
+          "setning": "Å få bytte en vare er ingen lovbestemt rett i Norge",
+          "form": "bytte",
+          "setning_tr": "Bir ürünü değiştirebilmek Norveç'te yasayla belirlenmiş bir hak değil."
+        },
+        {
+          "no": "frist",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "son tarih, süre",
+          "setning": "Noen butikker har frist for bytting i romjulen, andre gir deg muligheten til å bytte langt ut i januar.",
+          "form": "frist",
+          "setning_tr": "Bazı mağazalarda değiştirme süresi romjul'da doluyor, bazıları ise ocak ayının ilerisine kadar değiştirme imkânı veriyor."
+        },
+        {
+          "no": "mulighet",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "imkân, olanak",
+          "setning": "Noen butikker har frist for bytting i romjulen, andre gir deg muligheten til å bytte langt ut i januar.",
+          "form": "muligheten",
+          "setning_tr": "Bazı mağazalarda değiştirme süresi romjul'da doluyor, bazıları ise ocak ayının ilerisine kadar değiştirme imkânı veriyor."
+        },
+        {
+          "no": "vare",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "ürün, mal",
+          "setning": "Å få bytte en vare er ingen lovbestemt rett i Norge",
+          "form": "vare",
+          "setning_tr": "Bir ürünü değiştirebilmek Norveç'te yasayla belirlenmiş bir hak değil."
+        }
+      ],
+      "kilde": {
+        "navn": "Forbrukerrådet",
+        "url": "https://www.forbrukerradet.no/siste-nytt/traff-ikke-julegavene-blink-her-er-bytteradene/",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Mağazadan alınan sağlam bir hediyeyi değiştirmek için ne gerekiyor?",
+        "svar": [
+          "Yasa her mağazayı değiştirmeye zorluyor",
+          "Mağazanın kendi şartları geçerli",
+          "Yalnızca hediyeyi alan kişi mahkemeye gidebilir"
+        ],
+        "riktig": 1
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/St._Olavs_gate%2C_2023.jpg/960px-St._Olavs_gate%2C_2023.jpg",
+        "kreditt": "Ssu",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:St._Olavs_gate,_2023.jpg",
+        "alt": "Trondheim'de Noel ışıklarıyla süslü bir alışveriş caddesi (2023, arşiv)"
+      },
+      "publisert": "2026-12-28T06:30:00+01:00",
+      "ilgili": [
+        "2026-12-27-prismatch"
+      ],
+      "etki": {
+        "sorular": [
+          {
+            "s": "Fişim yok, yine de değiştirebilir miyim?",
+            "c": "Kararı mağaza veriyor. Forbrukerrådet değiştirme fişini ya da kasa fişini yanınıza almanızı söylüyor. Fişi hediyeyi veren kişiden isteyebilirsiniz."
+          },
+          {
+            "s": "Hediye internetten alınmışsa?",
+            "c": "İnternetten alışverişte 14 günlük cayma hakkı var ve ürün teslim alınınca başlıyor. Noel hediyesi erken alındıysa süre dolmuş olabilir. İade kargosunu, başka bir anlaşma yoksa alıcı ödüyor. Bazı internet mağazaları daha uzun süre tanıyor."
+          },
+          {
+            "s": "Ürün bozuk çıktı, ne kadar sürem var?",
+            "c": "En az iki yıl. Bu yasal bir hak, mağazanın değiştirme süresiyle ilgisi yok."
+          },
+          {
+            "s": "Finn.no ya da Tise'den alınmış ikinci el hediye değişir mi?",
+            "c": "Özel kişiden alındıysa değiştirme hakkı yok."
+          },
+          {
+            "s": "Kasada ne diyebilirim?",
+            "c": "«Hei, kan jeg bytte denne?» (Merhaba, bunu değiştirebilir miyim?) «Jeg fikk den i julegave.» (Noel hediyesi olarak geldi.) «Jeg har dessverre ikke kvittering.» (Maalesef fişim yok.)"
+          }
+        ],
+        "kaynaklar": [
+          {
+            "navn": "Forbrukerrådet: Her er bytterådene",
+            "url": "https://www.forbrukerradet.no/siste-nytt/traff-ikke-julegavene-blink-her-er-bytteradene/"
+          },
+          {
+            "navn": "Forbrukerrådet: Angrer du på et kjøp?",
+            "url": "https://www.forbrukerradet.no/forside/angrer-du-pa-et-kjop/"
+          },
+          {
+            "navn": "Forbruker Europa: Bytte eller returnere julegaver",
+            "url": "https://www.forbrukereuropa.no/aktuelt/har-du-krav-pa-a-bytte-eller-returnere-julegavene-dine/"
+          }
+        ]
+      },
+      "eklendi": "2026-12-28T06:38:36+01:00"
+    },
+    {
+      "id": "2026-12-28-barnehage-samtaler",
+      "seksjon": "norge",
+      "tema": "utdanning",
+      "konular": [
+        "is"
+      ],
+      "tittel_tr": "Kreş grevi: Taraflar yarın görüşüyor, anlaşma olmazsa 4 Ocak'ta 864 kişi grevde",
+      "tittel_no": "Barnehagestreiken: Partene møtes i morgen",
+      "tr": "Özel kreşlerdeki grevde yarın önemli bir gün. İşveren örgütü NHO Geneo, sendikaları 29 Aralık Salı günü görüşmeye çağırdı. Anlaşma çıkmazsa grev büyüyecek: 4 Ocak Pazartesi'den itibaren toplam 864 çalışan grevde olacak.\n\nGrev 8 Aralık'ta 26 kreşte 311 kişiyle başladı, 14 Aralık'ta genişledi. Tartışmanın konusu emeklilik. Çalışanlar, ömür boyu ödenen «hybridpensjon» modelini korumak istiyor. Fagforbundet, Utdanningsforbundet ve Delta geçen hafta uzlaşma için yeni bir öneri sundu. NHO Geneo girişimi olumlu buldu, ama önerinin temel sorunları çözmediğini ve modelin kreşlere pahalıya geldiğini söylüyor.",
+      "bakgrunn": "Hybridpensjon'da emeklilik parası ömür boyu ödeniyor ve kadınlarla erkeklere aynı miktar veriliyor. Grevin 14 Aralık'taki ikinci adımı için duyurulan yerler arasında Kristiansand da vardı. Grev olan kreş kapanabiliyor ya da saatlerini kısaltabiliyor. Kendi kreşinizin durumunu kreş yönetimi bildirir.",
+      "no": "Ansatte i mange private barnehager streiker. De streiker fordi de vil beholde en god pensjon. I morgen skal partene møtes og snakke sammen. Hvis de ikke blir enige, blir streiken større 4. januar. Da er 864 ansatte i streik.",
+      "ord": [
+        {
+          "no": "invitere",
+          "klasse": "verb",
+          "tr": "davet etmek",
+          "setning": "De har invitert til samtaler tirsdag 29. desember.",
+          "form": "invitert",
+          "setning_tr": "29 Aralık Salı günü görüşmeye davet ettiler."
+        },
+        {
+          "no": "streik",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "grev",
+          "setning": "Streiken startet 8. desember, med 311 ansatte i 26 barnehager tatt ut i streik.",
+          "form": "Streiken",
+          "setning_tr": "Grev 8 Aralık'ta, 26 kreşte 311 çalışanın greve çıkmasıyla başladı."
+        },
+        {
+          "no": "løse",
+          "klasse": "verb",
+          "tr": "çözmek",
+          "setning": "Vi er positive til alle initiativ som bidrar til å løse konflikten.",
+          "form": "løse",
+          "setning_tr": "Anlaşmazlığı çözmeye katkı sağlayan her girişime olumlu bakıyoruz."
+        }
+      ],
+      "kilde": {
+        "navn": "Utdanningsnytt / NTB",
+        "url": "https://www.utdanningsnytt.no/fus-ntb-pensjon/barnehagestreiken-nho-geneo-kaller-fagforeningene-inn-til-samtaler-i-romjulen/513960",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Kreş grevinde asıl anlaşmazlık ne hakkında?",
+        "svar": [
+          "Emeklilik",
+          "Tatil günleri",
+          "Çocukların yemeği"
+        ],
+        "riktig": 0
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Husev%C3%A5g_Husev%C3%A5g%C3%B8y_Nordfjord_tunliweb_14.jpg/960px-Husev%C3%A5g_Husev%C3%A5g%C3%B8y_Nordfjord_tunliweb_14.jpg",
+        "kreditt": "Svein-Magne Tunli - tunliweb.no",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Husev%C3%A5g_Husev%C3%A5g%C3%B8y_Nordfjord_tunliweb_14.jpg",
+        "alt": "Husevåg'da eski bir okulun bahçesinde salıncaklar (arşiv)"
+      },
+      "publisert": "2026-12-22T16:37:00+01:00",
+      "ilgili": [
+        "2026-12-22-barnehagestreik"
+      ],
+      "eklendi": "2026-12-28T06:38:36+01:00"
+    },
+    {
+      "id": "2026-12-28-vindkraft-stotte",
+      "seksjon": "norge",
+      "tema": "energi",
+      "tittel_tr": "Rüzgâr türbinlerine destek sekiz yılda yarıya düştü",
+      "tittel_no": "Færre vil ha vindkraft",
+      "tr": "Norveç'te rüzgâr enerjisine destek hızla azalıyor. İklim araştırma merkezi CICERO'nun yeni anketine göre karadaki rüzgâr türbinlerini destekleyenler 2018'de yüzde 65'ti, bu yıl yüzde 34. Denizdeki rüzgâr enerjisinde de oran yüzde 72'den 41'e indi.\n\nAraştırmacı Marianne Aasen, birçok türbinin kurulduğu yıllarda insanların olumsuz yanları görmüş olabileceğini düşünüyor. Destek en çok Frp, Senterpartiet ve Rødt seçmenlerinde düşük.\n\nNRK, 2012'den beri türbinlerle yaşayan Agder'deki Lista'da halka sordu: Orada da şüpheli olan çok. Enerji Bakanı Terje Aasland ise elektrik ihtiyacının arttığını, yeni türbinlerin belediyelerle birlikte planlanması gerektiğini söylüyor.",
+      "bakgrunn": "Norveç elektriğinin büyük bölümünü sudan üretiyor. Rüzgâr türbinleri doğa, manzara ve ren geyiği otlakları yüzünden yıllardır tartışılıyor. Ankete göre başka ülkelerle elektrik alışverişine karşı çıkanlar da arttı; birçok kişi yüksek elektrik faturasını Avrupa'ya giden kablolara bağlıyor.",
+      "no": "Færre nordmenn vil ha vindkraft. I 2018 støttet 65 prosent vindkraft på land. Nå er tallet 34 prosent. Forskeren tror at folk har sett ulempene. Noen synes at vindturbinene ødelegger naturen. Regjeringen sier at landet trenger mer strøm.",
+      "ord": [
+        {
+          "no": "støtte",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "destek",
+          "setning": "Støtten til vindkraftproduksjon på land har gått ned fra 65 prosent i 2018 til 34 prosent i 2026.",
+          "form": "Støtten",
+          "setning_tr": "Karada rüzgâr enerjisi üretimine destek 2018'de yüzde 65'ten 2026'da yüzde 34'e geriledi."
+        },
+        {
+          "no": "ulempe",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "dezavantaj, olumsuz yan",
+          "setning": "Da ble mange av ulempene tydelige for folk, sier hun.",
+          "form": "ulempene",
+          "setning_tr": "«O zaman olumsuz yanların birçoğu insanlar için belirginleşti» diyor."
+        },
+        {
+          "no": "tydelig",
+          "klasse": "adj",
+          "tr": "açık, belirgin",
+          "setning": "Da ble mange av ulempene tydelige for folk, sier hun.",
+          "form": "tydelige",
+          "setning_tr": "«O zaman olumsuz yanların birçoğu insanlar için belirginleşti» diyor."
+        },
+        {
+          "no": "synke",
+          "klasse": "verb",
+          "tr": "düşmek, azalmak",
+          "setning": "Støtten til vindkraftproduksjon på land har sunket fra 65 prosent i 2018 til 34 prosent i 2026.",
+          "form": "sunket",
+          "setning_tr": "Karada rüzgâr enerjisi üretimine destek 2018'de yüzde 65'ten 2026'da yüzde 34'e düştü."
+        }
+      ],
+      "kilde": {
+        "navn": "NRK",
+        "url": "https://www.nrk.no/artikkel/stotten-til-vindkraft-gar-ned-1537020",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Karadaki rüzgâr enerjisini destekleyenlerin oranı 2026'da kaç?",
+        "svar": [
+          "Yüzde 65",
+          "Yüzde 34",
+          "Yüzde 12"
+        ],
+        "riktig": 1
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Tonstad_vindpark_Ramsli.jpg/960px-Tonstad_vindpark_Ramsli.jpg",
+        "kreditt": "PeltonMan",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Tonstad_vindpark_Ramsli.jpg",
+        "alt": "Agder'deki Tonstad rüzgâr parkı, bir gölün ardındaki tepede (arşiv)"
+      },
+      "ilgili": [
+        "2026-12-23-norgespris"
+      ],
+      "publisert": "2026-12-27T22:04:24+01:00",
+      "eklendi": "2026-12-28T06:38:36+01:00"
+    },
+    {
+      "id": "2026-12-28-rus-ulykker",
+      "seksjon": "norge",
+      "tema": "trafikk",
+      "tittel_tr": "Ağır kazalardaki her beş sürücüden biri: Alkol kadar uyku ilacı da sorun",
+      "tittel_no": "Hver femte sjåfør i alvorlige ulykker var påvirket",
+      "tr": "Ağır trafik kazasından sonra hastaneye getirilen her beş sürücüden birinin kanında yüksek miktarda alkol, uyuşturucu ya da uyuşukluk yapan ilaç var. Oslo Üniversite Hastanesi'nin çalışması 825 yaralı sürücüyü inceledi. Normal trafikte ise bu oran yaklaşık ellide bir.\n\nEn sık bulunan madde alkol: her on sürücüden birinde. Ama uyku ilacı, sakinleştirici ve güçlü ağrı kesiciler neredeyse o kadar yaygın. 60 yaş üstü sürücülerin yüzde 10'unda bu ilaçlar vardı, çoğu uyku ilacı. Gençlerde ise esrar alkole yakın çıktı.\n\nSağlık Müdürlüğü'nden Helen Brandstorp durumu ciddi buluyor. Ona göre herkes içkiliyken araba kullanılmayacağını biliyor, ama ilaç konusunda aynı bilinç yok. Araştırmacılar doktorların bu ilaçları yazarken hastayla araba kullanmayı da konuşmasını istiyor.",
+      "bakgrunn": "Veriler 2019–2020 yıllarından ve ülkedeki 38 travma hastanesinin 35'inden geliyor. Norveç'te alkol sınırı çok düşük: binde 0,2. Trafikte tehlikeli olabilen ilaçların kutusunda kırmızı üçgen uyarı işareti bulunuyor; ilaçla araba kullanıp kullanamayacağınızı doktora ya da eczaneye sorabilirsiniz.",
+      "no": "Forskere har undersøkt 825 sjåfører etter alvorlige ulykker. Hver femte sjåfør hadde alkohol, narkotika eller sterke medisiner i blodet. Alkohol var vanligst. Men sovemedisin var nesten like vanlig. Mange vet ikke at medisiner kan være farlige i trafikken. Legene bør snakke med pasientene om dette.",
+      "ord": [
+        {
+          "no": "ulykke",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "kaza",
+          "setning": "Trafikkulykker utgjer om lag halvparten av alle alvorlege ulykker i Noreg.",
+          "form": "ulykker",
+          "setning_tr": "Trafik kazaları Norveç'teki bütün ağır kazaların yaklaşık yarısını oluşturuyor."
+        },
+        {
+          "no": "bekymret (nyn. bekymra)",
+          "klasse": "adj",
+          "tr": "endişeli",
+          "setning": "Helsedirektoratet er bekymra for utviklinga.",
+          "form": "bekymra",
+          "setning_tr": "Sağlık Müdürlüğü gidişattan endişeli."
+        },
+        {
+          "no": "øke (nyn. auke)",
+          "klasse": "verb",
+          "tr": "artırmak, artmak",
+          "setning": "– Det kan tyde på at alkohol aukar ulykkesrisikoen betrakteleg.",
+          "form": "aukar",
+          "setning_tr": "«Bu, alkolün kaza riskini epeyce artırdığına işaret edebilir.»"
+        },
+        {
+          "no": "alvorlig (nyn. alvorleg)",
+          "klasse": "adj",
+          "tr": "ciddi, ağır",
+          "setning": "– Dette er alvorleg og urovekkande.",
+          "form": "alvorleg",
+          "setning_tr": "«Bu ciddi ve kaygı verici.»"
+        }
+      ],
+      "kilde": {
+        "navn": "NRK",
+        "url": "https://www.nrk.no/artikkel/ny-studie-kvar-femte-bilforar-i-alvorlege-ulykker-er-ruspaverka-1535479",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Çalışmada yaralı sürücülerin kanında en sık hangi madde bulundu?",
+        "svar": [
+          "Esrar",
+          "Alkol",
+          "Uyku ilacı"
+        ],
+        "riktig": 1
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Alcosensor3.JPG/960px-Alcosensor3.JPG",
+        "kreditt": "J. Pelkonen",
+        "lisens": "CC BY 3.0",
+        "lisens_url": "https://creativecommons.org/licenses/by/3.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Alcosensor3.JPG",
+        "alt": "Alkolmetre tutan bir el; göstergede 0,00 yazıyor (arşiv)"
+      },
+      "nynorsk": true,
+      "ilgili": [
+        "2026-12-27-bilskader"
+      ],
+      "publisert": "2026-12-27T19:38:34+01:00",
+      "eklendi": "2026-12-28T06:38:36+01:00"
+    },
+    {
+      "id": "2026-12-28-raadhus-arendal",
+      "seksjon": "agder",
+      "tema": "politikk",
+      "yer": [
+        "arendal"
+      ],
+      "tittel_tr": "Arendal Belediyesi kendi belediye binasının sahibi görünmüyor",
+      "tittel_no": "Arendal kommune står ikke som eier av rådhuset",
+      "tr": "Arendal Belediyesi, şehrin belediye binasının (rådhus) resmi sahibi olarak kayıtlı değil. Agderposten'e göre bunun nedeni 2000'lerin başındaki bir unutkanlık.\n\nGazete, mülkiyeti kâğıt üzerinde geri almanın belediyeye milyonlarca krona mal olabileceğini yazıyor. Ayrıntılar abonelere açık.",
+      "bakgrunn": "Norveç'te bir taşınmazın kimin üzerine kayıtlı olduğu tapu sicilinde (grunnbok) yazar. Mülk el değiştirdiğinde yeni sahibin kaydı (tinglysing) yaptırması gerekir. Bu işlemde genelde belge vergisi de ödenir.",
+      "no": "Arendal kommune har et rådhus. Men kommunen er ikke registrert som eier av bygningen. Noen glemte det tidlig på 2000-tallet. Nå kan det koste mange millioner kroner å ordne feilen.",
+      "ord": [
+        {
+          "no": "eier",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "sahip",
+          "setning": "En forglemmelse på tidlig 2000-tallet gjør at Arendal kommune ikke står registrert som eier av byens rådhus.",
+          "form": "eier",
+          "setning_tr": "2000'lerin başındaki bir unutkanlık yüzünden Arendal Belediyesi şehrin belediye binasının sahibi olarak kayıtlı değil."
+        },
+        {
+          "no": "forglemmelse",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "unutkanlık, gözden kaçma",
+          "setning": "En forglemmelse på tidlig 2000-tallet gjør at Arendal kommune ikke står registrert som eier av byens rådhus.",
+          "form": "forglemmelse",
+          "setning_tr": "2000'lerin başındaki bir unutkanlık yüzünden Arendal Belediyesi şehrin belediye binasının sahibi olarak kayıtlı değil."
+        },
+        {
+          "no": "koste",
+          "klasse": "verb",
+          "tr": "mal olmak, tutmak",
+          "setning": "Å få tilbake det formelle eierskapet kan koste kommunen millioner.",
+          "form": "koste",
+          "setning_tr": "Resmi mülkiyeti geri almak belediyeye milyonlara mal olabilir."
+        }
+      ],
+      "kilde": {
+        "navn": "Agderposten",
+        "url": "https://www.agderposten.no/naeringsliv/n/lMzaR7/forglemmelse-kan-koste-kommunen-millioner-eier-ikke-eget-raadhus",
+        "abonnement": true
+      },
+      "quiz": {
+        "q": "Arendal Belediyesi neyin resmi sahibi olarak kayıtlı değil?",
+        "svar": [
+          "Limanın",
+          "Belediye binasının",
+          "Hastanenin"
+        ],
+        "riktig": 1
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Arendal_kulturr%C3%A5dhus_2015.jpg/960px-Arendal_kulturr%C3%A5dhus_2015.jpg",
+        "kreditt": "logopop",
+        "lisens": "CC BY-SA 3.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Arendal_kulturr%C3%A5dhus_2015.jpg",
+        "alt": "Arendal kültür ve belediye binası (2015)"
+      },
+      "abonnement": true,
+      "publisert": "2026-12-28T04:00:00+01:00",
+      "eklendi": "2026-12-28T06:38:36+01:00"
+    },
+    {
+      "id": "2026-12-28-laavebrann-arendal",
+      "seksjon": "agder",
+      "tema": "krim",
+      "yer": [
+        "arendal"
+      ],
+      "tittel_tr": "Arendal: Bir ahır yanıp kül oldu, alevler yandaki binaya da sıçradı",
+      "tittel_no": "Låve brant ned i Arendal",
+      "tr": "Arendal'da dün akşam bir ahır (låve) tamamen yandı. Polise ihbar 19.23'te geldi, itfaiye birkaç dakika sonra oradaydı. Saat 20.00'de alevler bitişikteki binaya da geçmişti. İtfaiye 20.16'da yangını kontrol altına aldı.\n\nPolisin elindeki bilgiye göre orada yaşayan kimse yok. Yangının nedeni hakkında henüz bir açıklama yapılmadı.",
+      "bakgrunn": "Polisin kayıtlarına göre yangın Gårdsveien'de çıktı. Bu, Øst-Agder'de Noel'den beri haber olan üçüncü büyük yangın: Cumartesi Arendal'ın Strømmen semtinde bir ev, aynı gece Risør'ün Søndeled köyünde başka bir ev yandı. Yangında aranacak numara 110.",
+      "no": "En låve i Arendal brant ned søndag kveld. Politiet fikk beskjed klokka 19.23. Brannen spredte seg til en bygning ved siden av. Klokka 20.16 hadde brannvesenet kontroll. Politiet tror ikke at noen bodde der.",
+      "ord": [
+        {
+          "no": "spre seg",
+          "klasse": "uttrykk",
+          "tr": "yayılmak, sıçramak",
+          "setning": "Brannen spredte seg også til tilhørende bygningsmasse.",
+          "form": "spredte seg",
+          "setning_tr": "Yangın bitişikteki yapıya da sıçradı."
+        },
+        {
+          "no": "slukking",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "söndürme",
+          "setning": "Få minutter senere var brannvesenet på stedet og startet slukking.",
+          "form": "slukking",
+          "setning_tr": "Birkaç dakika sonra itfaiye olay yerindeydi ve söndürmeye başladı."
+        },
+        {
+          "no": "låve",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "ahır, samanlık",
+          "setning": "Ifølge Agderposten er det en låve som har brent ned.",
+          "form": "låve",
+          "setning_tr": "Agderposten'e göre yanan bina bir ahır."
+        }
+      ],
+      "kilde": {
+        "navn": "NRK Agder",
+        "url": "https://www.nrk.no/artikkel/bygning-i-arendal-brant-ned-1537032",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Arendal'da dün akşam ne yandı?",
+        "svar": [
+          "Bir okul",
+          "Bir ahır",
+          "Bir tekne"
+        ],
+        "riktig": 1
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/SCANIA_Fire_rescue_truck_BRANNBIL_Mannskapsbil_Brann-_og_redningskj%C3%B8ret%C3%B8y_2017_Vestfold_interkommunale_brannvesen_Brannvesenet_C-1.1.1._LJ_80130_Tj%C3%B8me_NORWAY_2021-07-12_IMG_8587.jpg/960px-thumbnail.jpg",
+        "kreditt": "Wolfmann",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:SCANIA_Fire_rescue_truck_BRANNBIL_Mannskapsbil_Brann-_og_redningskj%C3%B8ret%C3%B8y_2017_Vestfold_interkommunale_brannvesen_Brannvesenet_C-1.1.1._LJ_80130_Tj%C3%B8me_NORWAY_2021-07-12_IMG_8587.jpg",
+        "alt": "Norveç itfaiye aracı (2021, arşiv)"
+      },
+      "ilgili": [
+        "2026-12-26-brann-strommen",
+        "2026-12-27-sondeled-brann"
+      ],
+      "publisert": "2026-12-27T19:35:34+01:00",
+      "eklendi": "2026-12-28T06:38:36+01:00"
+    },
+    {
+      "id": "2026-12-28-kunstsilo-samisk",
+      "seksjon": "agder",
+      "tema": "kultur",
+      "yer": [
+        "kristiansand"
+      ],
+      "tittel_tr": "Londra'daki Sami sergisi baharda Kristiansand'a geliyor",
+      "tittel_no": "Samisk utstilling kommer til Kunstsilo",
+      "tr": "Londra'da Somerset House'ta gösterilen Sami sanatı sergisi, 2027 baharında Kristiansand'daki Kunstsilo müzesine taşınıyor. «Through Our Eyes: Sámi Art and Culture» heykelden fotoğrafa, videodan performansa uzanıyor; sanatçıların hepsi Sami kökenli.\n\nİlginç bir ayrıntı: Sami dilinde «sanat» için ayrı bir kelime yaklaşık 50 yıl öncesine kadar yoktu. «Dáidda» kelimesini 1970'lerde genç Sami öğrenciler buldu. Bugün ise Sami sanatçıların eserleri büyük paralara satılıyor; Iver Jåks ve John Savio'nun eserleri kısa süre önce toplam bir milyon kronu geçti.\n\nSergiyi hazırlayanlardan Matti Aikio, gelmek için önceden bilgi gerekmediğini söylüyor: Açık gözle, kulakla ve yürekle gelmek yeter.",
+      "bakgrunn": "Samiler Norveç, İsveç, Finlandiya ve Rusya'nın kuzeyinde yaşayan yerli halk. Norveç devleti uzun yıllar Sami dilini ve kültürünü bastırdı. Aikio'ya göre Sami sanatı bu yüzden çoğu zaman siyasi. Kunstsilo, eski bir tahıl silosundan dönüştürülen müze; serginin kesin açılış günü haberde yazmıyor.",
+      "no": "Samene er et urfolk i Norge. En stor utstilling med samisk kunst er i London nå. Våren 2027 kommer den til Kunstsilo i Kristiansand. For 50 år siden fantes ikke ordet kunst på samisk. Unge studenter laget ordet «dáidda». Alle kan se utstillingen, også de som vet lite om samisk kultur.",
+      "ord": [
+        {
+          "no": "utstilling",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "sergi",
+          "setning": "Våren 2027 flyttes utstillingen til Norge.",
+          "form": "utstillingen",
+          "setning_tr": "Sergi 2027 baharında Norveç'e taşınıyor."
+        },
+        {
+          "no": "flytte",
+          "klasse": "verb",
+          "tr": "taşımak, taşınmak",
+          "setning": "Våren 2027 flyttes utstillingen til Norge.",
+          "form": "flyttes",
+          "setning_tr": "Sergi 2027 baharında Norveç'e taşınıyor."
+        },
+        {
+          "no": "begrep",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "kavram",
+          "setning": "– Kunst var ikke et begrep samene hadde før.",
+          "form": "begrep",
+          "setning_tr": "«Sanat, Samilerin eskiden sahip olduğu bir kavram değildi.»"
+        }
+      ],
+      "kilde": {
+        "navn": "NRK Agder",
+        "url": "https://www.nrk.no/artikkel/henter-samisk-utstilling-fra-london-til-kunstsilo-1535489",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Sami dilinde «sanat» kelimesi (dáidda) ne zaman ortaya çıktı?",
+        "svar": [
+          "1970'lerde",
+          "1800'lerde",
+          "Viking döneminde"
+        ],
+        "riktig": 0
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Kunstsilo_art_museum_Kristiansand_6.jpg/960px-Kunstsilo_art_museum_Kristiansand_6.jpg",
+        "kreditt": "kallerna",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Kunstsilo_art_museum_Kristiansand_6.jpg",
+        "alt": "Kristiansand’daki Kunstsilo müzesi"
+      },
+      "publisert": "2026-12-28T05:18:53+01:00",
+      "eklendi": "2026-12-28T06:38:36+01:00"
+    },
+    {
+      "id": "2026-12-28-smabruk-gjerstad",
+      "seksjon": "agder",
+      "tema": "samfunn",
+      "yer": [
+        "gjerstad"
+      ],
+      "konular": [
+        "eglence"
+      ],
+      "tittel_tr": "40 tavuk, iki üç yaşında çocuk, sıfır mutfak: Gjerstad'da ilk Noel",
+      "tittel_no": "Feiret jul uten kjøkken på Gjerstad",
+      "tr": "Linn ve Arnt Kristian hep küçük bir çiftlikte yaşamayı hayal ediyordu. Bu sonbahar hayali gerçek oldu: Eydehavn'dan Gjerstad'a, 1848'den kalma bir eve taşındılar. Yanlarında üç yaşındaki ikizleri ve 40 tavuk da geldi.\n\nPlan basitti: Mutfak ilkbaharda yenilenecekti. 178 yaşındaki evin planı farklıymış. Borular bitmiş, zemin bitmiş, tezgâh da bitmiş. Yeni tezgâh geldi, ama yamuk eve tam oturmadı. Aile Noel'i tost, mikrodalga yemeği ve hazır yemekle, bir de bahçede ateşte pişirerek geçirdi; Noel akşamı için akrabalara gitti.\n\nŞimdi sırada koca ahır var. Annesi ahırda ne istediğini sorunca küçük Oliver'in cevabı netti: iş makinesi. Büyükler domuz, koyun ve ördek düşünüyor. Oliver ördeğe razı, yeter ki büyük olsun.",
+      "bakgrunn": "«Småbruk» ana geçim kaynağı olmayan küçük çiftlik demek. Buradaki 200 dekarın (mål) 180'i orman. Norveç'te çiftlik satın alırken arazinin büyüklüğüne göre özel kurallar geçerli olabiliyor. Gjerstad, Agder'in doğusunda yaklaşık 2.500 kişinin yaşadığı bir belediye.",
+      "no": "En familie har kjøpt et gammelt småbruk på Gjerstad. Huset er fra 1848. De flyttet inn 11. desember med tvillinger og 40 høner. Men kjøkkenet var ødelagt. Derfor spiste de toast og mat fra mikrobølgeovnen. Neste år håper de å lage julemiddag hjemme.",
+      "ord": [
+        {
+          "no": "småbruk",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "küçük çiftlik",
+          "setning": "– Dette er en del av gamle Byholt gård, og vi har alltid drømt om å bo på småbruk.",
+          "form": "småbruk",
+          "setning_tr": "«Burası eski Byholt çiftliğinin bir parçası; biz hep küçük bir çiftlikte yaşamayı hayal ettik.»"
+        },
+        {
+          "no": "drømme",
+          "klasse": "verb",
+          "tr": "hayal etmek, rüya görmek",
+          "setning": "– Dette er en del av gamle Byholt gård, og vi har alltid drømt om å bo på småbruk.",
+          "form": "drømt",
+          "setning_tr": "«Burası eski Byholt çiftliğinin bir parçası; biz hep küçük bir çiftlikte yaşamayı hayal ettik.»"
+        },
+        {
+          "no": "koselig",
+          "klasse": "adj",
+          "tr": "sıcakkanlı, hoş, samimi",
+          "setning": "– Folk er koselige og på Brokelandsheia har vi fått masse hjelp, ikke minst på Bjordammen.",
+          "form": "koselige",
+          "setning_tr": "«İnsanlar sıcakkanlı ve Brokelandsheia'da çok yardım gördük, özellikle Bjordammen'de.»"
+        },
+        {
+          "no": "rørlegger",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "tesisatçı",
+          "setning": "– Nå venter vi på rørlegger og elektriker, og benkeplata vi hadde bestilt, passet ikke helt.",
+          "form": "rørlegger",
+          "setning_tr": "«Şimdi tesisatçıyı ve elektrikçiyi bekliyoruz; sipariş ettiğimiz tezgâh da tam oturmadı.»"
+        }
+      ],
+      "kilde": {
+        "navn": "Aust Agder Blad",
+        "url": "https://www.austagderblad.no/kjopte-smabruk-fra-1848-matte-feire-jul-uten-kjokken-i-ar/f/80-6-23127",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Aile yeni evinde Noel'i neyi olmadan geçirdi?",
+        "svar": [
+          "Elektriksiz",
+          "Mutfaksız",
+          "Ağaçsız"
+        ],
+        "riktig": 1
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Gjerstadvatnet_2.jpg/960px-Gjerstadvatnet_2.jpg",
+        "kreditt": "Jan-Tore Egge",
+        "lisens": "CC BY-SA 3.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Gjerstadvatnet_2.jpg",
+        "alt": "Gjerstad'da göl ve karşı kıyıdaki evler (arşiv)"
+      },
+      "publisert": "2026-12-27T06:00:00+01:00",
+      "eklendi": "2026-12-28T06:38:36+01:00"
+    },
+    {
+      "id": "2026-12-28-burgerking-lillesand",
+      "seksjon": "agder",
+      "tema": "mat",
+      "yer": [
+        "lillesand"
+      ],
+      "tittel_tr": "Lillesand'a Burger King planı: Görüş bildirmek için son gün 8 Ocak",
+      "tittel_no": "Burger King kan komme til Lillesand",
+      "tr": "Lillesand Senter'in otoparkına arabadan inmeden sipariş verilebilen (drive-thru) bir Burger King yapılmak isteniyor. Projenin sahibi Horisont Eiendom, bunun için imar planında küçük bir değişiklik istedi.\n\nRestoran, bugünkü otoparkın bir bölümüne ayrı bir bina olarak kurulacak. Plan hakkında görüşü ya da itirazı olanlar 8 Ocak 2027'ye kadar yazabiliyor. Sonra belediyenin plan ve çevre komisyonu karar verecek; yani henüz onaylanmış bir şey yok.",
+      "bakgrunn": "Norveç'te imar planı değişirken komşular ve ilgililer görüş bildirebiliyor; buna «merknad» ya da «innspill» deniyor. Görüşler plan danışmanı Embark'a gönderiliyor, bir kopyası da belediyeye. Adresler ve çizimler belediyenin sayfasında.",
+      "no": "Et firma vil bygge en Burger King i Lillesand. Restauranten skal ligge på parkeringsplassen ved Lillesand Senter. Du kan kjøpe mat uten å gå ut av bilen. Naboer og andre kan si hva de mener før 8. januar. Etterpå bestemmer politikerne i kommunen.",
+      "ord": [
+        {
+          "no": "etablere",
+          "klasse": "verb",
+          "tr": "kurmak, açmak",
+          "setning": "Tiltakshaver ønsker å etablere en frittstående Burger King restaurant med drive-thru i tilknytning til Lillesand Senter.",
+          "form": "etablere",
+          "setning_tr": "Girişimci, Lillesand Senter'e bağlı, ayrı bir binada drive-thru'lu bir Burger King açmak istiyor."
+        },
+        {
+          "no": "merknad",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "görüş, not, itiraz",
+          "setning": "Frist for innspill/merknad er 08.01.2027",
+          "form": "merknad",
+          "setning_tr": "Görüş ve itiraz için son gün 08.01.2027."
+        },
+        {
+          "no": "innspill",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "öneri, katkı",
+          "setning": "Frist for innspill/merknad er 08.01.2027",
+          "form": "innspill",
+          "setning_tr": "Görüş ve itiraz için son gün 08.01.2027."
+        }
+      ],
+      "kilde": {
+        "navn": "Lillesand kommune",
+        "url": "https://www.lillesand.kommune.no/2646.html",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Lillesand'daki Burger King planında durum ne?",
+        "svar": [
+          "Restoran açıldı",
+          "Plan reddedildi",
+          "Görüşler toplanıyor, karar sonra"
+        ],
+        "riktig": 2
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Tingsaker_Familiecamping%2C_4790_Lillesand.jpg/960px-Tingsaker_Familiecamping%2C_4790_Lillesand.jpg",
+        "kreditt": "Valle12",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Tingsaker_Familiecamping,_4790_Lillesand.jpg",
+        "alt": "Lillesand, Tingsaker bölgesi havadan (arşiv)"
+      },
+      "publisert": "2026-12-28T06:00:00+01:00",
+      "eklendi": "2026-12-28T06:38:36+01:00"
+    },
+    {
+      "id": "2026-12-28-promille-tvedestrand",
+      "seksjon": "agder",
+      "tema": "rett",
+      "yer": [
+        "tvedestrand"
+      ],
+      "tittel_tr": "Tvedestrand: 1,36 promille ile yoldan çıktı, 21 gün hapis ve 68.000 kron ceza",
+      "tittel_no": "Dømt for promillekjøring i Tvedestrand",
+      "tr": "Eylülde Tvedestrand'da bir yan yolda arabasıyla yoldan çıkan bir sürücü, alkollü araç kullanmaktan 21 gün hapis cezası aldı. Kanında 1,36 promille alkol vardı. Agder tingrett'in kararı 23 Aralık'ta açıklandı.\n\nSürücü ayrıca 68.000 kron ceza ödeyecek ve ehliyetini iki yıl altı ay geri alamayacak. Polis 26 gün hapis istemişti. Mahkeme, suçunu kabul etmesini ve kısa mesafe sürmüş olmasını dikkate aldı. Sürücü cezayı elektronik kelepçeyle (fotlenke) evde çekmek istiyor; buna mahkeme değil, infaz kurumu karar veriyor.",
+      "bakgrunn": "Haberde yazan normal ceza düzeyi şöyle: 1,2 promille'nin üstünde hapis, yaklaşık bir buçuk aylık brüt maaş kadar para cezası ve en az iki yıl ehliyet kaybı. Norveç'te yasal sınır 0,2 promille.",
+      "no": "En mann kjørte av veien i Tvedestrand i september. Han hadde drukket alkohol. Nå må han i fengsel i 21 dager. Han må også betale 68 000 kroner i bot. Han mister førerkortet i to og et halvt år.",
+      "ord": [
+        {
+          "no": "førerkort",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "ehliyet",
+          "setning": "Føreren fikk førerkortet beslaglagt etter en utforkjøring på en sidevei i Tvedestrand i september.",
+          "form": "førerkortet",
+          "setning_tr": "Sürücünün ehliyetine, eylülde Tvedestrand'da bir yan yolda yoldan çıkmasının ardından el konuldu."
+        },
+        {
+          "no": "mistenke",
+          "klasse": "verb",
+          "tr": "şüphelenmek",
+          "setning": "Politiet mistenkte promillekjøring.",
+          "form": "mistenkte",
+          "setning_tr": "Polis alkollü araç kullanımından şüphelendi."
+        },
+        {
+          "no": "bot",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "para cezası",
+          "setning": "Boten ble satt til 68 000 kroner, som var i tråd med påtalemyndighetens påstand.",
+          "form": "Boten",
+          "setning_tr": "Para cezası, savcılığın talebine uygun olarak 68.000 kron oldu."
+        }
+      ],
+      "kilde": {
+        "navn": "Tvedestrandsposten",
+        "url": "https://www.tvedestrandsposten.no/kjorte-utfor-med-1-36-i-promille-domt-til-fengsel/s/80-52-18457",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Mahkeme sürücüye kaç gün hapis verdi?",
+        "svar": [
+          "21 gün",
+          "68 gün",
+          "136 gün"
+        ],
+        "riktig": 0
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Fra_Tvedestrand_sentrum_02.jpg/960px-Fra_Tvedestrand_sentrum_02.jpg",
+        "kreditt": "Maritta85",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Fra_Tvedestrand_sentrum_02.jpg",
+        "alt": "Tvedestrand merkezi (arşiv)"
+      },
+      "ilgili": [
+        "2026-12-28-rus-ulykker"
+      ],
+      "publisert": "2026-12-26T12:53:21+01:00",
+      "eklendi": "2026-12-28T06:38:36+01:00"
+    },
+    {
+      "id": "2026-12-28-glatt-ostre-agder",
+      "seksjon": "agder",
+      "tema": "vaer",
+      "yer": [
+        "agder"
+      ],
+      "tittel_tr": "Bu akşam yollara dikkat: Agder'in doğusunda görünmez buz uyarısı",
+      "tittel_no": "Det kan bli svært glatt i kveld",
+      "tr": "Meteoroloji bu akşam ve yarın için kaygan yol uyarısı yapıyor. En çok etkilenebilecek yerlerin başında Agder'in doğusu geliyor; Telemark ve Oslofjord çevresi de listede. Önce yağmur yağıyor, sonra hava açıp soğuyor ve yoldaki su donuyor. Meteorolog Per Egil Haga'ya göre sorun şu: Buz, arabadan bakınca ıslak asfalt gibi görünebiliyor. Trafiği az, küçük yollar daha riskli.\n\nEvje og Hornnes'te bu sabah römorklu bir araba kaygan yolda yoldan çıktı, sürücü yaralanmadı. Dağ geçitlerinde de sert rüzgâr ve kar savrulması var; tatilden dönecek olanlara çarşambayı beklemeleri öneriliyor.\n\nYılbaşı gecesi ise bütün ülkede rüzgârsız ve sakin görünüyor. Yalnız Sørlandet kıyısında bulutlar alçak olabilir, Kristiansand'da yağış ihtimali de var. Tahminler hâlâ değişebilir.",
+      "bakgrunn": "Yağmurun ardından gelen ani soğuk, Sørlandet kışının en tipik tuzağı. Karayolları idaresi Statens vegvesen yola çıkmadan önce yol ve hava durumuna bakmayı, hızı düşürmeyi ve fazladan zaman ayırmayı öneriyor.",
+      "no": "Mandag kveld kan veiene bli svært glatte. Først regner det, og så blir det kaldt. Da fryser vannet til is. Det er vanskelig å se isen fra bilen. Østlige deler av Agder er spesielt utsatt. Kjør sakte og bruk god tid. Nyttårsaften ser rolig ut, uten sterk vind.",
+      "ord": [
+        {
+          "no": "glatt",
+          "klasse": "adj",
+          "tr": "kaygan",
+          "setning": "– Det kan være vanskelig å se at det er glatt.",
+          "form": "glatt",
+          "setning_tr": "«Yolun kaygan olduğunu görmek zor olabilir.»"
+        },
+        {
+          "no": "fryse",
+          "klasse": "verb",
+          "tr": "donmak, üşümek",
+          "setning": "Når regnet fryser til is, kan veien bli glatt uten at bilister ser det.",
+          "form": "fryser",
+          "setning_tr": "Yağmur donup buza dönüşünce, yol sürücüler fark etmeden kayganlaşabiliyor."
+        },
+        {
+          "no": "utsatt",
+          "klasse": "adj",
+          "tr": "riske açık, korunmasız",
+          "setning": "Små og lite trafikkerte veier er særlig utsatt.",
+          "form": "utsatt",
+          "setning_tr": "Küçük ve az trafikli yollar özellikle riskli."
+        }
+      ],
+      "kilde": {
+        "navn": "VG",
+        "url": "https://www.vg.no/nyheter/i/1v74qG/vaervarsel-kan-bli-glatt-paa-oestlandet-mandag-kveld",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Yollar neden bu akşam kayganlaşabilir?",
+        "svar": [
+          "Yağmur suyu donacak",
+          "Çok kar yağacak",
+          "Yollara yağ döküldü"
+        ],
+        "riktig": 0
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Froland_IMG_1900_lille_homedal.JPG/960px-Froland_IMG_1900_lille_homedal.JPG",
+        "kreditt": "Bjoertvedt",
+        "lisens": "CC BY-SA 3.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Froland_IMG_1900_lille_homedal.JPG",
+        "alt": "Froland kışın (arşiv)"
+      },
+      "ilgili": [
+        "2026-12-26-vaer-romjul"
+      ],
+      "publisert": "2026-12-27T23:00:02+01:00",
+      "eklendi": "2026-12-28T06:38:36+01:00"
+    },
+    {
+      "id": "2026-12-28-serbia-valg",
+      "seksjon": "verden",
+      "tema": "valg",
+      "tittel_tr": "Sırbistan'da öğrencilerin adayı kazandı: Yeni cumhurbaşkanı bir kimya profesörü",
+      "tittel_no": "Studentenes kandidat vant i Serbia",
+      "tr": "Sırbistan'da öğrenci hareketinin adayı Radomir Saicic (65) cumhurbaşkanı seçildi. Seçim kuruluna göre oyların yaklaşık yüzde 98'i sayıldığında oranı yüzde 84,7'ydi. Kimya profesörü olan Saicic'in rakibi, Sosyalist Parti lideri Ivica Dacic'ti.\n\nÖğrenci listesi, iki yıl süren protestoların ardından ekimde parlamento seçimini de kazanmıştı; ocakta yeni hükümeti kurması bekleniyor. Böylece Aleksandar Vucic'in partisinin 14 yıllık iktidarı bitiyor. O parti pazar günkü seçimi boykot etti.\n\nSaicic, Sırbistan'ın AB'ye girmesini istiyor ama Rusya'ya yaptırımlara karşı. Norveçli araştırmacı Morten Bøås, siyasette yeni olan bu hareketi dev bir deney olarak tanımlıyor: Ya çok zor bir işi başaracak ya da işler kötü gidecek.",
+      "bakgrunn": "Sırbistan AB'ye aday bir ülke, ama Rusya ile de yakın bağları var. Seçim, 12 Aralık'ta 20 kişinin öldüğü, 1.700'den fazla kişinin yaralandığı Baric'teki fabrika patlamalarının ardından yapıldı.",
+      "no": "Serbia har fått en ny president. Han heter Radomir Saicic og er professor i kjemi. Studentene støttet ham. Han fikk nesten 85 prosent av stemmene. Studentene har protestert i to år. Han vil at Serbia skal bli med i EU.",
+      "ord": [
+        {
+          "no": "stemme",
+          "klasse": "verb",
+          "tr": "oy vermek",
+          "setning": "– Jeg tror alle som har stemt ønsker å se et bedre Serbia, sa Saicic.",
+          "form": "stemt",
+          "setning_tr": "«Oy veren herkesin daha iyi bir Sırbistan görmek istediğine inanıyorum» dedi Saicic."
+        },
+        {
+          "no": "motstander",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "karşıt, rakip",
+          "setning": "Saicic vil ha Serbia inn i EU, men er motstander av sanksjoner mot Russland.",
+          "form": "motstander",
+          "setning_tr": "Saicic Sırbistan'ın AB'ye girmesini istiyor, ama Rusya'ya yaptırımlara karşı."
+        },
+        {
+          "no": "oppslutning",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "oy oranı, destek",
+          "setning": "Når nesten 98 prosent av stemmene er talt opp, har Saicic fått en oppslutning på 84,7 prosent, opplyser valgmyndigheten natt til mandag.",
+          "form": "oppslutning",
+          "setning_tr": "Seçim kurulunun pazartesi gecesi bildirdiğine göre, oyların neredeyse yüzde 98'i sayıldığında Saicic yüzde 84,7 oy aldı."
+        }
+      ],
+      "kilde": {
+        "navn": "NRK",
+        "url": "https://www.nrk.no/nyheter/studentlistas-kandidat-vant-serbias-presidentvalg-1.18098591",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Sırbistan'ın yeni cumhurbaşkanının mesleği ne?",
+        "svar": [
+          "Kimya profesörü",
+          "Avukat",
+          "Basketbolcu"
+        ],
+        "riktig": 0
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Bg_0375_Zvezna-Skup%C5%A1%C4%8Dina.jpg/960px-Bg_0375_Zvezna-Skup%C5%A1%C4%8Dina.jpg",
+        "kreditt": "Stebunik",
+        "lisens": "CC0",
+        "lisens_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "side": "https://commons.wikimedia.org/wiki/File:Bg_0375_Zvezna-Skup%C5%A1%C4%8Dina.jpg",
+        "alt": "Belgrad'da Sırbistan parlamentosunun binası (arşiv)"
+      },
+      "publisert": "2026-12-28T02:11:05+01:00",
+      "eklendi": "2026-12-28T06:38:36+01:00"
+    },
+    {
+      "id": "2026-12-28-larry-axel",
+      "seksjon": "verden",
+      "tema": "politikk",
+      "konular": [
+        "eglence"
+      ],
+      "tittel_tr": "Downing Street'te diplomatik kriz: Kedi Larry'ye bir köpek komşu geliyor",
+      "tittel_no": "Katten Larry kan få en hund som nabo",
+      "tr": "İngiltere Başbakanı Andy Burnham, sahiplendiği köpeği Axel'i 2027'de Downing Street'e getirmeyi düşünüyor. Sorun şu: O evin asıl sahibi belli. Kedi Larry (19), 2011'den beri orada yaşıyor; başbakanlar geliyor geçiyor, Larry kalıyor. Resmi unvanı da var: hükümetin baş fare avcısı.\n\nBurnham «diplomatik sonuçlar» üzerinde çalıştıklarını yazıyor. Şimdilik plan, ikisinin hiç karşılaşmaması. Çalışanların korkusu ise başka: The Guardian'a konuşan bir kaynak, Larry'nin korkudan ölmesi hâlinde bunun başbakan için nasıl görüneceğini soruyor.\n\nLarry daha önce de köpeklerle aynı adresi paylaştı; araları hep iyi olmadı. Yine de kolay ürken bir kediye benzemiyor: Donald Trump'ın zırhlı arabasının altında uyuyakalmışlığı var.",
+      "bakgrunn": "Larry eskiden sokak kedisiydi. Dönemin başbakanı David Cameron onu 2011'de Londra'daki Battersea hayvan barınağından aldı. Downing Street, kedinin yaşına göre sağlıklı olduğunu söylüyor.",
+      "no": "Katten Larry er 19 år gammel. Han bor hos statsministeren i London. Nå vil statsministeren ta med hunden sin, Axel. Mange er redde for at de to blir uvenner. Planen er at de aldri skal møtes. Larry har jobb også: Han skal fange mus.",
+      "ord": [
+        {
+          "no": "møtes",
+          "klasse": "verb",
+          "tr": "karşılaşmak, buluşmak",
+          "setning": "– Arbeidshypotesen er at de to aldri bør møtes, skriver han, ifølge The Guardian.",
+          "form": "møtes",
+          "setning_tr": "The Guardian'a göre «Çalışma varsayımımız, ikisinin hiç karşılaşmaması gerektiği» diye yazıyor."
+        },
+        {
+          "no": "oppmerksomhet",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "dikkat, ilgi",
+          "setning": "Larry er også kjent for å stjele oppmerksomheten under statsbesøk.",
+          "form": "oppmerksomheten",
+          "setning_tr": "Larry, devlet ziyaretlerinde ilgiyi üstüne çekmesiyle de biliniyor."
+        },
+        {
+          "no": "anstrengt",
+          "klasse": "adj",
+          "tr": "gergin, zorlama",
+          "setning": "Forholdet har til tider vært anstrengt.",
+          "form": "anstrengt",
+          "setning_tr": "İlişki zaman zaman gergin oldu."
+        }
+      ],
+      "kilde": {
+        "navn": "VG",
+        "url": "https://www.vg.no/nyheter/i/yz7wyE/frykter-hundedrama-i-downing-street",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Kedi Larry'nin resmi görevi ne?",
+        "svar": [
+          "Kapı bekçisi",
+          "Baş fare avcısı",
+          "Basın sözcüsü"
+        ],
+        "riktig": 1
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Larry_and_the_Olympic_rings_%287648756592%29.jpg/960px-Larry_and_the_Olympic_rings_%287648756592%29.jpg",
+        "kreditt": "The Department for Culture, Media and Sport",
+        "lisens": "CC BY 2.0",
+        "lisens_url": "https://creativecommons.org/licenses/by/2.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Larry_and_the_Olympic_rings_(7648756592).jpg",
+        "alt": "Kedi Larry, Downing Street'in bahçesinde çiçeklerden yapılmış olimpiyat halkalarının önünde (2012)"
+      },
+      "publisert": "2026-12-28T04:05:27+01:00",
+      "eklendi": "2026-12-28T06:38:36+01:00"
+    }
+  ]
+}

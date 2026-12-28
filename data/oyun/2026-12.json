@@ -84,17 +84,31 @@
   "url": "https://www.austagderblad.no/alexander-28-lager-jul-i-3d/f/80-6-21628"
  },
  "2026-12-30": {
-  "no": "avgift",
-  "klasse": "subst",
-  "kjonn": "en",
-  "form": "avgifter",
-  "tr": "ücret, vergi",
-  "setning": "– Ryanair beklager å måtte kunngjøre innstillingen av alle sine flygninger fra Oslo Gardermoen fra slutten av mars 2027, men vi har ikke noe annet alternativ etter Avinors tåpelige beslutning om å nok en gang øke sine allerede høye avgifter neste år, sier Ryanairs kommersielle direktør Jason McGuinness i pressemeldingen.",
-  "setning_tr": "«Ryanair, Mart 2027 sonundan itibaren Oslo Gardermoen'den bütün uçuşlarını durdurduğunu duyurmaktan üzgün; ama Avinor'un zaten yüksek olan ücretlerini gelecek yıl bir kez daha artırma yönündeki akılsızca kararından sonra başka seçeneğimiz yok» diyor Ryanair'in ticari direktörü Jason McGuinness basın açıklamasında.",
-  "seksjon": "norge",
-  "dato": "2026-12-24",
-  "artikkel": "2026-12-24-ryanair-torp",
-  "tittel_tr": "Ryanair Oslo Gardermoen'den ayrılıyor, bazı uçuşlar Torp'a taşınıyor",
-  "url": "https://www.agderposten.no/nyheter/n/0v473o/ryanair-kutter-alle-flygninger-fra-oslo-lufthavn-fra-neste-vaar"
+  "no": "fryse",
+  "klasse": "verb",
+  "kjonn": null,
+  "form": "fryser",
+  "tr": "donmak, üşümek",
+  "setning": "Når regnet fryser til is, kan veien bli glatt uten at bilister ser det.",
+  "setning_tr": "Yağmur donup buza dönüşünce, yol sürücüler fark etmeden kayganlaşabiliyor.",
+  "seksjon": "agder",
+  "dato": "2026-12-28",
+  "artikkel": "2026-12-28-glatt-ostre-agder",
+  "tittel_tr": "Bu akşam yollara dikkat: Agder'in doğusunda görünmez buz uyarısı",
+  "url": "https://www.vg.no/nyheter/i/1v74qG/vaervarsel-kan-bli-glatt-paa-oestlandet-mandag-kveld"
+ },
+ "2026-12-31": {
+  "no": "flykte",
+  "klasse": "verb",
+  "kjonn": null,
+  "form": "flyktet",
+  "tr": "kaçmak",
+  "setning": "Som 8-åring flyktet Hani fra diktatorregimet i Irak, på en hesterygg gjennom fjellene til Tyrkia.",
+  "setning_tr": "Hani 8 yaşındayken Irak'taki diktatörlükten, at sırtında dağlardan geçerek Türkiye'ye kaçtı.",
+  "seksjon": "agder",
+  "dato": "2026-12-27",
+  "artikkel": "2026-12-27-hani-industri",
+  "tittel_tr": "Sekiz yaşında at sırtında Irak'tan kaçtı, şimdi Kristiansand'da en büyük rakibini satın aldı",
+  "url": "https://www.fvn.no/nyheter/okonomi/n/oM6ylj/er-blitt-stoerst-paa-soerlandet-man-maa-ta-noen-risikoer"
  }
 }

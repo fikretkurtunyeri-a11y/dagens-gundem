@@ -1,4 +1,102 @@
 {
+"2026-12-28": [
+{
+"ikon": "🎁",
+"tema_tr": "Hediyeni değiştirdin mi?",
+"tema_no": "Må du bytte noe?",
+"forklaring": "Bugün mağazalarda değiştirme günü. Yanlış beden kazak ya da ikinci ekmek kızartma makinesi, herkesin gülerek anlatacağı bir konu.",
+"setninger": [
+{
+"no": "Må du bytte noen julegaver?",
+"tr": "Değiştirmen gereken hediye var mı?"
+},
+{
+"no": "Ja, genseren var altfor liten.",
+"tr": "Evet, kazak fazlasıyla küçüktü."
+},
+{
+"no": "Husk byttelappen!",
+"tr": "Değiştirme fişini unutma!"
+},
+{
+"no": "Jeg fikk to like bøker.",
+"tr": "Aynı kitaptan iki tane geldi."
+}
+]
+},
+{
+"ikon": "🧊",
+"tema_tr": "Yollar buz gibi",
+"tema_no": "Så glatt det er!",
+"forklaring": "Bu akşam Agder'in doğusunda yollar kayganlaşabilir. Norveç'te sohbet açmanın en garantili yolu hâlâ hava ve yol durumu.",
+"setninger": [
+{
+"no": "Pass på, det er kjempeglatt ute!",
+"tr": "Dikkat et, dışarısı çok kaygan!"
+},
+{
+"no": "Har du pigger under skoene?",
+"tr": "Ayakkabında çivi var mı?"
+},
+{
+"no": "Jeg holdt på å falle i dag.",
+"tr": "Bugün az kalsın düşüyordum."
+},
+{
+"no": "Kjør forsiktig hjem!",
+"tr": "Eve dikkatli sür!"
+}
+]
+},
+{
+"ikon": "🐈",
+"tema_tr": "Kedi mi, köpek mi?",
+"tema_no": "Hund eller katt?",
+"forklaring": "İngiltere başbakanının köpeği, ünlü kedi Larry'nin evine taşınabilir. «Sen kedici misin, köpekçi mi?» sorusuna kimse cevapsız kalmaz.",
+"setninger": [
+{
+"no": "Er du hundemenneske eller kattemenneske?",
+"tr": "Köpekçi misin, kedici mi?"
+},
+{
+"no": "Har du hørt om katten Larry?",
+"tr": "Kedi Larry'yi duydun mu?"
+},
+{
+"no": "Jeg er litt redd for store hunder.",
+"tr": "Büyük köpeklerden biraz korkarım."
+},
+{
+"no": "Katter gjør som de vil.",
+"tr": "Kediler canlarının istediğini yapar."
+}
+]
+},
+{
+"ikon": "🌬️",
+"tema_tr": "Rüzgâr türbinleri: evet mi, hayır mı?",
+"tema_no": "Hva synes du om vindmøller?",
+"forklaring": "Karada rüzgâr enerjisine destek yüzde 65'ten 34'e düştü. Agder'de de çok tartışılan bir konu; fikrini söylemeden önce karşındakini dinlemek iyi bir başlangıç.",
+"setninger": [
+{
+"no": "Hva synes du om vindmøller?",
+"tr": "Rüzgâr türbinleri hakkında ne düşünüyorsun?"
+},
+{
+"no": "Vi trenger strøm, men naturen er også viktig.",
+"tr": "Elektriğe ihtiyacımız var, ama doğa da önemli."
+},
+{
+"no": "Jeg har ikke bestemt meg ennå.",
+"tr": "Henüz karar vermedim."
+},
+{
+"no": "Er det noen vindmøller der du bor?",
+"tr": "Senin oturduğun yerde türbin var mı?"
+}
+]
+}
+],
 "2026-12-27": [
 {
 "ikon": "🏠",
