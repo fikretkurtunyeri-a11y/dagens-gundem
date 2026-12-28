@@ -1,6 +1,180 @@
 {
- "oppdatert": "2026-12-28T06:38:36+01:00",
+ "oppdatert": "2026-12-28T12:33:07+01:00",
  "haberler": [
+  {
+   "id": "2026-12-28-uke-53",
+   "seksjon": "norge",
+   "tema": "samfunn",
+   "tittel_tr": "Bu hafta 53. hafta: Takvimdeki fazlalığın suçlusu perşembe",
+   "tittel_no": "Hvorfor har vi uke 53 i år?",
+   "publisert": "2026-12-28T11:51:30+01:00",
+   "eklendi": "2026-12-28T12:33:07+01:00",
+   "dato": "2026-12-28",
+   "abonnement": false,
+   "konular": [
+    "eglence"
+   ]
+  },
+  {
+   "id": "2026-12-28-uhentede-pakker",
+   "seksjon": "agder",
+   "tema": "samfunn",
+   "tittel_tr": "Agder'de 7.587 paket sahibini bekliyor: Teslim alma süresini kaçırma",
+   "tittel_no": "Over 7000 pakker venter i Agder",
+   "publisert": "2026-12-28T11:10:03+01:00",
+   "eklendi": "2026-12-28T12:33:07+01:00",
+   "dato": "2026-12-28",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Pakkeboks_B%C3%B8lerlia_21._mars_2024.jpg/960px-Pakkeboks_B%C3%B8lerlia_21._mars_2024.jpg",
+    "kreditt": "Kjetil Ree",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Pakkeboks_B%C3%B8lerlia_21._mars_2024.jpg",
+    "alt": "Posten'in paket dolapları (pakkeboks), 2024 (arşiv)"
+   },
+   "yer": [
+    "agder"
+   ],
+   "ilgili": [
+    "2026-12-28-bytte-gave"
+   ]
+  },
+  {
+   "id": "2026-12-28-fjelloverganger-stengt",
+   "seksjon": "norge",
+   "tema": "trafikk",
+   "tittel_tr": "Dağ yollarında kar fırtınası: Hardangervidda otomobillere kapalı",
+   "tittel_no": "Riksvei 7 over Hardangervidda er stengt for personbiler",
+   "publisert": "2026-12-28T10:46:02+01:00",
+   "eklendi": "2026-12-28T12:33:07+01:00",
+   "dato": "2026-12-28",
+   "abonnement": false,
+   "galeri": "vaer-sno-01",
+   "ilgili": [
+    "2026-12-26-vaer-romjul",
+    "2026-12-28-glatt-ostre-agder"
+   ]
+  },
+  {
+   "id": "2026-12-28-perlemorskyer",
+   "seksjon": "agder",
+   "tema": "natur",
+   "tittel_tr": "Bu sabah gökyüzüne kim sedef sürdü? Sørlandet'te nadir bulutlar",
+   "tittel_no": "Perlemorskyer over Sørlandet",
+   "publisert": "2026-12-28T09:08:20+01:00",
+   "eklendi": "2026-12-28T12:33:07+01:00",
+   "dato": "2026-12-28",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Perlemorskyer_over_Tysnes_22._desember_2023.jpg/960px-Perlemorskyer_over_Tysnes_22._desember_2023.jpg",
+    "kreditt": "Christoffer Hjeltnes Støle",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Perlemorskyer_over_Tysnes_22._desember_2023.jpg",
+    "alt": "Tysnes üzerinde sedef bulutları, 22 Aralık 2023 (arşiv)"
+   },
+   "yer": [
+    "agder",
+    "arendal",
+    "grimstad",
+    "kristiansand",
+    "lillesand"
+   ],
+   "konular": [
+    "eglence"
+   ]
+  },
+  {
+   "id": "2026-12-28-danskebaaten-vind",
+   "seksjon": "agder",
+   "tema": "vaer",
+   "tittel_tr": "Kristiansand–Danimarka feribotuna fırtına engeli: Bugün hangi seferler iptal?",
+   "tittel_no": "Sterk vind stopper ferger til Danmark",
+   "publisert": "2026-12-28T08:19:34+01:00",
+   "eklendi": "2026-12-28T12:33:07+01:00",
+   "dato": "2026-12-28",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/SuperSpeed%2C_Kristiansand_2008.jpg/960px-SuperSpeed%2C_Kristiansand_2008.jpg",
+    "kreditt": "Color Line from Oslo, Norway",
+    "lisens": "CC BY-SA 2.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "side": "https://commons.wikimedia.org/wiki/File:SuperSpeed,_Kristiansand_2008.jpg",
+    "alt": "Color Line'ın SuperSpeed feribotu, Kristiansand (2008)"
+   },
+   "yer": [
+    "kristiansand"
+   ],
+   "ilgili": [
+    "2026-12-28-glatt-ostre-agder",
+    "2026-12-22-superspeed-kristiansand"
+   ]
+  },
+  {
+   "id": "2026-12-28-usa-angrep-cuba",
+   "seksjon": "verden",
+   "tema": "krig",
+   "tittel_tr": "ABD, Küba'yı vurdu: Hedef Havana limanındaki askeri tesisler",
+   "tittel_no": "USA har angrepet Cuba",
+   "publisert": "2026-12-28T08:11:41+01:00",
+   "eklendi": "2026-12-28T12:33:07+01:00",
+   "dato": "2026-12-28",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Cranes_in_Havana_Bay_%2842205125872%29.jpg/960px-Cranes_in_Havana_Bay_%2842205125872%29.jpg",
+    "kreditt": "kuhnmi",
+    "lisens": "CC BY 2.0",
+    "lisens_url": "https://creativecommons.org/licenses/by/2.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Cranes_in_Havana_Bay_(42205125872).jpg",
+    "alt": "Havana Körfezi'nde gün doğarken vinçler ve gemiler (arşiv)"
+   },
+   "ilgili": [
+    "2026-12-27-cuba-overgir",
+    "2026-12-25-trump-cuba"
+   ]
+  },
+  {
+   "id": "2026-12-28-smykker-finn",
+   "seksjon": "norge",
+   "tema": "okonomi",
+   "tittel_tr": "Finn'den mücevher alırken dikkat: 3000 kron ödedi, ucuz bir kopya geldi",
+   "tittel_no": "Pass på når du kjøper smykker på Finn",
+   "publisert": "2026-12-28T06:59:21+01:00",
+   "eklendi": "2026-12-28T12:33:07+01:00",
+   "dato": "2026-12-28",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Arabesque_-_gold_and_kyanite_earrings%2C_cropped.jpg/960px-Arabesque_-_gold_and_kyanite_earrings%2C_cropped.jpg",
+    "kreditt": "W.carter",
+    "lisens": "CC BY 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Arabesque_-_gold_and_kyanite_earrings,_cropped.jpg",
+    "alt": "Altın renkli, mavi taşlı bir çift küpe (arşiv)"
+   },
+   "ilgili": [
+    "2026-12-26-sms-svindel"
+   ]
+  },
+  {
+   "id": "2026-12-28-foflekkreft-studie",
+   "seksjon": "norge",
+   "tema": "helse",
+   "tittel_tr": "Cilt kanserine Norveç'ten yeni ilaç: Küçük çalışmada umut veren ilk sonuçlar",
+   "tittel_no": "Ny norsk medisin mot føflekkreft",
+   "publisert": "2026-12-28T05:41:22+01:00",
+   "eklendi": "2026-12-28T12:33:07+01:00",
+   "dato": "2026-12-28",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Radiumhospitalet02.JPG/960px-Radiumhospitalet02.JPG",
+    "kreditt": "Ahhh25",
+    "lisens": "CC BY-SA 3.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Radiumhospitalet02.JPG",
+    "alt": "Oslo'daki Radiumhospitalet'in binalarından biri (arşiv)"
+   }
+  },
   {
    "id": "2026-12-28-legevakt-fastlege",
    "seksjon": "norge",

@@ -1,7 +1,7 @@
 {
   "dato": "2026-12-28",
   "nummer": 8,
-  "oppdatert": "2026-12-28T06:38:36+01:00",
+  "oppdatert": "2026-12-28T12:33:07+01:00",
   "leder_tr": "Yılbaşında hastalanan nereyi arar, ne kadar öder? Günün dosyası bunu anlatıyor. Ayrıca hediye değiştirmenin kuralları, yarınki kreş grevi görüşmesi ve Agder'in doğusu için buz uyarısı var.",
   "leder_no": "Hva gjør du hvis du blir syk i romjulen? Vi forklarer det i dag. Pass også på glatte veier øst i Agder.",
   "prat": [
@@ -1259,6 +1259,557 @@
       },
       "publisert": "2026-12-28T04:05:27+01:00",
       "eklendi": "2026-12-28T06:38:36+01:00"
+    },
+    {
+      "id": "2026-12-28-usa-angrep-cuba",
+      "seksjon": "verden",
+      "tema": "krig",
+      "tittel_tr": "ABD, Küba'yı vurdu: Hedef Havana limanındaki askeri tesisler",
+      "tittel_no": "USA har angrepet Cuba",
+      "tr": "ABD savaş uçakları bu sabah Norveç saatiyle 08.00 sularında Küba'nın başkenti Havana'daki limanı bombaladı. Başkan Trump, bir askeri tesis ile donanma tersanesinin hedef alındığını, burada ABD'yi tehdit edebilecek dron ve füzelerin bulunduğunu söylüyor. Küba Devlet Başkanı Miguel Díaz-Canel'e göre saldırı sınırlı kaldı ve bir kişi yaralandı.\n\nTrump, Fox News'e 32 bomba atıldığını ve Küba'nın ateşle karşılık vermediğini anlattı. ABD'nin verdiği hasar bilgilerini bağımsız kaynaklar henüz doğrulamadı. Küba, ülkeye saldırı silahı almadığını belirtiyor ve saldırıyı uluslararası hukukun ihlali sayıyor. Rusya ve Çin de saldırıyı kınadı.\n\nTrump, Küba karşılık verirse çok daha ağır bir saldırı olacağını söyledi; Wall Street Journal'a ise yeni saldırı planlamadığını belirtti. NRK'ye konuşan ABD uzmanı Eirik Løkke, devamının gelebileceğini düşünüyor. Lufthansa, Havana hava sahasındaki uçuşlarını en az 24 saat durdurdu.",
+      "bakgrunn": "İki ülkenin ilişkisi, Fidel Castro'nun iktidara geldiği 1959 devriminden beri gergin. Trump, 24 Aralık'ta Küba'ya askeri operasyon kararını birkaç hafta içinde vereceğini söylemişti. VG'ye konuşan bazı Norveçli uzmanlar Küba'nın ABD için bir tehdit olmadığını ve saldırının uluslararası hukuka aykırı göründüğünü düşünüyor. Norveç'te yaşayan bazı Kübalılar ise saldırıyı değişim için ilk adım olarak görüyor.",
+      "no": "USA har angrepet Cuba. Amerikanske fly bombet havnen i Havanna mandag morgen, norsk tid. President Trump sier at det var droner og missiler der. Cubas president sier at én person ble skadet. Han mener at angrepet er ulovlig. Russland og Kina kritiserer også USA. Trump sier at han ikke planlegger flere angrep nå. Men han advarer Cuba mot å svare.",
+      "ord": [
+        {
+          "no": "angripe",
+          "klasse": "verb",
+          "tr": "saldırmak",
+          "setning": "– Cuba har verken anskaffet eller utviklet offensive våpen for å angripe amerikansk territorium, og vil heller ikke gjøre det i fremtiden, skriver Díaz-Canel.",
+          "form": "angripe",
+          "setning_tr": "Díaz-Canel, «Küba, Amerikan topraklarına saldırmak için saldırı silahı ne aldı ne de geliştirdi; gelecekte de bunu yapmayacak» diye yazıyor."
+        },
+        {
+          "no": "folkerett",
+          "klasse": "subst",
+          "tr": "uluslararası hukuk",
+          "setning": "Han sier angrepet er et brudd på folkeretten.",
+          "form": "folkeretten",
+          "setning_tr": "Saldırının uluslararası hukukun ihlali olduğunu söylüyor.",
+          "kjonn": "en"
+        },
+        {
+          "no": "utelukke",
+          "klasse": "verb",
+          "tr": "ihtimal dışı saymak, dışlamak",
+          "setning": "– Vi kan ikke utelukke at det skjer noe mer.",
+          "form": "utelukke",
+          "setning_tr": "«Bir şeylerin daha olabileceğini ihtimal dışı sayamayız.»"
+        },
+        {
+          "no": "havn",
+          "klasse": "subst",
+          "tr": "liman",
+          "setning": "En folkemengde har møtt opp utenfor Havanna havn.",
+          "form": "havn",
+          "setning_tr": "Havana limanının önünde bir kalabalık toplandı.",
+          "kjonn": "en"
+        }
+      ],
+      "kilde": {
+        "navn": "NRK",
+        "url": "https://www.nrk.no/artikkel/usa-har-angrepet-cuba-1537042",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "ABD, Havana'da neresini hedef aldı?",
+        "svar": [
+          "Havalimanını",
+          "Limandaki askeri tesisleri",
+          "Başkanlık sarayını"
+        ],
+        "riktig": 1
+      },
+      "ilgili": [
+        "2026-12-27-cuba-overgir",
+        "2026-12-25-trump-cuba"
+      ],
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Cranes_in_Havana_Bay_%2842205125872%29.jpg/960px-Cranes_in_Havana_Bay_%2842205125872%29.jpg",
+        "kreditt": "kuhnmi",
+        "lisens": "CC BY 2.0",
+        "lisens_url": "https://creativecommons.org/licenses/by/2.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Cranes_in_Havana_Bay_(42205125872).jpg",
+        "alt": "Havana Körfezi'nde gün doğarken vinçler ve gemiler (arşiv)"
+      },
+      "publisert": "2026-12-28T08:11:41+01:00",
+      "eklendi": "2026-12-28T12:33:07+01:00"
+    },
+    {
+      "id": "2026-12-28-danskebaaten-vind",
+      "seksjon": "agder",
+      "tema": "vaer",
+      "yer": [
+        "kristiansand"
+      ],
+      "tittel_tr": "Kristiansand–Danimarka feribotuna fırtına engeli: Bugün hangi seferler iptal?",
+      "tittel_no": "Sterk vind stopper ferger til Danmark",
+      "tr": "Skagerrak'ta rüzgâr sert, feribotlar limanda. Color Line, bugün Kristiansand'dan 16.30'da ve Hirtshals'tan 20.40'ta kalkacak SuperSpeed seferlerini iptal etti. Sabah gemisi ise rüzgâr artmadan, bir saat erken, 07.00'de yola çıktı.\n\nFjord Line, Hirtshals–Kristiansand seferini öne aldı: Aust Agder Blad'a göre gemi 16.15 yerine 09.30'da kalkıyor ve 13.25'te Kristiansand'a varıyor. Şirketin Kristiansand'dan 14.30'da kalkacak seferi, NRK'nin listesine göre iptal. Larvik–Hirtshals hattında da öğleden sonraki ve akşamki seferler yapılmıyor.\n\nMeteoroloji sarı uyarı verdi. Skagerrak'ta rüzgârın anlık hızı saniyede 22–23 metreye çıkabilir; küçük tekneyle denize açılmak tehlikeli. Yolculuğu olanların Color Line ve Fjord Line'ın güncel duyurularını izlemesi öneriliyor.",
+      "bakgrunn": "Kristiansand–Hirtshals, Agder'i Danimarka'ya ve oradan Avrupa'ya bağlayan ana feribot hattı. Norveç'te hava uyarılarının üç rengi var: Sarı «dikkatli ol», turuncu «ciddi», kırmızı «olağanüstü tehlikeli» demek.",
+      "no": "Det blåser mye på Sørlandet i dag. Derfor går det færre ferger mellom Kristiansand og Hirtshals i Danmark. Color Line har avlyst turen klokka 16.30 fra Kristiansand. Turen tilbake klokka 20.40 er også avlyst. Morgenturen gikk en time tidligere enn vanlig. Meteorologene har sendt ut gult farevarsel. Det kan være farlig å være ute i småbåt.",
+      "ord": [
+        {
+          "no": "avgang",
+          "klasse": "subst",
+          "tr": "kalkış, sefer",
+          "setning": "Flere avganger er innstilt mandag.",
+          "form": "avganger",
+          "setning_tr": "Pazartesi birkaç sefer iptal edildi.",
+          "kjonn": "en"
+        },
+        {
+          "no": "kansellere",
+          "klasse": "verb",
+          "tr": "iptal etmek",
+          "setning": "Både Colorline og Fjordline har kansellert seilinger mellom Kristiansand og Hirtshals.",
+          "form": "kansellert",
+          "setning_tr": "Hem Color Line hem Fjord Line, Kristiansand–Hirtshals arasındaki seferleri iptal etti."
+        },
+        {
+          "no": "bølge",
+          "klasse": "subst",
+          "tr": "dalga",
+          "setning": "Det vil ifølge Yr føre til middels høye bølger og at sjøen «bygger seg opp».",
+          "form": "bølger",
+          "setning_tr": "Yr'e göre bu, orta yükseklikte dalgalara ve denizin «kabarmasına» yol açacak.",
+          "kjonn": "en"
+        }
+      ],
+      "kilde": {
+        "navn": "NRK Agder",
+        "url": "https://www.nrk.no/artikkel/danskebaten-innstilt-pa-grunn-av-uvar-1537039",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Color Line sabah gemisini neden bir saat erken kaldırdı?",
+        "svar": [
+          "Yolcu çok olduğu için",
+          "Rüzgâr artmadan geçmek için",
+          "Danimarka'da saat farklı olduğu için"
+        ],
+        "riktig": 1
+      },
+      "ilgili": [
+        "2026-12-28-glatt-ostre-agder",
+        "2026-12-22-superspeed-kristiansand"
+      ],
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/SuperSpeed%2C_Kristiansand_2008.jpg/960px-SuperSpeed%2C_Kristiansand_2008.jpg",
+        "kreditt": "Color Line from Oslo, Norway",
+        "lisens": "CC BY-SA 2.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "side": "https://commons.wikimedia.org/wiki/File:SuperSpeed,_Kristiansand_2008.jpg",
+        "alt": "Color Line'ın SuperSpeed feribotu, Kristiansand (2008)"
+      },
+      "publisert": "2026-12-28T08:19:34+01:00",
+      "eklendi": "2026-12-28T12:33:07+01:00"
+    },
+    {
+      "id": "2026-12-28-perlemorskyer",
+      "seksjon": "agder",
+      "tema": "natur",
+      "yer": [
+        "agder",
+        "arendal",
+        "grimstad",
+        "kristiansand",
+        "lillesand"
+      ],
+      "konular": [
+        "eglence"
+      ],
+      "tittel_tr": "Bu sabah gökyüzüne kim sedef sürdü? Sørlandet'te nadir bulutlar",
+      "tittel_no": "Perlemorskyer over Sørlandet",
+      "tr": "Bu sabah Sørlandet'te kahvesini alıp pencereye giden, ikinci kez baktı: Gökyüzünde pembe, yeşil ve mavi parlayan bulutlar vardı. Filtre değil, «perlemorskyer», yani sedef bulutları.\n\nAgderposten ve Fædrelandsvennen okurlardan fotoğraf istedi, kareler yağdı: Arendal'da Tromøya ve Eydehavn'dan, Grimstad'da Fevik'ten, Lillesand, Birkeland, Vennesla ve Kristiansand'dan. Fevik'ten yazan bir okurun yorumu kısaydı: Yılbaşı gecesi bu gökyüzüyle yarışamaz. Havai fişekler duymasın.\n\nRenklerin sırrı buz: Bu bulutlar minik buz kristallerinden oluşuyor. Güneş ışığı kristallerin arasından geçerken yön değiştiriyor ve gökkuşağının renkleri ortaya çıkıyor.",
+      "bakgrunn": "Sıradan bulutlar bize yakın dururken, sedef bulutları çok daha yukarıda, stratosfer denen katmanda oluşur. Adını, midye kabuğunun içindeki parlak sedeften («perlemor») alır.",
+      "no": "Mandag morgen så mange på Sørlandet opp på himmelen. Der var det skyer i rosa, grønt og blått. De heter perlemorskyer. Skyene ligger veldig høyt oppe og er laget av små iskrystaller. Når sola skinner gjennom isen, ser vi mange farger. Folk i Arendal, Fevik og Kristiansand sendte bilder til avisene.",
+      "ord": [
+        {
+          "no": "sky",
+          "klasse": "subst",
+          "tr": "bulut",
+          "setning": "Det er ikke så lett å se på bildet, men skyene har flere av regnbuens farger i seg.",
+          "form": "skyene",
+          "setning_tr": "Fotoğrafta görmek pek kolay değil ama bulutlarda gökkuşağının birçok rengi var.",
+          "kjonn": "en"
+        },
+        {
+          "no": "oppstå",
+          "klasse": "verb",
+          "tr": "ortaya çıkmak, oluşmak",
+          "setning": "De flotte fargene oppstår ved at solstrålene avbøyes når de går gjennom iskrystallene i skyene, ifølge Store norske leksikon.",
+          "form": "oppstår",
+          "setning_tr": "Store norske leksikon'a göre bu güzel renkler, güneş ışınlarının bulutlardaki buz kristallerinden geçerken sapmasıyla oluşuyor."
+        },
+        {
+          "no": "himmel",
+          "klasse": "subst",
+          "tr": "gökyüzü",
+          "setning": "Perlemorskyer preger himmelen på Sørlandet mandag.",
+          "form": "himmelen",
+          "setning_tr": "Pazartesi günü Sørlandet'te gökyüzüne sedef bulutları damga vuruyor.",
+          "kjonn": "en"
+        }
+      ],
+      "kilde": {
+        "navn": "Agderposten",
+        "url": "https://www.agderposten.no/nyheter/n/KLpgOy/se-opp-paa-himmelen",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Sedef bulutları neyden oluşur?",
+        "svar": [
+          "Buz kristallerinden",
+          "Tozdan",
+          "Dumandan"
+        ],
+        "riktig": 0
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Perlemorskyer_over_Tysnes_22._desember_2023.jpg/960px-Perlemorskyer_over_Tysnes_22._desember_2023.jpg",
+        "kreditt": "Christoffer Hjeltnes Støle",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Perlemorskyer_over_Tysnes_22._desember_2023.jpg",
+        "alt": "Tysnes üzerinde sedef bulutları, 22 Aralık 2023 (arşiv)"
+      },
+      "publisert": "2026-12-28T09:08:20+01:00",
+      "eklendi": "2026-12-28T12:33:07+01:00"
+    },
+    {
+      "id": "2026-12-28-uhentede-pakker",
+      "seksjon": "agder",
+      "tema": "samfunn",
+      "yer": [
+        "agder"
+      ],
+      "tittel_tr": "Agder'de 7.587 paket sahibini bekliyor: Teslim alma süresini kaçırma",
+      "tittel_no": "Over 7000 pakker venter i Agder",
+      "tr": "Noel bitti ama Posten'in raflarında hâlâ 144.299 paket duruyor. Bunların 7.587'si Agder'de. Geçen yıl aynı dönemde bekleyen paket sayısı 111.000'in biraz üzerindeydi, 2023'te ise yaklaşık 65.500'dü.\n\nPosten bunu internet alışverişinin artmasına bağlıyor: Noel öncesinde haftada 2,5 milyondan fazla paket dağıtıldı, bu bir rekor.\n\nPaket normalde markette (Post i butikk) 7 gün, paket dolabında (pakkeboks) 4 gün bekliyor. Süre çoğu zaman ücretsiz uzatılabiliyor: markette 14, dolapta 7 güne kadar. Bazı göndericiler uzatmaya izin vermiyor. Paketin gelip gelmediği Posten uygulamasında görünüyor. Dolaplar günün her saati açık; marketteki posta noktaları da market açık olduğu sürece hizmet veriyor.",
+      "bakgrunn": "Norveç'te paketler çoğunlukla marketlerdeki posta noktalarından ya da sokaktaki dolaplardan alınıyor. Kaybolan hediyeler için Posten'in internet sayfasında «Juledetektiv» (Noel dedektifi) bölümü var.",
+      "no": "Posten har mange pakker som ingen har hentet. I hele Norge er det 144.299 pakker. I Agder er det 7587. Du har vanligvis sju dager på å hente en pakke i butikken. I en pakkeboks har du fire dager. Ofte kan du få lengre tid gratis. I Posten-appen kan du se om du har en pakke.",
+      "ord": [
+        {
+          "no": "hente",
+          "klasse": "verb",
+          "tr": "almak, gidip almak",
+          "setning": "For Agders del, er det 7.587 pakker som ikke er blitt hentet, ifølge Postens oversikt.",
+          "form": "hentet",
+          "setning_tr": "Posten'in listesine göre Agder'de 7.587 paket teslim alınmamış."
+        },
+        {
+          "no": "hentefrist",
+          "klasse": "subst",
+          "tr": "teslim alma süresi",
+          "setning": "Hentefristen er normalt sju dager i post i butikk og fire dager for pakkeboks.",
+          "form": "Hentefristen",
+          "setning_tr": "Teslim alma süresi normalde marketteki posta noktasında yedi, paket dolabında dört gündür.",
+          "kjonn": "en"
+        },
+        {
+          "no": "forlenge",
+          "klasse": "verb",
+          "tr": "uzatmak",
+          "setning": "Fristen kan forlenges, men enkelte avsendere tillater ikke dette.",
+          "form": "forlenges",
+          "setning_tr": "Süre uzatılabilir ama bazı göndericiler buna izin vermiyor."
+        },
+        {
+          "no": "avsender",
+          "klasse": "subst",
+          "tr": "gönderen, gönderici",
+          "setning": "Fristen kan forlenges, men enkelte avsendere tillater ikke dette.",
+          "form": "avsendere",
+          "setning_tr": "Süre uzatılabilir ama bazı göndericiler buna izin vermiyor.",
+          "kjonn": "en"
+        }
+      ],
+      "kilde": {
+        "navn": "Agderposten / NTB",
+        "url": "https://www.agderposten.no/nyheter/n/1v7ARW/nesten-145-000-pakker-er-ikke-hentet-hos-posten",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Bir paket, paket dolabında (pakkeboks) normalde kaç gün bekler?",
+        "svar": [
+          "2 gün",
+          "4 gün",
+          "14 gün"
+        ],
+        "riktig": 1
+      },
+      "ilgili": [
+        "2026-12-28-bytte-gave"
+      ],
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Pakkeboks_B%C3%B8lerlia_21._mars_2024.jpg/960px-Pakkeboks_B%C3%B8lerlia_21._mars_2024.jpg",
+        "kreditt": "Kjetil Ree",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Pakkeboks_B%C3%B8lerlia_21._mars_2024.jpg",
+        "alt": "Posten'in paket dolapları (pakkeboks), 2024 (arşiv)"
+      },
+      "publisert": "2026-12-28T11:10:03+01:00",
+      "eklendi": "2026-12-28T12:33:07+01:00"
+    },
+    {
+      "id": "2026-12-28-fjelloverganger-stengt",
+      "seksjon": "norge",
+      "tema": "trafikk",
+      "nynorsk": true,
+      "tittel_tr": "Dağ yollarında kar fırtınası: Hardangervidda otomobillere kapalı",
+      "tittel_no": "Riksvei 7 over Hardangervidda er stengt for personbiler",
+      "tr": "Doğu ile batı arasında araba kullanmak için bugün romjul'un en kötü günü. Öğleden önceki duruma göre Hardangervidda'dan geçen Rv. 7 yolu otomobillere tamamen kapalı. Yalnızca 7,5 tondan ağır araçlar, kar küreme aracının arkasında konvoy hâlinde geçebiliyor.\n\nHaukelifjell'de de (E134) hava kötüleşirse dağın tamamında konvoy başlayabilir. Trafik merkezine göre sürücüler uyarıları dinlemiş görünüyor, şimdilik uzun kuyruk yok.\n\nKar savrulmasına karşı sarı uyarı yarın saat 16.00'ya kadar geçerli; rüzgâr ancak ondan sonra hafifleyecek. Yılbaşı gecesinden itibaren daha soğuk ama yağışsız bir hava bekleniyor.",
+      "bakgrunn": "Konvoyda («kolonnekjøring») araçlar bariyerde toplanır ve kar küreme aracının arkasında birlikte geçer; beklemek saatler sürebilir. Yolların güncel durumu Statens vegvesen'in sitesinde ve 175 numaralı telefonda öğrenilebiliyor.",
+      "no": "Det er dårlig vær på fjellet i dag. Det blåser mye, og det snør. Riksvei 7 over Hardangervidda er stengt for personbiler. Bare store biler kan kjøre, og de må kjøre i kolonne. Farevarselet gjelder til tirsdag klokka 16. Etter det blir været bedre. På nyttårsaften blir det kaldere, men uten snø og regn.",
+      "ord": [
+        {
+          "no": "stenge (nyn. stengje)",
+          "klasse": "verb",
+          "tr": "kapatmak",
+          "setning": "Der er det heilt stengt for personbilar.",
+          "form": "stengt",
+          "setning_tr": "Orası otomobillere tamamen kapalı."
+        },
+        {
+          "no": "snøfokk",
+          "klasse": "subst",
+          "tr": "kar savrulması, tipi",
+          "setning": "I dag er det nemleg kraftig snøfokk på fleire fjellovergangar grunna sterk vind og snø.",
+          "form": "snøfokk",
+          "setning_tr": "Bugün sert rüzgâr ve kar yüzünden birçok dağ geçidinde kuvvetli kar savrulması var.",
+          "kjonn": "et"
+        },
+        {
+          "no": "råd",
+          "klasse": "subst",
+          "tr": "tavsiye, öğüt",
+          "setning": "– Det verkar som om folk har lytta til råda frå meteorologen om at måndag ikkje var dagen å køyra over fjellet, seier Hansen.",
+          "form": "råda",
+          "setning_tr": "Hansen, «İnsanlar meteoroloğun, pazartesinin dağdan geçilecek gün olmadığı yönündeki tavsiyelerini dinlemiş görünüyor» diyor.",
+          "kjonn": "et"
+        }
+      ],
+      "kilde": {
+        "navn": "NRK",
+        "url": "https://www.nrk.no/artikkel/juletrafikken-over-fjellet-her-er-det-heilt-stengt-1537052",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Bugün Hardangervidda yolundan kimler geçebiliyor?",
+        "svar": [
+          "Yalnızca konvoydaki 7,5 tondan ağır araçlar",
+          "Bütün otomobiller",
+          "Yalnızca otobüsler"
+        ],
+        "riktig": 0
+      },
+      "ilgili": [
+        "2026-12-26-vaer-romjul",
+        "2026-12-28-glatt-ostre-agder"
+      ],
+      "galeri": "vaer-sno-01",
+      "publisert": "2026-12-28T10:46:02+01:00",
+      "eklendi": "2026-12-28T12:33:07+01:00"
+    },
+    {
+      "id": "2026-12-28-uke-53",
+      "seksjon": "norge",
+      "tema": "samfunn",
+      "konular": [
+        "eglence"
+      ],
+      "tittel_tr": "Bu hafta 53. hafta: Takvimdeki fazlalığın suçlusu perşembe",
+      "tittel_no": "Hvorfor har vi uke 53 i år?",
+      "tr": "Norveçliler randevuyu tarihle değil hafta numarasıyla verir: «Uke 7'de görüşelim.» Peki bir yılda 52 hafta varsa, bu hafta takvimde neden 53 yazıyor?\n\nStandard Norge'ye göre bütün mesele perşembe. Hafta pazartesi başlar ve ortasındaki perşembe hangi yıldaysa o yıla yazılır. 2026 perşembe günü başladı, perşembe günü de bitiyor; yani bu yıl 53 perşembe var. Diğer günler 52'de kaldı.\n\nSonuç: 1 Ocak Cuma yeni yıl ama hâlâ «uke 53». 1. hafta ancak 4 Ocak Pazartesi başlıyor. Yılbaşı kararlarını «1. haftadan itibaren» diye verenlere üç gün ikramiye. Bu durum en son altı yıl önce yaşandı, bir dahaki de altı yıl sonra.",
+      "bakgrunn": "Norveç'te okul tatilleri, iş izinleri ve toplantılar çoğu zaman hafta numarasıyla konuşulur: Agder'de kış tatili (vinterferie) «uke 8» gibi. Telefon takviminin ayarlarında hafta numaralarını açmak işe yarar.",
+      "no": "Et år har vanligvis 52 uker. Men 2026 har 53 uker. Grunnen er torsdagen. En uke hører til det året som har torsdagen. I år er det 53 torsdager. Nyttårsaften er også en torsdag. Derfor starter uke 1 først mandag 4. januar.",
+      "ord": [
+        {
+          "no": "tilhøre",
+          "klasse": "verb",
+          "tr": "ait olmak",
+          "setning": "Dermed tilhører hele uka 2026, og uke 1 i 2027 starter først mandag 4. januar.",
+          "form": "tilhører",
+          "setning_tr": "Böylece haftanın tamamı 2026'ya ait oluyor ve 2027'nin 1. haftası ancak 4 Ocak Pazartesi başlıyor."
+        },
+        {
+          "no": "uke",
+          "klasse": "subst",
+          "tr": "hafta",
+          "setning": "Et år har 52 uker, har vi lært.",
+          "form": "uker",
+          "setning_tr": "Bir yılda 52 hafta olduğunu öğrendik.",
+          "kjonn": "en"
+        },
+        {
+          "no": "hemmelighet",
+          "klasse": "subst",
+          "tr": "sır",
+          "setning": "– Hemmeligheten ligger i torsdagen.",
+          "form": "Hemmeligheten",
+          "setning_tr": "«İşin sırrı perşembede.»",
+          "kjonn": "en"
+        }
+      ],
+      "kilde": {
+        "navn": "VG / NTB",
+        "url": "https://www.vg.no/nyheter/i/KLpxl5/derfor-har-vi-53-uker-i-aar",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Bir haftanın hangi yıla ait olduğunu hangi gün belirler?",
+        "svar": [
+          "Pazartesi",
+          "Perşembe",
+          "Pazar"
+        ],
+        "riktig": 1
+      },
+      "publisert": "2026-12-28T11:51:30+01:00",
+      "eklendi": "2026-12-28T12:33:07+01:00"
+    },
+    {
+      "id": "2026-12-28-smykker-finn",
+      "seksjon": "norge",
+      "tema": "okonomi",
+      "tittel_tr": "Finn'den mücevher alırken dikkat: 3000 kron ödedi, ucuz bir kopya geldi",
+      "tittel_no": "Pass på når du kjøper smykker på Finn",
+      "tr": "NRK, Finn.no'da kim olduğunu söylemeden toplamı 1 milyon kronu bulan mücevher satan kişiler buldu. Satıcılar mücevherlerin gerçek olduğunu ve kendilerine ait olduğunu belgeleyemiyor. «Elin» adıyla konuşan bir kadın, Danimarkalı Ole Lynggaard markası sandığı küpelere Vipps'le 3000 kron ödedi, eline ucuz bir kopya geçti. Satıcı, ilanda «Ole Lynggaard tarzı» yazdığını savundu. Elin, avukata ve Forbrukerrådet'e gideceğini söyleyince parasını geri alabildi.\n\nKuyumcu zinciri David-Andersen'in yöneticisi Inge Nygaard'a göre fiş ve imzalı, kaşeli sertifika yoksa mücevheri sigortalatmak zorlaşıyor. Mücevher çalıntı çıkarsa gerçek sahibine geri veriliyor ve alıcı parasını kaybedebiliyor. Yurt dışından getirilip vergisi ödenmemişse yüzde 25'lik KDV de alıcıya kalabiliyor.\n\nFinn'in sahibi Vend'in önerisi: Ürünü görmeden Vipps ya da havaleyle ödeme yapma, «Fiks ferdig» ile al; belge ve daha çok fotoğraf iste. Şüpheli ilan Finn'e bildirilebiliyor.",
+      "bakgrunn": "Finn, Norveç'in en büyük ikinci el alışveriş sitesi. «Fiks ferdig» ile alıcı, ürünü inceleyip onayladıktan sonra ödeme satıcıya geçiyor. Dolandırılanlara polise ve Finn'e haber vermeleri öneriliyor.",
+      "no": "Noen selger dyre smykker på Finn uten å vise kvittering. «Elin» betalte 3000 kroner for øredobber. Hun trodde de var ekte, men hun fikk en billig kopi. Til slutt fikk hun pengene tilbake. Finn sier at du ikke bør betale med Vipps før du har fått varen. Bruk heller Fiks ferdig. Be også om kvittering og flere bilder.",
+      "ord": [
+        {
+          "no": "ekte",
+          "klasse": "adj",
+          "tr": "gerçek, sahte olmayan",
+          "setning": "Elin kunne lett fastslå at øredobbene ikke var ekte Ole Lynggaard, fordi hun hadde et halssmykke med anheng av samme design.",
+          "form": "ekte",
+          "setning_tr": "Elin'de aynı tasarımda bir kolye olduğu için, küpelerin gerçek Ole Lynggaard olmadığını kolayca anladı."
+        },
+        {
+          "no": "kvittering",
+          "klasse": "subst",
+          "tr": "fiş, makbuz",
+          "setning": "– Ved gave kan giver hente ut kvitteringen.",
+          "form": "kvitteringen",
+          "setning_tr": "«Hediyeyse, fişi hediyeyi veren alabilir.»",
+          "kjonn": "en"
+        },
+        {
+          "no": "undersøke",
+          "klasse": "verb",
+          "tr": "incelemek, araştırmak",
+          "setning": "Bruk Fiks ferdig-funksjonen i Finn, da kan du undersøke varen og godkjenne den før betaling.",
+          "form": "undersøke",
+          "setning_tr": "Finn'deki Fiks ferdig özelliğini kullan; o zaman ürünü inceleyip ödemeden önce onaylayabilirsin."
+        },
+        {
+          "no": "smykke",
+          "klasse": "subst",
+          "tr": "takı, mücevher",
+          "setning": "Hvis smykket er stjålet mister kjøper alt.",
+          "form": "smykket",
+          "setning_tr": "Mücevher çalıntıysa alıcı her şeyi kaybeder.",
+          "kjonn": "et"
+        }
+      ],
+      "kilde": {
+        "navn": "NRK",
+        "url": "https://www.nrk.no/artikkel/advarer-mot-useriose-smykkeselgere-pa-finn-1536053",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Finn'de «Fiks ferdig» alıcıya ne sağlıyor?",
+        "svar": [
+          "Bedava kargo",
+          "Ürünü inceleyip sonra ödemeyi onaylama",
+          "Yüzde 25 indirim"
+        ],
+        "riktig": 1
+      },
+      "ilgili": [
+        "2026-12-26-sms-svindel"
+      ],
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Arabesque_-_gold_and_kyanite_earrings%2C_cropped.jpg/960px-Arabesque_-_gold_and_kyanite_earrings%2C_cropped.jpg",
+        "kreditt": "W.carter",
+        "lisens": "CC BY 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Arabesque_-_gold_and_kyanite_earrings,_cropped.jpg",
+        "alt": "Altın renkli, mavi taşlı bir çift küpe (arşiv)"
+      },
+      "publisert": "2026-12-28T06:59:21+01:00",
+      "eklendi": "2026-12-28T12:33:07+01:00"
+    },
+    {
+      "id": "2026-12-28-foflekkreft-studie",
+      "seksjon": "norge",
+      "tema": "helse",
+      "tittel_tr": "Cilt kanserine Norveç'ten yeni ilaç: Küçük çalışmada umut veren ilk sonuçlar",
+      "tittel_no": "Ny norsk medisin mot føflekkreft",
+      "tr": "Oslo'daki Radiumhospitalet'te, ben kanserine (føflekkreft) karşı Norveç'te geliştirilen yeni bir ilaç deneniyor. İlaç doğrudan tümöre iğneyle veriliyor, yanında bağışıklık tedavisi uygulanıyor. Amaç, tümör ameliyatla alınmadan önce vücuda kanser hücrelerini tanımayı öğretmek.\n\nÇalışmadaki on hastanın altısında, ameliyatla alınan dokuda canlı kanser hücresi bulunmadı. Bugünkü tedavide bu oran genelde yüzde 40'a yakın. Hastalardan Jan-Petter Moe (60), ocak ayında kanserden kurtulduğunu öğrendi ve hastalığı şimdiye kadar geri gelmedi.\n\nAraştırmacılar temkinli: Çalışma küçük, karşılaştırma grubu yok ve sonuçlar ilk sonuçlar. Kanser yine de geri gelebilir. 2027'nin sonuna doğru birkaç yüz hastayla uluslararası bir çalışma başlatılması planlanıyor. İlacın onay başvurusu ancak ondan sonra gündeme gelebilir.",
+      "bakgrunn": "Norveç, ben kanserinin dünyada en sık görüldüğü ülkelerden biri. Bir benin şekli, rengi ya da büyüklüğü değişirse aile hekimine (fastlege) göstermek gerekiyor; Moe da ilk kanserini, karnındaki benin şekli değişince fark etmişti.",
+      "no": "Norske forskere tester en ny medisin mot føflekkreft. Legene setter medisinen rett inn i svulsten. Pasientene får også immunterapi. Hos seks av ti pasienter fant legene ingen levende kreftceller etterpå. Men studien er liten, og resultatene er foreløpige. Forskerne vil nå teste medisinen på flere hundre pasienter.",
+      "ord": [
+        {
+          "no": "føflekkreft",
+          "klasse": "subst",
+          "tr": "ben kanseri, melanom",
+          "setning": "Norge er blant landene i verden med høyest forekomst av føflekkreft.",
+          "form": "føflekkreft",
+          "setning_tr": "Norveç, ben kanserinin dünyada en sık görüldüğü ülkeler arasında.",
+          "kjonn": "en"
+        },
+        {
+          "no": "foreløpig",
+          "klasse": "adj",
+          "tr": "geçici, şimdilik kesin olmayan",
+          "setning": "Resultatene er foreløpige, og behandlingen skal testes på flere hundre pasienter.",
+          "form": "foreløpige",
+          "setning_tr": "Sonuçlar henüz kesin değil ve tedavi birkaç yüz hastada denenecek."
+        },
+        {
+          "no": "svulst",
+          "klasse": "subst",
+          "tr": "tümör",
+          "setning": "Jeg følte at svulsten ble mindre for hver uke.",
+          "form": "svulsten",
+          "setning_tr": "Tümörün her hafta küçüldüğünü hissediyordum.",
+          "kjonn": "en"
+        },
+        {
+          "no": "oppdage",
+          "klasse": "verb",
+          "tr": "fark etmek, keşfetmek",
+          "setning": "I februar 2021 oppdaget Moe at en føflekk på magen hadde endret form.",
+          "form": "oppdaget",
+          "setning_tr": "Moe, Şubat 2021'de karnındaki bir benin şeklinin değiştiğini fark etti."
+        }
+      ],
+      "kilde": {
+        "navn": "VG",
+        "url": "https://www.vg.no/nyheter/i/R1ym35/norsk-kreftforskning-kan-endre-behandlingen-av-foeflekkreft",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Yeni ilaç hastaya nasıl veriliyor?",
+        "svar": [
+          "Hap olarak",
+          "Doğrudan tümöre iğneyle",
+          "Krem olarak"
+        ],
+        "riktig": 1
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Radiumhospitalet02.JPG/960px-Radiumhospitalet02.JPG",
+        "kreditt": "Ahhh25",
+        "lisens": "CC BY-SA 3.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Radiumhospitalet02.JPG",
+        "alt": "Oslo'daki Radiumhospitalet'in binalarından biri (arşiv)"
+      },
+      "publisert": "2026-12-28T05:41:22+01:00",
+      "eklendi": "2026-12-28T12:33:07+01:00"
     }
   ]
 }
