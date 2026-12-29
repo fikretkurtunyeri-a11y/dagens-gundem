@@ -1,6 +1,350 @@
 {
- "oppdatert": "2026-12-28T18:51:55+01:00",
+ "oppdatert": "2026-12-29T06:36:03+01:00",
  "haberler": [
+  {
+   "id": "2026-12-29-endringer-2027",
+   "seksjon": "norge",
+   "tema": "rett",
+   "tittel_tr": "1 Ocak'ta neler değişiyor? Vergi, pasaport, iş kazası, NAV ve konut",
+   "tittel_no": "Dette er nytt fra 1. januar 2027",
+   "publisert": "2026-12-29T06:30:00+01:00",
+   "eklendi": "2026-12-29T06:36:03+01:00",
+   "dato": "2026-12-29",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Norwegian_Passport_Specimen.jpg/960px-Norwegian_Passport_Specimen.jpg",
+    "kreditt": "Government of Norway",
+    "lisens": "Public domain",
+    "lisens_url": "https://commons.wikimedia.org/wiki/File:Norwegian_Passport_Specimen.jpg",
+    "side": "https://commons.wikimedia.org/wiki/File:Norwegian_Passport_Specimen.jpg",
+    "alt": "Norveç pasaportunun resmî örnek sayfası"
+   },
+   "konular": [
+    "hak"
+   ],
+   "ilgili": [
+    "2026-12-23-nav-satser",
+    "2026-12-28-elbil-rekord",
+    "2026-12-26-ema-familie"
+   ],
+   "dosya": 5
+  },
+  {
+   "id": "2026-12-29-grenstol-tvedestrand",
+   "seksjon": "agder",
+   "tema": "trafikk",
+   "tittel_tr": "Tvedestrand: Araba yoldan çıkıp aydınlatma direğini devirdi, sürücünün ehliyetine el kondu",
+   "tittel_no": "Bil kjørte ut av veien ved Grenstøl",
+   "publisert": "2026-12-29T05:47:00+01:00",
+   "eklendi": "2026-12-29T06:36:03+01:00",
+   "dato": "2026-12-29",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Tvedestrand2019a.jpg/960px-Tvedestrand2019a.jpg",
+    "kreditt": "Karl Ragnar Gjertsen Krg",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Tvedestrand2019a.jpg",
+    "alt": "Tvedestrand, Tjenna gölü kıyısı"
+   },
+   "yer": [
+    "tvedestrand"
+   ],
+   "ilgili": [
+    "2026-12-28-promille-tvedestrand",
+    "2026-12-28-rus-ulykker"
+   ]
+  },
+  {
+   "id": "2026-12-29-cuba-fn",
+   "seksjon": "verden",
+   "tema": "krig",
+   "tittel_tr": "Küba lideri: «Karşılık vermeye hazırız.» BM Güvenlik Konseyi bugün acil toplanıyor",
+   "tittel_no": "FNs sikkerhetsråd møtes om Cuba",
+   "publisert": "2026-12-29T05:43:55+01:00",
+   "eklendi": "2026-12-29T06:36:03+01:00",
+   "dato": "2026-12-29",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Cranes_in_Havana_Bay_%2842205125872%29.jpg/960px-Cranes_in_Havana_Bay_%2842205125872%29.jpg",
+    "kreditt": "kuhnmi",
+    "lisens": "CC BY 2.0",
+    "lisens_url": "https://creativecommons.org/licenses/by/2.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Cranes_in_Havana_Bay_(42205125872).jpg",
+    "alt": "Havana körfezinde liman vinçleri"
+   },
+   "ilgili": [
+    "2026-12-28-usa-angrep-cuba",
+    "2026-12-28-cuba-bryter-usa"
+   ]
+  },
+  {
+   "id": "2026-12-29-sjakknotter-ostmoe",
+   "seksjon": "agder",
+   "tema": "kultur",
+   "tittel_tr": "Bebek arabası iterken satranç bulmacası: Kristiansandlı Geir Sune bazen birine yıllarını veriyor",
+   "tittel_no": "Han lager sjakknøtter for NRK",
+   "publisert": "2026-12-29T05:21:54+01:00",
+   "eklendi": "2026-12-29T06:36:03+01:00",
+   "dato": "2026-12-29",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Aa_wooden_chessmen.jpg/960px-Aa_wooden_chessmen.jpg",
+    "kreditt": "Anthony Appleyard (talk)",
+    "lisens": "Public domain",
+    "lisens_url": "https://commons.wikimedia.org/wiki/File:Aa_wooden_chessmen.jpg",
+    "side": "https://commons.wikimedia.org/wiki/File:Aa_wooden_chessmen.jpg",
+    "alt": "Ahşap satranç taşları"
+   },
+   "yer": [
+    "kristiansand"
+   ],
+   "konular": [
+    "eglence"
+   ],
+   "ilgili": [
+    "2026-12-27-drone-sjakk"
+   ]
+  },
+  {
+   "id": "2026-12-29-bla-kors-barn",
+   "seksjon": "norge",
+   "tema": "samfunn",
+   "tittel_tr": "Noel'de evde yalnız kalan çocuklar: 250 kadarı Blå Kors'a yazdı",
+   "tittel_no": "Barn og unge føler seg forlatt i jula",
+   "publisert": "2026-12-29T05:12:01+01:00",
+   "eklendi": "2026-12-29T06:36:03+01:00",
+   "dato": "2026-12-29",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Earth_Hour_2010_%284468419282%29.jpg/960px-Earth_Hour_2010_%284468419282%29.jpg",
+    "kreditt": "Jesro Christoffer Cena from Sperrebotn, Norway",
+    "lisens": "CC BY 2.0",
+    "lisens_url": "https://creativecommons.org/licenses/by/2.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Earth_Hour_2010_(4468419282).jpg",
+    "alt": "Mum ışığında bir masa"
+   }
+  },
+  {
+   "id": "2026-12-29-lady-nancy-arendal",
+   "seksjon": "agder",
+   "tema": "samfunn",
+   "tittel_tr": "1940'ta Arendal'dan kaçıran yelkenli İngiltere'de bir depoda: Sahibi geri vermeye açık",
+   "tittel_no": "Flukten fra Arendal i 1940: Båten kan komme hjem",
+   "publisert": "2026-12-29T04:00:00+01:00",
+   "eklendi": "2026-12-29T06:36:03+01:00",
+   "dato": "2026-12-29",
+   "abonnement": true,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Arendal_Gamle_R%C3%A5dhus_b.JPG/960px-Arendal_Gamle_R%C3%A5dhus_b.JPG",
+    "kreditt": "Karl Ragnar Gjertsen",
+    "lisens": "CC BY 2.5",
+    "lisens_url": "https://creativecommons.org/licenses/by/2.5",
+    "side": "https://commons.wikimedia.org/wiki/File:Arendal_Gamle_R%C3%A5dhus_b.JPG",
+    "alt": "Arendal'ın eski belediye binası, denizden"
+   },
+   "yer": [
+    "arendal"
+   ]
+  },
+  {
+   "id": "2026-12-29-leverkusen",
+   "seksjon": "verden",
+   "tema": "nyheter",
+   "tittel_tr": "Almanya'da apartman çöktü: İki ölü, en az on kayıp",
+   "tittel_no": "Boligblokk raste sammen i Leverkusen",
+   "publisert": "2026-12-29T01:31:56+01:00",
+   "eklendi": "2026-12-29T06:36:03+01:00",
+   "dato": "2026-12-29",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Wiesdorf_01.jpg/960px-Wiesdorf_01.jpg",
+    "kreditt": "Dave24",
+    "lisens": "CC BY-SA 2.5",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/2.5",
+    "side": "https://commons.wikimedia.org/wiki/File:Wiesdorf_01.jpg",
+    "alt": "Leverkusen'in Wiesdorf semtinde bir cadde"
+   }
+  },
+  {
+   "id": "2026-12-29-oyelege-fyrverkeri",
+   "seksjon": "agder",
+   "tema": "helse",
+   "tittel_tr": "Sørlandet'li göz doktorundan yılbaşı uyarısı: «Havai fişek atan ayık olsun»",
+   "tittel_no": "Øyelegen: Vær edru når du sender opp fyrverkeri",
+   "publisert": "2026-12-28T22:54:49+01:00",
+   "eklendi": "2026-12-29T06:36:03+01:00",
+   "dato": "2026-12-29",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/New_year_in_Oslo_2005_1.JPG/960px-New_year_in_Oslo_2005_1.JPG",
+    "kreditt": "Bjørn Erik Pedersen",
+    "lisens": "CC BY-SA 3.0",
+    "lisens_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "side": "https://commons.wikimedia.org/wiki/File:New_year_in_Oslo_2005_1.JPG",
+    "alt": "Oslo'da yılbaşı gecesi havai fişekler (2005)",
+    "odak": 45
+   },
+   "yer": [
+    "agder",
+    "lillesand"
+   ],
+   "ilgili": [
+    "2026-12-28-fyrverkeri-grimstad",
+    "2026-12-27-fyrverkeri-regler"
+   ]
+  },
+  {
+   "id": "2026-12-29-soppeldunk-grimstad",
+   "seksjon": "agder",
+   "tema": "krim",
+   "tittel_tr": "Grimstad: Kreşin yanındaki çöp konteyneri yandı, polis havai fişekten şüpheleniyor",
+   "tittel_no": "Brann i søppeldunk ved barnehage i Grimstad",
+   "publisert": "2026-12-28T20:46:00+01:00",
+   "eklendi": "2026-12-29T06:36:03+01:00",
+   "dato": "2026-12-29",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Holvika_-_panoramio_-_henninghafskjold_%283%29.jpg/960px-Holvika_-_panoramio_-_henninghafskjold_%283%29.jpg",
+    "kreditt": "henninghafskjold",
+    "lisens": "CC BY-SA 3.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Holvika_-_panoramio_-_henninghafskjold_(3).jpg",
+    "alt": "Grimstad, Holvika kışın"
+   },
+   "yer": [
+    "grimstad"
+   ],
+   "ilgili": [
+    "2026-12-28-fyrverkeri-grimstad"
+   ]
+  },
+  {
+   "id": "2026-12-29-ki-journal",
+   "seksjon": "agder",
+   "tema": "helse",
+   "tittel_tr": "Doktorun notunu yapay zekâ yazdı: Sørlandet hastanesinde notların yüzde 12'sinde ciddi hata",
+   "tittel_no": "KI skriver journal: Rask, men med feil",
+   "publisert": "2026-12-28T20:44:11+01:00",
+   "eklendi": "2026-12-29T06:36:03+01:00",
+   "dato": "2026-12-29",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/SSK-hovedinngang.JPG/960px-SSK-hovedinngang.JPG",
+    "kreditt": "Carsten R D",
+    "lisens": "CC BY-SA 3.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "side": "https://commons.wikimedia.org/wiki/File:SSK-hovedinngang.JPG",
+    "alt": "Kristiansand'daki Sørlandet hastanesinin girişi"
+   },
+   "yer": [
+    "kristiansand",
+    "arendal"
+   ],
+   "konular": [
+    "saglik",
+    "teknoloji"
+   ]
+  },
+  {
+   "id": "2026-12-29-ibsen-kongepokal",
+   "seksjon": "norge",
+   "tema": "sport",
+   "tittel_tr": "Henrik Ibsen kupayı kaldırdı: Hayır, yazar olan değil, kaleci olan",
+   "tittel_no": "Henrik Ibsen vant kongepokalen i håndball",
+   "publisert": "2026-12-28T20:32:26+01:00",
+   "eklendi": "2026-12-29T06:36:03+01:00",
+   "dato": "2026-12-29",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Henrik_Ibsen_1887.jpg/500px-Henrik_Ibsen_1887.jpg",
+    "kreditt": "Nasjonalbiblioteket",
+    "lisens": "CC BY 2.0",
+    "lisens_url": "https://creativecommons.org/licenses/by/2.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Henrik_Ibsen_1887.jpg",
+    "alt": "Yazar Henrik Ibsen, 1887 (kaleci olan değil)",
+    "odak": 2
+   },
+   "konular": [
+    "eglence",
+    "spor"
+   ]
+  },
+  {
+   "id": "2026-12-29-pleiere-lillesand",
+   "seksjon": "agder",
+   "tema": "helse",
+   "tittel_tr": "Lillesand'da bakım çalışanları: «Daha hızlı koşamayız»",
+   "tittel_no": "Pleiere i Lillesand: – Vi kan ikke løpe fortere",
+   "publisert": "2026-12-28T20:00:00+01:00",
+   "eklendi": "2026-12-29T06:36:03+01:00",
+   "dato": "2026-12-29",
+   "abonnement": true,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Lillesand_2009.jpg/960px-Lillesand_2009.jpg",
+    "kreditt": "Espen Seng",
+    "lisens": "CC BY 3.0",
+    "lisens_url": "https://creativecommons.org/licenses/by/3.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Lillesand_2009.jpg",
+    "alt": "Lillesand limanı (2009)"
+   },
+   "yer": [
+    "lillesand"
+   ],
+   "konular": [
+    "is",
+    "saglik"
+   ]
+  },
+  {
+   "id": "2026-12-29-treningssenter",
+   "seksjon": "norge",
+   "tema": "okonomi",
+   "tittel_tr": "Spor salonuna yazılmadan önce: «Bedava» ay bazen ücretli çıkıyor",
+   "tittel_no": "Les avtalen før du melder deg inn på treningssenter",
+   "publisert": "2026-12-28T19:43:11+01:00",
+   "eklendi": "2026-12-29T06:36:03+01:00",
+   "dato": "2026-12-29",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Design_and_equipment_in_modern_gym.jpg/960px-Design_and_equipment_in_modern_gym.jpg",
+    "kreditt": "Shixart1985",
+    "lisens": "CC BY 2.0",
+    "lisens_url": "https://creativecommons.org/licenses/by/2.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Design_and_equipment_in_modern_gym.jpg",
+    "alt": "Bir spor salonunda koşu ve egzersiz aletleri"
+   },
+   "ilgili": [
+    "2026-12-28-bytte-gave"
+   ]
+  },
+  {
+   "id": "2026-12-29-carlsen-solv",
+   "seksjon": "norge",
+   "tema": "sport",
+   "tittel_tr": "Carlsen altını son partide kaçırdı: «Bugün yeterince iyi değildim»",
+   "tittel_no": "Magnus Carlsen fikk sølv i hurtigsjakk",
+   "publisert": "2026-12-28T13:25:13+01:00",
+   "eklendi": "2026-12-29T06:36:03+01:00",
+   "dato": "2026-12-29",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Magnus_Carlsen_in_2025.jpg/960px-Magnus_Carlsen_in_2025.jpg",
+    "kreditt": "Miroslav.vajdic",
+    "lisens": "CC BY 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Magnus_Carlsen_in_2025.jpg",
+    "alt": "Magnus Carlsen, 2025",
+    "odak": 0
+   },
+   "konular": [
+    "spor"
+   ],
+   "ilgili": [
+    "2026-12-26-carlsen-niemann",
+    "2026-12-26-mitusov-vm"
+   ]
+  },
   {
    "id": "2026-12-28-elbil-rekord",
    "seksjon": "norge",

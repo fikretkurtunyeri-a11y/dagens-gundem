@@ -1,4 +1,102 @@
 {
+"2026-12-29": [
+{
+"ikon": "🎆",
+"tema_tr": "Yılbaşı gecesi ne yapıyorsun?",
+"tema_no": "Hva skal du på nyttårsaften?",
+"forklaring": "Bu hafta herkesin birbirine sorduğu soru. «Evde oturacağım» da gayet normal bir cevap; belki bir davet bile çıkar.",
+"setninger": [
+{
+"no": "Har du noen planer for nyttårsaften?",
+"tr": "Yılbaşı gecesi için bir planın var mı?"
+},
+{
+"no": "Nei, vi blir hjemme i år.",
+"tr": "Hayır, bu yıl evdeyiz."
+},
+{
+"no": "Vi skal spise middag med noen venner.",
+"tr": "Birkaç arkadaşla yemek yiyeceğiz."
+},
+{
+"no": "Godt nytt år når det kommer!",
+"tr": "Şimdiden mutlu yıllar!"
+}
+]
+},
+{
+"ikon": "💪",
+"tema_tr": "Yeni yıl kararın var mı?",
+"tema_no": "Har du et nyttårsforsett?",
+"forklaring": "Spor salonları kampanyada, herkes ocakta başlamaya söz veriyor. Sözünü şubatta unuttuğunu itiraf etmek en iyi sohbet başlatıcı.",
+"setninger": [
+{
+"no": "Har du noe nyttårsforsett?",
+"tr": "Yeni yıl için aldığın bir karar var mı?"
+},
+{
+"no": "Jeg vil trene mer og snakke mer norsk.",
+"tr": "Daha çok spor yapmak ve daha çok Norveççe konuşmak istiyorum."
+},
+{
+"no": "I fjor holdt det i to uker.",
+"tr": "Geçen yıl iki hafta dayandı."
+},
+{
+"no": "Skal vi begynne å trene sammen?",
+"tr": "Birlikte spora başlayalım mı?"
+}
+]
+},
+{
+"ikon": "♟️",
+"tema_tr": "Carlsen gümüşte kaldı",
+"tema_no": "Så du sjakken?",
+"forklaring": "Noel ile yılbaşı arasında satranç Norveç'te bir televizyon geleneği. Kuralları bilmeden de konuşabilirsin; izleyenlerin bir kısmı zaten yorumcular için açıyor.",
+"setninger": [
+{
+"no": "Så du sjakken på TV i går?",
+"tr": "Dün televizyonda satrancı izledin mi?"
+},
+{
+"no": "Ja, så synd at Carlsen ikke vant!",
+"tr": "Evet, Carlsen'in kazanamaması ne yazık!"
+},
+{
+"no": "Spiller du sjakk selv?",
+"tr": "Sen satranç oynar mısın?"
+},
+{
+"no": "Jeg kan bare hvordan brikkene flytter seg.",
+"tr": "Yalnızca taşların nasıl hareket ettiğini biliyorum."
+}
+]
+},
+{
+"ikon": "📛",
+"tema_tr": "Ünlü bir adaşın var mı?",
+"tema_no": "Har du en kjent navnebror?",
+"forklaring": "Norveç hentbol kupasını Henrik Ibsen adlı bir kaleci kazandı. Adaş, erkekse «navnebror», kadınsa «navnesøster». Kendi adının hikâyesini anlatmak için güzel fırsat.",
+"setninger": [
+{
+"no": "Keeperen heter Henrik Ibsen!",
+"tr": "Kalecinin adı Henrik Ibsen!"
+},
+{
+"no": "Er det noen kjente som heter det samme som deg?",
+"tr": "Seninle aynı adı taşıyan ünlü biri var mı?"
+},
+{
+"no": "Hva betyr navnet ditt?",
+"tr": "Adının anlamı ne?"
+},
+{
+"no": "Jeg er oppkalt etter bestefaren min.",
+"tr": "Bana dedemin adı verilmiş."
+}
+]
+}
+],
 "2026-12-28": [
 {
 "ikon": "🎁",

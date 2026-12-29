@@ -76,7 +76,7 @@ Noel'den sonraki ilk iş günü. `"seksjon": "norge"`, tema `okonomi`, `"konular
 - Finn.no ya da Tise'de özel kişiden alınan ürünü satıcı geri almak zorunda değil.
 - Kasada işe yarar cümleler: «Hei, kan jeg bytte denne?», «Jeg fikk den i julegave.», «Jeg har dessverre ikke kvittering.» (`no` metnine ya da o günün `prat` listesine).
 
-## 29 Aralık Salı – Günün dosyası: 1 Ocak'ta neler değişiyor?
+## 29 Aralık Salı – Günün dosyası: 1 Ocak'ta neler değişiyor? – YAYINLANDI
 `dosya` alanıyla, `"konular": ["hak"]`. Sitede tek tek yazılanları yeniden uzun anlatma: her birini bir iki cümleyle topla, **asıl yeri henüz yazılmamış olanlara** ver. `ilgili` en çok 3 haber.
 
 Ana liste: [regjeringen.no: 1 Ocak 2027 değişiklikleri](https://www.regjeringen.no/no/dokument/lover_regler/endringer-i-lover-og-regler/endringer-i-lover-og-regler-fra-1.-januar-2027/id3195360/) (bakanlık sayfalarına oradan gidilir). NAV: [Regelendringer 2027](https://www.nav.no/regelendringer-2027). 29'unda ikisini de yeniden aç; NAV listenin değişebileceğini yazıyor.

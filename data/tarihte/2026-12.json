@@ -502,5 +502,77 @@
         "url": "https://lokalhistoriewiki.no/wiki/Gjerdrumskredet_2020"
       }
     }
+  ],
+  "2026-12-31": [
+    {
+      "yil": "1759",
+      "yer": "dunya",
+      "tur": "komik",
+      "ikon": "🍺",
+      "tittel_tr": "Guinness, bira fabrikasını 9.000 yıllığına kiraladı",
+      "tittel_no": "Guinness leide et bryggeri i 9000 år",
+      "tr": "Arthur Guinness 31 Aralık 1759'da Dublin'de kullanılmayan bir bira fabrikası için sözleşme imzaladı. Kira yılda 45 pound, süre ise tam 9.000 yıldı; belli ki taşınmayı hiç sevmiyordu. Sözleşme bugün artık geçerli değil, çünkü şirket sonradan araziyi satın aldı. Yani 10759 yılını beklemeye gerek kalmadı.",
+      "no": "Arthur Guinness leide et bryggeri i Dublin i 1759. Avtalen skulle vare i 9000 år. Senere kjøpte firmaet hele området.",
+      "kilde": {
+        "navn": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/St._James%27s_Gate"
+      }
+    },
+    {
+      "yil": "1907",
+      "yer": "dunya",
+      "tur": "ilginc",
+      "ikon": "🎇",
+      "tittel_tr": "Times Square'de ilk yılbaşı topu indi",
+      "tittel_no": "Den første nyttårskulen på Times Square",
+      "tr": "New York'taki ünlü yılbaşı topu ilk kez 1907'yi 1908'e bağlayan gece indi. Demir ve ahşaptan yapılmıştı, üzerinde 100 ampul vardı ve 300 kilodan ağırdı. Topu göçmen bir metal ustası, Jacob Starr yaptı. Gelenek yalnızca iki yıl, 1942 ve 1943'te, savaş yüzünden bozuldu.",
+      "no": "En stor kule med hundre lyspærer gikk ned på Times Square i 1907. En innvandrer, Jacob Starr, bygde den. Nå ser mange mennesker på kulen hvert år.",
+      "kilde": {
+        "navn": "Times Square Alliance",
+        "url": "https://www.timessquarenyc.org/nye/nye-history-times-square-ball"
+      }
+    },
+    {
+      "yil": "1937",
+      "yer": "norge",
+      "tur": "ilginc",
+      "ikon": "☂️",
+      "tittel_tr": "Fru Pigalopp'un babası Bjørn Rønningen doğdu",
+      "tittel_no": "Forfatteren Bjørn Rønningen ble født",
+      "tr": "Çocuk kitabı yazarı Bjørn Rønningen 31 Aralık 1937'de Bærum'da doğdu. Yaklaşık 40 çocuk kitabı yazdı; en sevilen kahramanı Fru Pigalopp önce 1973'te televizyona çıktı, bir yıl sonra kitap oldu. Norveçlilerin her Noel hatırladığı «Jul i Skomakergata» dizisinin senaryosunu ve müziğini de o yazdı. Dizi 1979'da NRK'nın Noel takvimiydi.",
+      "no": "Bjørn Rønningen skrev bøker for barn. Han laget Fru Pigalopp. Han skrev også «Jul i Skomakergata», som mange nordmenn ser i desember.",
+      "kilde": {
+        "navn": "Store norske leksikon",
+        "url": "https://snl.no/Bj%C3%B8rn_R%C3%B8nningen"
+      }
+    },
+    {
+      "yil": "1945",
+      "yer": "norge",
+      "tur": "ciddi",
+      "ikon": "📻",
+      "tittel_tr": "Kral Haakon, özgür Norveç'e ilk yılbaşı konuşmasını yaptı",
+      "tittel_no": "Kong Haakons første nyttårstale i fred",
+      "tr": "Savaş yıllarında halkına Londra'dan seslenen Kral 7. Haakon, 31 Aralık 1945'te bu kez Skaugum'dan, barış içindeki Norveç'e konuştu. Artık özgür bir ülke olduklarını, ama bunun büyük bedeller ödenerek kazanıldığını söyledi. Direnişçilere ve denizcilere teşekkür etti, 1946'nın çalışma yılı olmasını istedi. Kralın yılbaşı gecesi konuşması bugün de süren bir gelenek.",
+      "no": "Norge var fritt igjen i 1945. Kong Haakon snakket til folket på radio på nyttårsaften. Han takket alle som hadde kjempet for landet.",
+      "kilde": {
+        "navn": "Virksomme ord",
+        "url": "https://www.virksommeord.no/talar/nyttarstale-765.pdf"
+      }
+    },
+    {
+      "yil": "1969",
+      "yer": "norge",
+      "tur": "komik",
+      "ikon": "🥾",
+      "tittel_tr": "Dağ kulübeleriyle dalga geçen Are Kalvø doğdu",
+      "tittel_no": "Komikeren Are Kalvø ble født",
+      "tr": "Komedyen ve yazar Are Kalvø 31 Aralık 1969'da Stranda'da doğdu. «Hyttebok frå helvete» (Cehennemden kulübe defteri) adlı kitabında Norveçlilerin dağ yürüyüşü sevgisini masaya yatırdı. 2015 ve 2016'da komedi ödülü Komiprisen'i aldı. Kitaplarını nynorsk yazıyor; «The Book of Mormon» müzikalini de nynorske çevirdi.",
+      "no": "Are Kalvø er komiker og forfatter fra Stranda. Han skrev en morsom bok om nordmenn og fjellet. Han skriver på nynorsk.",
+      "kilde": {
+        "navn": "Store norske leksikon",
+        "url": "https://snl.no/Are_Kalv%C3%B8"
+      }
+    }
   ]
 }

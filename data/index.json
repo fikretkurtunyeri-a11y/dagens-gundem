@@ -1,6 +1,37 @@
 {
- "latest": "2026-12-28",
+ "latest": "2026-12-29",
  "issues": [
+  {
+   "dato": "2026-12-29",
+   "nummer": 9,
+   "leder_tr": "1 Ocak'ta vergi, pasaport ücreti ve iş kazası kuralları değişiyor; günün dosyası hepsini topluyor. Ayrıca Sørlandet hastanesinde not yazan yapay zekâ ve kupayı kazanan Henrik Ibsen var.",
+   "anket": {
+    "soru": "Doktorun, görüşmenizin notunu yapay zekâya yazdırmasına ne dersin?",
+    "soru_no": "Er det greit at legen lar KI skrive notatet fra timen?",
+    "secenekler": [
+     {
+      "tr": "Evet, doktorun bana daha çok zamanı kalır",
+      "no": "Ja, da får legen mer tid til meg"
+     },
+     {
+      "tr": "Olur, ama doktor mutlaka kontrol etsin",
+      "no": "Greit, men legen må sjekke alt"
+     },
+     {
+      "tr": "Hayır, notu doktor kendisi yazsın",
+      "no": "Nei, legen bør skrive selv"
+     }
+    ],
+    "haber": "2026-12-29-ki-journal"
+   },
+   "kose": {
+    "id": "2026-12-29-kose",
+    "tittel_tr": "«Ama sen harikasın!» demek yerine ne sorabiliriz?",
+    "tittel_no": "«Du er jo kjempeflink!»",
+    "yazar": "Sara Khazaeni ve Katharina Kaisadatter Stoll",
+    "gazete": "VG"
+   }
+  },
   {
    "dato": "2026-12-28",
    "nummer": 8,
@@ -237,6 +268,7 @@
   }
  ],
  "tarihte": [
+  "2026-12-31",
   "2026-12-30",
   "2026-12-29",
   "2026-12-28",
