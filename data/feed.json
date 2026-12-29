@@ -1,6 +1,193 @@
 {
- "oppdatert": "2026-12-29T12:29:47+01:00",
+ "oppdatert": "2026-12-29T18:49:29+01:00",
  "haberler": [
+  {
+   "id": "2026-12-29-dekker-orepropper",
+   "seksjon": "norge",
+   "tema": "sport",
+   "tittel_tr": "Binlerce kişi bağırıyor, Cor Dekker duymuyor: Depocunun dart sırrı kulak tıkacı",
+   "tittel_no": "Cor Dekker spiller dart med ørepropper",
+   "publisert": "2026-12-29T17:37:29+01:00",
+   "eklendi": "2026-12-29T18:49:29+01:00",
+   "dato": "2026-12-29",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/3M_EARPLUGS_YELLOW.jpg/960px-3M_EARPLUGS_YELLOW.jpg",
+    "kreditt": "Dinkun Chen",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:3M_EARPLUGS_YELLOW.jpg",
+    "alt": "Sarı köpük kulak tıkaçları (arşiv)"
+   },
+   "konular": [
+    "eglence"
+   ],
+   "ilgili": [
+    "2026-12-27-dart-dekker"
+   ]
+  },
+  {
+   "id": "2026-12-29-guterres-cuba",
+   "seksjon": "verden",
+   "tema": "krig",
+   "tittel_tr": "BM Genel Sekreteri: ABD'nin Küba saldırısı uluslararası hukuka aykırı",
+   "tittel_no": "FN-sjefen fordømmer angrepet på Cuba",
+   "publisert": "2026-12-29T16:52:39+01:00",
+   "eklendi": "2026-12-29T18:49:29+01:00",
+   "dato": "2026-12-29",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/UN_HQ.jpg/960px-UN_HQ.jpg",
+    "kreditt": "w:de:User:Majonaise",
+    "lisens": "CC BY-SA 3.0",
+    "lisens_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "side": "https://commons.wikimedia.org/wiki/File:UN_HQ.jpg",
+    "alt": "Birleşmiş Milletler merkezi, New York (2004)"
+   },
+   "ilgili": [
+    "2026-12-29-cuba-fn",
+    "2026-12-28-cuba-bryter-usa"
+   ]
+  },
+  {
+   "id": "2026-12-29-flukt-lillesand",
+   "seksjon": "agder",
+   "tema": "trafikk",
+   "tittel_tr": "Lillesand: Polisten kaçtı, 100 metre sonra durdu, koşarken yakalandı",
+   "tittel_no": "Mann prøvde å løpe fra politiet i Lillesand",
+   "publisert": "2026-12-29T16:30:00+01:00",
+   "eklendi": "2026-12-29T18:49:29+01:00",
+   "dato": "2026-12-29",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Lillesand_1_-_panoramio.jpg/960px-Lillesand_1_-_panoramio.jpg",
+    "kreditt": "logopop",
+    "lisens": "CC BY-SA 3.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Lillesand_1_-_panoramio.jpg",
+    "alt": "Lillesand merkezi"
+   },
+   "yer": [
+    "lillesand"
+   ]
+  },
+  {
+   "id": "2026-12-29-spermhval-oygarden",
+   "seksjon": "norge",
+   "tema": "natur",
+   "tittel_tr": "Teknesine bakmaya gitti, koyda 12–15 metrelik bir balina buldu",
+   "tittel_no": "Pensjonist fant en stor, død hval i vågen",
+   "publisert": "2026-12-29T15:44:45+01:00",
+   "eklendi": "2026-12-29T18:49:29+01:00",
+   "dato": "2026-12-29",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/A%C3%A7ores_2010-07-21_%285114530767%29.jpg/960px-A%C3%A7ores_2010-07-21_%285114530767%29.jpg",
+    "kreditt": "Guillaume Baviere from Helsingborg, Sweden",
+    "lisens": "CC BY 2.0",
+    "lisens_url": "https://creativecommons.org/licenses/by/2.0",
+    "side": "https://commons.wikimedia.org/wiki/File:A%C3%A7ores_2010-07-21_(5114530767).jpg",
+    "alt": "Azor Adaları açıklarında yüzen bir ispermeçet balinası (arşiv, 2010)"
+   }
+  },
+  {
+   "id": "2026-12-29-pincho-nation",
+   "seksjon": "norge",
+   "tema": "teknologi",
+   "tittel_tr": "Restoranda masa ayırtanların bilgileri sızmış olabilir: Norveç'te 27.600 müşteri",
+   "tittel_no": "Dataangrep mot restauranter: 27.600 kunder kan være berørt",
+   "publisert": "2026-12-29T15:34:05+01:00",
+   "eklendi": "2026-12-29T18:49:29+01:00",
+   "dato": "2026-12-29",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Clavier_de_mon_PC.jpg/960px-Clavier_de_mon_PC.jpg",
+    "kreditt": "Bendahou imane",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Clavier_de_mon_PC.jpg",
+    "alt": "Arapça ve Latin harfli bir bilgisayar klavyesi (arşiv)"
+   },
+   "ilgili": [
+    "2026-12-21-ikea"
+   ]
+  },
+  {
+   "id": "2026-12-29-ruskontroll-kristiansand",
+   "seksjon": "agder",
+   "tema": "trafikk",
+   "tittel_tr": "Kristiansand'da 101 sürücüye alkol kontrolü: Yalnızca biri sınırı aştı",
+   "tittel_no": "101 førere ble kontrollert i Kristiansand, én hadde drukket",
+   "publisert": "2026-12-29T15:14:00+01:00",
+   "eklendi": "2026-12-29T18:49:29+01:00",
+   "dato": "2026-12-29",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/E18_ved_G%C3%A5setj%C3%B8nn_-_panoramio_%281%29.jpg/960px-E18_ved_G%C3%A5setj%C3%B8nn_-_panoramio_%281%29.jpg",
+    "kreditt": "Espen Skibbuvollen",
+    "lisens": "CC BY 3.0",
+    "lisens_url": "https://creativecommons.org/licenses/by/3.0",
+    "side": "https://commons.wikimedia.org/wiki/File:E18_ved_G%C3%A5setj%C3%B8nn_-_panoramio_(1).jpg",
+    "alt": "E18, Gåsetjønn yakınında"
+   },
+   "yer": [
+    "kristiansand"
+   ],
+   "ilgili": [
+    "2026-12-28-rus-ulykker"
+   ]
+  },
+  {
+   "id": "2026-12-29-barnehage-ingen-enighet",
+   "seksjon": "norge",
+   "tema": "utdanning",
+   "tittel_tr": "Kreş grevinde anlaşma çıkmadı: 4 Ocak'ta 44 kreş daha katılıyor",
+   "tittel_no": "Ingen enighet: Barnehagestreiken fortsetter",
+   "publisert": "2026-12-29T12:55:03+01:00",
+   "eklendi": "2026-12-29T18:49:29+01:00",
+   "dato": "2026-12-29",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Lekeapparat_-_lekeplass_-_playground_-_ved_CC_Hamar_9.JPG/960px-Lekeapparat_-_lekeplass_-_playground_-_ved_CC_Hamar_9.JPG",
+    "kreditt": "Øyvind Holmstad",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Lekeapparat_-_lekeplass_-_playground_-_ved_CC_Hamar_9.JPG",
+    "alt": "Hamar'da oyun parkı"
+   },
+   "konular": [
+    "is"
+   ],
+   "ilgili": [
+    "2026-12-28-barnehage-samtaler",
+    "2026-12-22-barnehagestreik"
+   ]
+  },
+  {
+   "id": "2026-12-29-honnor-rabatt",
+   "seksjon": "agder",
+   "tema": "trafikk",
+   "tittel_tr": "«Honnør» ne demek? Arendallı gençler de bilmiyor, ama yarı fiyatına otobüs demek",
+   "tittel_no": "Hva betyr «honnør»? Mange unge vet det ikke",
+   "publisert": "2026-12-29T12:47:02+01:00",
+   "eklendi": "2026-12-29T18:49:29+01:00",
+   "dato": "2026-12-29",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Arendal_kulturr%C3%A5dhus.JPG/960px-Arendal_kulturr%C3%A5dhus.JPG",
+    "kreditt": "Krg",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Arendal_kulturr%C3%A5dhus.JPG",
+    "alt": "Arendal, Sam Eydes plass ve otobüsler"
+   },
+   "yer": [
+    "arendal"
+   ],
+   "konular": [
+    "hak"
+   ]
+  },
   {
    "id": "2026-12-29-pusleklubb-grimstad",
    "seksjon": "agder",

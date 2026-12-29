@@ -1,7 +1,7 @@
 {
   "dato": "2026-12-29",
   "nummer": 9,
-  "oppdatert": "2026-12-29T12:29:47+01:00",
+  "oppdatert": "2026-12-29T18:49:29+01:00",
   "leder_tr": "1 Ocak'ta vergi, pasaport ücreti ve iş kazası kuralları değişiyor; günün dosyası hepsini topluyor. Ayrıca Sørlandet hastanesinde not yazan yapay zekâ ve kupayı kazanan Henrik Ibsen var.",
   "leder_no": "Mange regler blir nye 1. januar. Vi forklarer dem i dag. Du kan også lese om KI på Sørlandet sykehus og om keeperen Henrik Ibsen.",
   "prat": [
@@ -1786,6 +1786,574 @@
       ],
       "publisert": "2026-12-29T11:30:58+01:00",
       "eklendi": "2026-12-29T12:29:47+01:00"
+    },
+    {
+      "id": "2026-12-29-barnehage-ingen-enighet",
+      "seksjon": "norge",
+      "tema": "utdanning",
+      "tittel_tr": "Kreş grevinde anlaşma çıkmadı: 4 Ocak'ta 44 kreş daha katılıyor",
+      "tittel_no": "Ingen enighet: Barnehagestreiken fortsetter",
+      "tr": "Özel kreşlerdeki grevde bugünkü görüşmeden sonuç çıkmadı. Sendikalar ve işveren örgütü NHO Geneo, grev 8 Aralık'ta başladığından beri ilk kez bir araya geldi, ama anlaşamadı. 4 Ocak Pazartesi günü 44 FUS kreşinden 216 çalışan daha greve çıkıyor. Böylece grevdeki çalışan sayısı 864'e ulaşacak.\n\nTartışma hâlâ emeklilik üzerine. Sendikalar, çalışanlara ömür boyu emekli maaşı sağlayan «hybridpensjon» modelini istiyor. İşveren tarafı ise her kreşin emeklilik düzenini kendisinin seçebilmesini savunuyor. Sendikalar, önerilerinin geri çevrilmesinden sonra greve devam etmekten başka yol görmediklerini söylüyor.\n\nAileler de zorda. Oslo'da yoğun bakım hemşiresi olan bir anne, VG'ye dört yaşındaki çocuğunu hastaneye işe götürmek zorunda kaldığını anlattı. NHO Geneo, sendikaları 5 Ocak'ta yeni bir görüşmeye çağırdı.",
+      "bakgrunn": "NRK'ye göre grev 30 günü doldurduğunda hâlâ anlaşma yoksa taraflar zorunlu arabuluculuğa çağrılıyor. Arabuluculukta tarafsız bir kişi iki tarafı uzlaştırmaya çalışır. Aralık ayında grevdeki kreşler arasında Kristiansand'daki Vågsbygd kreşi de vardı. Kendi kreşinizin durumunu en doğru kreşin kendisi bildirir.",
+      "no": "Streiken i private barnehager fortsetter. Partene møttes i dag, men de ble ikke enige. De er uenige om pensjon. Fra 4. januar streiker 216 nye ansatte. Da er 864 ansatte i streik. Mange foreldre har problemer fordi barna ikke kan være i barnehagen. Partene er invitert til et nytt møte 5. januar.",
+      "ord": [
+        {
+          "no": "enig",
+          "klasse": "adj",
+          "tr": "aynı fikirde, anlaşmış",
+          "setning": "De ble ikke enige.",
+          "setning_tr": "Anlaşamadılar.",
+          "form": "enige"
+        },
+        {
+          "no": "trappe opp",
+          "klasse": "verb",
+          "tr": "artırmak, büyütmek",
+          "setning": "Fra 4. januar trappes streiken opp til 864 ansatte dersom partene ikke blir enige.",
+          "setning_tr": "Taraflar anlaşamazsa grev 4 Ocak'tan itibaren 864 çalışana çıkarılıyor.",
+          "form": "trappes"
+        },
+        {
+          "no": "løsning",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "çözüm",
+          "setning": "Barnehageforelder Linn Christin Bjørdal mener partene ikke gjør nok for å finne en løsning.",
+          "setning_tr": "Kreş velisi Linn Christin Bjørdal, tarafların çözüm bulmak için yeterince çabalamadığını düşünüyor.",
+          "form": "løsning"
+        },
+        {
+          "no": "fortvilet",
+          "klasse": "adj",
+          "tr": "çaresiz, perişan",
+          "setning": "– Jeg forventer at partene gjør alt i sin makt for å finne en løsning snarest, og at de møtes fysisk for å få til det, sier den fortvilte moren.",
+          "setning_tr": "«Tarafların bir an önce çözüm bulmak için ellerinden geleni yapmasını ve bunun için yüz yüze görüşmesini bekliyorum» diyor çaresiz anne.",
+          "form": "fortvilte"
+        }
+      ],
+      "kilde": {
+        "navn": "VG",
+        "url": "https://www.vg.no/nyheter/i/nLwE8a/barnehagestreiken-fortsetter-paa-nyaaret",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Kreş grevindeki tartışmanın konusu ne?",
+        "svar": [
+          "Emeklilik",
+          "Çalışma saatleri",
+          "Kreş ücretleri"
+        ],
+        "riktig": 0
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Lekeapparat_-_lekeplass_-_playground_-_ved_CC_Hamar_9.JPG/960px-Lekeapparat_-_lekeplass_-_playground_-_ved_CC_Hamar_9.JPG",
+        "kreditt": "Øyvind Holmstad",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Lekeapparat_-_lekeplass_-_playground_-_ved_CC_Hamar_9.JPG",
+        "alt": "Hamar'da oyun parkı"
+      },
+      "konular": [
+        "is"
+      ],
+      "ilgili": [
+        "2026-12-28-barnehage-samtaler",
+        "2026-12-22-barnehagestreik"
+      ],
+      "publisert": "2026-12-29T12:55:03+01:00",
+      "eklendi": "2026-12-29T18:49:29+01:00"
+    },
+    {
+      "id": "2026-12-29-honnor-rabatt",
+      "seksjon": "agder",
+      "tema": "trafikk",
+      "tittel_tr": "«Honnør» ne demek? Arendallı gençler de bilmiyor, ama yarı fiyatına otobüs demek",
+      "tittel_no": "Hva betyr «honnør»? Mange unge vet det ikke",
+      "tr": "Otobüste bilet alırken «honnør» seçeneğini görüp geçtiyseniz yalnız değilsiniz. NRK, Arendal'daki Sam Eyde lisesinde 17 yaşındaki dört gence sordu, çoğu ne olduğunu bilmiyordu. Honnør, 67 yaşını geçen herkese otobüs, tren ve feribotta tek bilette yüzde 50 indirim demek. Gelire ya da servete değil, yaşa bakılıyor.\n\nTartışma da buradan çıkıyor. Zengin bir 67'lik yarım bilet öderken sosyal yardımla geçinen biri tam bilet ödüyor. Ulaştırma Ekonomisi Enstitüsü'nden Jørgen Aarhaug, indirimin asıl amacından uzaklaştığını söylüyor. SSB'ye göre 67–79 yaş arasındaki hanelerin ortalama net serveti 6,14 milyon kron. Emekliler Birliği ise düşük gelirli çok emekli olduğunu hatırlatıyor ve indirimi savunuyor.\n\nYılbaşında bir değişiklik var: Honnør hakkı olanların eşleri artık bu indirimi alamayacak. İhtiyacı belgelenmiş kişilerin refakatçileri ise ücretsiz binmeye devam edecek.",
+      "bakgrunn": "İndirim 1953'te trende «Halvbillett» (yarım bilet) adıyla başladı; o yıllarda birçok yaşlı yoksuldu. Kelimenin anlamı «onur, saygı». Ulaştırma Bakanlığı'nın Mart 2026 tarihli genelgesine göre hak yalnızca yaşlılara ait değil: görme engelliler, en az yüzde 50 uføretrygd alanlar ve «supplerende stønad» alan engelli mülteciler de kapsamda. İller daha yüksek indirim verebiliyor, daha düşük veremiyor. Kendi durumunuz için otobüs şirketinin ve bakanlığın sayfasına bakmak gerekir.",
+      "no": "Mange unge vet ikke hva «honnør» betyr. Honnør er en rabatt på buss, tog og ferge. Alle over 67 år betaler halv pris for en enkeltbillett. Også uføre og blinde kan få rabatten. Noen synes ordningen er urettferdig. Rike eldre får rabatt, men folk på sosialhjelp betaler full pris. Fra nyttår får ektefeller ikke lenger honnørrabatt.",
+      "ord": [
+        {
+          "no": "honnør",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "onur, saygı; bilette indirim hakkı",
+          "setning": "Mange unge veit ikkje kva ordet honnør betyr eller kva honnørrabatten faktisk inneber.",
+          "setning_tr": "Birçok genç honnør kelimesinin anlamını ya da honnør indiriminin gerçekte ne olduğunu bilmiyor.",
+          "form": "honnør"
+        },
+        {
+          "no": "innføre",
+          "klasse": "verb",
+          "tr": "yürürlüğe koymak, başlatmak",
+          "setning": "Ordninga blei innført på 1950-talet og sikrar alle over 67 år halv pris på enkeltbillettar, uavhengig av personleg økonomi.",
+          "setning_tr": "Uygulama 1950'lerde başlatıldı ve maddi durumu ne olursa olsun 67 yaş üstü herkese tek bilette yarı fiyat sağlıyor.",
+          "form": "innført"
+        },
+        {
+          "no": "rettferdig",
+          "klasse": "adj",
+          "tr": "adil",
+          "setning": "– Det er ikkje heilt rettferdig.",
+          "setning_tr": "«Bu pek adil değil.»",
+          "form": "rettferdig"
+        },
+        {
+          "no": "ektefelle",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "eş (karı ya da koca)",
+          "setning": "Frå nyttår blir det justeringar i honnørordninga der ektefellar av pensjonistar ikkje lenger får halv pris.",
+          "setning_tr": "Yılbaşından itibaren honnør uygulamasında değişiklik oluyor; emeklilerin eşleri artık yarı fiyat ödemeyecek.",
+          "form": "ektefellar"
+        }
+      ],
+      "kilde": {
+        "navn": "NRK Agder",
+        "url": "https://www.nrk.no/artikkel/veit-ikkje-kva-honnor-betyr-fleire-bor-fa-rabatt-1535905",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Honnør indirimi kaç yaşını geçen herkese veriliyor?",
+        "svar": [
+          "60",
+          "67",
+          "75"
+        ],
+        "riktig": 1
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Arendal_kulturr%C3%A5dhus.JPG/960px-Arendal_kulturr%C3%A5dhus.JPG",
+        "kreditt": "Krg",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Arendal_kulturr%C3%A5dhus.JPG",
+        "alt": "Arendal, Sam Eydes plass ve otobüsler"
+      },
+      "yer": [
+        "arendal"
+      ],
+      "konular": [
+        "hak"
+      ],
+      "nynorsk": true,
+      "publisert": "2026-12-29T12:47:02+01:00",
+      "eklendi": "2026-12-29T18:49:29+01:00"
+    },
+    {
+      "id": "2026-12-29-pincho-nation",
+      "seksjon": "norge",
+      "tema": "teknologi",
+      "tittel_tr": "Restoranda masa ayırtanların bilgileri sızmış olabilir: Norveç'te 27.600 müşteri",
+      "tittel_no": "Dataangrep mot restauranter: 27.600 kunder kan være berørt",
+      "tr": "Pincho Nation restoranlarının rezervasyon sistemi kasım ayında siber saldırıya uğradı. Zincirin Norveç'te on bir restoranı var ve buradaki 27.600 müşteri etkilenmiş olabilir. Beş ülkede toplam 160.000 kişiye uyarı mesajı gönderildi.\n\nSızmış olabilecek bilgiler: ad, e-posta, telefon numarası ve rezervasyona yazılan notlar. Şirkete göre şifre ya da ödeme bilgisi çalınmadı.\n\nŞirket, restorandan geliyormuş gibi görünen e-postalarda göndereni kontrol etmeyi öneriyor. Rezervasyonu onaylamak için hiçbir zaman kart bilgisi istemediklerini, müşteriden BankID ile giriş yapmasını da beklemediklerini söylüyorlar.",
+      "bakgrunn": "Adı, telefonu ve gittiği restoranı bilen bir dolandırıcı çok inandırıcı bir mesaj yazabilir. Bu yüzden şifre çalınmasa da böyle sızıntılar önemsiz değil. Geçen hafta da IKEA'nın Norveçli müşterilerini etkileyen bir sızıntı ortaya çıkmıştı.",
+      "no": "Restaurantkjeden Pincho Nation ble utsatt for et dataangrep i november. Angrepet rammet systemet for bordbestilling. I Norge kan 27.600 kunder være berørt. Navn, e-post og telefonnummer kan være på avveie. Passord og kortnummer er ikke stjålet. Restauranten ber aldri kunder om å logge inn med BankID. Sjekk alltid hvem som har sendt e-posten.",
+      "ord": [
+        {
+          "no": "på avveie",
+          "klasse": "uttrykk",
+          "tr": "yanlış ellere geçmiş, kayıp",
+          "setning": "Nå har tusenvis av nordmenn fått melding om at opplysninger om dem kan være på avveie.",
+          "setning_tr": "Binlerce Norveçli, bilgilerinin yanlış ellere geçmiş olabileceğine dair mesaj aldı.",
+          "form": "på avveie"
+        },
+        {
+          "no": "lekke",
+          "klasse": "verb",
+          "tr": "sızmak, sızdırmak",
+          "setning": "Ingen passord eller betalingsinformasjon er lekket i angrepet.",
+          "setning_tr": "Saldırıda şifre ya da ödeme bilgisi sızmadı.",
+          "form": "lekket"
+        },
+        {
+          "no": "avsender",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "gönderen",
+          "setning": "Markedssjefen ber gjester om å sjekke avsender på mail som tilsynelatende kommer fra restauranten.",
+          "setning_tr": "Pazarlama müdürü, restorandan geliyormuş gibi görünen e-postalarda göndereni kontrol etmelerini istiyor.",
+          "form": "avsender"
+        },
+        {
+          "no": "bekrefte",
+          "klasse": "verb",
+          "tr": "onaylamak",
+          "setning": "– Vi ber for eksempel aldri om kortinformasjon for å bekrefte en booking.",
+          "setning_tr": "«Örneğin rezervasyonu onaylamak için asla kart bilgisi istemeyiz.»",
+          "form": "bekrefte"
+        }
+      ],
+      "kilde": {
+        "navn": "Fædrelandsvennen / NTB",
+        "url": "https://www.fvn.no/norgeogverden/n/KLpVP5/datainbrudd-hos-restauranter-over-27-000-nordmenn-kan-vaere-beroert",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Şirkete göre saldırıda hangi bilgi sızmadı?",
+        "svar": [
+          "Telefon numarası",
+          "E-posta adresi",
+          "Ödeme bilgisi"
+        ],
+        "riktig": 2
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Clavier_de_mon_PC.jpg/960px-Clavier_de_mon_PC.jpg",
+        "kreditt": "Bendahou imane",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Clavier_de_mon_PC.jpg",
+        "alt": "Arapça ve Latin harfli bir bilgisayar klavyesi (arşiv)"
+      },
+      "ilgili": [
+        "2026-12-21-ikea"
+      ],
+      "publisert": "2026-12-29T15:34:05+01:00",
+      "eklendi": "2026-12-29T18:49:29+01:00"
+    },
+    {
+      "id": "2026-12-29-ruskontroll-kristiansand",
+      "seksjon": "agder",
+      "tema": "trafikk",
+      "tittel_tr": "Kristiansand'da 101 sürücüye alkol kontrolü: Yalnızca biri sınırı aştı",
+      "tittel_no": "101 førere ble kontrollert i Kristiansand, én hadde drukket",
+      "tr": "Trafik polisi (UP) bugün Kristiansand'ın Voiebyen semtinde alkol ve uyuşturucu kontrolü yaptı. Durdurulan 101 sürücüden yalnızca biri yasal sınırın üzerinde çıktı. Oran düşüktü; sürücü cezayı kabul etmeye hazır olduğunu söyledi.\n\nKomşu Vennesla'da ise polis 14.50'de ihbar aldı: Bir otomobil önce trafik levhasına, sonra başka bir araca çarpmıştı. Arabayı park edip yürüyerek uzaklaşan sürücü merkezde bulundu. Polise göre sarhoş görünüyordu; test yapıldı ve ehliyetine el kondu.",
+      "bakgrunn": "Norveç'te sürücüler için alkol sınırı 0,2 promille; birçok ülkeden düşük. Yılbaşı haftasında eğlence artarken polis de kontrolleri sürdürüyor. Akşam içen biri ertesi sabah da sınırın üzerinde olabilir.",
+      "no": "Politiet hadde kontroll i Kristiansand i dag. De stoppet 101 bilførere. Bare én hadde drukket for mye. Han eller hun får en bot. I Vennesla kjørte en mann inn i et skilt og en annen bil. Politiet fant ham i sentrum og tok førerkortet hans.",
+      "ord": [
+        {
+          "no": "gjennomføre",
+          "klasse": "verb",
+          "tr": "gerçekleştirmek, yapmak",
+          "setning": "UP har gjennomført ruskontroll.",
+          "setning_tr": "Trafik polisi alkol ve uyuşturucu kontrolü yaptı.",
+          "form": "gjennomført"
+        },
+        {
+          "no": "bilfører",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "otomobil sürücüsü",
+          "setning": "101 kontrollerte, en bilfører blåste til over lovlig verdi, lavpromille.",
+          "setning_tr": "101 kişi kontrol edildi, bir sürücü yasal değerin üzerinde üfledi, düşük promil.",
+          "form": "bilfører"
+        },
+        {
+          "no": "forelegg",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "para cezası (polisin kestiği)",
+          "setning": "Villig til å vedta forelegg for dette og sak opprettes.",
+          "setning_tr": "Bunun için cezayı kabul etmeye hazır, dosya açılıyor.",
+          "form": "forelegg"
+        }
+      ],
+      "kilde": {
+        "navn": "Politiet (politiloggen)",
+        "url": "https://www.politiet.no/politiloggen/hendelse/26dsr3/agder-politidistrikt-trafikk-kristiansand-voiebyen",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Voiebyen'deki kontrolde kaç sürücü sınırı aştı?",
+        "svar": [
+          "Bir",
+          "On bir",
+          "Yirmi bir"
+        ],
+        "riktig": 0
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/E18_ved_G%C3%A5setj%C3%B8nn_-_panoramio_%281%29.jpg/960px-E18_ved_G%C3%A5setj%C3%B8nn_-_panoramio_%281%29.jpg",
+        "kreditt": "Espen Skibbuvollen",
+        "lisens": "CC BY 3.0",
+        "lisens_url": "https://creativecommons.org/licenses/by/3.0",
+        "side": "https://commons.wikimedia.org/wiki/File:E18_ved_G%C3%A5setj%C3%B8nn_-_panoramio_(1).jpg",
+        "alt": "E18, Gåsetjønn yakınında"
+      },
+      "yer": [
+        "kristiansand"
+      ],
+      "publisert": "2026-12-29T15:14:00+01:00",
+      "ilgili": [
+        "2026-12-28-rus-ulykker"
+      ],
+      "eklendi": "2026-12-29T18:49:29+01:00"
+    },
+    {
+      "id": "2026-12-29-flukt-lillesand",
+      "seksjon": "agder",
+      "tema": "trafikk",
+      "tittel_tr": "Lillesand: Polisten kaçtı, 100 metre sonra durdu, koşarken yakalandı",
+      "tittel_no": "Mann prøvde å løpe fra politiet i Lillesand",
+      "tr": "Lillesand'ın Øvrebyen semtinde polis bugün 14.30'da bir arabayı durdurmak istedi, sürücü durmadı. Araba 100 metre sonra durdu. Sürücü inip koşmaya başladı, ama devriye onu hemen yakaladı.\n\nSürücü 20'li yaşlarında bir erkek. Polis, kontrolde durmadığı ve geçerli ehliyeti olmadan araba kullandığı için hakkında işlem yapıyor.",
+      "bakgrunn": "Norveç'te polis dur işareti verdiğinde durmak zorunlu; durmamak ayrı bir suç sayılıyor. Bu yüzden sürücü iki ayrı şeyden sorumlu tutuluyor.",
+      "no": "Politiet ville stoppe en bil i Lillesand i dag. Bilen stoppet ikke med en gang. Etter 100 meter stoppet den. Føreren prøvde å løpe, men politiet tok ham raskt. Han hadde ikke gyldig førerkort.",
+      "ord": [
+        {
+          "no": "forsøke",
+          "klasse": "verb",
+          "tr": "denemek, çalışmak",
+          "setning": "Politipatruljen forsøker å stanse bil, men denne unndro seg kontroll.",
+          "setning_tr": "Polis devriyesi bir arabayı durdurmaya çalışıyor, ama araba kontrolden kaçtı.",
+          "form": "forsøker"
+        },
+        {
+          "no": "innhente",
+          "klasse": "verb",
+          "tr": "yetişmek, yakalamak",
+          "setning": "Bilen stanset etter 100 meter og fører forsøkte å løpe fra bilen, men ble raskt innhentet av politipatruljen.",
+          "setning_tr": "Araba 100 metre sonra durdu, sürücü koşarak uzaklaşmaya çalıştı, ama devriye ona hemen yetişti.",
+          "form": "innhentet"
+        },
+        {
+          "no": "gyldig",
+          "klasse": "adj",
+          "tr": "geçerli",
+          "setning": "Fører, mann i 20-årene, anmeldes for å ikke stanse for kontroll samt kjøring uten gyldig førerkort.",
+          "setning_tr": "20'li yaşlardaki erkek sürücü, kontrolde durmamaktan ve geçerli ehliyeti olmadan araba kullanmaktan şikâyet ediliyor.",
+          "form": "gyldig"
+        }
+      ],
+      "kilde": {
+        "navn": "Politiet (politiloggen)",
+        "url": "https://www.politiet.no/politiloggen/hendelse/26q0m9/agder-politidistrikt-trafikk-lillesand-ovrebyen",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Lillesand'da araba kaç metre sonra durdu?",
+        "svar": [
+          "10",
+          "100",
+          "1000"
+        ],
+        "riktig": 1
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Lillesand_1_-_panoramio.jpg/960px-Lillesand_1_-_panoramio.jpg",
+        "kreditt": "logopop",
+        "lisens": "CC BY-SA 3.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Lillesand_1_-_panoramio.jpg",
+        "alt": "Lillesand merkezi"
+      },
+      "yer": [
+        "lillesand"
+      ],
+      "publisert": "2026-12-29T16:30:00+01:00",
+      "eklendi": "2026-12-29T18:49:29+01:00"
+    },
+    {
+      "id": "2026-12-29-guterres-cuba",
+      "seksjon": "verden",
+      "tema": "krig",
+      "tittel_tr": "BM Genel Sekreteri: ABD'nin Küba saldırısı uluslararası hukuka aykırı",
+      "tittel_no": "FN-sjefen fordømmer angrepet på Cuba",
+      "tr": "BM Güvenlik Konseyi bugün Küba için olağanüstü toplandı. Genel Sekreter António Guterres açılış konuşmasında ABD'nin saldırısını kınadı ve bunun uluslararası hukukun ihlali olduğunu söyledi. Taraflardan bütün askerî faaliyeti durdurmalarını istedi. Küba halkının gıdaya, ilaca ve enerjiye ulaşabilmesi gerektiğini de vurguladı.\n\nÇin ve Rusya da saldırıyı kınadı, ABD'yi diyaloğa çağırdı. ABD Başkanı Trump, Küba'nın ülkesini tehdit eden saldırı dronları ürettiğini savunuyor; Küba bunu reddediyor. İngiltere Dışişleri Bakanı Ed Miliband da saldırıyı haklı çıkaracak bir kanıt görmediklerini söyledi.",
+      "bakgrunn": "ABD, 28 Aralık gecesi Havana'daki hedefleri vurdu; Küba ertesi saatlerde diplomatik ilişkileri kesti ve BM'yi toplantıya çağırdı. ABD, Güvenlik Konseyi'nin beş daimi üyesinden biri ve veto hakkı var. Bu yüzden konseyin ABD'yi bağlayan bir karar alması çok zor.",
+      "no": "FNs sikkerhetsråd hadde et ekstra møte om Cuba i dag. FNs generalsekretær António Guterres fordømmer USAs angrep. Han sier at angrepet bryter folkeretten. Han ber partene om å stoppe all militær aktivitet. Folk på Cuba må få mat, medisiner og strøm. Kina og Russland kritiserer også USA.",
+      "ord": [
+        {
+          "no": "fordømme",
+          "klasse": "verb",
+          "tr": "kınamak",
+          "setning": "Også Kina og Russland fordømmer angrepet, og oppfordrar USA til å snu og heller satse på dialog og samarbeid med Cuba.",
+          "setning_tr": "Çin ve Rusya da saldırıyı kınıyor, ABD'yi geri adım atmaya, bunun yerine Küba ile diyaloğa ve iş birliğine yönelmeye çağırıyor.",
+          "form": "fordømmer"
+        },
+        {
+          "no": "avslutte",
+          "klasse": "verb",
+          "tr": "bitirmek, sona erdirmek",
+          "setning": "Guterres bad partane om å avslutte all militær aktivitet, og tenke sikre at folk på Cuba er sikra det dei treng.",
+          "setning_tr": "Guterres taraflardan bütün askerî faaliyeti sona erdirmelerini ve Küba halkının ihtiyaç duyduğu şeylere ulaşmasını sağlamalarını istedi.",
+          "form": "avslutte"
+        },
+        {
+          "no": "tilgang",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "erişim",
+          "setning": "– Vi må sikre at dei får tilgang til mat, medisinar, energi og andre livsviktige tenester.",
+          "setning_tr": "«Gıdaya, ilaca, enerjiye ve diğer hayati hizmetlere erişimlerini sağlamalıyız.»",
+          "form": "tilgang"
+        }
+      ],
+      "kilde": {
+        "navn": "NRK / NTB",
+        "url": "https://www.nrk.no/nyheter/guterres-fordommer-usas-angrep-pa-cuba-1.18098879",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Guterres saldırı için ne dedi?",
+        "svar": [
+          "Haklı bir savunma",
+          "Uluslararası hukukun ihlali",
+          "BM'nin konusu değil"
+        ],
+        "riktig": 1
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/UN_HQ.jpg/960px-UN_HQ.jpg",
+        "kreditt": "w:de:User:Majonaise",
+        "lisens": "CC BY-SA 3.0",
+        "lisens_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "side": "https://commons.wikimedia.org/wiki/File:UN_HQ.jpg",
+        "alt": "Birleşmiş Milletler merkezi, New York (2004)"
+      },
+      "nynorsk": true,
+      "ilgili": [
+        "2026-12-29-cuba-fn",
+        "2026-12-28-cuba-bryter-usa"
+      ],
+      "publisert": "2026-12-29T16:52:39+01:00",
+      "eklendi": "2026-12-29T18:49:29+01:00"
+    },
+    {
+      "id": "2026-12-29-dekker-orepropper",
+      "seksjon": "norge",
+      "tema": "sport",
+      "tittel_tr": "Binlerce kişi bağırıyor, Cor Dekker duymuyor: Depocunun dart sırrı kulak tıkacı",
+      "tittel_no": "Cor Dekker spiller dart med ørepropper",
+      "tr": "Dart Dünya Şampiyonası'nda seyirci susmaz. Londra'daki Alexandra Palace'a kostümle gelir, bağırır, şarkı söyler. Norveç'in yeni dart kahramanı Cor Dekker'in çözümü basit: kulağına tıkaç takıyor. NRK'ye göre bunu yapan pek kimse yok. Dekker, «Normalde duyacağımın yaklaşık yarısını duymak çok yardımcı oluyor» diyor.\n\nBaşka numaraları da var. Son maçında son atıştan önce bilerek uzun bir su molası verdi, sakinleşti, sonra işi bitirdi. Nisan ayından beri zihin antrenörüyle çalışıyor; fikir ablasından ve eşinden çıkmış.\n\nTıkaçlar bu gece en zor sınavını veriyor: Dekker saat 23.15'te son 16 turunda dünya bir numarası Luke Littler ile oynuyor.",
+      "bakgrunn": "Dekker turnuva başlamadan önce Østfold'da bir depoda çalışan, az tanınan bir oyuncuydu. Dünya Şampiyonası'nda maç kazanan ilk Norveç temsilcisi oldu. İş arkadaşları VG'ye «O bizden biri» diyor.",
+      "no": "Cor Dekker spiller VM i dart i London. Publikum roper og synger hele tiden. Derfor bruker Dekker ørepropper. Da hører han bare halvparten av lyden. Han tar også små pauser og drikker vann for å bli rolig. I kveld klokka 23.15 møter han Luke Littler. Littler er verdens beste dartspiller.",
+      "ord": [
+        {
+          "no": "ørepropp",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "kulak tıkacı",
+          "setning": "– Jeg bruker soveørepropper for å stenge ute publikum.",
+          "setning_tr": "«Seyirciyi duymamak için uyku tıkacı kullanıyorum.»",
+          "form": "soveørepropper"
+        },
+        {
+          "no": "stenge ute",
+          "klasse": "verb",
+          "tr": "dışarıda bırakmak, engellemek",
+          "setning": "TRIKS: Et av Cor Dekkers grep handler om å stenge ute støy slik at han kan holde fokus på det som gjelder.",
+          "setning_tr": "Cor Dekker'in yöntemlerinden biri, önemli olana odaklanabilmek için gürültüyü dışarıda bırakmak.",
+          "form": "stenge ute"
+        },
+        {
+          "no": "halvparten",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "yarısı",
+          "setning": "Det hjelper mye å høre omtrent halvparten så mye som jeg ellers ville gjort.",
+          "setning_tr": "Normalde duyacağımın yaklaşık yarısını duymak çok yardımcı oluyor.",
+          "form": "halvparten"
+        },
+        {
+          "no": "bevisst",
+          "klasse": "adj",
+          "tr": "bilinçli, bilerek",
+          "setning": "Det var jo bevisst, forklarer han.",
+          "setning_tr": "«Bilerek yaptım» diye açıklıyor.",
+          "form": "bevisst"
+        }
+      ],
+      "kilde": {
+        "navn": "NRK Sport",
+        "url": "https://www.nrk.no/artikkel/dekkers-uvanlige-grep-for-stjernemotet-det-hjelper-mye-1537077",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Cor Dekker seyirciyi duymamak için ne yapıyor?",
+        "svar": [
+          "Kulaklıkla müzik dinliyor",
+          "Kulak tıkacı takıyor",
+          "Seyirciden susmasını istiyor"
+        ],
+        "riktig": 1
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/3M_EARPLUGS_YELLOW.jpg/960px-3M_EARPLUGS_YELLOW.jpg",
+        "kreditt": "Dinkun Chen",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:3M_EARPLUGS_YELLOW.jpg",
+        "alt": "Sarı köpük kulak tıkaçları (arşiv)"
+      },
+      "konular": [
+        "eglence"
+      ],
+      "ilgili": [
+        "2026-12-27-dart-dekker"
+      ],
+      "publisert": "2026-12-29T17:37:29+01:00",
+      "eklendi": "2026-12-29T18:49:29+01:00"
+    },
+    {
+      "id": "2026-12-29-spermhval-oygarden",
+      "seksjon": "norge",
+      "tema": "natur",
+      "tittel_tr": "Teknesine bakmaya gitti, koyda 12–15 metrelik bir balina buldu",
+      "tittel_no": "Pensjonist fant en stor, død hval i vågen",
+      "tr": "Bergen'in batısındaki Øygarden'de gece fırtına vardı. 74 yaşındaki emekli Jon Erling Sæle sabah teknesi yerinde mi diye bakmaya gitti. Alacakaranlıkta denizden çıkan siyah bir şey gördü. Yaklaşınca anladı: ölü bir ispermeçet balinasıydı. Sæle'ye göre boyu 12 ile 15 metre arasında. Koydaki teknelere hiçbir şey olmamış; Sæle buna «neredeyse mucize» diyor.\n\nHaber yayılınca meraklılar koya akın etti. Balina evlerin hemen yanında duruyor ve bir süre sonra kokmaya başlayabilir. Belediye bu yüzden onu kaldırmayı düşünüyor, ama nasıl ve ne zaman olacağı henüz belli değil.",
+      "bakgrunn": "İspermeçet balinası (spermhval) dünyanın en büyük dişli balinası. Erkekler yaklaşık 18 metreye ve 45–50 tona ulaşabiliyor. En çok mürekkep balığı yiyor ve 90 dakikaya kadar su altında kalabiliyor.",
+      "no": "Jon Erling Sæle er 74 år og bor i Øygarden. Han gikk ut for å sjekke båten sin etter uværet. Da så han noe svart i sjøen. Det var en død spermhval. Hvalen er mellom 12 og 15 meter lang. Mange kommer for å se på den. Kommunen vil kanskje fjerne hvalen, fordi den kan begynne å lukte.",
+      "ord": [
+        {
+          "no": "stikke opp",
+          "klasse": "verb",
+          "tr": "(yüzeyden) çıkıntı yapmak, görünmek",
+          "setning": "– Da jeg kom frem så jeg noe svart som stakk opp av havet.",
+          "setning_tr": "«Oraya vardığımda denizden çıkan siyah bir şey gördüm.»",
+          "form": "stakk opp"
+        },
+        {
+          "no": "uvær",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "fırtına, kötü hava",
+          "setning": "Det hadde vært uvær gjennom natten.",
+          "setning_tr": "Gece boyunca fırtına vardı.",
+          "form": "uvær"
+        },
+        {
+          "no": "fjerne",
+          "klasse": "verb",
+          "tr": "kaldırmak, uzaklaştırmak",
+          "setning": "Kommunen vurderer å fjerne den fordi den ligger nær bebyggelse og kan begynne å lukte.",
+          "setning_tr": "Belediye, evlere yakın olduğu ve kokmaya başlayabileceği için onu kaldırmayı değerlendiriyor.",
+          "form": "fjerne"
+        },
+        {
+          "no": "våg",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "küçük koy",
+          "setning": "Hvalen har lokket mange skuelystne til vågen i Øygarden.",
+          "setning_tr": "Balina, Øygarden'deki koya birçok meraklıyı çekti.",
+          "form": "vågen"
+        }
+      ],
+      "kilde": {
+        "navn": "VG",
+        "url": "https://www.vg.no/nyheter/i/7P5rVw/sjekket-baaten-fant-spermhval-i-vaagen",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Jon Erling Sæle o sabah koya neden gitmişti?",
+        "svar": [
+          "Balık tutmak için",
+          "Teknesine bakmak için",
+          "Yüzmek için"
+        ],
+        "riktig": 1
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/A%C3%A7ores_2010-07-21_%285114530767%29.jpg/960px-A%C3%A7ores_2010-07-21_%285114530767%29.jpg",
+        "kreditt": "Guillaume Baviere from Helsingborg, Sweden",
+        "lisens": "CC BY 2.0",
+        "lisens_url": "https://creativecommons.org/licenses/by/2.0",
+        "side": "https://commons.wikimedia.org/wiki/File:A%C3%A7ores_2010-07-21_(5114530767).jpg",
+        "alt": "Azor Adaları açıklarında yüzen bir ispermeçet balinası (arşiv, 2010)"
+      },
+      "publisert": "2026-12-29T15:44:45+01:00",
+      "eklendi": "2026-12-29T18:49:29+01:00"
     }
   ]
 }
