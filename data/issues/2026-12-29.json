@@ -1,7 +1,7 @@
 {
   "dato": "2026-12-29",
   "nummer": 9,
-  "oppdatert": "2026-12-29T06:36:03+01:00",
+  "oppdatert": "2026-12-29T12:29:47+01:00",
   "leder_tr": "1 Ocak'ta vergi, pasaport ücreti ve iş kazası kuralları değişiyor; günün dosyası hepsini topluyor. Ayrıca Sørlandet hastanesinde not yazan yapay zekâ ve kupayı kazanan Henrik Ibsen var.",
   "leder_no": "Mange regler blir nye 1. januar. Vi forklarer dem i dag. Du kan også lese om KI på Sørlandet sykehus og om keeperen Henrik Ibsen.",
   "prat": [
@@ -1225,6 +1225,567 @@
       },
       "publisert": "2026-12-29T01:31:56+01:00",
       "eklendi": "2026-12-29T06:36:03+01:00"
+    },
+    {
+      "id": "2026-12-29-musegift",
+      "seksjon": "norge",
+      "tema": "rett",
+      "tittel_tr": "Fare zehri cuma gününden itibaren evlerde yasak: Dolaptaki eski paket de dahil",
+      "tittel_no": "Musegift blir forbudt for privatpersoner",
+      "tr": "1 Ocak Cuma gününden itibaren Norveç'te özel kişilerin fare zehri kullanması yasak. Yasak, satış yazın durdurulmadan önce yasal olarak alınmış ve hiç açılmamış paketleri de kapsıyor.\n\nSebep, zehrin besin zincirinde birikmesi. Zehirli fareyi yiyen yabani hayvanlar ve evcil hayvanlar da zarar görebiliyor. Onaylı haşere ilaçlama şirketleri ve özel izni olan çiftçiler, belirli şartlarla zehir kullanmaya devam edebilecek. Evinde fare olanlara kalan yol ise klasik kapan.\n\nNRK'ya daha önce konuşan bir ilaçlama şirketinin tavsiyesi, işi baştan önlemek: Bir farenin eve girmesi için 5–6 milimetrelik bir delik yetiyor. Bu yüzden çatlakları kapatmak, duvar dibindeki otları kısa tutmak ve odunu eve bitişik istiflememek öneriliyor.",
+      "bakgrunn": "Fare kışın sıcak yer aradığı için evlere ve yazlıklara (hytte) girer; kabloları ve yalıtımı kemirebilir. Sıçan zehri özel kişilere 2014'ten beri yasak. Haberde elde kalan zehrin nereye teslim edileceği yazmıyor; bunun için belediyenin atık sayfasına bakmak gerekir.",
+      "no": "Fra 1. januar kan ikke privatpersoner bruke musegift. Forbudet gjelder også gamle pakker som ikke er åpnet. Giften kan skade både kjæledyr og ville dyr. Noen bønder og firmaer kan fortsatt bruke musegift. Andre må bruke musefeller. En mus kan komme inn gjennom et hull på 5–6 millimeter. Derfor er det lurt å tette hull i huset.",
+      "ord": [
+        {
+          "no": "musegift",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "fare zehri",
+          "setning": "Fra fredag blir det forbudt for privatpersoner å bruke musegift.",
+          "setning_tr": "Cuma gününden itibaren özel kişilerin fare zehri kullanması yasak olacak.",
+          "form": "musegift"
+        },
+        {
+          "no": "gjelde",
+          "klasse": "verb",
+          "tr": "geçerli olmak, kapsamak",
+          "setning": "Forbudet gjelder også uåpnede pakker som ble kjøpt lovlig før salget ble stanset i sommer.",
+          "setning_tr": "Yasak, satış yazın durdurulmadan önce yasal olarak alınmış açılmamış paketler için de geçerli.",
+          "form": "gjelder"
+        },
+        {
+          "no": "kjæledyr",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "evcil hayvan",
+          "setning": "Bakgrunnen for forbudet er at musegift hoper seg opp i næringskjeden og kan skade både kjæledyr og ville dyr.",
+          "setning_tr": "Yasağın sebebi, fare zehrinin besin zincirinde birikmesi ve hem evcil hem yabani hayvanlara zarar verebilmesi.",
+          "form": "kjæledyr"
+        },
+        {
+          "no": "musefelle",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "fare kapanı",
+          "setning": "Privatpersoner må fra nyttår ty til musefeller.",
+          "setning_tr": "Özel kişiler yılbaşından itibaren fare kapanına başvurmak zorunda.",
+          "form": "musefeller"
+        }
+      ],
+      "kilde": {
+        "navn": "NRK",
+        "url": "https://www.nrk.no/nyheter/ma-ty-til-musefeller-fra-nyttar-1.18098782",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Yasak hangi paketleri de kapsıyor?",
+        "svar": [
+          "Yalnızca bu yıl alınanları",
+          "Önceden alınmış, açılmamış paketleri de",
+          "Yalnızca yurt dışından gelenleri"
+        ],
+        "riktig": 1
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Victor-Mousetrap.jpg/960px-Victor-Mousetrap.jpg",
+        "kreditt": "Evan-Amos",
+        "lisens": "Public domain",
+        "lisens_url": "https://commons.wikimedia.org/wiki/File:Victor-Mousetrap.jpg",
+        "side": "https://commons.wikimedia.org/wiki/File:Victor-Mousetrap.jpg",
+        "alt": "Klasik ahşap fare kapanı"
+      },
+      "ilgili": [
+        "2026-12-29-endringer-2027"
+      ],
+      "publisert": "2026-12-29T07:37:24+01:00",
+      "eklendi": "2026-12-29T12:29:47+01:00"
+    },
+    {
+      "id": "2026-12-29-solarium-regler",
+      "seksjon": "norge",
+      "tema": "helse",
+      "tittel_tr": "Solaryumda kurallar sıkılaşıyor: Her seferinde yaş kontrolü ve risk uyarısı",
+      "tittel_no": "Strengere regler for solarium i 2027",
+      "tr": "Hükümet solaryum kurallarını sıkılaştırıyor. 1 Nisan 2027'den itibaren solaryum işletmeleri, müşterinin yaşını her seferinde kontrol etmek ve onu riskler hakkında bilgilendirmek zorunda olacak.\n\nPersonelin olmadığı yerlerde yaş, elektronik kimlikle (eID) kontrol edilecek. Sürekli personel bulunan yerlerde elle kontrol mümkün kalacak. Risk bilgisi, ödemeden önce gösterilecek. 1 Ocak'tan itibaren belediyeler de işletmelerden denetim ücreti alabilecek.\n\nHükümet solaryum reklamını da yasaklamak istiyor. Bu henüz kural değil: Kanun değişikliği gerekiyor ve teklifin baharda meclise sunulması planlanıyor.",
+      "bakgrunn": "Sağlık Bakanı Jan Christian Vestre'ye göre Norveç, cilt kanserinde dünyanın en üst sıralarında; cilt kanserinden ölüm oranında ise ikinci. Bakanlık, solaryumun kanserojen olarak sınıflandırıldığını ve riskin genç yaşta kullanımda en yüksek olduğunu belirtiyor.",
+      "no": "Det blir strengere regler for solarium. Fra 1. april må solstudioene sjekke alderen til kundene hver gang. De må også fortelle om risikoen. Mange mennesker i Norge får hudkreft. Regjeringen vil også forby reklame for solarium. Men det er ikke bestemt ennå.",
+      "ord": [
+        {
+          "no": "innføre",
+          "klasse": "verb",
+          "tr": "yürürlüğe koymak, getirmek",
+          "setning": "Regjeringen innfører strengere regulering av solarium",
+          "setning_tr": "Hükümet solaryuma daha sıkı düzenleme getiriyor",
+          "form": "innfører"
+        },
+        {
+          "no": "hudkreft",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "cilt kanseri",
+          "setning": "Vi har også den nest høyeste dødeligheten av hudkreft i verden.",
+          "setning_tr": "Ayrıca cilt kanserinde dünyanın ikinci en yüksek ölüm oranına sahibiz.",
+          "form": "hudkreft"
+        },
+        {
+          "no": "risiko",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "risk",
+          "setning": "Vi må gjøre mer for å sikre at alle, særlig unge, er godt informert om risikoene ved å ta solarium, sier Vestre.",
+          "setning_tr": "Vestre, «Herkesin, özellikle gençlerin, solaryumun riskleri hakkında iyi bilgilendirilmesini sağlamak için daha fazlasını yapmalıyız» diyor.",
+          "form": "risikoene"
+        }
+      ],
+      "kilde": {
+        "navn": "Regjeringen.no",
+        "url": "https://www.regjeringen.no/no/aktuelt/regjeringen-innforer-strengere-regulering-av-solarium/id3198558/",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Solaryumlarda her seferinde yaş kontrolü ne zaman başlıyor?",
+        "svar": [
+          "1 Ocak 2027",
+          "1 Temmuz 2027",
+          "1 Nisan 2027"
+        ],
+        "riktig": 2
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Tanning_bed_01.jpg/960px-Tanning_bed_01.jpg",
+        "kreditt": "Ktkvtsh",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Tanning_bed_01.jpg",
+        "alt": "Işıkları yanan boş bir solaryum yatağı"
+      },
+      "ilgili": [
+        "2026-12-28-foflekkreft-studie"
+      ],
+      "publisert": "2026-12-29T07:26:11+01:00",
+      "eklendi": "2026-12-29T12:29:47+01:00"
+    },
+    {
+      "id": "2026-12-29-nyttarsvaer",
+      "seksjon": "norge",
+      "tema": "vaer",
+      "tittel_tr": "Yılbaşı gecesi hava: Oslo çevresinde kar, Sørlandet'te gökyüzü açılabilir",
+      "tittel_no": "Snø på Østlandet på nyttårsaften",
+      "tr": "Meteoroloji, 31 Aralık Perşembe için Østlandet'e sarı kar uyarısı verdi. 10–20 santimetre kar bekleniyor; en çok nereye yağacağı henüz belli değil. Uyarı perşembe öğleden önce başlıyor ve gece 02.00'ye kadar sürüyor.\n\nVG'ye konuşan nöbetçi meteorolog Aslaug Skålevik Valved'e göre yağış çarşamba günü yağmur olarak başlayacak, perşembeye doğru kara dönecek. Oslo çevresinde kar, havai fişeklerin görülmesini zorlaştırabilir. Gösteriyi izlemek için en iyi yerler batı, orta ve kuzey Norveç.\n\nBize de iyi bir ihtimal var: Bugünkü tahmine göre Sørlandet de gece yarısını yağışsız geçirebilir. Meteorolog yine de açık gökyüzü sözü vermiyor. Yağmur kara dönerken yollar kayganlaşabilir; yola çıkmadan önce yerel hava ve trafik bilgisine bakmak öneriliyor.",
+      "bakgrunn": "Sarı, Norveç'teki hava uyarılarının en alt seviyesidir; üstünde turuncu ve kırmızı var. Güncel tahmin yr.no'da. Yılbaşı gecesi havai fişek her yerde serbest değil: Agder'de birçok merkezde yasak bölgeler bulunuyor.",
+      "no": "Det kan komme mye snø på Østlandet på nyttårsaften. Meteorologene venter mellom 10 og 20 centimeter. Snøen kan gjøre det vanskelig å se fyrverkeriet. På Sørlandet kan det bli opphold ved midnatt. Men det er ikke helt sikkert ennå. Veiene kan bli glatte, så sjekk været før du kjører.",
+      "ord": [
+        {
+          "no": "farevarsel",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "tehlike uyarısı",
+          "setning": "Meteorologene har sendt ut gult farevarsel om snø på deler av Østlandet på nyttårsaften.",
+          "setning_tr": "Meteorologlar yılbaşı gecesi için Østlandet'in bazı bölgelerine sarı kar uyarısı verdi.",
+          "form": "farevarsel"
+        },
+        {
+          "no": "vente",
+          "klasse": "verb",
+          "tr": "beklemek",
+          "setning": "Det ventes 10–20 centimeter snø, og snøværet ventes å være mest intenst om ettermiddagen og kvelden.",
+          "setning_tr": "10–20 santimetre kar bekleniyor; yağışın en yoğun öğleden sonra ve akşam olması bekleniyor.",
+          "form": "ventes"
+        },
+        {
+          "no": "usikker",
+          "klasse": "adj",
+          "tr": "belirsiz",
+          "setning": "Det er fortsatt usikkert hvor de største snømengdene kommer.",
+          "setning_tr": "En çok karın nereye yağacağı hâlâ belirsiz.",
+          "form": "usikkert"
+        }
+      ],
+      "kilde": {
+        "navn": "VG",
+        "url": "https://www.vg.no/nyheter/i/ezPQRK/vaerprognose-nyttaarsaften-2026-hvor-er-det-beste-vaeret-for-aa-se-fyrverkeri",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Yılbaşı gecesi Østlandet'te ne kadar kar bekleniyor?",
+        "svar": [
+          "10–20 santimetre",
+          "2–5 santimetre",
+          "50 santimetre"
+        ],
+        "riktig": 0
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Hoff_h%C3%B8st_Toten_16.jpg/960px-Hoff_h%C3%B8st_Toten_16.jpg",
+        "kreditt": "Øyvind Holmstad",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Hoff_h%C3%B8st_Toten_16.jpg",
+        "alt": "Østlandet'teki Toten'de ilk kar"
+      },
+      "ilgili": [
+        "2026-12-27-fyrverkeri-regler",
+        "2026-12-28-fyrverkeri-grimstad"
+      ],
+      "publisert": "2026-12-29T11:39:31+01:00",
+      "eklendi": "2026-12-29T12:29:47+01:00"
+    },
+    {
+      "id": "2026-12-29-ugle-peis",
+      "seksjon": "norge",
+      "tema": "natur",
+      "tittel_tr": "Tatilden döndüler, şöminede biri oturuyordu: Noel Baba değil, bir baykuş",
+      "tittel_no": "Familien fant en ugle i peisen",
+      "tr": "Fredrikstad'da bir aile üç günlük Noel tatilinden eve döndü. Mutfağa giren anne bir çığlık attı. Baba Espen Beyer Tomren önce birinin öldüğünü sandı. Oysa şöminenin camının arkasında bir baykuş oturmuş, camı tırmalıyordu. Harry Potter'daki meslektaşlarının aksine mektup da getirmemişti.\n\nTomren'in anlattığına göre asıl korkan, baykuşun kendisiydi. Aile, pençeleri keskin misafir için kalın eldivenli bir arkadaşını yardıma çağırdı. Adını vermek istemeyen kahraman, kuşu ayaklarından tutup dışarı çıkardı. Baykuş kanatlarını açtı ve sapasağlam uçup gitti.\n\nŞömine yıllardır yakılmıyormuş. Tomren gülerek ekliyor: Yakıyor olsalardı da artık bırakırlardı.",
+      "bakgrunn": "Kuş uzmanı Morten Günther'e göre bu bir kattugle, yani Norveç'te en sık görülen baykuşlardan biri. Gece dolaşır, gündüz ağaç kovuklarında saklanır; büyük ihtimalle bacanın tepesine saklanırken aşağı düşmüş. Uzman, böyle bir kuşu bacaklarından nazikçe tutup dışarı çıkarmayı ve yaralı olup olmadığına bakmayı öneriyor.",
+      "no": "En familie i Fredrikstad kom hjem fra juleferie. Da satt det en ugle i peisen! Ugla var veldig redd. En venn tok på seg tykke hansker og bar den ut. Ugla var ikke skadet, og den fløy raskt bort. En ekspert tror at den falt ned gjennom pipa.",
+      "ord": [
+        {
+          "no": "ugle",
+          "klasse": "subst",
+          "kjonn": "ei",
+          "tr": "baykuş",
+          "setning": "Inne i peisen satt det nemlig en ugle.",
+          "setning_tr": "Çünkü şöminenin içinde bir baykuş oturuyordu.",
+          "form": "ugle"
+        },
+        {
+          "no": "peis",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "şömine",
+          "setning": "Jeg har aldri opplevd å ha ugle i peisen, opplyser Tomren til NRK.",
+          "setning_tr": "Tomren NRK'ya «Şöminemde baykuş olduğunu hiç yaşamamıştım» diyor.",
+          "form": "peisen"
+        },
+        {
+          "no": "klo",
+          "klasse": "subst",
+          "kjonn": "ei",
+          "tr": "pençe",
+          "setning": "Ugla hadde veldig skarpe klør.",
+          "setning_tr": "Baykuşun pençeleri çok keskindi.",
+          "form": "klør"
+        },
+        {
+          "no": "hjelpe",
+          "klasse": "verb",
+          "tr": "yardım etmek",
+          "setning": "Om du finner en slik skapning askefast, bør du, for fuglens beste, hjelpe den ut av peisen, anbefaler fugleeksperten.",
+          "setning_tr": "Kuş uzmanı, külde mahsur kalmış böyle bir canlı bulursanız kuşun iyiliği için şömineden çıkmasına yardım etmenizi öneriyor.",
+          "form": "hjelpe"
+        }
+      ],
+      "kilde": {
+        "navn": "NRK",
+        "url": "https://www.nrk.no/artikkel/oppdaget-ugle-i-pip-a-den-var-helt-skremt-1537090",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Aile şöminede ne buldu?",
+        "svar": [
+          "Bir sincap",
+          "Bir baykuş",
+          "Bir kedi"
+        ],
+        "riktig": 1
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Kattuggla_Tawny_Owl_%2814132895224%29.jpg/960px-Kattuggla_Tawny_Owl_%2814132895224%29.jpg",
+        "kreditt": "Åsa Berndtsson",
+        "lisens": "CC BY 2.0",
+        "lisens_url": "https://creativecommons.org/licenses/by/2.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Kattuggla_Tawny_Owl_(14132895224).jpg",
+        "alt": "Ağaç dalları arasında kattugle (alaca baykuş) yavruları"
+      },
+      "konular": [
+        "eglence"
+      ],
+      "ilgili": [
+        "2026-12-28-anda-dolly"
+      ],
+      "publisert": "2026-12-29T09:53:49+01:00",
+      "eklendi": "2026-12-29T12:29:47+01:00"
+    },
+    {
+      "id": "2026-12-29-fentanyl-fodsel",
+      "seksjon": "agder",
+      "tema": "helse",
+      "tittel_tr": "Doğumda ağrıya karşı Kristiansand yöntemi: Oslo ve Stavanger de başladı",
+      "tittel_no": "Flere sykehus bruker metoden fra Kristiansand",
+      "tr": "Kristiansand'daki Sørlandet hastanesinin 20 yıldır doğumda kullandığı ağrı kesici yöntem, ülkenin büyük hastanelerine yayılıyor. Oslo Üniversite Hastanesi ve Stavanger Üniversite Hastanesi de artık damardan fentanyl verilmesini bir seçenek olarak sunuyor.\n\nİlaç en geç beş dakikada tam etkisini gösteriyor, 30–45 dakikada vücuttan atılıyor. Anne bacaklarında ağırlık hissetmiyor, hareket edebiliyor ve ıkınma isteğini duyuyor. Epiduralden bir farkı da şu: Anestezi doktoru gerekmiyor, ebe verebiliyor. Buna karşılık ağrıyı epidural kadar iyi kesmiyor. Doktorlar bu yüzden onu epiduralin yerine değil, istemeyen ya da alamayan kadınlar için bir alternatif olarak görüyor. Doğum sırasında epidurale geçmek de mümkün.\n\nKristiansand'daki doktorlar Benedicte Sandhaug Nygaard ve Janne Rossen, 98 kadınla yaptıkları çalışmada anneden bebeğe ne kadar ilaç geçtiğini inceledi. En büyük risk nefes darlığı; ama hiçbir annenin ya da bebeğin solunum desteğine veya panzehire ihtiyacı olmadı.",
+      "bakgrunn": "Fentanyl çok güçlü bir ilaç: NRK'ya göre morfinden 75–100 kat daha kuvvetli bir ağrı kesici. Epidural Norveç'te en yaygın yöntem; 2025'te doğumların yüzde 46'sında, Kristiansand'da yüzde 38'inde kullanıldı. Hangi yöntemin uygun olduğu ebe ve doktorla konuşulur.",
+      "no": "Sykehuset i Kristiansand har brukt fentanyl under fødsler i 20 år. Nå gjør også sykehus i Oslo og Stavanger det samme. Medisinen virker raskt mot smerter. Den går også fort ut av kroppen. Jordmor kan gi medisinen. Epidural virker bedre mot smerter, men noen kvinner vil ikke ha det. Legene i Kristiansand mener at metoden er trygg for mor og barn.",
+      "ord": [
+        {
+          "no": "fødende",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "doğum yapan kadın",
+          "setning": "Flere sykehus tar nå i bruk intravenøs fentanyl som smertelindring til fødende kvinner.",
+          "setning_tr": "Birçok hastane artık doğum yapan kadınlara ağrı kesici olarak damardan fentanyl vermeye başlıyor.",
+          "form": "fødende"
+        },
+        {
+          "no": "smertelindring",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "ağrı kesme, ağrı hafifletme",
+          "setning": "Smertelindringen hjalp veldig mye.",
+          "setning_tr": "Ağrı kesici çok yardımcı oldu.",
+          "form": "Smertelindringen"
+        },
+        {
+          "no": "jordmor",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "ebe",
+          "setning": "Medisinen kan gis av jordmor uten at anestesilege må være til stede, i motsetning til ved epidural.",
+          "setning_tr": "Epiduralin aksine ilaç, anestezi doktoru bulunmadan ebe tarafından verilebiliyor.",
+          "form": "jordmor"
+        },
+        {
+          "no": "erstatte",
+          "klasse": "verb",
+          "tr": "yerine geçmek",
+          "setning": "Fentanyl skal ikke erstatte epidural, men være et alternativ for de som ikke ønsker eller kan få det.",
+          "setning_tr": "Fentanyl epiduralin yerine geçmeyecek; onu istemeyen ya da alamayanlar için bir alternatif olacak.",
+          "form": "erstatte"
+        }
+      ],
+      "kilde": {
+        "navn": "NRK Agder",
+        "url": "https://www.nrk.no/artikkel/flere-skal-fa-fentanyl-pa-fodestua-1536163",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Kristiansand'daki hastane bu yöntemi kaç yıldır kullanıyor?",
+        "svar": [
+          "2 yıldır",
+          "20 yıldır",
+          "5 yıldır"
+        ],
+        "riktig": 1
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Entbindungsbett.jpg/960px-Entbindungsbett.jpg",
+        "kreditt": "Arneb",
+        "lisens": "CC BY-SA 3.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Entbindungsbett.jpg",
+        "alt": "Bir hastanede doğum yatağı (arşiv)"
+      },
+      "yer": [
+        "kristiansand"
+      ],
+      "publisert": "2026-12-29T10:50:12+01:00",
+      "eklendi": "2026-12-29T12:29:47+01:00"
+    },
+    {
+      "id": "2026-12-29-norgespris-agder",
+      "seksjon": "agder",
+      "tema": "energi",
+      "tittel_tr": "Norgespris almayan Sørlandet evleri 210 milyon kron kaybetti: Arendal, Grimstad ve Froland başta",
+      "tittel_no": "Mange på Sørlandet tapte penger uten norgespris",
+      "tr": "Enerji sektörünün örgütü Fornybar Norge'nin analizine göre Sørlandet'teki evler, 2026'da sabit fiyatlı Norgespris'i seçmedikleri için toplam 210 milyon krondan fazla kaybetti. En çok kaybedenler arasında Arendal, Grimstad ve Froland'da oturanlar var. Haberi Agderposten yazdı.\n\n2027'nin Norgespris'i için sipariş 5 Ocak'ta elhub.no'da açılıyor. 20 Ocak'a kadar verilen siparişte fiyat 1 Ocak'tan itibaren geçerli sayılıyor. Yeni fiyat, KDV dahil kilovatsaat başına 56,25 øre. 2026'daki anlaşma kendiliğinden devam etmiyor.",
+      "bakgrunn": "Norgespris, devletin sunduğu ve isteyenin seçtiği sabit elektrik fiyatı; anlaşma 31 Aralık 2027'ye kadar bağlayıcı. 2026'da daha ucuz çıkmış olması 2027'de de öyle olacağını göstermez; bu, piyasadaki fiyata bağlı. Kendi durumunuz için Elhub'ın sayfasına bakmak gerekir.",
+      "no": "Norgespris er en fast pris på strøm. Mange på Sørlandet valgte ikke norgespris i 2026. Til sammen tapte de over 210 millioner kroner. Folk i Arendal, Grimstad og Froland tapte mye. Du kan bestille norgespris for 2027 fra 5. januar. Fristen er 20. januar hvis prisen skal gjelde fra nyttår.",
+      "ord": [
+        {
+          "no": "tape",
+          "klasse": "verb",
+          "tr": "kaybetmek",
+          "setning": "Sørlandske husstander har tapt over 210 millioner kroner på ikke å velge norgespris, viser en analyse fra Fornybar Norge.",
+          "setning_tr": "Fornybar Norge'nin bir analizine göre Sørlandet'teki haneler Norgespris'i seçmedikleri için 210 milyon krondan fazla kaybetti.",
+          "form": "tapt"
+        },
+        {
+          "no": "innbygger",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "bir yerde oturan kişi, sakin",
+          "setning": "Blant de største taperne er innbyggerne i Arendal, Grimstad og Froland.",
+          "setning_tr": "En çok kaybedenler arasında Arendal, Grimstad ve Froland sakinleri var.",
+          "form": "innbyggerne"
+        },
+        {
+          "no": "husholdning",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "hane",
+          "setning": "Å droppe Norgespris har kostet husholdninger i Grimstad mange millioner i 2026.",
+          "setning_tr": "Norgespris'i almamak, 2026'da Grimstad'daki hanelere milyonlarca krona mal oldu.",
+          "form": "husholdninger"
+        }
+      ],
+      "kilde": {
+        "navn": "Agderposten",
+        "url": "https://www.agderposten.no/nyheter/n/dJmArB/soerlendinger-tapte-millioner-i-2026-dette-er-raadet-til-stroemkunder-i-2027",
+        "abonnement": true
+      },
+      "quiz": {
+        "q": "Analize göre Norgespris almayan Sørlandet evleri toplam ne kadar kaybetti?",
+        "svar": [
+          "21 milyon kron",
+          "2 milyar kron",
+          "210 milyon krondan fazla"
+        ],
+        "riktig": 2
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Kraftledningen_Fortun%E2%80%93%C3%85rdal.jpg/960px-Kraftledningen_Fortun%E2%80%93%C3%85rdal.jpg",
+        "kreditt": "Helena Nynäs/Norges vassdrags- og energidirektorat",
+        "lisens": "CC BY-SA 2.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Kraftledningen_Fortun%E2%80%93%C3%85rdal.jpg",
+        "alt": "Fortun–Årdal elektrik hattı"
+      },
+      "yer": [
+        "arendal",
+        "grimstad",
+        "froland"
+      ],
+      "konular": [
+        "hak"
+      ],
+      "ilgili": [
+        "2026-12-23-norgespris"
+      ],
+      "publisert": "2026-12-29T08:48:29+01:00",
+      "eklendi": "2026-12-29T12:29:47+01:00"
+    },
+    {
+      "id": "2026-12-29-pusleklubb-grimstad",
+      "seksjon": "agder",
+      "tema": "kultur",
+      "tittel_tr": "Grimstad'ın yapboz kulübü henüz yok: Linda'nın birkaç parçası eksik",
+      "tittel_no": "Linda vil starte pusleklubb i Grimstad",
+      "tr": "Grimstad'da bir yapboz kulübü bulunmuyor. Linda Kukula bunu değiştirmek istiyor, ama yapbozun kendisi gibi bu iş de tek parçayla bitmiyor: Kulübü kurmak için yardıma ihtiyacı var.\n\nHaber Grimstad Adressetidende'de; ayrıntılar abonelere açık.",
+      "bakgrunn": "Norveç'te ortak bir merak etrafında dernek ya da kulüp kurmak çok yaygındır; koroda, örgü grubunda, satranç kulübünde insanlar tanışır. Kış aylarında dili pratik etmenin de rahat yollarından biridir: Yapboz başında uzun cümleye gerek yok, «Har du sett denne brikken?» yeter.",
+      "no": "Det finnes ingen pusleklubb i Grimstad i dag. Linda Kukula vil gjerne starte en klubb. Men hun kan ikke gjøre det alene. Hun trenger hjelp fra andre.",
+      "ord": [
+        {
+          "no": "brikke",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "parça (yapboz parçası)",
+          "setning": "Linda vil starte noe helt nytt, men mangler noen brikker",
+          "setning_tr": "Linda yepyeni bir şey başlatmak istiyor ama birkaç parçası eksik",
+          "form": "brikker"
+        },
+        {
+          "no": "trenge",
+          "klasse": "verb",
+          "tr": "ihtiyacı olmak",
+          "setning": "Det vil Linda Kukula gjøre noe med, men hun trenger hjelp.",
+          "setning_tr": "Linda Kukula bu konuda bir şey yapmak istiyor ama yardıma ihtiyacı var.",
+          "form": "trenger"
+        },
+        {
+          "no": "foreløpig",
+          "klasse": "adv",
+          "tr": "şimdilik",
+          "setning": "Det finnes foreløpig ikke noe som heter Grimstad Pusleklubb.",
+          "setning_tr": "Şimdilik Grimstad Yapboz Kulübü diye bir şey yok.",
+          "form": "foreløpig"
+        }
+      ],
+      "kilde": {
+        "navn": "Grimstad Adressetidende",
+        "url": "https://www.gat.no/kultur/n/r8W1nK/linda-vil-starte-noe-helt-nytt-men-mangler-noen-brikker",
+        "abonnement": true
+      },
+      "quiz": {
+        "q": "Linda Kukula Grimstad'da ne kurmak istiyor?",
+        "svar": [
+          "Yapboz kulübü",
+          "Satranç okulu",
+          "Örgü kafesi"
+        ],
+        "riktig": 0
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Jigsaw_puzzle_01_by_Scouten.jpg/960px-Jigsaw_puzzle_01_by_Scouten.jpg",
+        "kreditt": "Scouten",
+        "lisens": "CC BY-SA 3.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Jigsaw_puzzle_01_by_Scouten.jpg",
+        "alt": "Masada yapboz yapan bir el"
+      },
+      "yer": [
+        "grimstad"
+      ],
+      "konular": [
+        "eglence"
+      ],
+      "publisert": "2026-12-29T11:57:16+01:00",
+      "eklendi": "2026-12-29T12:29:47+01:00"
+    },
+    {
+      "id": "2026-12-29-ukraina-fanger",
+      "seksjon": "verden",
+      "tema": "krig",
+      "tittel_tr": "Rusya ve Ukrayna yarın 700 esiri takas etmeye hazırlanıyor, dokuz bölgede elektrik kesik",
+      "tittel_no": "Russland og Ukraina skal utveksle 700 fanger",
+      "tr": "Rusya ve Ukrayna, 700 savaş esirinin takasına hazırlanıyor. Ukrayna'daki iktidar partisinin meclis grup başkanı Davyd Arakhamia'ya göre takas çarşamba günü yapılacak. 15–16 Aralık'ta 2000'den fazla esir değiştirilmişti; bu, 2022'den beri yapılan en büyük takastı. Anlaşmalar ABD'nin yürüttüğü görüşmelerin sonucu.\n\nSaldırılar ise sürüyor. Ukrayna Enerji Bakanlığı, gece ve sabahki Rus saldırılarından sonra dokuz bölgede bazı abonelerin elektriksiz kaldığını açıkladı. Kyiv ve çevresinde durum hâlâ zor; acil kesintiler uygulanıyor. Zaporijya'da valiye göre bu sabahki saldırıda en az üç kişi öldü. Sumy bölgesinde de bir dron saldırısında üç kişi hayatını kaybetti.",
+      "bakgrunn": "Rusya, 24 Şubat 2022'de Ukrayna'ya geniş çaplı saldırı başlattı. Noel dönemi için ateşkes konuşulmuş, ama saldırılar yeniden başlamıştı. Esir takasları, iki tarafın savaş sürerken de anlaşabildiği az sayıdaki konudan biri.",
+      "no": "Russland og Ukraina vil utveksle 700 krigsfanger. Det skal skje onsdag. Tidligere i desember fikk over 2000 fanger reise hjem. Samtidig fortsetter angrepene. Folk i ni regioner i Ukraina mangler strøm. Minst tre personer ble drept i Zaporizjzja tirsdag morgen.",
+      "ord": [
+        {
+          "no": "krigsfange",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "savaş esiri",
+          "setning": "Den planlagte utvekslingen av hundrevis av krigsfanger skal skje onsdag.",
+          "setning_tr": "Yüzlerce savaş esirinin planlanan takası çarşamba günü yapılacak.",
+          "form": "krigsfanger"
+        },
+        {
+          "no": "utveksling",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "takas, değişim",
+          "setning": "Det var den største utvekslingen siden krigen brøt ut i 2022.",
+          "setning_tr": "Bu, savaşın 2022'de çıkmasından beri en büyük takastı.",
+          "form": "utvekslingen"
+        },
+        {
+          "no": "ramme",
+          "klasse": "verb",
+          "tr": "vurmak, etkilemek",
+          "setning": "Krigen medfører store militære tap og rammer sivile hardt.",
+          "setning_tr": "Savaş büyük askeri kayıplara yol açıyor ve sivilleri ağır biçimde vuruyor.",
+          "form": "rammer"
+        }
+      ],
+      "kilde": {
+        "navn": "NRK",
+        "url": "https://www.nrk.no/nyheter/russland-og-ukraina-forbereder-utveksling-av-700-krigsfanger-1.18098799",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Kaç savaş esirinin takas edilmesi planlanıyor?",
+        "svar": [
+          "70",
+          "2000",
+          "700"
+        ],
+        "riktig": 2
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/R%C3%A5dhuset_Ukrainean_colours.jpg/960px-R%C3%A5dhuset_Ukrainean_colours.jpg",
+        "kreditt": "Åshild Telle",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:R%C3%A5dhuset_Ukrainean_colours.jpg",
+        "alt": "Ukrayna bayrağının renkleriyle aydınlatılmış Oslo Belediye Sarayı"
+      },
+      "ilgili": [
+        "2026-12-27-ukraina-tolv",
+        "2026-12-26-kyiv-varme"
+      ],
+      "publisert": "2026-12-29T11:30:58+01:00",
+      "eklendi": "2026-12-29T12:29:47+01:00"
     }
   ]
 }

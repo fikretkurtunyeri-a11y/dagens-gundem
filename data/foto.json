@@ -2681,5 +2681,57 @@
    "side": "https://commons.wikimedia.org/wiki/File:Vest-Agder_IMG_4018_Aaseral.jpg",
    "alt": "Åseral'ın havadan görünüşü (arşiv)"
   }
+ },
+ {
+  "id": "fare-kapani",
+  "yer": [],
+  "uygun": "fare, haşere, ev",
+  "bilde": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Victor-Mousetrap.jpg/960px-Victor-Mousetrap.jpg",
+   "kreditt": "Evan-Amos",
+   "lisens": "Public domain",
+   "lisens_url": "https://commons.wikimedia.org/wiki/File:Victor-Mousetrap.jpg",
+   "side": "https://commons.wikimedia.org/wiki/File:Victor-Mousetrap.jpg",
+   "alt": "Klasik ahşap fare kapanı"
+  }
+ },
+ {
+  "id": "dogum-yatagi",
+  "yer": [],
+  "uygun": "doğum, hastane, ebe, sağlık",
+  "bilde": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Entbindungsbett.jpg/960px-Entbindungsbett.jpg",
+   "kreditt": "Arneb",
+   "lisens": "CC BY-SA 3.0",
+   "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "side": "https://commons.wikimedia.org/wiki/File:Entbindungsbett.jpg",
+   "alt": "Bir hastanede doğum yatağı (arşiv)"
+  }
+ },
+ {
+  "id": "yapboz",
+  "yer": [],
+  "uygun": "yapboz, oyun, hobi, kulüp",
+  "bilde": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Jigsaw_puzzle_01_by_Scouten.jpg/960px-Jigsaw_puzzle_01_by_Scouten.jpg",
+   "kreditt": "Scouten",
+   "lisens": "CC BY-SA 3.0",
+   "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "side": "https://commons.wikimedia.org/wiki/File:Jigsaw_puzzle_01_by_Scouten.jpg",
+   "alt": "Masada yapboz yapan bir el"
+  }
+ },
+ {
+  "id": "solaryum",
+  "yer": [],
+  "uygun": "solaryum, cilt kanseri, sağlık",
+  "bilde": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Tanning_bed_01.jpg/960px-Tanning_bed_01.jpg",
+   "kreditt": "Ktkvtsh",
+   "lisens": "CC BY-SA 4.0",
+   "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "side": "https://commons.wikimedia.org/wiki/File:Tanning_bed_01.jpg",
+   "alt": "Işıkları yanan boş bir solaryum yatağı"
+  }
  }
 ]

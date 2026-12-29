@@ -1,6 +1,198 @@
 {
- "oppdatert": "2026-12-29T06:36:03+01:00",
+ "oppdatert": "2026-12-29T12:29:47+01:00",
  "haberler": [
+  {
+   "id": "2026-12-29-pusleklubb-grimstad",
+   "seksjon": "agder",
+   "tema": "kultur",
+   "tittel_tr": "Grimstad'ın yapboz kulübü henüz yok: Linda'nın birkaç parçası eksik",
+   "tittel_no": "Linda vil starte pusleklubb i Grimstad",
+   "publisert": "2026-12-29T11:57:16+01:00",
+   "eklendi": "2026-12-29T12:29:47+01:00",
+   "dato": "2026-12-29",
+   "abonnement": true,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Jigsaw_puzzle_01_by_Scouten.jpg/960px-Jigsaw_puzzle_01_by_Scouten.jpg",
+    "kreditt": "Scouten",
+    "lisens": "CC BY-SA 3.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Jigsaw_puzzle_01_by_Scouten.jpg",
+    "alt": "Masada yapboz yapan bir el"
+   },
+   "yer": [
+    "grimstad"
+   ],
+   "konular": [
+    "eglence"
+   ]
+  },
+  {
+   "id": "2026-12-29-nyttarsvaer",
+   "seksjon": "norge",
+   "tema": "vaer",
+   "tittel_tr": "Yılbaşı gecesi hava: Oslo çevresinde kar, Sørlandet'te gökyüzü açılabilir",
+   "tittel_no": "Snø på Østlandet på nyttårsaften",
+   "publisert": "2026-12-29T11:39:31+01:00",
+   "eklendi": "2026-12-29T12:29:47+01:00",
+   "dato": "2026-12-29",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Hoff_h%C3%B8st_Toten_16.jpg/960px-Hoff_h%C3%B8st_Toten_16.jpg",
+    "kreditt": "Øyvind Holmstad",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Hoff_h%C3%B8st_Toten_16.jpg",
+    "alt": "Østlandet'teki Toten'de ilk kar"
+   },
+   "ilgili": [
+    "2026-12-27-fyrverkeri-regler",
+    "2026-12-28-fyrverkeri-grimstad"
+   ]
+  },
+  {
+   "id": "2026-12-29-ukraina-fanger",
+   "seksjon": "verden",
+   "tema": "krig",
+   "tittel_tr": "Rusya ve Ukrayna yarın 700 esiri takas etmeye hazırlanıyor, dokuz bölgede elektrik kesik",
+   "tittel_no": "Russland og Ukraina skal utveksle 700 fanger",
+   "publisert": "2026-12-29T11:30:58+01:00",
+   "eklendi": "2026-12-29T12:29:47+01:00",
+   "dato": "2026-12-29",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/R%C3%A5dhuset_Ukrainean_colours.jpg/960px-R%C3%A5dhuset_Ukrainean_colours.jpg",
+    "kreditt": "Åshild Telle",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:R%C3%A5dhuset_Ukrainean_colours.jpg",
+    "alt": "Ukrayna bayrağının renkleriyle aydınlatılmış Oslo Belediye Sarayı"
+   },
+   "ilgili": [
+    "2026-12-27-ukraina-tolv",
+    "2026-12-26-kyiv-varme"
+   ]
+  },
+  {
+   "id": "2026-12-29-fentanyl-fodsel",
+   "seksjon": "agder",
+   "tema": "helse",
+   "tittel_tr": "Doğumda ağrıya karşı Kristiansand yöntemi: Oslo ve Stavanger de başladı",
+   "tittel_no": "Flere sykehus bruker metoden fra Kristiansand",
+   "publisert": "2026-12-29T10:50:12+01:00",
+   "eklendi": "2026-12-29T12:29:47+01:00",
+   "dato": "2026-12-29",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Entbindungsbett.jpg/960px-Entbindungsbett.jpg",
+    "kreditt": "Arneb",
+    "lisens": "CC BY-SA 3.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Entbindungsbett.jpg",
+    "alt": "Bir hastanede doğum yatağı (arşiv)"
+   },
+   "yer": [
+    "kristiansand"
+   ]
+  },
+  {
+   "id": "2026-12-29-ugle-peis",
+   "seksjon": "norge",
+   "tema": "natur",
+   "tittel_tr": "Tatilden döndüler, şöminede biri oturuyordu: Noel Baba değil, bir baykuş",
+   "tittel_no": "Familien fant en ugle i peisen",
+   "publisert": "2026-12-29T09:53:49+01:00",
+   "eklendi": "2026-12-29T12:29:47+01:00",
+   "dato": "2026-12-29",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Kattuggla_Tawny_Owl_%2814132895224%29.jpg/960px-Kattuggla_Tawny_Owl_%2814132895224%29.jpg",
+    "kreditt": "Åsa Berndtsson",
+    "lisens": "CC BY 2.0",
+    "lisens_url": "https://creativecommons.org/licenses/by/2.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Kattuggla_Tawny_Owl_(14132895224).jpg",
+    "alt": "Ağaç dalları arasında kattugle (alaca baykuş) yavruları"
+   },
+   "konular": [
+    "eglence"
+   ],
+   "ilgili": [
+    "2026-12-28-anda-dolly"
+   ]
+  },
+  {
+   "id": "2026-12-29-norgespris-agder",
+   "seksjon": "agder",
+   "tema": "energi",
+   "tittel_tr": "Norgespris almayan Sørlandet evleri 210 milyon kron kaybetti: Arendal, Grimstad ve Froland başta",
+   "tittel_no": "Mange på Sørlandet tapte penger uten norgespris",
+   "publisert": "2026-12-29T08:48:29+01:00",
+   "eklendi": "2026-12-29T12:29:47+01:00",
+   "dato": "2026-12-29",
+   "abonnement": true,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Kraftledningen_Fortun%E2%80%93%C3%85rdal.jpg/960px-Kraftledningen_Fortun%E2%80%93%C3%85rdal.jpg",
+    "kreditt": "Helena Nynäs/Norges vassdrags- og energidirektorat",
+    "lisens": "CC BY-SA 2.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Kraftledningen_Fortun%E2%80%93%C3%85rdal.jpg",
+    "alt": "Fortun–Årdal elektrik hattı"
+   },
+   "yer": [
+    "arendal",
+    "grimstad",
+    "froland"
+   ],
+   "konular": [
+    "hak"
+   ],
+   "ilgili": [
+    "2026-12-23-norgespris"
+   ]
+  },
+  {
+   "id": "2026-12-29-musegift",
+   "seksjon": "norge",
+   "tema": "rett",
+   "tittel_tr": "Fare zehri cuma gününden itibaren evlerde yasak: Dolaptaki eski paket de dahil",
+   "tittel_no": "Musegift blir forbudt for privatpersoner",
+   "publisert": "2026-12-29T07:37:24+01:00",
+   "eklendi": "2026-12-29T12:29:47+01:00",
+   "dato": "2026-12-29",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Victor-Mousetrap.jpg/960px-Victor-Mousetrap.jpg",
+    "kreditt": "Evan-Amos",
+    "lisens": "Public domain",
+    "lisens_url": "https://commons.wikimedia.org/wiki/File:Victor-Mousetrap.jpg",
+    "side": "https://commons.wikimedia.org/wiki/File:Victor-Mousetrap.jpg",
+    "alt": "Klasik ahşap fare kapanı"
+   },
+   "ilgili": [
+    "2026-12-29-endringer-2027"
+   ]
+  },
+  {
+   "id": "2026-12-29-solarium-regler",
+   "seksjon": "norge",
+   "tema": "helse",
+   "tittel_tr": "Solaryumda kurallar sıkılaşıyor: Her seferinde yaş kontrolü ve risk uyarısı",
+   "tittel_no": "Strengere regler for solarium i 2027",
+   "publisert": "2026-12-29T07:26:11+01:00",
+   "eklendi": "2026-12-29T12:29:47+01:00",
+   "dato": "2026-12-29",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Tanning_bed_01.jpg/960px-Tanning_bed_01.jpg",
+    "kreditt": "Ktkvtsh",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Tanning_bed_01.jpg",
+    "alt": "Işıkları yanan boş bir solaryum yatağı"
+   },
+   "ilgili": [
+    "2026-12-28-foflekkreft-studie"
+   ]
+  },
   {
    "id": "2026-12-29-endringer-2027",
    "seksjon": "norge",
