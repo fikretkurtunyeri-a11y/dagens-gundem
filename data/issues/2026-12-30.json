@@ -1,7 +1,7 @@
 {
   "dato": "2026-12-30",
   "nummer": 10,
-  "oppdatert": "2026-12-30T06:38:02+01:00",
+  "oppdatert": "2026-12-30T12:29:00+01:00",
   "leder_tr": "2027 vergi kartları hazır; günün dosyası ocak maaşından önce neye bakılacağını anlatıyor. Ayrıca Norveç'teki Mehmet'leri ve Ayşe'leri saydık, sen de adını arayabilirsin.",
   "leder_no": "Skattekortet for 2027 er klart. Vi forklarer hva du bør sjekke. Du kan også se hvor mange i Norge som har samme navn som deg.",
   "prat": [
@@ -1080,11 +1080,11 @@
       "id": "2026-12-30-kyiv-natt",
       "seksjon": "verden",
       "tema": "krig",
-      "tittel_tr": "Yılbaşı ateşkesi bu akşam başlıyor, Kyiv geceyi yine sığınaklarda geçirdi",
+      "tittel_tr": "Yılbaşı ateşkesi bu akşam 22.01'de: Saatler önce 55 füze, 350 drone",
       "tittel_no": "Kyiv ble angrepet før nyttårsvåpenhvilen",
-      "tr": "Rusya ile Ukrayna arasındaki yılbaşı ateşkesi bu akşam yürürlüğe girecek. Kyiv ise geceyi yine saldırı altında geçirdi. Ukraynalı yetkililere göre başkente yapılan hava saldırısında üç kişi yaralandı.\n\nKyiv askerî yönetimi gece, Norveç saatiyle 01.00 sularında yeni füze saldırıları için uyarı yaptı ve herkesten sığınaklara inmesini istedi. Birçok kişi metro istasyonlarına sığındı. Cumhurbaşkanı Volodymyr Zelenskyj, Rusya'nın ateşkesten önce daha büyük bir saldırı planladığını söylüyor.\n\nİki tarafın 700 savaş esirini değiştirmesi de bugün bekleniyordu.",
+      "tr": "Rusya ile Ukrayna arasındaki 48 saatlik yılbaşı ateşkesi bu akşam Norveç saatiyle 22.01'de başlayacak. Ukrayna ise geceyi ağır bir saldırı altında geçirdi. Cumhurbaşkanı Volodymyr Zelenskyj'ye göre Rusya, enerji altyapısına 55 füze ve yaklaşık 350 drone gönderdi. En az bir kişi öldü, beş kişi yaralandı. Zelenskyj, yeni füze tehlikesinin gün boyu sürdüğünü söylüyor.\n\nKryvyj Rih kenti tamamen karanlıkta kaldı. Elektrik kesilince 223 madenci yerin altında mahsur kaldı; sabah 146'sı hâlâ madendeydi, kurtarma çalışması sürüyordu. Harkiv de elektriksiz. Kyiv'de birçok kişi geceyi metro istasyonlarında geçirdi. Rusya, askerî hedefleri vurduğunu söylüyor.\n\nRusya'nın Kursk bölgesinde de Ukrayna saldırısında ölenler var. İki tarafın 700 savaş esirini değiştirmesi bugün bekleniyordu.",
       "bakgrunn": "Noel'de de kısa bir ateşkes yapılmış, bitmesinden bir saat sonra Kyiv'de yeniden patlamalar duyulmuştu. Bayram ateşkesleri ve esir takasları, ABD'nin yürüttüğü görüşmelerin sonucu. Kalıcı bir anlaşma henüz yok.",
-      "no": "Kyiv ble angrepet fra lufta i natt. Tre personer ble såret. Mange mennesker gikk ned i T-banen for å være trygge. I kveld starter en våpenhvile for nyttår. President Zelenskyj frykter et stort angrep før det.",
+      "no": "Russland angrep Ukraina med mange raketter og droner i natt. Minst én person ble drept, og fem ble såret. Mange i Kyiv gikk ned i T-banen for å være trygge. Byen Kryvyj Rih mistet strømmen. Mange gruvearbeidere ble fanget under bakken. I kveld klokken 22.01 starter en våpenhvile. Den skal vare i 48 timer.",
       "ord": [
         {
           "no": "tilfluktsrom",
@@ -1149,7 +1149,8 @@
         "_tittel": "File:2019-07-18 Arsenalna Metro Station platform.jpg",
         "alt": "Kyiv'de Arsenalna metro istasyonu (2019)"
       },
-      "eklendi": "2026-12-30T06:38:02+01:00"
+      "eklendi": "2026-12-30T06:38:02+01:00",
+      "oppdatert": "12:29"
     },
     {
       "id": "2026-12-30-trump-cuba-talmodighet",
@@ -1295,6 +1296,632 @@
         "alt": "Ulanbator'daki Gandan manastırından bir yapı"
       },
       "eklendi": "2026-12-30T06:38:02+01:00"
+    },
+    {
+      "id": "2026-12-30-fastlege-venteliste",
+      "seksjon": "norge",
+      "tema": "helse",
+      "tittel_tr": "Aile hekimi değiştirmek kolaylaşıyor: Aynı anda beş listede bekleyebilirsin",
+      "tittel_no": "Du kan stå på venteliste hos fem fastleger",
+      "tr": "Aile hekimini (fastlege) değiştirmek isteyenler artık aynı anda en çok beş doktorun bekleme listesine girebiliyor. Şimdiye kadar yalnızca bir listede beklemek mümkündü. Değişikliği Sağlık Bakanlığı duyurdu.\n\nNorveç'te yaklaşık 247.000 kişi doktor değiştirmek için sırada. Sağlık Bakanı Jan Christian Vestre'ye göre birkaç listede birden beklemek yeni doktora daha çabuk ulaşmayı sağlayacak, boş yerler de daha iyi kullanılacak. Bakan, insanların taşındığı ya da doktoru işi bıraktığı için hekim değiştirmek isteyebildiğini hatırlatıyor.\n\nDeğişiklik Helsenorge.no üzerinden yapılıyor.",
+      "bakgrunn": "Norveç'te nüfusa kayıtlı olan herkesin bir fastlege hakkı var. Muayene, reçete, rapor ve uzmana sevk çoğunlukla onun üzerinden yürüyor. Listesi dolu olan doktora hemen geçilemiyor, bekleme listesine yazılmak gerekiyor. Kendi durumunuz için Helsenorge.no'daki bilgilere bakmanız gerekir.",
+      "no": "Mange i Norge vil bytte fastlege. Rundt 247 000 personer står i kø. Før kunne du bare vente på én lege. Nå kan du stå på venteliste hos fem leger samtidig. Helseministeren mener at flere kan få ny lege raskere. Du bytter fastlege på Helsenorge.no.",
+      "ord": [
+        {
+          "no": "venteliste",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "bekleme listesi",
+          "setning": "Nå blir det mulig å stå på venteliste hos opptil fem fastleger samtidig, mot tidligere bare én.",
+          "form": "venteliste",
+          "setning_tr": "Artık aynı anda en çok beş aile hekiminin bekleme listesinde olmak mümkün; eskiden yalnızca birdi."
+        },
+        {
+          "no": "samtidig",
+          "klasse": "adv",
+          "tr": "aynı anda",
+          "setning": "Nå blir det mulig å stå på venteliste hos opptil fem fastleger samtidig, mot tidligere bare én.",
+          "form": "samtidig",
+          "setning_tr": "Artık aynı anda en çok beş aile hekiminin bekleme listesinde olmak mümkün; eskiden yalnızca birdi."
+        },
+        {
+          "no": "bytte",
+          "klasse": "verb",
+          "tr": "değiştirmek",
+          "setning": "Rundt 247.000 personer står i kø for å bytte fastlege.",
+          "form": "bytte",
+          "setning_tr": "Yaklaşık 247.000 kişi aile hekimini değiştirmek için sırada bekliyor."
+        },
+        {
+          "no": "stå i kø",
+          "klasse": "uttrykk",
+          "tr": "sırada beklemek",
+          "setning": "Rundt 247.000 personer står i kø for å bytte fastlege.",
+          "form": "står i kø",
+          "setning_tr": "Yaklaşık 247.000 kişi aile hekimini değiştirmek için sırada bekliyor."
+        }
+      ],
+      "kilde": {
+        "navn": "Agderposten / NTB",
+        "url": "https://www.agderposten.no/nyheter/n/Wmqrdg/naa-kan-du-staa-paa-venteliste-hos-fem-fastleger-samtidig",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Artık aynı anda kaç aile hekiminin bekleme listesinde olunabiliyor?",
+        "svar": [
+          "En çok iki",
+          "En çok beş",
+          "En çok on"
+        ],
+        "riktig": 1
+      },
+      "publisert": "2026-12-30T07:54:51+01:00",
+      "konular": [
+        "hak"
+      ],
+      "ilgili": [
+        "2026-12-28-legevakt-fastlege",
+        "2026-12-27-legevakt-ko"
+      ],
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Doctors_stethoscope_2.jpg/960px-Doctors_stethoscope_2.jpg",
+        "kreditt": "Stethoscopes",
+        "lisens": "CC BY-SA 3.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Doctors_stethoscope_2.jpg",
+        "alt": "Stetoskop"
+      },
+      "eklendi": "2026-12-30T12:29:00+01:00"
+    },
+    {
+      "id": "2026-12-30-sno-nyttarsaften",
+      "seksjon": "agder",
+      "tema": "vaer",
+      "tittel_tr": "Yılbaşı gecesi yola çıkacaklara: Vegårshei ve Åmli için kar uyarısı",
+      "tittel_no": "Gult farevarsel for snø på nyttårsaften",
+      "tr": "Yılın son günü Agder'in iç kesimlerinde kar bastırabilir. Meteoroloji Enstitüsü, Vegårshei ve Åmli'nin bazı bölümleri için sarı uyarı verdi. Uyarı bölgesi Tvedestrand sınırına kadar uzanıyor; tahminlere göre Tvedestrand'da ise o kadar çok yağmayacak.\n\nUyarı perşembe sabah 10.00'da başlıyor, yılbaşı gecesi 02.00'ye kadar sürüyor. 10–20 santimetre, yer yer daha fazla kar bekleniyor. En yoğun saatler öğleden sonra ve akşam, yani tam misafirliğe gidiş saatleri. En çok nereye yağacağı ise henüz belli değil.\n\nEnstitü yolculuğa fazladan zaman ayrılmasını, doğru lastik kullanılmasını ve hızın yola göre ayarlanmasını öneriyor. Otobüs ve uçaklarda gecikme olabilir. Yolların son durumu vegvesen.no/trafikk sayfasında.",
+      "bakgrunn": "Norveç'te hava uyarıları sarı, turuncu ve kırmızı olarak üç basamak. Sarı en düşüğü, ama yine de dikkat gerektiren bir durum anlamına geliyor. Kıyıda yağmur yağarken yarım saat içeride yolların karla kaplı olması Agder'de sık görülür.",
+      "no": "I morgen er det nyttårsaften. Da kan det komme mye snø i Vegårshei og Åmli. Meteorologisk institutt har sendt ut gult farevarsel. Varselet starter klokken 10 og varer til klokken 02 på natten. Det kan komme 10 til 20 centimeter snø. Det kan bli vanskelig å kjøre bil. Beregn god tid og kjør forsiktig.",
+      "ord": [
+        {
+          "no": "kjøreforhold",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "sürüş koşulları, yol durumu",
+          "setning": "Reisende må regne med vanskelige kjøreforhold.",
+          "form": "kjøreforhold",
+          "setning_tr": "Yola çıkanlar zor sürüş koşullarını hesaba katmalı."
+        },
+        {
+          "no": "regne med",
+          "klasse": "uttrykk",
+          "tr": "hesaba katmak, beklemek",
+          "setning": "Reisende må regne med vanskelige kjøreforhold.",
+          "form": "regne med",
+          "setning_tr": "Yola çıkanlar zor sürüş koşullarını hesaba katmalı."
+        },
+        {
+          "no": "vente",
+          "klasse": "verb",
+          "tr": "beklemek",
+          "setning": "Snøværet ventes å være mest intenst i løpet av ettermiddagen og kvelden.",
+          "form": "ventes",
+          "setning_tr": "Kar yağışının en çok öğleden sonra ve akşam yoğun olması bekleniyor."
+        },
+        {
+          "no": "snøvær",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "karlı hava, kar yağışı",
+          "setning": "Snøværet ventes å være mest intenst i løpet av ettermiddagen og kvelden.",
+          "form": "Snøværet",
+          "setning_tr": "Kar yağışının en çok öğleden sonra ve akşam yoğun olması bekleniyor."
+        }
+      ],
+      "kilde": {
+        "navn": "Tvedestrandsposten",
+        "url": "https://www.tvedestrandsposten.no/gult-farevarsel-for-sno-pa-nyttarsaften/s/80-52-19534",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Kar uyarısı perşembe günü saat kaçta başlıyor?",
+        "svar": [
+          "06.00",
+          "10.00",
+          "18.00"
+        ],
+        "riktig": 1
+      },
+      "publisert": "2026-12-30T11:22:37+01:00",
+      "yer": [
+        "vegarshei",
+        "amli",
+        "tvedestrand"
+      ],
+      "konular": [
+        "ulasim"
+      ],
+      "ilgili": [
+        "2026-12-29-nyttarsvaer",
+        "2026-12-28-glatt-ostre-agder"
+      ],
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Haukenes_Sag_-_panoramio.jpg/960px-Haukenes_Sag_-_panoramio.jpg",
+        "kreditt": "Leif Dalen",
+        "lisens": "CC BY 3.0",
+        "lisens_url": "https://creativecommons.org/licenses/by/3.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Haukenes_Sag_-_panoramio.jpg",
+        "alt": "Vegårshei, Haukenes kışın"
+      },
+      "eklendi": "2026-12-30T12:29:00+01:00"
+    },
+    {
+      "id": "2026-12-30-sol-grimstad",
+      "seksjon": "agder",
+      "tema": "vaer",
+      "tittel_tr": "Güneşin Norveç'teki adresi belli oldu: Grimstad",
+      "tittel_no": "Grimstad hadde mest sol i Norge i 2026",
+      "tr": "Dışarısı şu an gri olabilir, ama rakamlar Grimstad'dan yana. Landvik'teki ölçüm istasyonu bu yıl 1990 güneşli saat kaydetti. Meteoroloji Enstitüsü'nün geçici rakamlarında bundan yükseği yok. Oslo 108 saat geriden ikinci, Trondheim 1450 saatle üçüncü.\n\nListenin sonunda Nordland'daki Valnesfjord var: 1077 saat, yani Grimstad'ın yarısından biraz fazlası. Tromsø bile 1219 saati buldu.\n\nYine de güneş kremi fabrikası kurmak için erken. İspanya'daki Málaga aynı yıl 2859, Fransa'daki Nice 2952, Tenerife'nin güneyi 3321 saat güneş gördü. Grimstad Norveç şampiyonu, Akdeniz liginde ise henüz yedek kulübesinde.",
+      "bakgrunn": "Karşılaştırmada ülkenin sekiz ölçüm istasyonu var; güneşi ölçülmeyen yerler listeye giremiyor. Landvik, Grimstad merkezinin hemen batısında. Sørlandet kıyısı, yaz aylarında Norveç'in dört bir yanından tatilci çeken bölge olarak biliniyor.",
+      "no": "Grimstad er på soltoppen i Norge i 2026. På Landvik skinte sola i 1990 timer. Oslo kom på andreplass, og Trondheim kom på tredjeplass. Valnesfjord i Nordland hadde minst sol på listen. Men i Spania er det mye mer sol. Málaga hadde 2859 soltimer i år.",
+      "ord": [
+        {
+          "no": "soltime",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "güneşli saat",
+          "setning": "På Landvik i Grimstad er det registrert 1990 soltimer hittil i år.",
+          "form": "soltimer",
+          "setning_tr": "Grimstad'ın Landvik bölgesinde bu yıl şimdiye kadar 1990 güneşli saat kaydedildi."
+        },
+        {
+          "no": "hittil",
+          "klasse": "adv",
+          "tr": "şimdiye kadar",
+          "setning": "På Landvik i Grimstad er det registrert 1990 soltimer hittil i år.",
+          "form": "hittil",
+          "setning_tr": "Grimstad'ın Landvik bölgesinde bu yıl şimdiye kadar 1990 güneşli saat kaydedildi."
+        },
+        {
+          "no": "registrere",
+          "klasse": "verb",
+          "tr": "kaydetmek",
+          "setning": "På Landvik i Grimstad er det registrert 1990 soltimer hittil i år.",
+          "form": "registrert",
+          "setning_tr": "Grimstad'ın Landvik bölgesinde bu yıl şimdiye kadar 1990 güneşli saat kaydedildi."
+        },
+        {
+          "no": "andreplass",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "ikincilik, ikinci sıra",
+          "setning": "Det er 108 flere enn i Oslo, som ligger på andreplass.",
+          "form": "andreplass",
+          "setning_tr": "Bu, ikinci sıradaki Oslo'dan 108 saat fazla."
+        }
+      ],
+      "kilde": {
+        "navn": "Agderposten / NTB",
+        "url": "https://www.agderposten.no/nyheter/n/j3z4dA/soerlandet-paa-soltoppen-i-2026-nesten-2000-soltimer",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "2026'da Norveç'in en güneşli ölçüm istasyonu nerede?",
+        "svar": [
+          "Oslo",
+          "Bergen",
+          "Grimstad"
+        ],
+        "riktig": 2
+      },
+      "publisert": "2026-12-30T11:47:44+01:00",
+      "yer": [
+        "grimstad"
+      ],
+      "konular": [
+        "eglence"
+      ],
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Grimstad_-_panoramio.jpg/960px-Grimstad_-_panoramio.jpg",
+        "kreditt": "henninghafskjold",
+        "lisens": "CC BY-SA 3.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Grimstad_-_panoramio.jpg",
+        "alt": "Grimstad, denizden"
+      },
+      "eklendi": "2026-12-30T12:29:00+01:00"
+    },
+    {
+      "id": "2026-12-30-streik-arendal",
+      "seksjon": "agder",
+      "tema": "utdanning",
+      "tittel_tr": "Kreş grevi Arendal'a geliyor: Pazartesiden itibaren iki kreşte 22 çalışan",
+      "tittel_no": "Barnehagestreiken kommer til Arendal",
+      "tr": "Özel kreşlerdeki grev 4 Ocak Pazartesi günü Arendal'a da ulaşıyor. Agderposten'e göre iki kreşte 22 çalışan işi bırakacak. NRK'nin listesine göre bu kreşler Alvehetta ve Vippa.\n\nUtdanningsnytt'in yerel sendika temsilcisinden aktardığına göre iki kreşin de açık kalması bekleniyor, ama daha az hizmetle. Saatlerin mi kısalacağı, etkinliklerin mi azalacağı o haberde henüz net değildi. Kristiansand'da ise Lindtjønn, Rødhette ve Vågsbygd kreşleri zaten grevde.\n\nTaraflar 5 Ocak'ta yeniden görüşecek. Agderposten'in haberinin tamamı abonelere açık.",
+      "bakgrunn": "Grev 8 Aralık'ta başladı ve emeklilik düzeni üzerine. Sendikalar ömür boyu ödenen hybridpensjon'u korumak istiyor, işveren örgütü NHO Geneo ise innskuddspensjon öneriyor. 4 Ocak'ta ülke genelinde 44 kreşten 216 çalışan daha katılınca grevdekilerin sayısı 864 olacak.",
+      "no": "Streiken i FUS-barnehagene blir større 4. januar. Da skal 22 ansatte i Arendal også streike. De jobber i to barnehager, Alvehetta og Vippa. Streiken handler om pensjon. Partene skal møtes igjen 5. januar.",
+      "ord": [
+        {
+          "no": "trappe opp",
+          "klasse": "uttrykk",
+          "tr": "artırmak, genişletmek",
+          "setning": "Mandag 4.januar trappes streiken i FUS-barnehagene kraftig opp.",
+          "form": "trappes",
+          "setning_tr": "4 Ocak Pazartesi günü FUS kreşlerindeki grev büyük ölçüde genişletiliyor."
+        },
+        {
+          "no": "ansatt",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "çalışan",
+          "setning": "Det betyr at ansatte i Arendal blir tatt ut i streik.",
+          "form": "ansatte",
+          "setning_tr": "Bu, Arendal'daki çalışanların da greve çıkarılacağı anlamına geliyor."
+        },
+        {
+          "no": "bety",
+          "klasse": "verb",
+          "tr": "anlamına gelmek",
+          "setning": "Det betyr at ansatte i Arendal blir tatt ut i streik.",
+          "form": "betyr",
+          "setning_tr": "Bu, Arendal'daki çalışanların da greve çıkarılacağı anlamına geliyor."
+        }
+      ],
+      "kilde": {
+        "navn": "Agderposten",
+        "url": "https://www.agderposten.no/nyheter/n/lMzd09/arendal-rammes-av-barnehage-streik",
+        "abonnement": true
+      },
+      "quiz": {
+        "q": "Kreş grevindeki asıl anlaşmazlık konusu ne?",
+        "svar": [
+          "Emeklilik",
+          "Tatil günleri",
+          "Yemek parası"
+        ],
+        "riktig": 0
+      },
+      "publisert": "2026-12-30T09:09:45+01:00",
+      "yer": [
+        "arendal",
+        "kristiansand"
+      ],
+      "konular": [
+        "is"
+      ],
+      "ilgili": [
+        "2026-12-29-barnehage-ingen-enighet",
+        "2026-12-28-barnehage-samtaler"
+      ],
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Lekeapparat_-_lekeplass_-_playground_-_ved_CC_Hamar_9.JPG/960px-Lekeapparat_-_lekeplass_-_playground_-_ved_CC_Hamar_9.JPG",
+        "kreditt": "Øyvind Holmstad",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Lekeapparat_-_lekeplass_-_playground_-_ved_CC_Hamar_9.JPG",
+        "alt": "Hamar'da oyun parkı"
+      },
+      "eklendi": "2026-12-30T12:29:00+01:00"
+    },
+    {
+      "id": "2026-12-30-mother-india",
+      "seksjon": "agder",
+      "tema": "mat",
+      "tittel_tr": "Kristiansand'a Hindistan'dan 12 tonluk paket: Mother India baştan yenileniyor",
+      "tittel_no": "Mother India i Kristiansand skal pusses opp",
+      "tr": "Kristiansand'ın tanınmış restoranı Mother India, 32 yılın en büyük yenilemesine hazırlanıyor. Malzeme de yerinden geldi: Hindistan'dan yola çıkan 40 ayaklık bir konteynerde yaklaşık 12 ton el yapımı mobilya, halı, karo ve dekorasyon eşyası vardı.\n\nFædrelandsvennen'e göre yenilemenin bedeli milyonları buluyor. Haberin ayrıntıları abonelere açık.",
+      "bakgrunn": "40 ayaklık konteyner yaklaşık 12 metre uzunluğunda, yani bir şehir içi otobüsü kadar. Eşya seçerken «kargo ücreti ne tutar?» diye düşünenler için iyi bir ölçü.",
+      "no": "Mother India er en kjent restaurant i Kristiansand. Nå skal den pusses opp. En stor container har kommet fra India. I den er det møbler, tepper og fliser. Alt er laget for hånd.",
+      "ord": [
+        {
+          "no": "oppussing",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "yenileme, tadilat",
+          "setning": "Nå skal Mother India gjennom en omfattende oppussing til et millionbeløp.",
+          "form": "oppussing",
+          "setning_tr": "Mother India şimdi milyonluk, kapsamlı bir yenilemeden geçecek."
+        },
+        {
+          "no": "omfattende",
+          "klasse": "adj",
+          "tr": "kapsamlı",
+          "setning": "Nå skal Mother India gjennom en omfattende oppussing til et millionbeløp.",
+          "form": "omfattende",
+          "setning_tr": "Mother India şimdi milyonluk, kapsamlı bir yenilemeden geçecek."
+        },
+        {
+          "no": "håndlaget",
+          "klasse": "adj",
+          "tr": "el yapımı",
+          "setning": "En 40-fots container med rundt 12 tonn håndlagde møbler, tepper, fliser og interiør har kommet fra India til Kristiansand.",
+          "form": "håndlagde",
+          "setning_tr": "İçinde yaklaşık 12 ton el yapımı mobilya, halı, karo ve dekorasyon eşyası bulunan 40 ayaklık bir konteyner Hindistan'dan Kristiansand'a geldi."
+        },
+        {
+          "no": "flis",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "karo, fayans",
+          "setning": "En 40-fots container med rundt 12 tonn håndlagde møbler, tepper, fliser og interiør har kommet fra India til Kristiansand.",
+          "form": "fliser",
+          "setning_tr": "İçinde yaklaşık 12 ton el yapımı mobilya, halı, karo ve dekorasyon eşyası bulunan 40 ayaklık bir konteyner Hindistan'dan Kristiansand'a geldi."
+        }
+      ],
+      "kilde": {
+        "navn": "Fædrelandsvennen",
+        "url": "https://www.fvn.no/nyheter/lokalt/i/bkzrJv/naa-skal-byens-eldste-forvandles-den-stoerste-renoveringen-paa-32-aar",
+        "abonnement": true
+      },
+      "quiz": {
+        "q": "«Oppussing» ne demek?",
+        "svar": [
+          "Taşınma",
+          "Tadilat",
+          "Açılış"
+        ],
+        "riktig": 1
+      },
+      "publisert": "2026-12-30T07:49:10+01:00",
+      "yer": [
+        "kristiansand"
+      ],
+      "konular": [
+        "eglence"
+      ],
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Cheese_naan_and_Curry_01.jpg/960px-Cheese_naan_and_Curry_01.jpg",
+        "kreditt": "ノボホショコロトソ",
+        "lisens": "CC BY 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Cheese_naan_and_Curry_01.jpg",
+        "alt": "Naan, köri, pilav ve tandır tavuklu bir tabak (başka bir restorandan)"
+      },
+      "eklendi": "2026-12-30T12:29:00+01:00"
+    },
+    {
+      "id": "2026-12-30-politi-vapen",
+      "seksjon": "norge",
+      "tema": "rett",
+      "tittel_tr": "Polisin silah taşıması cuma gününden itibaren yasada: Sokakta ne değişiyor?",
+      "tittel_no": "Ny lov: Politiet skal vanligvis ha våpen",
+      "tr": "1 Ocak'tan itibaren polis yasasında açıkça yazacak: Polis görevde kural olarak silah taşır. Sokakta gördüğümüz ise pek değişmeyecek, çünkü Norveç polisi 1 Temmuz 2025'ten beri zaten silahlı dolaşıyor. O güne kadar kural olarak silahsızdı.\n\nFark şu: Şimdiye kadar kararı Polis Genel Müdürlüğü (Politidirektoratet) veriyordu, artık kural doğrudan yasadan geliyor. Bazı görevler yine silahsız yapılabilecek: örneğin okul ziyaretleri, hastane nöbetleri ve olaylardan etkilenenlerin yakınlarıyla görüşmeler. Ayrıntıları müdürlük belirleyecek.\n\nSilahın ne zaman kullanılabileceğine dair kurallar aynı kalıyor. Adalet Bakanı Astri Aas-Hansen, düzenlemenin görevdeki polislerin güvenliğiyle de ilgili olduğunu söylüyor.",
+      "bakgrunn": "Norveç uzun yıllar polisi silahsız dolaşan az sayıda ülkeden biriydi; silahlar çoğunlukla araçta kilitli dururdu. 2025'teki değişiklik önceden görüş alınmadan kabul edilmişti. Kuralın yasaya yazılması önerisi ise aynı yılın ekim ayında görüşe açıldı.",
+      "no": "Fra 1. januar står det i loven at politiet vanligvis skal ha våpen. Politiet har hatt våpen hver dag siden 1. juli 2025. Før det var de som regel uten våpen. Noen oppdrag kan de fortsatt gjøre uten våpen, for eksempel skolebesøk. Reglene for å bruke våpen er de samme. Politiet kan bare bruke våpen når det er helt nødvendig.",
+      "ord": [
+        {
+          "no": "ubevæpnet",
+          "klasse": "adj",
+          "tr": "silahsız",
+          "setning": "Frem til da var norsk politi i utgangspunktet ubevæpnet.",
+          "form": "ubevæpnet",
+          "setning_tr": "O zamana kadar Norveç polisi kural olarak silahsızdı."
+        },
+        {
+          "no": "i utgangspunktet",
+          "klasse": "uttrykk",
+          "tr": "kural olarak, aslında",
+          "setning": "Frem til da var norsk politi i utgangspunktet ubevæpnet.",
+          "form": "i utgangspunktet",
+          "setning_tr": "O zamana kadar Norveç polisi kural olarak silahsızdı."
+        },
+        {
+          "no": "våpen",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "silah",
+          "setning": "Våpen skal fortsatt bare brukes når det er absolutt nødvendig og andre tiltak ikke er nok.",
+          "form": "Våpen",
+          "setning_tr": "Silah yine yalnızca kesinlikle gerekli olduğunda ve başka önlemler yetmediğinde kullanılacak."
+        },
+        {
+          "no": "bruke",
+          "klasse": "verb",
+          "tr": "kullanmak",
+          "setning": "Våpen skal fortsatt bare brukes når det er absolutt nødvendig og andre tiltak ikke er nok.",
+          "form": "brukes",
+          "setning_tr": "Silah yine yalnızca kesinlikle gerekli olduğunda ve başka önlemler yetmediğinde kullanılacak."
+        },
+        {
+          "no": "nødvendig",
+          "klasse": "adj",
+          "tr": "gerekli",
+          "setning": "Våpen skal fortsatt bare brukes når det er absolutt nødvendig og andre tiltak ikke er nok.",
+          "form": "nødvendig",
+          "setning_tr": "Silah yine yalnızca kesinlikle gerekli olduğunda ve başka önlemler yetmediğinde kullanılacak."
+        }
+      ],
+      "kilde": {
+        "navn": "VG",
+        "url": "https://www.vg.no/nyheter/i/dJm3Bz/vaapen-blir-hovedregel-for-politiet",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Norveç polisi ne zamandan beri genel olarak silahlı?",
+        "svar": [
+          "1 Temmuz 2025",
+          "1 Ocak 2020",
+          "17 Mayıs 2026"
+        ],
+        "riktig": 0
+      },
+      "publisert": "2026-12-30T08:54:07+01:00",
+      "ilgili": [
+        "2026-12-29-endringer-2027"
+      ],
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Politibil_Kristiansand_politistasjon_0992_%C3%B8_2017.jpg/960px-Politibil_Kristiansand_politistasjon_0992_%C3%B8_2017.jpg",
+        "kreditt": "Carsten R D",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Politibil_Kristiansand_politistasjon_0992_%C3%B8_2017.jpg",
+        "alt": "Kristiansand polis merkezinin önünde polis arabası (2017)"
+      },
+      "eklendi": "2026-12-30T12:29:00+01:00"
+    },
+    {
+      "id": "2026-12-30-flyrettigheter",
+      "seksjon": "norge",
+      "tema": "trafikk",
+      "tittel_tr": "Biletteki isim hatası ücretsiz düzelecek: AB'den uçak yolcularına yeni haklar",
+      "tittel_no": "Flypassasjerer får nye rettigheter i 2027",
+      "tr": "Memlekete uçanları sevindirecek bir haber: AB'nin yeni yolcu kuralları 2027'de yürürlüğe giriyor. Havacılık sitesi Flysmart24, kuralların 22 Ekim 2027'de başlayacağını ve Norveç'teki yolcular için de geçerli olacağını yazıyor. O güne kadar bugünkü kurallar sürüyor.\n\nGidiş uçağını kullanmayan yolcunun dönüş bileti artık iptal edilemeyecek. Şirketler, kabin bagajı dahil fiyatı rezervasyondan önce göstermek zorunda olacak. 14 yaşından küçük çocukla aynı rezervasyonda uçana, boş yer varsa yanındaki koltuk ek ücretsiz önerilecek. İsimdeki yazım hatası da kalkıştan en geç 48 saat önce istenirse bedava düzeltilecek.\n\nBir de kötü haber var: Rötar ya da iptal tazminatını isteme süresi üç yıldan dokuz aya iniyor.",
+      "bakgrunn": "AB Komisyonu'na göre kurallar AB'den kalkan bütün uçuşları, AB'ye gelenlerde ise yalnızca AB şirketlerinin uçuşlarını kapsıyor. Tazminat 250 ile 600 euro arasında kalıyor. Norveç, AB'nin yolcu haklarını EØS anlaşması yoluyla uyguluyor. Bu yazı genel bilgidir; kendi uçuşunuz için havayolunun ve resmi kurumların sayfasına bakmanız gerekir.",
+      "no": "EU får nye regler for flypassasjerer i 2027. Hvis du ikke bruker billetten ut, kan du fortsatt bruke billetten hjem. Flyselskapet må vise prisen med håndbagasje før du bestiller. Det blir gratis å rette skrivefeil i navnet. Barn under 14 år skal få sitte ved siden av en voksen hvis det er plass. Men du får kortere tid til å kreve erstatning. Fristen blir ni måneder.",
+      "ord": [
+        {
+          "no": "håndbagasje",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "kabin bagajı",
+          "setning": "Flyselskapene må også oppgi billettprisen med håndbagasje før bestilling.",
+          "form": "håndbagasje",
+          "setning_tr": "Havayolları, rezervasyondan önce kabin bagajı dahil bilet fiyatını da göstermek zorunda."
+        },
+        {
+          "no": "oppgi",
+          "klasse": "verb",
+          "tr": "bildirmek, belirtmek",
+          "setning": "Flyselskapene må også oppgi billettprisen med håndbagasje før bestilling.",
+          "form": "oppgi",
+          "setning_tr": "Havayolları, rezervasyondan önce kabin bagajı dahil bilet fiyatını da göstermek zorunda."
+        },
+        {
+          "no": "skrivefeil",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "yazım hatası",
+          "setning": "Det blir også gratis å rette skrivefeil i navnet på flybilletten dersom man ber om det senest 48 timer før avgang.",
+          "form": "skrivefeil",
+          "setning_tr": "Kalkıştan en geç 48 saat önce istenirse uçak biletindeki isimde yazım hatasını düzeltmek de ücretsiz olacak."
+        },
+        {
+          "no": "rette",
+          "klasse": "verb",
+          "tr": "düzeltmek",
+          "setning": "Det blir også gratis å rette skrivefeil i navnet på flybilletten dersom man ber om det senest 48 timer før avgang.",
+          "form": "rette",
+          "setning_tr": "Kalkıştan en geç 48 saat önce istenirse uçak biletindeki isimde yazım hatasını düzeltmek de ücretsiz olacak."
+        },
+        {
+          "no": "avgang",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "kalkış",
+          "setning": "Det blir også gratis å rette skrivefeil i navnet på flybilletten dersom man ber om det senest 48 timer før avgang.",
+          "form": "avgang",
+          "setning_tr": "Kalkıştan en geç 48 saat önce istenirse uçak biletindeki isimde yazım hatasını düzeltmek de ücretsiz olacak."
+        }
+      ],
+      "kilde": {
+        "navn": "NRK",
+        "url": "https://www.nrk.no/nyheter/nye-eu-regler-gir-flypassasjerer-flere-rettigheter-1.18098971",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Yeni kurallarda tazminat isteme süresi ne kadar olacak?",
+        "svar": [
+          "Üç yıl",
+          "Bir yıl",
+          "Dokuz ay"
+        ],
+        "riktig": 2
+      },
+      "publisert": "2026-12-30T09:29:00+01:00",
+      "konular": [
+        "hak",
+        "ulasim"
+      ],
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Norwegian_Air_Shuttle_Boeing_737_LN-DYR_Oslo_Gardermoen_2024_%2801%29.jpg/960px-Norwegian_Air_Shuttle_Boeing_737_LN-DYR_Oslo_Gardermoen_2024_%2801%29.jpg",
+        "kreditt": "Bahnfrend",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Norwegian_Air_Shuttle_Boeing_737_LN-DYR_Oslo_Gardermoen_2024_(01).jpg",
+        "alt": "Gardermoen'de bir Norwegian uçağı, Boeing 737-800 (arşiv, 2024)"
+      },
+      "eklendi": "2026-12-30T12:29:00+01:00"
+    },
+    {
+      "id": "2026-12-30-tyrkia-s400",
+      "seksjon": "verden",
+      "tema": "politikk",
+      "tittel_tr": "Türkiye: Rus yapımı S-400'ler ülkeden ayrıldı",
+      "tittel_no": "Tyrkia har sendt russiske S-400 ut av landet",
+      "tr": "Türkiye Savunma Bakanlığı, Rusya'dan alınan S-400 hava savunma sistemlerinin ülkeden ayrıldığını duyurdu. Savunma Bakanı Yaşar Güler, konuyla ilgili ABD Savunma Bakanı Pete Hegseth'e bir mektup gönderdi.\n\nSistemlerin nereye ve ne zaman gittiği açıklanmadı. The Defense Post'a göre basında Endonezya'nın adı geçti, ama Endonezya bunu yalanladı. Bakanlık, perşembe günkü haftalık toplantısında ayrıntılı bilgi vereceğini söylüyor.\n\nAdım, F-35 savaş uçaklarının yolunu açabilir. ABD Başkanı Donald Trump satışa sıcak baktığının işaretini vermişti. Bunun için önce Washington'ın, sistemlerin artık Türkiye'de olmadığını Kongre'ye resmen bildirmesi gerekiyor.",
+      "bakgrunn": "S-400'ler 2019'da teslim alınınca ABD, Türkiye'yi F-35 programından çıkarmış ve yaptırım uygulamıştı. Washington, Rus sisteminin NATO uçaklarının sırlarını açığa çıkarabileceğinden çekiniyordu. Konu yıllardır iki ülke arasındaki en büyük anlaşmazlıklardan biri.",
+      "no": "Tyrkia sier at de russiske S-400-systemene har forlatt landet. S-400 er våpen som kan skyte ned fly og raketter. Tyrkia fikk dem i 2019. USA likte ikke det, og Tyrkia fikk ikke kjøpe F-35-fly. Nå kan det bli mulig igjen. Tyrkia har ikke sagt hvor systemene er nå.",
+      "ord": [
+        {
+          "no": "luftvernsystem",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "hava savunma sistemi",
+          "setning": "Tyrkia kjøpte luftvernsystemene i 2019.",
+          "form": "luftvernsystemene",
+          "setning_tr": "Türkiye hava savunma sistemlerini 2019'da satın aldı."
+        },
+        {
+          "no": "kjøpe",
+          "klasse": "verb",
+          "tr": "satın almak",
+          "setning": "Tyrkia kjøpte luftvernsystemene i 2019.",
+          "form": "kjøpte",
+          "setning_tr": "Türkiye hava savunma sistemlerini 2019'da satın aldı."
+        },
+        {
+          "no": "kvitte seg med",
+          "klasse": "uttrykk",
+          "tr": "-den kurtulmak, elden çıkarmak",
+          "setning": "USAs president Donald Trump har signalisert at han er villig til å la Tyrkia kjøpe F-35-kampfly etter at landet gikk med på å kvitte seg med de russiske systemene.",
+          "form": "kvitte seg med",
+          "setning_tr": "ABD Başkanı Donald Trump, ülke Rus sistemlerinden kurtulmayı kabul ettikten sonra Türkiye'nin F-35 savaş uçağı almasına izin vermeye hazır olduğunun işaretini verdi."
+        },
+        {
+          "no": "villig",
+          "klasse": "adj",
+          "tr": "istekli, hazır",
+          "setning": "USAs president Donald Trump har signalisert at han er villig til å la Tyrkia kjøpe F-35-kampfly etter at landet gikk med på å kvitte seg med de russiske systemene.",
+          "form": "villig",
+          "setning_tr": "ABD Başkanı Donald Trump, ülke Rus sistemlerinden kurtulmayı kabul ettikten sonra Türkiye'nin F-35 savaş uçağı almasına izin vermeye hazır olduğunun işaretini verdi."
+        },
+        {
+          "no": "kampfly",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "savaş uçağı",
+          "setning": "USAs president Donald Trump har signalisert at han er villig til å la Tyrkia kjøpe F-35-kampfly etter at landet gikk med på å kvitte seg med de russiske systemene.",
+          "form": "F-35-kampfly",
+          "setning_tr": "ABD Başkanı Donald Trump, ülke Rus sistemlerinden kurtulmayı kabul ettikten sonra Türkiye'nin F-35 savaş uçağı almasına izin vermeye hazır olduğunun işaretini verdi."
+        }
+      ],
+      "kilde": {
+        "navn": "NRK",
+        "url": "https://www.nrk.no/nyheter/tyrkia_-russiske-luftvernsystemer-har-forlatt-landet-1.18098967",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "«Kvitte seg med» ne demek?",
+        "svar": [
+          "Bir şeyi saklamak",
+          "Bir şeyden kurtulmak",
+          "Bir şeyi ödünç almak"
+        ],
+        "riktig": 1
+      },
+      "publisert": "2026-12-30T09:18:00+01:00",
+      "konular": [
+        "siyaset"
+      ],
+      "bilde": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/S-400_SAM_during_the_Victory_parade_2010.jpg",
+        "kreditt": "Aleksey Toritsyn",
+        "lisens": "CC BY-SA 3.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "side": "https://commons.wikimedia.org/wiki/File:S-400_SAM_during_the_Victory_parade_2010.jpg",
+        "alt": "Rus ordusunun S-400 aracı, Moskova'daki geçit töreninde (2010, arşiv)"
+      },
+      "eklendi": "2026-12-30T12:29:00+01:00"
     }
   ]
 }

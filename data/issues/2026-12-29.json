@@ -1169,11 +1169,11 @@
       "id": "2026-12-29-leverkusen",
       "seksjon": "verden",
       "tema": "nyheter",
-      "tittel_tr": "Almanya'da apartman çöktü: İki ölü, en az on kayıp",
+      "tittel_tr": "Almanya'da çöken apartman: Son kayıp da bulundu, sekiz ölü",
       "tittel_no": "Boligblokk raste sammen i Leverkusen",
-      "tr": "Almanya'nın Leverkusen kentinde bir apartman pazartesiye bağlayan gece patlamanın ardından çöktü. İki kişi öldü, birkaç kişi ağır yaralandı, en az on kişi hâlâ kayıp.\n\nYaklaşık 300 kurtarma görevlisi yağmur altında çalışıyor. Enkazın büyük bölümü elle, insan zinciriyle taşınıyor. Köpekler, kameralar ve mikrofonlar kullanılıyor; bir ses duyulduğunda iş makineleri susturuluyor. Gün içinde çıkan yangınlar işi zorlaştırdı.\n\nAlman yayın kuruluşu WDR'ye göre soruşturmacılar, patlamanın kasten ya da ihmal yüzünden olmuş olabileceğini düşünüyor. Belediye Başkanı Stefan Hebbel, enkazda sağ kimse kalmadığından emin olana kadar aramaya devam edeceklerini söyledi.",
-      "bakgrunn": "Leverkusen, Köln'ün hemen kuzeyinde, Ren Nehri kıyısında bir sanayi kenti. Patlamanın nedeni henüz kesinleşmedi; soruşturma sürüyor.",
-      "no": "En boligblokk i Tyskland har rast sammen. To personer er døde. Minst ti er savnet. Rundt 300 personer leter i ruinene. De bruker hunder og mikrofoner. Politiet undersøker hvorfor det skjedde.",
+      "tr": "Almanya'nın Leverkusen kentinde pazartesiye bağlayan gece çöken apartmanda ölenlerin sayısı sekize çıktı. Kayıp olarak aranan son kişinin cansız bedenine çarşamba sabahı ulaşıldı. Binadan dört kişi sağ çıktı; üçü hastaneye kaldırıldı.\n\nEkipler, enkazda bilinmeyen başka biri kalmadığından emin olmak için aramayı sürdürüyor. İlk günlerde enkazın büyük bölümü elle, insan zinciriyle taşınmış, bir ses duyulduğunda iş makineleri susturulmuştu.\n\nPolis, kendisi de ağır yaralı olan bir apartman sakininden şüpheleniyor. Bu kişi henüz ifade vermedi, bir neden de saptanmış değil. Köln savcılığı, aksi kanıtlanana kadar masum sayılması gerektiğini hatırlatıyor.",
+      "bakgrunn": "Leverkusen, Köln'ün hemen kuzeyinde, Ren Nehri kıyısında bir sanayi kenti. Bina gece 03.33'te çöktü, ardından çıkan yangın kurtarma çalışmasını zorlaştırdı. Soruşturma sürüyor.",
+      "no": "En boligblokk i Tyskland raste sammen natt til mandag. Åtte personer er døde. Fire personer kom ut i live. Hundrevis av personer har lett i ruinene. Politiet mistenker en mann som bodde i blokken. Han er hardt skadet, og politiet har ikke snakket med ham ennå.",
       "ord": [
         {
           "no": "savne",
@@ -1224,7 +1224,8 @@
         "alt": "Leverkusen'in Wiesdorf semtinde bir cadde"
       },
       "publisert": "2026-12-29T01:31:56+01:00",
-      "eklendi": "2026-12-29T06:36:03+01:00"
+      "eklendi": "2026-12-29T06:36:03+01:00",
+      "oppdatert": "12:29"
     },
     {
       "id": "2026-12-29-musegift",

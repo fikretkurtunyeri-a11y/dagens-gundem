@@ -1,6 +1,210 @@
 {
- "oppdatert": "2026-12-30T06:38:02+01:00",
+ "oppdatert": "2026-12-30T12:29:00+01:00",
  "haberler": [
+  {
+   "id": "2026-12-30-sol-grimstad",
+   "seksjon": "agder",
+   "tema": "vaer",
+   "tittel_tr": "Güneşin Norveç'teki adresi belli oldu: Grimstad",
+   "tittel_no": "Grimstad hadde mest sol i Norge i 2026",
+   "publisert": "2026-12-30T11:47:44+01:00",
+   "eklendi": "2026-12-30T12:29:00+01:00",
+   "dato": "2026-12-30",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Grimstad_-_panoramio.jpg/960px-Grimstad_-_panoramio.jpg",
+    "kreditt": "henninghafskjold",
+    "lisens": "CC BY-SA 3.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Grimstad_-_panoramio.jpg",
+    "alt": "Grimstad, denizden"
+   },
+   "yer": [
+    "grimstad"
+   ],
+   "konular": [
+    "eglence"
+   ]
+  },
+  {
+   "id": "2026-12-30-sno-nyttarsaften",
+   "seksjon": "agder",
+   "tema": "vaer",
+   "tittel_tr": "Yılbaşı gecesi yola çıkacaklara: Vegårshei ve Åmli için kar uyarısı",
+   "tittel_no": "Gult farevarsel for snø på nyttårsaften",
+   "publisert": "2026-12-30T11:22:37+01:00",
+   "eklendi": "2026-12-30T12:29:00+01:00",
+   "dato": "2026-12-30",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Haukenes_Sag_-_panoramio.jpg/960px-Haukenes_Sag_-_panoramio.jpg",
+    "kreditt": "Leif Dalen",
+    "lisens": "CC BY 3.0",
+    "lisens_url": "https://creativecommons.org/licenses/by/3.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Haukenes_Sag_-_panoramio.jpg",
+    "alt": "Vegårshei, Haukenes kışın"
+   },
+   "yer": [
+    "vegarshei",
+    "amli",
+    "tvedestrand"
+   ],
+   "konular": [
+    "ulasim"
+   ],
+   "ilgili": [
+    "2026-12-29-nyttarsvaer",
+    "2026-12-28-glatt-ostre-agder"
+   ]
+  },
+  {
+   "id": "2026-12-30-flyrettigheter",
+   "seksjon": "norge",
+   "tema": "trafikk",
+   "tittel_tr": "Biletteki isim hatası ücretsiz düzelecek: AB'den uçak yolcularına yeni haklar",
+   "tittel_no": "Flypassasjerer får nye rettigheter i 2027",
+   "publisert": "2026-12-30T09:29:00+01:00",
+   "eklendi": "2026-12-30T12:29:00+01:00",
+   "dato": "2026-12-30",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Norwegian_Air_Shuttle_Boeing_737_LN-DYR_Oslo_Gardermoen_2024_%2801%29.jpg/960px-Norwegian_Air_Shuttle_Boeing_737_LN-DYR_Oslo_Gardermoen_2024_%2801%29.jpg",
+    "kreditt": "Bahnfrend",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Norwegian_Air_Shuttle_Boeing_737_LN-DYR_Oslo_Gardermoen_2024_(01).jpg",
+    "alt": "Gardermoen'de bir Norwegian uçağı, Boeing 737-800 (arşiv, 2024)"
+   },
+   "konular": [
+    "hak",
+    "ulasim"
+   ]
+  },
+  {
+   "id": "2026-12-30-tyrkia-s400",
+   "seksjon": "verden",
+   "tema": "politikk",
+   "tittel_tr": "Türkiye: Rus yapımı S-400'ler ülkeden ayrıldı",
+   "tittel_no": "Tyrkia har sendt russiske S-400 ut av landet",
+   "publisert": "2026-12-30T09:18:00+01:00",
+   "eklendi": "2026-12-30T12:29:00+01:00",
+   "dato": "2026-12-30",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/S-400_SAM_during_the_Victory_parade_2010.jpg",
+    "kreditt": "Aleksey Toritsyn",
+    "lisens": "CC BY-SA 3.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "side": "https://commons.wikimedia.org/wiki/File:S-400_SAM_during_the_Victory_parade_2010.jpg",
+    "alt": "Rus ordusunun S-400 aracı, Moskova'daki geçit töreninde (2010, arşiv)"
+   },
+   "konular": [
+    "siyaset"
+   ]
+  },
+  {
+   "id": "2026-12-30-streik-arendal",
+   "seksjon": "agder",
+   "tema": "utdanning",
+   "tittel_tr": "Kreş grevi Arendal'a geliyor: Pazartesiden itibaren iki kreşte 22 çalışan",
+   "tittel_no": "Barnehagestreiken kommer til Arendal",
+   "publisert": "2026-12-30T09:09:45+01:00",
+   "eklendi": "2026-12-30T12:29:00+01:00",
+   "dato": "2026-12-30",
+   "abonnement": true,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Lekeapparat_-_lekeplass_-_playground_-_ved_CC_Hamar_9.JPG/960px-Lekeapparat_-_lekeplass_-_playground_-_ved_CC_Hamar_9.JPG",
+    "kreditt": "Øyvind Holmstad",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Lekeapparat_-_lekeplass_-_playground_-_ved_CC_Hamar_9.JPG",
+    "alt": "Hamar'da oyun parkı"
+   },
+   "yer": [
+    "arendal",
+    "kristiansand"
+   ],
+   "konular": [
+    "is"
+   ],
+   "ilgili": [
+    "2026-12-29-barnehage-ingen-enighet",
+    "2026-12-28-barnehage-samtaler"
+   ]
+  },
+  {
+   "id": "2026-12-30-politi-vapen",
+   "seksjon": "norge",
+   "tema": "rett",
+   "tittel_tr": "Polisin silah taşıması cuma gününden itibaren yasada: Sokakta ne değişiyor?",
+   "tittel_no": "Ny lov: Politiet skal vanligvis ha våpen",
+   "publisert": "2026-12-30T08:54:07+01:00",
+   "eklendi": "2026-12-30T12:29:00+01:00",
+   "dato": "2026-12-30",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Politibil_Kristiansand_politistasjon_0992_%C3%B8_2017.jpg/960px-Politibil_Kristiansand_politistasjon_0992_%C3%B8_2017.jpg",
+    "kreditt": "Carsten R D",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Politibil_Kristiansand_politistasjon_0992_%C3%B8_2017.jpg",
+    "alt": "Kristiansand polis merkezinin önünde polis arabası (2017)"
+   },
+   "ilgili": [
+    "2026-12-29-endringer-2027"
+   ]
+  },
+  {
+   "id": "2026-12-30-fastlege-venteliste",
+   "seksjon": "norge",
+   "tema": "helse",
+   "tittel_tr": "Aile hekimi değiştirmek kolaylaşıyor: Aynı anda beş listede bekleyebilirsin",
+   "tittel_no": "Du kan stå på venteliste hos fem fastleger",
+   "publisert": "2026-12-30T07:54:51+01:00",
+   "eklendi": "2026-12-30T12:29:00+01:00",
+   "dato": "2026-12-30",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Doctors_stethoscope_2.jpg/960px-Doctors_stethoscope_2.jpg",
+    "kreditt": "Stethoscopes",
+    "lisens": "CC BY-SA 3.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Doctors_stethoscope_2.jpg",
+    "alt": "Stetoskop"
+   },
+   "konular": [
+    "hak"
+   ],
+   "ilgili": [
+    "2026-12-28-legevakt-fastlege",
+    "2026-12-27-legevakt-ko"
+   ]
+  },
+  {
+   "id": "2026-12-30-mother-india",
+   "seksjon": "agder",
+   "tema": "mat",
+   "tittel_tr": "Kristiansand'a Hindistan'dan 12 tonluk paket: Mother India baştan yenileniyor",
+   "tittel_no": "Mother India i Kristiansand skal pusses opp",
+   "publisert": "2026-12-30T07:49:10+01:00",
+   "eklendi": "2026-12-30T12:29:00+01:00",
+   "dato": "2026-12-30",
+   "abonnement": true,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Cheese_naan_and_Curry_01.jpg/960px-Cheese_naan_and_Curry_01.jpg",
+    "kreditt": "ノボホショコロトソ",
+    "lisens": "CC BY 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Cheese_naan_and_Curry_01.jpg",
+    "alt": "Naan, köri, pilav ve tandır tavuklu bir tabak (başka bir restorandan)"
+   },
+   "yer": [
+    "kristiansand"
+   ],
+   "konular": [
+    "eglence"
+   ]
+  },
   {
    "id": "2026-12-30-skattekort-2027",
    "seksjon": "norge",
@@ -162,7 +366,7 @@
    "id": "2026-12-30-kyiv-natt",
    "seksjon": "verden",
    "tema": "krig",
-   "tittel_tr": "Yılbaşı ateşkesi bu akşam başlıyor, Kyiv geceyi yine sığınaklarda geçirdi",
+   "tittel_tr": "Yılbaşı ateşkesi bu akşam 22.01'de: Saatler önce 55 füze, 350 drone",
    "tittel_no": "Kyiv ble angrepet før nyttårsvåpenhvilen",
    "publisert": "2026-12-30T01:31:00+01:00",
    "eklendi": "2026-12-30T06:38:02+01:00",
@@ -178,6 +382,7 @@
     "_tittel": "File:2019-07-18 Arsenalna Metro Station platform.jpg",
     "alt": "Kyiv'de Arsenalna metro istasyonu (2019)"
    },
+   "oppdatert": "12:29",
    "ilgili": [
     "2026-12-29-ukraina-fanger",
     "2026-12-26-kyiv-angrep"
@@ -888,7 +1093,7 @@
    "id": "2026-12-29-leverkusen",
    "seksjon": "verden",
    "tema": "nyheter",
-   "tittel_tr": "Almanya'da apartman çöktü: İki ölü, en az on kayıp",
+   "tittel_tr": "Almanya'da çöken apartman: Son kayıp da bulundu, sekiz ölü",
    "tittel_no": "Boligblokk raste sammen i Leverkusen",
    "publisert": "2026-12-29T01:31:56+01:00",
    "eklendi": "2026-12-29T06:36:03+01:00",
@@ -901,7 +1106,8 @@
     "lisens_url": "https://creativecommons.org/licenses/by-sa/2.5",
     "side": "https://commons.wikimedia.org/wiki/File:Wiesdorf_01.jpg",
     "alt": "Leverkusen'in Wiesdorf semtinde bir cadde"
-   }
+   },
+   "oppdatert": "12:29"
   },
   {
    "id": "2026-12-29-oyelege-fyrverkeri",
