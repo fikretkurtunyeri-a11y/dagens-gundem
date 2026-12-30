@@ -1,0 +1,1300 @@
+{
+  "dato": "2026-12-30",
+  "nummer": 10,
+  "oppdatert": "2026-12-30T06:38:02+01:00",
+  "leder_tr": "2027 vergi kartları hazır; günün dosyası ocak maaşından önce neye bakılacağını anlatıyor. Ayrıca Norveç'teki Mehmet'leri ve Ayşe'leri saydık, sen de adını arayabilirsin.",
+  "leder_no": "Skattekortet for 2027 er klart. Vi forklarer hva du bør sjekke. Du kan også se hvor mange i Norge som har samme navn som deg.",
+  "prat": [
+    {
+      "ikon": "✨",
+      "tema_tr": "2026'dan aklında ne kaldı?",
+      "tema_no": "Hva husker du best fra 2026?",
+      "forklaring": "Yılın son iki gününde her kahve molasının konusu. Büyük bir şey anlatman gerekmez, küçük bir mutluluk da yeter.",
+      "setninger": [
+        {
+          "no": "Hva husker du best fra 2026?",
+          "tr": "2026'dan en çok neyi hatırlıyorsun?"
+        },
+        {
+          "no": "Fotball-VM var gøy!",
+          "tr": "Futbol Dünya Kupası çok eğlenceliydi!"
+        },
+        {
+          "no": "Jeg har fått mange nye venner i år.",
+          "tr": "Bu yıl çok yeni arkadaş edindim."
+        },
+        {
+          "no": "Hva gleder du deg til i 2027?",
+          "tr": "2027'de neyi iple çekiyorsun?"
+        }
+      ]
+    },
+    {
+      "ikon": "⛷️",
+      "tema_tr": "Lindvik uçtu, Norveç sevindi",
+      "tema_no": "Så du hopprennet?",
+      "forklaring": "Hoppuka, yılbaşı haftasında Almanya ve Avusturya'da yapılan dört kayakla atlama yarışı. Marius Lindvik ilk yarışı dün Oberstdorf'ta açık farkla kazandı.",
+      "setninger": [
+        {
+          "no": "Så du hopprennet i går?",
+          "tr": "Dün atlama yarışını izledin mi?"
+        },
+        {
+          "no": "Ja, Lindvik var helt rå!",
+          "tr": "Evet, Lindvik müthişti!"
+        },
+        {
+          "no": "Tror du han vinner hele Hoppuka?",
+          "tr": "Sence Hoppuka'nın tamamını kazanır mı?"
+        },
+        {
+          "no": "Jeg hadde aldri turt å hoppe selv.",
+          "tr": "Ben kendim atlamaya asla cesaret edemezdim."
+        }
+      ]
+    },
+    {
+      "ikon": "🚗",
+      "tema_tr": "Norveçliler nasıl araba kullanıyor?",
+      "tema_no": "Er nordmenn egoister på hjul?",
+      "forklaring": "NRK'daki bir mizah yazısı sinyal vermeyenleri ve yol vermeyenleri iğneledi. Trafikten şikâyet etmek her ülkede en kolay sohbet; bu kez yalnızca ülkeyi değil, kendini de çekiştir.",
+      "setninger": [
+        {
+          "no": "Synes du nordmenn er flinke til å kjøre bil?",
+          "tr": "Sence Norveçliler iyi araba kullanıyor mu?"
+        },
+        {
+          "no": "Mange glemmer å bruke blinklys.",
+          "tr": "Çoğu sinyal vermeyi unutuyor."
+        },
+        {
+          "no": "Trafikken i Istanbul er mye verre!",
+          "tr": "İstanbul'un trafiği çok daha kötü!"
+        },
+        {
+          "no": "Jeg liker ikke å kjøre når det er glatt.",
+          "tr": "Yol kaygan olunca araba kullanmayı sevmiyorum."
+        }
+      ]
+    },
+    {
+      "ikon": "💳",
+      "tema_tr": "Vergi kartına baktın mı?",
+      "tema_no": "Har du sjekket skattekortet?",
+      "forklaring": "Ocak maaşından önce iş yerinde sık duyulan bir soru. Bilmediğin kelimeyi sormak için de iyi fırsat: Herkes bir kez borçlu çıkmıştır.",
+      "setninger": [
+        {
+          "no": "Har du sjekket skattekortet for 2027?",
+          "tr": "2027 vergi kartına baktın mı?"
+        },
+        {
+          "no": "Nei, det må jeg huske å gjøre!",
+          "tr": "Hayır, bunu unutmamam lazım!"
+        },
+        {
+          "no": "I fjor måtte jeg betale restskatt.",
+          "tr": "Geçen yıl ek vergi ödemek zorunda kaldım."
+        },
+        {
+          "no": "Kan du vise meg hvordan jeg gjør det?",
+          "tr": "Bunun nasıl yapıldığını bana gösterir misin?"
+        }
+      ]
+    }
+  ],
+  "anket": {
+    "soru": "Norveç'te adını söylerken ne yaparsın?",
+    "soru_no": "Hva gjør du når du sier navnet ditt i Norge?",
+    "secenekler": [
+      {
+        "tr": "Olduğu gibi söylerim, öğrensinler",
+        "no": "Jeg sier det som det er"
+      },
+      {
+        "tr": "Kolay, kısa bir hâlini söylerim",
+        "no": "Jeg sier en enklere variant"
+      },
+      {
+        "tr": "Hemen harf harf söylerim",
+        "no": "Jeg staver det med en gang"
+      },
+      {
+        "tr": "Adım burada da kolay",
+        "no": "Navnet mitt er lett her også"
+      }
+    ],
+    "haber": "2026-12-30-kac-mehmet"
+  },
+  "kose": {
+    "id": "2026-12-30-kose",
+    "tur": "Kronikk",
+    "tema": "trafikk",
+    "yazar": "Camilla Svanøe",
+    "yazar_kim": "Yazar; bir süre Londra'da yaşamış",
+    "tittel_tr": "Direksiyon başındaki bencillik: Norveçliler neden sinyal vermez?",
+    "tittel_no": "Egoister på hjul",
+    "tr": "Londra'da yaşamış, dünyanın farklı yerlerinde araba kullanmış olan Camilla Svanøe, Norveçlilerin trafikteki hâlini mizahla iğneliyor. Ona göre dayanışmayla övünen, maaşının yarısını ortak iyilik için vergiye vermeye razı bir halk, direksiyona geçince bambaşka biri oluyor: Yan şeritten gelene bir araba boyu yer vermek kimsenin aklına gelmiyor.\n\nListesi uzun. Sinyal kolu yalnızca süs sanılıyor, nereye döneceğin devlet sırrı gibi saklanıyor. Kırmızı ışıkta arabalar arasında koca boşluklar kalıyor, yeşil yanınca herkes önce bir düşünüyor. Otoyola katılırken hızlanmak yerine yavaşlanıyor. İlk kar yağınca da, sanki her yıl aynı mevsimde yağmıyormuş gibi, bütün ülke şaşırıyor.\n\nYazar bunun ardında ciddi bir nokta görüyor. Tereddüt etmek dikkatli olmakla, donup kalmak da güvenli sürüşle karıştırılıyor. Sonuçta herkes bir yere varmak istiyor ama kimse kimseye yol vermiyor.",
+    "alinti": {
+      "no": "I Norge brukes det til å nærme seg motorveien i 47 kilometer i timen, for deretter å overlate resten av problemløsningen til fremmede mennesker.",
+      "tr": "Norveç'te hızlanma şeridi, otoyola saatte 47 kilometreyle yaklaşmak ve sorunun geri kalanını tanımadığın insanlara bırakmak için kullanılır."
+    },
+    "no": "Camilla Svanøe skriver med humor om norske bilister. Hun har kjørt bil i mange land. Hun mener at nordmenn glemmer å bruke blinklys. Mange slipper heller ikke andre inn i køen. Når den første snøen kommer, blir alle overrasket. Hun skriver at alle vil fram, men ingen vil slippe andre fram.",
+    "bakgrunn": "Yazı, NRK Ytring'de yayımlanan bir mizah yazısı; abartı bilerek yapılmış. Karşı görüşü savunanlar, Norveç'in trafikte en az insanın öldüğü ülkelerden biri olduğunu hatırlatabilir: Yavaş ve temkinli sürüşün bir nedeni de uzun kış, dar yollar ve buz.",
+    "ord": [
+      {
+        "no": "hastighet",
+        "klasse": "subst",
+        "kjonn": "en",
+        "tr": "hız",
+        "setning": "I resten av verden brukes dette til å oppnå samme hastighet som trafikken man skal inn i.",
+        "form": "hastighet",
+        "setning_tr": "Dünyanın geri kalanında bu, gireceğin trafiğin hızına ulaşmak için kullanılır."
+      },
+      {
+        "no": "oppnå",
+        "klasse": "verb",
+        "tr": "ulaşmak, elde etmek",
+        "setning": "I resten av verden brukes dette til å oppnå samme hastighet som trafikken man skal inn i.",
+        "form": "oppnå",
+        "setning_tr": "Dünyanın geri kalanında bu, gireceğin trafiğin hızına ulaşmak için kullanılır."
+      },
+      {
+        "no": "ratt",
+        "klasse": "subst",
+        "kjonn": "et",
+        "tr": "direksiyon",
+        "setning": "Denne lille hendelen ved siden av rattet, som bilprodusentene generøst har inkludert i prisen, er tydeligvis ansett som ekstrautstyr av rent dekorativ karakter.",
+        "form": "rattet",
+        "setning_tr": "Direksiyonun yanındaki, üreticilerin cömertçe fiyata dahil ettiği bu küçük kol, anlaşılan sırf süs niteliğinde bir ekstra sayılıyor."
+      },
+      {
+        "no": "forveksle",
+        "klasse": "verb",
+        "tr": "karıştırmak (bir şeyi başkası sanmak)",
+        "setning": "Vi har forvekslet nøling med forsiktighet og handlingslammelse med trafikksikkerhet.",
+        "form": "forvekslet",
+        "setning_tr": "Tereddüdü tedbirle, donup kalmayı da trafik güvenliğiyle karıştırdık."
+      }
+    ],
+    "kilde": {
+      "navn": "NRK",
+      "url": "https://www.nrk.no/artikkel/egoister-pa-hjul-1533988",
+      "abonnement": false
+    },
+    "publisert": "2026-12-29T15:23:47+01:00",
+    "bilde": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/E18_at_Harebakken_Arendal.jpg/960px-E18_at_Harebakken_Arendal.jpg",
+      "kreditt": "Karl Ragnar Gjertsen Krg",
+      "lisens": "CC BY-SA 4.0",
+      "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "side": "https://commons.wikimedia.org/wiki/File:E18_at_Harebakken_Arendal.jpg",
+      "alt": "Arendal, Harebakken'de E18 (2009)"
+    }
+  },
+  "artikler": [
+    {
+      "id": "2026-12-30-kac-mehmet",
+      "seksjon": "norge",
+      "tema": "samfunn",
+      "tittel_tr": "Norveç'te kaç Mehmet, kaç Ayşe var? Adını yaz, sen de öğren",
+      "tittel_no": "Hvor mange heter Mehmet og Ayşe i Norge?",
+      "tr": "Bir kahvede «Mehmet!» diye seslensen kaç kişi döner? Bütün Norveç'i o kahveye toplayabilsek 615 kişi. Norveç İstatistik Kurumu (SSB) ülkedeki adları sayıyor ve sonuçlar bizim için epey eğlenceli.\n\n31 Aralık 2025'te ilk adı Ahmet olan 407, Emre olan 485 erkek vardı. Emre'ler 2013'te 250 kişiydi, yani neredeyse ikiye katlandılar. Kadınlarda Emine 844, Fatma 538, Ayşe 355, Hatice 287 kişinin adı. Bu adları başka ülkelerden gelenler de taşıyor; yani tablo «kaç Türk var» sorusunun cevabı değil. Soyadlarında Yılmaz 353, Kaya 342, Yıldız 342 kişide.\n\nNorveç'in kendi klasikleri başka ligde: 55.625 Anne, 43.472 Jan ve 47.879 Hansen var. Bir de harf meselesi var: Listede Ayşe «Ayse» olarak, Özlem çoğunlukla «Øzlem» olarak geçiyor. Kendi adını merak ettiysen aşağıdaki kutuya yaz, ş'yi ğ'yi biz hallederiz.",
+      "bakgrunn": "SSB, nüfusa kayıtlı herkesin adını her yıl sayıyor. Bir adı en az dört kişi taşıyorsa listede çıkıyor; daha nadir adlar gösterilmiyor. 2025'te doğan bebeklerde en çok seçilen adlar kızlarda Emma, erkeklerde Noah oldu.",
+      "no": "Hvor mange i Norge heter det samme som deg? Statistisk sentralbyrå teller navn hvert år. 615 menn heter Mehmet, og 355 kvinner heter Ayşe. Navnet Emre er nesten dobbelt så vanlig som i 2013. Men de norske navnene er mye vanligere. Over 55 000 kvinner heter Anne. Nesten 48 000 har etternavnet Hansen. Skriv navnet ditt i søkefeltet og se!",
+      "ord": [
+        {
+          "no": "treff",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "isabet, arama sonucu",
+          "setning": "Alle navn med mer enn tre navnebærere gir treff i navnesøket.",
+          "form": "treff",
+          "setning_tr": "Üçten fazla kişinin taşıdığı bütün adlar isim aramasında sonuç veriyor."
+        },
+        {
+          "no": "finne",
+          "klasse": "verb",
+          "tr": "bulmak",
+          "setning": "Finn de mest populære navnene for gutter og jenter fra siste år, og for alle år tilbake til 1880.",
+          "form": "Finn",
+          "setning_tr": "Geçen yılın ve 1880'e kadar bütün yılların en popüler erkek ve kız adlarını bul."
+        },
+        {
+          "no": "populær",
+          "klasse": "adj",
+          "tr": "popüler, sevilen",
+          "setning": "Finn de mest populære navnene for gutter og jenter fra siste år, og for alle år tilbake til 1880.",
+          "form": "populære",
+          "setning_tr": "Geçen yılın ve 1880'e kadar bütün yılların en popüler erkek ve kız adlarını bul."
+        },
+        {
+          "no": "folkeregistrert",
+          "klasse": "adj",
+          "tr": "nüfusa kayıtlı",
+          "setning": "Statistikk over navn på alle personer som er folkeregistrert i Norge.",
+          "form": "folkeregistrert",
+          "setning_tr": "Norveç'te nüfusa kayıtlı bütün kişilerin adlarının istatistiği."
+        }
+      ],
+      "kilde": {
+        "navn": "SSB",
+        "url": "https://www.ssb.no/navn",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "2025 sonunda Norveç'te ilk adı Mehmet olan kaç erkek vardı?",
+        "svar": [
+          "61",
+          "615",
+          "6.150"
+        ],
+        "riktig": 1
+      },
+      "publisert": "2026-12-30T06:30:00+01:00",
+      "konular": [
+        "eglence"
+      ],
+      "arac": "isim",
+      "ilgili": [
+        "2026-12-24-kira-ne-kadar"
+      ],
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Mail_boxes_Flora_Norway_2015-09-14.jpg/960px-Mail_boxes_Flora_Norway_2015-09-14.jpg",
+        "kreditt": "Wolfmann",
+        "_original": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Mail_boxes_Flora_Norway_2015-09-14.jpg",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Mail_boxes_Flora_Norway_2015-09-14.jpg",
+        "_tittel": "File:Mail boxes Flora Norway 2015-09-14.jpg",
+        "alt": "Norveç'te yol kenarında posta kutuları (Flora, 2015)"
+      },
+      "eklendi": "2026-12-30T06:38:02+01:00"
+    },
+    {
+      "id": "2026-12-30-skattekort-2027",
+      "seksjon": "norge",
+      "tema": "okonomi",
+      "tittel_tr": "2027 vergi kartın hazır: Ocak maaşından önce neye bakmalı?",
+      "tittel_no": "Skattekortet for 2027: Dette bør du sjekke",
+      "tr": "Ocaktan itibaren maaşından ne kadar vergi kesileceğini yeni vergi kartın (skattekort) belirliyor. Vergi İdaresi (Skatteetaten) 2027 kartlarını yaklaşık 4,4 milyon kişiye gönderdi ve ilk ödemeden önce bakılmasını öneriyor.\n\nKart, idarenin elindeki eski bilgilere dayanan bir tahmin. Yeni işe girdiysen, ikinci bir işin varsa ya da kredinin faizi değiştiyse kart bunu kendiliğinden bilmiyor. Geçen yıl 1,8 milyon kişi kartını değiştirdi, yaklaşık 700.000 kişi ise hiç bakmadı.\n\nGünün dosyasında kart türlerini, yüzde 50 kesintinin ne zaman yapıldığını, Norveç'te ilk kez işe girenlerin yolunu ve değişikliğin nasıl yapıldığını topladık.",
+      "bakgrunn": "Norveç'te vergi yıl boyunca maaştan peşin kesilir, ertesi yıl kesin hesap yapılır. Az kesildiyse fark sonradan istenir (restskatt), çok kesildiyse geri ödenir. Bu yazı genel bilgidir; kendi durumunuz için Skatteetaten'in sayfasına bakmanız gerekir.",
+      "no": "Skattekortet for 2027 er klart. Det viser hvor mye skatt arbeidsgiveren skal trekke. Du bør sjekke kortet før du får lønn i januar. Har du fått ny jobb eller høyere lønn? Da kan tallene være feil. Du kan endre skattekortet på nettsidene til Skatteetaten.",
+      "ord": [
+        {
+          "no": "skattekort",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "vergi kartı",
+          "setning": "Alle som har inntekt, skal ha et frikort eller et skattekort.",
+          "form": "skattekort",
+          "setning_tr": "Geliri olan herkesin bir muafiyet kartı ya da vergi kartı olmalı."
+        },
+        {
+          "no": "utbetaling",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "ödeme (hesaba yatan para)",
+          "setning": "Vi anbefaler å sjekke skattekortet med én gang det kommer, før du får din første utbetaling i januar.",
+          "form": "utbetaling",
+          "setning_tr": "Vergi kartını gelir gelmez, ocaktaki ilk ödemeni almadan kontrol etmeni öneriyoruz."
+        },
+        {
+          "no": "anbefale",
+          "klasse": "verb",
+          "tr": "önermek, tavsiye etmek",
+          "setning": "Vi anbefaler å sjekke skattekortet med én gang det kommer, før du får din første utbetaling i januar.",
+          "form": "anbefaler",
+          "setning_tr": "Vergi kartını gelir gelmez, ocaktaki ilk ödemeni almadan kontrol etmeni öneriyoruz."
+        },
+        {
+          "no": "stemme",
+          "klasse": "verb",
+          "tr": "doğru olmak, tutmak",
+          "setning": "Du må selv endre markedsverdien i skattekortet hvis den ikke stemmer.",
+          "form": "stemmer",
+          "setning_tr": "Vergi kartındaki piyasa değeri doğru değilse onu kendin değiştirmelisin."
+        },
+        {
+          "no": "inntekt",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "gelir",
+          "setning": "Alle som har inntekt, skal ha et frikort eller et skattekort.",
+          "form": "inntekt",
+          "setning_tr": "Geliri olan herkesin bir muafiyet kartı ya da vergi kartı olmalı."
+        }
+      ],
+      "kilde": {
+        "navn": "Skatteetaten",
+        "url": "https://www.skatteetaten.no/presse/nyhetsrommet/na-kommer-skattekortet-for-2027-dette-bestemmer-hvor-mye-skatt-du-trekkes-neste-ar/",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "«Frikort» ile yılda en çok ne kadar vergisiz kazanılabiliyor?",
+        "svar": [
+          "50.000 kron",
+          "100.000 kron",
+          "200.000 kron"
+        ],
+        "riktig": 1
+      },
+      "publisert": "2026-12-30T06:32:00+01:00",
+      "konular": [
+        "hak",
+        "is"
+      ],
+      "ilgili": [
+        "2026-12-29-endringer-2027",
+        "2026-12-27-skatt-frist",
+        "2026-12-23-nav-satser"
+      ],
+      "dosya": {
+        "bolumler": [
+          {
+            "baslik": "Bu kart ne işe yarıyor?",
+            "metin": "Skattekort cüzdanda taşınan bir kart değil, dijital bir kayıt. İşverenin, NAV'ın ya da emekli maaşını ödeyen kurumun senden ne kadar vergi keseceğini söylüyor. Onlar kartı elektronik olarak kendileri alıyor; işverene bir şey götürmen gerekmiyor.\n2027 kartı ilk kez ocak ödemesinde kullanılacak. Skatteetaten'in başındaki Nina Schanke Funnemark, karttaki sayıların kesin doğru olmadığını, insanın kendi ekonomisini en iyi kendisinin bildiğini söylüyor. Kartına bakanların sayısı her yıl artıyor: 2024'te 3,1 milyon, 2025'te 3,3 milyon, 2026'da 3,7 milyon kişi."
+          },
+          {
+            "baslik": "Tabellkort, prosentkort, frikort: Farkı ne?",
+            "metin": "Tabellkort, sabit maaşlı çoğu çalışanın kartı. Kesinti bir tabloya göre hesaplanıyor: O ay çok kazandıysan daha çok, az kazandıysan daha az kesiliyor.\nProsentkort'ta oran hep aynı. Geliri dalgalanan, birkaç yerden para alan ya da büyük indirimleri olanlar için daha uygun olabiliyor. Dikkat: Tabellkort'tan prosentkort'a geçilebiliyor, ama sonradan geri dönmek mümkün olmuyor.\nFrikort ise «vergi kesme» demek. Yıllık sınırı 100.000 kron. 13 yaşından itibaren, bir önceki yıl bu sınırın altında kazananlara kendiliğinden geliyor. 100.000 kronu aşacağını bilen kişinin frikort yerine vergi kartı istemesi gerekiyor."
+          },
+          {
+            "baslik": "Yüzde 50 ne zaman kesiliyor?",
+            "metin": "Skatteetaten'e göre frikort sınırını aşan ve vergi kartı olmayan çalışanın 100.000 kronun üzerindeki gelirinden yüzde 50 kesiliyor. NAV da kartı bulamazsa emekli maaşından yüzde 30, öteki ödemelerden yüzde 50 kesiyor.\nBu para kaybolmuyor. Vergi hesabı kesinleşince fazlası geri ödeniyor, ama bunun için ertesi yılı beklemek gerekiyor. Frikort sahibi olup 2027'de 100.000 krondan fazla kazanacağını düşünenlerin bu yüzden yeni bir vergi kartı sipariş etmesi gerekiyor."
+          },
+          {
+            "baslik": "Norveç'te ilk işine başlayanlar",
+            "metin": "Skatteetaten'in Ukrayna'dan gelen sığınmacılar için hazırladığı sayfada yol şöyle anlatılıyor: Vergi kartına başvurmak için önce çalışma hakkı ve bir iş gerekiyor. İş bulununca başvuru hemen yapılmalı. BankID ya da MinID ile internetten yapılabiliyor; işveren de çalışan adına başvurabiliyor.\nKartsız işe başlayanın maaşından, kart gelene kadar yüzde 50 kesiliyor. Oturum izni alıp fødselsnummer (11 haneli kimlik numarası) edinenler ise artık eski d-nummer'ı kullanamıyor. Öteki oturum türleri için şartlar aynı sayfada yazmıyor."
+          },
+          {
+            "baslik": "NAV ödemeleri ve introduksjonsstønad",
+            "metin": "Dagpenger, AAP, hastalık parası ve ebeveynlik parası gibi ödemelerden vergi kesiliyor. NAV kartını kendisi alıyor.\nIntroduksjonsstønad da kesintiye tabi. NAV'ın sayfasına göre bu ödemeden haziranda vergi kesilmiyor, aralıkta yarısı kesiliyor. Ama buna sevinirken acele etme: Skatteetaten bunun «vergisiz» değil, yalnızca «kesintisiz» ay olduğunu hatırlatıyor. Verginin geri kalanı yılın öteki aylarına dağıtılıyor."
+          },
+          {
+            "baslik": "Kartta hangi satırlara bakmalı?",
+            "metin": "Skatteetaten'e göre en çok değiştirilen satırlar maaş ve yardımlar, evin değeri, borç, faiz ve mevduat. En önemlisi, yıl boyunca beklediğin toplam gelir: Bütün işlerin ve NAV ödemelerin birlikte yazılıyor.\nKredi faizi kartta gerçekte ödediğinden yüksek görünüyorsa sonunda borçlu çıkabiliyorsun. 12 yaşından küçük çocuğun bakım gideri indirim hakkı verebiliyor. Evi olanlar piyasa değerine de baksın: Bu rakam SSB'nin hesap modelinden geliyor, yanlışsa ev sahibinin kendisi düzeltmesi gerekiyor. Yine de servet vergisi 2027'de ancak borçlar düşüldükten sonra 1,99 milyon kronun üzerinde başlıyor; eşlerde sınır 3,98 milyon.\nHayattaki değişiklikler de önemli: evlenmek, boşanmak, işten geçici olarak çıkarılmak ya da maaşın düşmesi. Tabellkort maaş değişince kesintiyi kendiliğinden ayarlıyor, prosentkort'ta oranı kişinin kendisi değiştirmesi gerekiyor."
+          },
+          {
+            "baslik": "İki işte birden çalışanlar",
+            "metin": "Karta her iki işin toplam geliri yazılıyor. Tabellkort'u yalnızca ana işveren kullanabiliyor, ötekiler yüzdeyle kesiyor. İkisi birden tabloyu kullanırsa yıl sonunda ek vergi çıkabiliyor.\nFrikort'u olanlar 100.000 kronluk hakkı işverenler arasında kendileri paylaştırıyor. Bu yapılmazsa hakkı yalnızca bir işveren kullanabiliyor, öteki yüzde 50 kesiyor.\nAynı anda birkaç NAV ödemesi alanlar için de benzer bir kural var: Tablo yalnızca bir ödemede kullanılmalı. Skatteetaten bunun için NAV ile görüşülmesini öneriyor. İki ya da daha çok işi olanlara ise prosentkort'un daha uygun olabileceğini yazıyor."
+          },
+          {
+            "baslik": "Değişiklik nasıl yapılıyor?",
+            "metin": "Skatteetaten'in sayfasında «Sjekk skattekortet» bağlantısıyla giriş yapılıyor, sayılar düzeltilip gönderiliyor. İnternetten yapamayanlar RF-1102 formunu basıp postayla yollayabiliyor. Bilgilerin incelenmesi gerekirse yanıt beş iş gününe kadar sürebiliyor. Elektronik kimliği olmayanlara kart, kayıtlı adreslerine postayla geliyor. Bu yüzden nüfustaki adresin güncel olması önemli.\nKart doğru ama sen yıl sonunda borçlu çıkmaktan çekiniyorsan başka bir yol daha var: İşverenden ya da NAV'dan her ay biraz daha fazla kesmesini isteyebiliyorsun. Skatteetaten'e göre işveren bu isteğe uymak zorunda."
+          }
+        ],
+        "no": "Alle som har inntekt, trenger et skattekort eller et frikort. Skattekortet for 2027 er klart nå. Det bestemmer hvor mye skatt du betaler av lønnen. Arbeidsgiveren og Nav henter kortet selv. Du kan tjene 100 000 kroner med frikort. Tjener du mer, må du bestille skattekort. Uten skattekort kan arbeidsgiveren trekke 50 prosent skatt. Da får du pengene tilbake først året etter. Har du to jobber, må du skrive inn lønnen fra begge. Sjekk også lån og renter. Kortet endrer seg ikke av seg selv. Du kan logge inn hos Skatteetaten og endre tallene. Det kan ta opptil fem arbeidsdager. Du kan også be arbeidsgiveren om å trekke litt mer skatt.",
+        "kaynaklar": [
+          {
+            "navn": "Skatteetaten: 2027 vergi kartı duyurusu",
+            "url": "https://www.skatteetaten.no/presse/nyhetsrommet/na-kommer-skattekortet-for-2027-dette-bestemmer-hvor-mye-skatt-du-trekkes-neste-ar/"
+          },
+          {
+            "navn": "Skatteetaten: Kartı görme ve değiştirme",
+            "url": "https://www.skatteetaten.no/person/skatt/skattekort/bestille-endre/"
+          },
+          {
+            "navn": "Skatteetaten: Hayat değişince vergi",
+            "url": "https://www.skatteetaten.no/person/skatt/skattekort/om-skattekortet/skatt-nar-noe-skjer-i-livet/"
+          },
+          {
+            "navn": "Skatteetaten: Ukrayna'dan gelenler",
+            "url": "https://www.skatteetaten.no/person/til-fra-norge/til/ukraina/"
+          },
+          {
+            "navn": "Skatteetaten: Introduksjonsstønad",
+            "url": "https://www.skatteetaten.no/bedrift-og-organisasjon/arbeidsgiver/a-meldingen/veiledning/lonn-og-ytelser/oversikt-over-lonn-og-andre-ytelser/introduksjonsstonad"
+          },
+          {
+            "navn": "Skatteetaten: Kart türleri (2023)",
+            "url": "https://www.skatteetaten.no/nn/presse/nyhenderommet/nyttig-info-om-skattekortet/"
+          },
+          {
+            "navn": "NAV: Ödemelerden vergi kesintisi",
+            "url": "https://www.nav.no/skattetrekk"
+          }
+        ]
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Sparepenger_p%C3%A5_Norgesglass.jpg/960px-Sparepenger_p%C3%A5_Norgesglass.jpg",
+        "kreditt": "Øyvind Holmstad",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Sparepenger_p%C3%A5_Norgesglass.jpg",
+        "alt": "Kavanozda Norveç kronu"
+      },
+      "eklendi": "2026-12-30T06:38:02+01:00"
+    },
+    {
+      "id": "2026-12-30-fyrverkeri-maling",
+      "seksjon": "norge",
+      "tema": "samfunn",
+      "tittel_tr": "Ankete göre çoğunluk açık: Havai fişeği belediye atsın, biz izleyelim",
+      "tittel_no": "Flertall åpner for forbud mot privat fyrverkeri",
+      "tr": "Yarın gece gökyüzü renklenecek, ama Norveçlilerin yarısından fazlası bunu herkesin kendisinin yapmasını istemiyor. YouGov'un sigorta şirketi Tryg için yaptığı ankette yüzde 34, özel havai fişeğin tamamen yasaklanmasını istedi. Yüzde 22 de belediye bir gösteri düzenlerse yasağa evet diyor.\n\nYüzde 20 daha sıkı kurallardan yana, yüzde 18 bugünkü düzenin sürmesini istiyor. Aralıkta yapılan ankete 1.009 kişi katıldı.\n\nStorting haziranda ülke çapında yasağı 89'a karşı 11 oyla reddetmişti. Ama aynı zamanda, belediyelere kendi sınırları içinde yasak koyma hakkı verilmesini istedi. Güvenlik kurumu DSB bu değişikliği 31 Aralık'a kadar inceliyor; yani bu yılbaşında bir şey değişmiyor. Haukeland Üniversite Hastanesi'ne göre son on yılbaşında 112 kişi havai fişek yüzünden gözünden yaralandı, 36'sı ağırdı.",
+      "bakgrunn": "Bugünkü kurala göre havai fişek yılbaşı gecesi 18.00 ile 02.00 arasında atılabiliyor; ahşap evlerin yoğun olduğu merkezlerde ise birçok yerde yasak. Tryg, ülke çapında yasağı destekleyen bir sigorta şirketi; anketi de kendisi sipariş etti.",
+      "no": "Mange vil ikke ha privat fyrverkeri lenger. 34 prosent vil ha forbud i hele landet. 22 prosent vil ha forbud hvis kommunen lager fyrverkeri for alle. 18 prosent vil ikke endre reglene. Stortinget sa nei til et nasjonalt forbud i juni. Men kommunene kan få lov til å bestemme selv senere.",
+      "ord": [
+        {
+          "no": "meningsmåling",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "kamuoyu yoklaması",
+          "setning": "34 prosent av de spurte i en fersk meningsmåling sier de vil forby privat fyrverkeri helt.",
+          "form": "meningsmåling",
+          "setning_tr": "Yeni bir kamuoyu yoklamasında katılanların yüzde 34'ü özel havai fişeği tamamen yasaklamak istediğini söylüyor."
+        },
+        {
+          "no": "forby",
+          "klasse": "verb",
+          "tr": "yasaklamak",
+          "setning": "34 prosent av de spurte i en fersk meningsmåling sier de vil forby privat fyrverkeri helt.",
+          "form": "forby",
+          "setning_tr": "Yeni bir kamuoyu yoklamasında katılanların yüzde 34'ü özel havai fişeği tamamen yasaklamak istediğini söylüyor."
+        },
+        {
+          "no": "i stedet",
+          "klasse": "uttrykk",
+          "tr": "onun yerine",
+          "setning": "Ytterligere 22 prosent ønsker et forbud hvis kommunen arrangerer fyrverkeri i stedet.",
+          "form": "i stedet",
+          "setning_tr": "Yüzde 22'lik bir kesim daha, bunun yerine belediye havai fişek gösterisi düzenlerse yasak istiyor."
+        },
+        {
+          "no": "betydning",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "önem, etki",
+          "setning": "De får dermed ingen betydning for årets nyttårsfeiring.",
+          "form": "betydning",
+          "setning_tr": "Dolayısıyla bu yılki yılbaşı kutlamasına bir etkileri olmayacak."
+        }
+      ],
+      "kilde": {
+        "navn": "NTB / Gauldalsposten",
+        "url": "https://www.gauldalsposten.no/norgeogverden/n/wd8led/maaling-flertall-aapner-for-forbud-mot-privat-fyrverkeri",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Storting, havai fişeğin ülke çapında yasaklanmasına haziranda ne dedi?",
+        "svar": [
+          "Kabul etti",
+          "Reddetti",
+          "Oylamadı"
+        ],
+        "riktig": 1
+      },
+      "publisert": "2026-12-29T23:00:00+01:00",
+      "ilgili": [
+        "2026-12-27-fyrverkeri-regler",
+        "2026-12-29-oyelege-fyrverkeri"
+      ],
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/BergenFireworks.jpg/960px-BergenFireworks.jpg",
+        "kreditt": "Aqwis",
+        "_original": "https://upload.wikimedia.org/wikipedia/commons/a/a4/BergenFireworks.jpg",
+        "lisens": "CC BY-SA 3.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "side": "https://commons.wikimedia.org/wiki/File:BergenFireworks.jpg",
+        "_tittel": "File:BergenFireworks.jpg",
+        "alt": "Bergen üzerinde havai fişekler"
+      },
+      "eklendi": "2026-12-30T06:38:02+01:00"
+    },
+    {
+      "id": "2026-12-30-parkeringsbot",
+      "seksjon": "norge",
+      "tema": "trafikk",
+      "tittel_tr": "Yanlış park etmek cuma gününden itibaren daha pahalı: 660 yerine 810 kron",
+      "tittel_no": "Det blir dyrere å parkere feil fra nyttår",
+      "tr": "Park cezaları 1 Ocak'ta yüzde 21 ila 23 artıyor. Yeni tutarları Norveç Karayolları İdaresi (Statens vegvesen) belirledi.\n\nPark ücretini ödemeyen, süresini aşan ya da çizgilerin dışına park eden 660 yerine 810 kron ödeyecek. Arabayı sisteme kaydetmeyi ya da park diskini koymayı unutmanın cezası 330 krondan 400 krona çıkıyor. Engelli park yerine izinsiz park etmek ise 990 yerine 1.210 kron.\n\nKaldırıma park etmenin cezası 900 kronda kalıyor, çünkü o başka bir yönetmelikte düzenleniyor.",
+      "bakgrunn": "Norveç'te otopark işleten şirketler ve belediyeler cezayı kendi kafalarına göre belirleyemez, tutarlar yönetmelikle sabittir. Bu haber, yeni tutarları yazan Sunnmørsposten'in haberine dayanıyor. Ceza kâğıdına itirazın nasıl yapılacağı kâğıdın üzerinde yazar.",
+      "no": "Det blir dyrere å parkere feil. De nye prisene gjelder fra 1. januar. Hvis du ikke betaler for parkering, må du betale 810 kroner. Før var det 660 kroner. Glemmer du parkeringsskiven, koster det 400 kroner. Å parkere på en HC-plass uten tillatelse koster 1210 kroner.",
+      "ord": [
+        {
+          "no": "vedta",
+          "klasse": "verb",
+          "tr": "karara bağlamak, kabul etmek",
+          "setning": "Statens vegvesen har nemlig vedtatt nye satser.",
+          "form": "vedtatt",
+          "setning_tr": "Çünkü Karayolları İdaresi yeni tutarları kabul etti."
+        },
+        {
+          "no": "sats",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "tarife, tutar",
+          "setning": "Statens vegvesen har nemlig vedtatt nye satser.",
+          "form": "satser",
+          "setning_tr": "Çünkü Karayolları İdaresi yeni tutarları kabul etti."
+        },
+        {
+          "no": "brudd",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "ihlal",
+          "setning": "Satsene for brudd på parkeringsvilkårene øker med mellom 21 og 23 prosent fra 1.januar.",
+          "form": "brudd",
+          "setning_tr": "Park koşullarının ihlalinde uygulanan tutarlar 1 Ocak'tan itibaren yüzde 21 ila 23 artıyor."
+        },
+        {
+          "no": "øke",
+          "klasse": "verb",
+          "tr": "artmak, artırmak",
+          "setning": "Satsene for brudd på parkeringsvilkårene øker med mellom 21 og 23 prosent fra 1.januar.",
+          "form": "øker",
+          "setning_tr": "Park koşullarının ihlalinde uygulanan tutarlar 1 Ocak'tan itibaren yüzde 21 ila 23 artıyor."
+        }
+      ],
+      "kilde": {
+        "navn": "Sunnmørsposten",
+        "url": "https://www.smp.no/nyheter/n/6PkKa8/naa-stiger-parkeringsboetene",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Engelli park yerine izinsiz park etmenin yeni cezası ne kadar?",
+        "svar": [
+          "400 kron",
+          "810 kron",
+          "1.210 kron"
+        ],
+        "riktig": 2
+      },
+      "publisert": "2026-12-22T12:08:00+01:00",
+      "ilgili": [
+        "2026-12-29-endringer-2027",
+        "2026-12-27-halv-bompris-e39"
+      ],
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Parkeringsautomat_ved_fjord.jpg/960px-Parkeringsautomat_ved_fjord.jpg",
+        "kreditt": "Bjørn Erik Pedersen",
+        "_original": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Parkeringsautomat_ved_fjord.jpg",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Parkeringsautomat_ved_fjord.jpg",
+        "_tittel": "File:Parkeringsautomat ved fjord.jpg",
+        "alt": "Norveç'te bir fiyort kenarında park otomatı"
+      },
+      "eklendi": "2026-12-30T06:38:02+01:00"
+    },
+    {
+      "id": "2026-12-30-promille-null",
+      "seksjon": "agder",
+      "tema": "trafikk",
+      "tittel_tr": "138 sürücü üfledi, hiçbirinde alkol çıkmadı: Arendal ve Kristiansand'da temiz gece",
+      "tittel_no": "Ingen hadde promille i kontrollene i Arendal og Kristiansand",
+      "tr": "Polis dün akşam ve gece iki yerde alkol kontrolü yaptı, eli boş döndü. Arendal'da Myrene'de 31 sürücü durduruldu, hepsi ayıktı. Kristiansand'da Kjevik ile Ryen arasındaki Topdalsveien'de ise 107 sürücü üfledi, orada da sınırı aşan çıkmadı. Yalnızca bir kişi, geçerli ehliyeti olmadığı için ceza alacak.\n\nTablo her yerde bu kadar temiz değildi. Vennesla'da öğleden sonra bir araba önce trafik levhasına, sonra başka bir arabaya çarptı. Polis, yürüyerek uzaklaşan sürücüyü merkezde buldu. Alkollü göründüğü için testlere götürüldü ve ehliyetine el kondu.",
+      "bakgrunn": "Norveç'te sınır binde 0,2; bu çok düşük bir sınır. Akşam içilen alkol ertesi sabah hâlâ kanda olabilir.",
+      "no": "Politiet hadde kontroll i Arendal i natt. De sjekket 31 sjåfører. Alle var edru. I Kristiansand sjekket politiet 107 sjåfører. Ingen hadde drukket for mye der heller. Men én person hadde ikke gyldig førerkort.",
+      "ord": [
+        {
+          "no": "edru",
+          "klasse": "adj",
+          "tr": "ayık, alkolsüz",
+          "setning": "Politiet gjennomførte en promillekontroll i Arendal der alle de 31 kontrollerte sjåførene var edru.",
+          "form": "edru",
+          "setning_tr": "Polis Arendal'da, kontrol edilen 31 sürücünün hepsinin ayık çıktığı bir alkol kontrolü yaptı."
+        },
+        {
+          "no": "promillekontroll",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "alkol kontrolü",
+          "setning": "Politiet gjennomførte en promillekontroll i Arendal der alle de 31 kontrollerte sjåførene var edru.",
+          "form": "promillekontroll",
+          "setning_tr": "Polis Arendal'da, kontrol edilen 31 sürücünün hepsinin ayık çıktığı bir alkol kontrolü yaptı."
+        },
+        {
+          "no": "gjennomføre",
+          "klasse": "verb",
+          "tr": "yapmak, gerçekleştirmek",
+          "setning": "Politiet gjennomførte en promillekontroll i Arendal der alle de 31 kontrollerte sjåførene var edru.",
+          "form": "gjennomførte",
+          "setning_tr": "Polis Arendal'da, kontrol edilen 31 sürücünün hepsinin ayık çıktığı bir alkol kontrolü yaptı."
+        },
+        {
+          "no": "sjåfør",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "sürücü",
+          "setning": "31 sjåfører ble sjekket, og alle kunne kjøre videre etter kontroll.",
+          "form": "sjåfører",
+          "setning_tr": "31 sürücü kontrol edildi ve hepsi kontrolden sonra yoluna devam edebildi."
+        }
+      ],
+      "kilde": {
+        "navn": "NRK Agder",
+        "url": "https://www.nrk.no/artikkel/mann-slo-til-person-pa-privat-adresse-1537208",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Arendal'daki kontrolde kaç sürücü alkollü çıktı?",
+        "svar": [
+          "Hiçbiri",
+          "3",
+          "31"
+        ],
+        "riktig": 0
+      },
+      "publisert": "2026-12-30T05:30:07+01:00",
+      "yer": [
+        "arendal",
+        "kristiansand"
+      ],
+      "ilgili": [
+        "2026-12-29-ruskontroll-kristiansand",
+        "2026-12-28-rus-ulykker"
+      ],
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Arendal_Mollebakken_b.JPG/960px-Arendal_Mollebakken_b.JPG",
+        "kreditt": "Karl Ragnar Gjertsen Krg",
+        "lisens": "CC BY-SA 3.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Arendal_Mollebakken_b.JPG",
+        "alt": "Arendal, Barbu'da otobüs"
+      },
+      "eklendi": "2026-12-30T06:38:02+01:00"
+    },
+    {
+      "id": "2026-12-30-canal-street",
+      "seksjon": "agder",
+      "tema": "kultur",
+      "tittel_tr": "Arendal: Batan Canal Street geri dönüyor gibi",
+      "tittel_no": "Canal Street kan komme tilbake",
+      "tr": "Arendal'ın müzik festivali Canal Street bu sonbaharda iflas etmişti. Agderposten'e göre festivali büyük olasılıkla Hove'deki «Taste of Country»nin arkasındaki ekip sürdürecek.\n\nNRK, iflasın nedenleri arasında yazın ana konserlerinden birine az bilet satılmasını ve futbol Dünya Kupası gibi rakip etkinlikleri yazmıştı. Ayrıntılar abone haberinde.",
+      "bakgrunn": "Canal Street, her yaz Arendal'ın merkezini dolduran köklü bir caz ve blues festivaliydi. Taste of Country ise Tromøy'daki Hove'de yapılan bir country festivali; 2027'de 1–3 Temmuz için bilet satıyor.",
+      "no": "Canal Street var en stor musikkfestival i Arendal. I høst gikk festivalen konkurs. Nå kan den komme tilbake. Folkene bak «Taste of Country» vil trolig drive den videre.",
+      "ord": [
+        {
+          "no": "videreføre",
+          "klasse": "verb",
+          "tr": "sürdürmek, devam ettirmek",
+          "setning": "Etter alle solemerker videreføres folkefesten av aktørene bak «Taste of Country» på Hove.",
+          "form": "videreføres",
+          "setning_tr": "Bütün belirtilere göre bu halk şenliğini Hove'deki «Taste of Country»nin arkasındaki ekip sürdürecek."
+        },
+        {
+          "no": "gå konkurs",
+          "klasse": "uttrykk",
+          "tr": "iflas etmek",
+          "setning": "I høst gikk Canal Street konkurs.",
+          "form": "gikk Canal Street konkurs",
+          "setning_tr": "Bu sonbaharda Canal Street iflas etti."
+        },
+        {
+          "no": "etter alle solemerker",
+          "klasse": "uttrykk",
+          "tr": "bütün belirtilere göre, büyük olasılıkla",
+          "setning": "Etter alle solemerker videreføres folkefesten av aktørene bak «Taste of Country» på Hove.",
+          "form": "Etter alle solemerker",
+          "setning_tr": "Bütün belirtilere göre bu halk şenliğini Hove'deki «Taste of Country»nin arkasındaki ekip sürdürecek."
+        }
+      ],
+      "kilde": {
+        "navn": "Agderposten",
+        "url": "https://www.agderposten.no/kultur/n/Xo64bm/gjenoppliver-festival-ser-veldig-bra-ut",
+        "abonnement": true
+      },
+      "quiz": {
+        "q": "«Gå konkurs» ne demek?",
+        "svar": [
+          "Yarışmaya katılmak",
+          "İflas etmek",
+          "Konser vermek"
+        ],
+        "riktig": 1
+      },
+      "publisert": "2026-12-30T04:00:00+01:00",
+      "yer": [
+        "arendal"
+      ],
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Kanalplassen_Arendal_under_Canal_Street_2015.jpg/960px-Kanalplassen_Arendal_under_Canal_Street_2015.jpg",
+        "kreditt": "Birgit Fostervold",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Kanalplassen_Arendal_under_Canal_Street_2015.jpg",
+        "alt": "Arendal, Kanalplassen (Canal Street 2015)"
+      },
+      "eklendi": "2026-12-30T06:38:02+01:00"
+    },
+    {
+      "id": "2026-12-30-ugle-dyreklinikk",
+      "seksjon": "agder",
+      "tema": "natur",
+      "tittel_tr": "Arendal: Bacaya sıkışan baykuş tedavi oldu, Noel'i özgür geçirdi",
+      "tittel_no": "Ugla som satt fast i pipa, er fri igjen",
+      "tr": "Baca kazası geçiren baykuşlar bu kış sıraya girmiş gibi. Dün Fredrikstad'daki şömine misafirini yazmıştık; Arendal'ın da kendi baykuşu varmış. Kuş, Noel'den önce bir bacaya sıkıştı ve kül yüzünden iki gözünün korneası yaralandı.\n\nKuşseverler derneği onu Agder Dyreklinikk'e getirdi. Tvedestrand'ın Holt köyünden olan veteriner Camilla Hvidsten Lilleholt, canının yandığının gözlerinden belli olduğunu anlatıyor. Klinik genelde kedi ve köpeklere bakıyor, ama minik domuzlar ve evde beslenen tavuklar da geliyor.\n\nTedaviden sonra birkaç gün Arendal'daki kuşseverler baktı. 23 Aralık'taki kontrolde yaralar iyileşmişti ve baykuş uçup gitti.",
+      "bakgrunn": "Baykuşlar ağaç kovuklarında yuva yapar; bacayı da kovuk sanıp içine düşebiliyorlar. Yaralı yabani hayvan bulan kişi onu eve götürmek yerine önce bir veterinere ya da belediyenin viltnemnda birimine danışabilir.",
+      "no": "En ugle satt fast i en pipe før jul. Den fikk aske i øynene og hadde vondt. Fuglevenner i Arendal tok den med til en dyrlege. Dyrlegen ga ugla behandling. Lille julaften var sårene borte. Da kunne ugla fly ut i det fri igjen.",
+      "ord": [
+        {
+          "no": "ugle",
+          "klasse": "subst",
+          "kjonn": "ei",
+          "tr": "baykuş",
+          "setning": "En ugle hadde nemlig satt seg fast i en pipe og fått skader på hornhinnene på grunn av den asken.",
+          "form": "ugle",
+          "setning_tr": "Çünkü bir baykuş bir bacaya sıkışmış ve kül yüzünden kornealarından yaralanmıştı."
+        },
+        {
+          "no": "sette seg fast",
+          "klasse": "uttrykk",
+          "tr": "sıkışmak, takılıp kalmak",
+          "setning": "En ugle hadde nemlig satt seg fast i en pipe og fått skader på hornhinnene på grunn av den asken.",
+          "form": "satt seg fast",
+          "setning_tr": "Çünkü bir baykuş bir bacaya sıkışmış ve kül yüzünden kornealarından yaralanmıştı."
+        },
+        {
+          "no": "gro",
+          "klasse": "verb",
+          "tr": "iyileşmek (yara), büyümek (bitki)",
+          "setning": "– Sårene hadde grodd.",
+          "form": "grodd",
+          "setning_tr": "«Yaralar iyileşmişti.»"
+        },
+        {
+          "no": "i det fri",
+          "klasse": "uttrykk",
+          "tr": "açık havada, özgürce",
+          "setning": "Ugla kunne dermed slippes ut og feire jula i det fri, forteller Lilleholt.",
+          "form": "i det fri",
+          "setning_tr": "Lilleholt, baykuşun böylece salınabildiğini ve Noel'i özgürce kutladığını anlatıyor."
+        }
+      ],
+      "kilde": {
+        "navn": "Tvedestrandsposten",
+        "url": "https://www.tvedestrandsposten.no/slik-gikk-det-med-ugla-som-falt-ned-pipa-ikke-vanskelig-a-se-at-han-hadde-det-vondt/s/80-52-19486",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Baykuş nereye sıkışmıştı?",
+        "svar": [
+          "Bir bacaya",
+          "Bir posta kutusuna",
+          "Bir çite"
+        ],
+        "riktig": 0
+      },
+      "publisert": "2026-12-29T19:49:04+01:00",
+      "yer": [
+        "arendal",
+        "tvedestrand"
+      ],
+      "ilgili": [
+        "2026-12-29-ugle-peis",
+        "2026-12-28-anda-dolly"
+      ],
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Kattuggla_Tawny_Owl_%2814102917493%29.jpg/960px-Kattuggla_Tawny_Owl_%2814102917493%29.jpg",
+        "kreditt": "Åsa Berndtsson",
+        "_original": "https://upload.wikimedia.org/wikipedia/commons/4/41/Kattuggla_Tawny_Owl_%2814102917493%29.jpg",
+        "lisens": "CC BY 2.0",
+        "lisens_url": "https://creativecommons.org/licenses/by/2.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Kattuggla_Tawny_Owl_(14102917493).jpg",
+        "_tittel": "File:Kattuggla Tawny Owl (14102917493).jpg",
+        "alt": "Alaca baykuş (haberdeki baykuş değil)"
+      },
+      "eklendi": "2026-12-30T06:38:02+01:00"
+    },
+    {
+      "id": "2026-12-30-peterhead-risor",
+      "seksjon": "agder",
+      "tema": "kultur",
+      "tittel_tr": "Risør'deki barın adını taşıyan İskoç kentine gittiler. Halk sordu: «Neden?»",
+      "tittel_no": "Sju venner fra Risør dro til Peterhead i Skottland",
+      "tr": "Risør'de Peterhead adında sevilen bir bar var. İskoçya'da da Peterhead adında bir kent. Otuzlu yaşlarının ortasındaki yedi arkadaş, bir akşam bu iki bilgiyi birleştirip uçak bileti aldı.\n\nKent onları şaşkınlıkla karşıladı. Resepsiyonist, garsonlar ve bir mekân sahibi aynı soruyu sordu: «Neden Peterhead'e geldiniz?» Cevap kahkaha ve hafif endişeli bakışlar topladı. Otelin eski adı Grand Hotel'miş; ekipten Bjørn Sigurdsøn'a göre «grand» denecek bir tarafı yok. Barda asılı siyah beyaz Peterhead fotoğrafı için de tek farkı söylüyor: Gerçeği renkli.\n\nBarların yarışını Risør açık farkla kazandı. Asıl soru, yani Risør'deki barın adını neden bu kentten aldığı ise cevapsız kaldı. Yeniden giderler mi? Bunu yaptıklarına çok memnunlar, «bir kere». Sonraki gezi başka bir yere.",
+      "bakgrunn": "«Guttetur», erkek arkadaşların birlikte çıktığı kısa gezi demek; Norveç'te yetişkinlerin de vazgeçmediği bir gelenek. Kadınların gezisine «jentetur» deniyor. Peterhead, İskoçya'nın doğu kıyısında bir balıkçı kenti.",
+      "no": "I Risør finnes det en pub som heter Peterhead. Sju venner ville se byen Peterhead i Skottland. Folk der spurte: «Hvorfor kom dere hit?» Vennene syntes at puben i Risør var mye bedre. De så også en fotballkamp. De er glade for turen, men de vil ikke dra dit igjen.",
+      "ord": [
+        {
+          "no": "vennegjeng",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "arkadaş grubu",
+          "setning": "Vennegjengen fikk raskt inntrykk av at turister sjelden oppsøker Peterhead frivillig.",
+          "form": "Vennegjengen",
+          "setning_tr": "Arkadaş grubu, turistlerin Peterhead'e nadiren kendi isteğiyle geldiği izlenimini çabucak edindi."
+        },
+        {
+          "no": "frivillig",
+          "klasse": "adj",
+          "tr": "gönüllü, kendi isteğiyle",
+          "setning": "Vennegjengen fikk raskt inntrykk av at turister sjelden oppsøker Peterhead frivillig.",
+          "form": "frivillig",
+          "setning_tr": "Arkadaş grubu, turistlerin Peterhead'e nadiren kendi isteğiyle geldiği izlenimini çabucak edindi."
+        },
+        {
+          "no": "oppsøke",
+          "klasse": "verb",
+          "tr": "(bir yere, birine) bilerek gitmek",
+          "setning": "Vennegjengen fikk raskt inntrykk av at turister sjelden oppsøker Peterhead frivillig.",
+          "form": "oppsøker",
+          "setning_tr": "Arkadaş grubu, turistlerin Peterhead'e nadiren kendi isteğiyle geldiği izlenimini çabucak edindi."
+        },
+        {
+          "no": "fornøyd",
+          "klasse": "adj",
+          "tr": "memnun",
+          "setning": "– Vi er veldig fornøyd med å ha gjort det … en gang.",
+          "form": "fornøyd",
+          "setning_tr": "«Bunu yaptığımıza çok memnunuz… bir kere.»"
+        }
+      ],
+      "kilde": {
+        "navn": "Aust Agder Blad",
+        "url": "https://www.austagderblad.no/risors-peterhead-vinner-soleklart-over-alle-pubene-i-faktiske-peterhead/s/80-6-14669",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Arkadaşlara göre en iyi Peterhead barı nerede?",
+        "svar": [
+          "İskoçya'da",
+          "Londra'da",
+          "Risør'de"
+        ],
+        "riktig": 2
+      },
+      "publisert": "2026-12-29T07:00:00+01:00",
+      "yer": [
+        "risor"
+      ],
+      "konular": [
+        "eglence"
+      ],
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Broad_Street_Peterhead_2024.jpg/960px-Broad_Street_Peterhead_2024.jpg",
+        "kreditt": "Seasider53",
+        "_original": "https://upload.wikimedia.org/wikipedia/commons/9/92/Broad_Street_Peterhead_2024.jpg",
+        "lisens": "CC BY 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Broad_Street_Peterhead_2024.jpg",
+        "_tittel": "File:Broad Street Peterhead 2024.jpg",
+        "alt": "Peterhead'in ana caddesi Broad Street, İskoçya (2024)"
+      },
+      "eklendi": "2026-12-30T06:38:02+01:00"
+    },
+    {
+      "id": "2026-12-30-tankbil-gjerstad",
+      "seksjon": "agder",
+      "tema": "samfunn",
+      "tittel_tr": "Gjerstad itfaiyesine 12.500 litrelik tanker: İlk görevi Søndeled yangınıydı",
+      "tittel_no": "Gjerstad har fått ny tankbil",
+      "tr": "Gjerstad itfaiyesinin yeni bir su tankeri var. Yaklaşık 12.500 litre su taşıyor; istasyonun öteki aracıyla birlikte toplam 15.000 litre ediyor. İtfaiyeden Knut Erik Ulltveit, belediyenin büyük bölümünde şebeke suyu olmadığı için yanan yere suyu kendileri götürmek zorunda kaldıklarını anlatıyor.\n\nTanker ilk ciddi görevine 26 Aralık'ta, Søndeled'deki ev yangınında çıktı. Ekip suyu iki araçtan ve yakındaki küçük bir gölden aldı; göl için önce buzu kırmaları gerekti. Eski araç Unimog satıldığı için Ulltveit, yatırımın bütçeyi fazla zorlamayacağını düşünüyor.",
+      "bakgrunn": "Norveç'in kırsalında birçok ev kendi kuyusunu kullanır ve sokakta yangın musluğu yoktur. Bu yüzden ilk dakikalarda aracın yanında getirdiği su belirleyici olur. Yangında aranacak numara 110.",
+      "no": "Brannstasjonen i Gjerstad har fått en ny tankbil. Den har plass til 12 500 liter vann. Mange steder i kommunen finnes det ikke vann i nærheten. Derfor må brannvesenet ta med vann selv. Bilen ble brukt første gang da et hus brant på Søndeled. Der måtte de også lage hull i isen for å få vann.",
+      "ord": [
+        {
+          "no": "tankbil",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "tanker (su ya da yakıt kamyonu)",
+          "setning": "Nylig fikk brannstasjonen i Gjerstad en helt ny tankbil.",
+          "form": "tankbil",
+          "setning_tr": "Kısa süre önce Gjerstad itfaiyesi yepyeni bir tanker aldı."
+        },
+        {
+          "no": "hogge",
+          "klasse": "verb",
+          "tr": "kesmek, kırmak (baltayla)",
+          "setning": "Der måtte vi hogge gjennom isen først.",
+          "form": "hogge",
+          "setning_tr": "Orada önce buzu kırmamız gerekti."
+        },
+        {
+          "no": "styrke",
+          "klasse": "verb",
+          "tr": "güçlendirmek",
+          "setning": "Med en kapasitet på rundt 12 500 liter vann vil den styrke brannberedskapen betydelig i kommunen.",
+          "form": "styrke",
+          "setning_tr": "Yaklaşık 12.500 litre su kapasitesiyle belediyenin yangın hazırlığını önemli ölçüde güçlendirecek."
+        }
+      ],
+      "kilde": {
+        "navn": "Aust Agder Blad",
+        "url": "https://www.austagderblad.no/kan-glise-over-ny-brannbil-til-gjerstad/s/80-6-23839",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Yangında hangi numara aranır?",
+        "svar": [
+          "110",
+          "112",
+          "113"
+        ],
+        "riktig": 0
+      },
+      "publisert": "2026-12-30T05:00:00+01:00",
+      "yer": [
+        "gjerstad",
+        "risor"
+      ],
+      "ilgili": [
+        "2026-12-27-sondeled-brann"
+      ],
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Brannbil_bamble_brannvesen_01.jpg/960px-Brannbil_bamble_brannvesen_01.jpg",
+        "kreditt": "Bamble kommune",
+        "_original": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Brannbil_bamble_brannvesen_01.jpg",
+        "lisens": "CC BY-SA 2.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Brannbil_bamble_brannvesen_01.jpg",
+        "_tittel": "File:Brannbil bamble brannvesen 01.jpg",
+        "alt": "Bamble itfaiyesinin bir aracı (arşiv)"
+      },
+      "eklendi": "2026-12-30T06:38:02+01:00"
+    },
+    {
+      "id": "2026-12-30-gjovdal-handel",
+      "seksjon": "agder",
+      "tema": "okonomi",
+      "tittel_tr": "Mohammad (22), adını bile duymadığı köyün bakkalını devralıyor",
+      "tittel_no": "Mohammad (22) overtar butikken i Gjøvdal",
+      "tr": "Åmli'deki Gjøvdal köyünün bakkalı Gjøvdal Handel yeni sahibini buldu. Mohammad Diaa Abdulghafour (22), 1 Ocak'ta dükkânın işletmesini tek başına devralıyor. Agderposten'e göre köyün adını daha önce hiç duymamıştı.\n\nBoş vakti de yok: Tam zamanlı okuyor ve Tvedestrand'daki Happy Time'ı işletiyor. Ayrıntılar abone haberinde.",
+      "bakgrunn": "Küçük köylerde bakkal yalnızca alışveriş yeri değildir; çoğu zaman paketlerin alındığı ve insanların karşılaştığı tek yerdir. Bu yüzden bir köy dükkânının açık kalması Norveç'te haber olur.",
+      "no": "Mohammad Diaa Abdulghafour er 22 år. Fra 1. januar skal han drive butikken Gjøvdal Handel i Åmli. Han hadde aldri hørt om stedet før. Han er også student, og han driver Happy Time i Tvedestrand.",
+      "ord": [
+        {
+          "no": "overta",
+          "klasse": "verb",
+          "tr": "devralmak",
+          "setning": "Fra 1. januar overtar han driften av Gjøvdal Handel alene.",
+          "form": "overtar",
+          "setning_tr": "1 Ocak'tan itibaren Gjøvdal Handel'in işletmesini tek başına devralıyor."
+        },
+        {
+          "no": "drift",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "işletme, işletilme",
+          "setning": "Fra 1. januar overtar han driften av Gjøvdal Handel alene.",
+          "form": "driften",
+          "setning_tr": "1 Ocak'tan itibaren Gjøvdal Handel'in işletmesini tek başına devralıyor."
+        },
+        {
+          "no": "ukjent",
+          "klasse": "adj",
+          "tr": "bilinmeyen, yabancı",
+          "setning": "Men for den nye eieren var Gjøvdal et helt ukjent sted.",
+          "form": "ukjent",
+          "setning_tr": "Ama yeni sahibi için Gjøvdal hiç bilmediği bir yerdi."
+        }
+      ],
+      "kilde": {
+        "navn": "Tvedestrandsposten",
+        "url": "https://www.tvedestrandsposten.no/blir-sin-egen-sjef-fra-nyttar-jeg-er-veldig-spent/s/80-52-19381",
+        "abonnement": true
+      },
+      "quiz": {
+        "q": "«Overta» ne demek?",
+        "svar": [
+          "Devralmak",
+          "Kapatmak",
+          "Satın almamak"
+        ],
+        "riktig": 0
+      },
+      "publisert": "2026-12-29T16:20:14+01:00",
+      "yer": [
+        "amli",
+        "tvedestrand"
+      ],
+      "konular": [
+        "is"
+      ],
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Eppeland.JPG/960px-Eppeland.JPG",
+        "kreditt": "Olav Føreland",
+        "lisens": "CC BY-SA 3.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Eppeland.JPG",
+        "alt": "Åmli, Eppeland"
+      },
+      "eklendi": "2026-12-30T06:38:02+01:00"
+    },
+    {
+      "id": "2026-12-30-falske-alarmer",
+      "seksjon": "agder",
+      "tema": "samfunn",
+      "tittel_tr": "Grimstad: Boş yere çalan yangın alarmı faturaya dönüşebilir",
+      "tittel_no": "Unødvendige brannalarmer kan koste penger",
+      "tr": "Grimstad'da itfaiye, gereksiz yangın alarmları yüzünden sık sık yola çıkmaktan yoruldu. Grimstad Adressetidende'ye göre son zamanlarda birçok adrese mektup gönderildi: Alarm boşuna çalmaya devam ederse masraf faturayla istenebilir.\n\nİtfaiye geçen hafta sonu da böyle çağrılar aldı. Ayrıntılar abone haberinde.",
+      "bakgrunn": "Bu alarmlar, büyük binalarda doğrudan itfaiyeye bağlı olan sistemler. Evdeki sıradan duman dedektörü itfaiyeyi kendiliğinden çağırmaz. Alarm çalınca nedenini bilmiyorsan yine de binadan çıkıp 110'u aramak doğru olandır.",
+      "no": "Brannvesenet i Grimstad rykker ofte ut uten at det brenner. Alarmen går, men det er ingen fare. Nå har brannvesenet sendt brev til flere kunder. De må kanskje betale for unødvendige alarmer.",
+      "ord": [
+        {
+          "no": "utrykning",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "(itfaiye, polis) olaya gitme, çıkış",
+          "setning": "Brannvesenet har sendt ut flere brev den siste tiden, om at det kan bli aktuelt å fakturere kunden, etter flere utrykninger grunnet unødvendige alarmer.",
+          "form": "utrykninger",
+          "setning_tr": "İtfaiye son zamanlarda, gereksiz alarmlar nedeniyle birçok kez yola çıktıktan sonra, müşteriye fatura kesilebileceğini bildiren mektuplar gönderdi."
+        },
+        {
+          "no": "unødvendig",
+          "klasse": "adj",
+          "tr": "gereksiz",
+          "setning": "Brannvesenet har sendt ut flere brev den siste tiden, om at det kan bli aktuelt å fakturere kunden, etter flere utrykninger grunnet unødvendige alarmer.",
+          "form": "unødvendige",
+          "setning_tr": "İtfaiye son zamanlarda, gereksiz alarmlar nedeniyle birçok kez yola çıktıktan sonra, müşteriye fatura kesilebileceğini bildiren mektuplar gönderdi."
+        },
+        {
+          "no": "fakturere",
+          "klasse": "verb",
+          "tr": "fatura kesmek",
+          "setning": "Brannvesenet har sendt ut flere brev den siste tiden, om at det kan bli aktuelt å fakturere kunden, etter flere utrykninger grunnet unødvendige alarmer.",
+          "form": "fakturere",
+          "setning_tr": "İtfaiye son zamanlarda, gereksiz alarmlar nedeniyle birçok kez yola çıktıktan sonra, müşteriye fatura kesilebileceğini bildiren mektuplar gönderdi."
+        }
+      ],
+      "kilde": {
+        "navn": "Grimstad Adressetidende",
+        "url": "https://www.gat.no/nyheter/n/PvyLJ7/lei-av-aa-rykke-ut-paa-falske-brannalarmer",
+        "abonnement": true
+      },
+      "quiz": {
+        "q": "«Unødvendig» ne demek?",
+        "svar": [
+          "Tehlikeli",
+          "Gereksiz",
+          "Pahalı"
+        ],
+        "riktig": 1
+      },
+      "publisert": "2026-12-29T18:00:00+01:00",
+      "yer": [
+        "grimstad"
+      ],
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Grimstad_41.JPG/960px-Grimstad_41.JPG",
+        "kreditt": "Colliekar",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Grimstad_41.JPG",
+        "alt": "Grimstad, tepeden"
+      },
+      "eklendi": "2026-12-30T06:38:02+01:00"
+    },
+    {
+      "id": "2026-12-30-kyiv-natt",
+      "seksjon": "verden",
+      "tema": "krig",
+      "tittel_tr": "Yılbaşı ateşkesi bu akşam başlıyor, Kyiv geceyi yine sığınaklarda geçirdi",
+      "tittel_no": "Kyiv ble angrepet før nyttårsvåpenhvilen",
+      "tr": "Rusya ile Ukrayna arasındaki yılbaşı ateşkesi bu akşam yürürlüğe girecek. Kyiv ise geceyi yine saldırı altında geçirdi. Ukraynalı yetkililere göre başkente yapılan hava saldırısında üç kişi yaralandı.\n\nKyiv askerî yönetimi gece, Norveç saatiyle 01.00 sularında yeni füze saldırıları için uyarı yaptı ve herkesten sığınaklara inmesini istedi. Birçok kişi metro istasyonlarına sığındı. Cumhurbaşkanı Volodymyr Zelenskyj, Rusya'nın ateşkesten önce daha büyük bir saldırı planladığını söylüyor.\n\nİki tarafın 700 savaş esirini değiştirmesi de bugün bekleniyordu.",
+      "bakgrunn": "Noel'de de kısa bir ateşkes yapılmış, bitmesinden bir saat sonra Kyiv'de yeniden patlamalar duyulmuştu. Bayram ateşkesleri ve esir takasları, ABD'nin yürüttüğü görüşmelerin sonucu. Kalıcı bir anlaşma henüz yok.",
+      "no": "Kyiv ble angrepet fra lufta i natt. Tre personer ble såret. Mange mennesker gikk ned i T-banen for å være trygge. I kveld starter en våpenhvile for nyttår. President Zelenskyj frykter et stort angrep før det.",
+      "ord": [
+        {
+          "no": "tilfluktsrom",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "sığınak",
+          "setning": "De ber folk om å søke dekning i tilfluktsrom.",
+          "form": "tilfluktsrom",
+          "setning_tr": "Halktan sığınaklarda korunmasını istiyorlar."
+        },
+        {
+          "no": "søke dekning",
+          "klasse": "uttrykk",
+          "tr": "korunacak yer aramak, siper almak",
+          "setning": "De ber folk om å søke dekning i tilfluktsrom.",
+          "form": "søke dekning",
+          "setning_tr": "Halktan sığınaklarda korunmasını istiyorlar."
+        },
+        {
+          "no": "tre i kraft",
+          "klasse": "uttrykk",
+          "tr": "yürürlüğe girmek",
+          "setning": "Ifølge president Volodymyr Zelenskyj planlegger Russland et større angrep før en nyttårsvåpenhvile trer i kraft onsdag kveld.",
+          "form": "trer i kraft",
+          "setning_tr": "Cumhurbaşkanı Zelenskyj'ye göre Rusya, yılbaşı ateşkesi çarşamba akşamı yürürlüğe girmeden daha büyük bir saldırı planlıyor."
+        },
+        {
+          "no": "planlegge",
+          "klasse": "verb",
+          "tr": "planlamak",
+          "setning": "Ifølge president Volodymyr Zelenskyj planlegger Russland et større angrep før en nyttårsvåpenhvile trer i kraft onsdag kveld.",
+          "form": "planlegger",
+          "setning_tr": "Cumhurbaşkanı Zelenskyj'ye göre Rusya, yılbaşı ateşkesi çarşamba akşamı yürürlüğe girmeden daha büyük bir saldırı planlıyor."
+        }
+      ],
+      "kilde": {
+        "navn": "NRK",
+        "url": "https://www.nrk.no/artikkel/advarer-om-nye-missilangrep-i-ukraina-1537205",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "«Tilfluktsrom» ne demek?",
+        "svar": [
+          "Bekleme odası",
+          "Sığınak",
+          "Metro bileti"
+        ],
+        "riktig": 1
+      },
+      "publisert": "2026-12-30T01:31:00+01:00",
+      "ilgili": [
+        "2026-12-29-ukraina-fanger",
+        "2026-12-26-kyiv-angrep"
+      ],
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/2019-07-18_Arsenalna_Metro_Station_platform.jpg/960px-2019-07-18_Arsenalna_Metro_Station_platform.jpg",
+        "kreditt": "Maksym Kozlenko",
+        "_original": "https://upload.wikimedia.org/wikipedia/commons/8/8b/2019-07-18_Arsenalna_Metro_Station_platform.jpg",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:2019-07-18_Arsenalna_Metro_Station_platform.jpg",
+        "_tittel": "File:2019-07-18 Arsenalna Metro Station platform.jpg",
+        "alt": "Kyiv'de Arsenalna metro istasyonu (2019)"
+      },
+      "eklendi": "2026-12-30T06:38:02+01:00"
+    },
+    {
+      "id": "2026-12-30-trump-cuba-talmodighet",
+      "seksjon": "verden",
+      "tema": "politikk",
+      "tittel_tr": "Trump: Küba'ya sabrımız sınırsız değil, ama görüşmeler «çok iyi»",
+      "tittel_no": "Trump: – USAs tålmodighet er ikke ubegrenset",
+      "tr": "ABD Başkanı Donald Trump, pazartesi günü vurdukları Küba'ya karşı ülkesinin sabrının sınırsız olmadığını söyledi. Aynı konuşmada iki taraf arasında «çok iyi görüşmeler» yapıldığını da öne sürdü. Trump'a göre Dışişleri Bakanı Marco Rubio, Kübalı yetkililerle her gün temas hâlinde. Küba, saldırıdan sonra böyle bir görüşme olmadığını açıklamıştı.\n\nTrump, Latin Amerikalı liderlerle Florida'daki toplantıda Küba'da yönetimin değişmesini istediğini açıkça söyledi. VG'ye göre Rubio ise ABD'nin Küba'nın kontrolünü almak istemediğini belirtti.\n\nNRK'ye konuşan uzmanlar rejimin devrileceğine pek ihtimal vermiyor. Eirik Løkke, bunun çok asker ve çok can gerektireceğini söylüyor. AFP'ye göre Küba'da birçok muhalif siyasetçi gözaltına alındı.",
+      "bakgrunn": "ABD, Havana limanını pazartesi sabahı bombaladı ve Küba'nın ABD'yi tehdit eden dronları olduğunu savundu. Küba bunu reddediyor. BM Genel Sekreteri saldırıyı uluslararası hukuka aykırı buldu. ABD bu yıl ambargoyu sertleştirdi; yakıtsız kalan adada elektrik şebekesi birkaç kez çöktü.",
+      "no": "USA angrep Cuba på mandag. Nå sier president Trump at tålmodigheten ikke varer for alltid. Han vil ha en ny regjering på Cuba. Men han sier også at samtalene går bra. Eksperter tror ikke at regimet faller nå. Mange land er kritiske til angrepet.",
+      "ord": [
+        {
+          "no": "tålmodighet",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "sabır",
+          "setning": "– USAs tålmodighet med det cubanske diktaturet er ikke ubegrenset.",
+          "form": "tålmodighet",
+          "setning_tr": "«ABD'nin Küba diktatörlüğüne karşı sabrı sınırsız değil.»"
+        },
+        {
+          "no": "ubegrenset",
+          "klasse": "adj",
+          "tr": "sınırsız",
+          "setning": "– USAs tålmodighet med det cubanske diktaturet er ikke ubegrenset.",
+          "form": "ubegrenset",
+          "setning_tr": "«ABD'nin Küba diktatörlüğüne karşı sabrı sınırsız değil.»"
+        },
+        {
+          "no": "fordømme",
+          "klasse": "verb",
+          "tr": "kınamak",
+          "setning": "Mange statsledere, i tillegg til FN, har fordømt angrepet.",
+          "form": "fordømt",
+          "setning_tr": "BM'nin yanı sıra birçok devlet lideri saldırıyı kınadı."
+        },
+        {
+          "no": "tydelig",
+          "klasse": "adj",
+          "tr": "açık, net",
+          "setning": "Presidenten var tydelig på at han ønsker et regimeskifte på Cuba.",
+          "form": "tydelig",
+          "setning_tr": "Başkan, Küba'da rejim değişikliği istediğini açıkça belirtti."
+        }
+      ],
+      "kilde": {
+        "navn": "NRK",
+        "url": "https://www.nrk.no/artikkel/trump-usas-talmodighet-er-ikke-ubegrenset-1537206",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "«Tålmodighet» ne demek?",
+        "svar": [
+          "Sabır",
+          "Güç",
+          "Barış"
+        ],
+        "riktig": 0
+      },
+      "publisert": "2026-12-30T05:50:27+01:00",
+      "ilgili": [
+        "2026-12-29-guterres-cuba",
+        "2026-12-28-cuba-bryter-usa"
+      ],
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Avenida_de_La_Independencia_y_Bruron%2C_La_Habana%2C_2023.jpg/960px-Avenida_de_La_Independencia_y_Bruron%2C_La_Habana%2C_2023.jpg",
+        "kreditt": "UnifiedFunctionality",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Avenida_de_La_Independencia_y_Bruron,_La_Habana,_2023.jpg",
+        "alt": "Havana'da bir cadde (arşiv, 2023)"
+      },
+      "eklendi": "2026-12-30T06:38:02+01:00"
+    },
+    {
+      "id": "2026-12-30-mongolia-gutt",
+      "seksjon": "verden",
+      "tema": "samfunn",
+      "tittel_tr": "11 yaşında, milyonların dinî lideri: Moğolistan'ın yeni Budist önderi bir çocuk",
+      "tittel_no": "Gutt på elleve år blir buddhistleder i Mongolia",
+      "tr": "Moğolistan'da milyonlarca Budistin en üst dinî lideri artık 11 yaşında. A. Altannar, salı günü yapılan törenle göreve geldi ve kendini derslerine adayacağını söyledi.\n\nABD'de doğan çocuğun bir de ikizi var. Aile, hangi kardeşin lider olduğunu güvenlik kaygısıyla açıklamıyor; ikisi de aynı eğitimi görüyor. Annesi BBC'ye, haberi ilk duyduklarında şoke olduklarını ve görevi önce reddettiklerini anlatmıştı.\n\nÇocuğu 2016'da Dalay Lama tanımıştı. Tibet Budizminin liderlerini belirleme hakkının kendisinde olduğunu savunan Çin buna kızgın ve Moğolistan'ı uyardı. Moğol hükümetinden kimse törene katılmadı.",
+      "bakgrunn": "Tibet Budizminde büyük din önderlerinin öldükten sonra bir çocukta yeniden doğduğuna inanılır. Uzmanlara göre bu yeni lider, ileride Dalay Lama'nın yerine kimin geçeceği tartışmasında da rol oynayabilir. Moğolistan'ın ticareti büyük ölçüde Çin'e bağlı.",
+      "no": "En gutt på elleve år er ny leder for buddhistene i Mongolia. Han har en tvillingbror. Familien sier ikke hvem av dem som er lederen. Dalai Lama valgte gutten i 2016. Kina liker ikke det. Kina vil selv velge ledere i tibetansk buddhisme.",
+      "ord": [
+        {
+          "no": "lede",
+          "klasse": "verb",
+          "tr": "yönetmek, önderlik etmek",
+          "setning": "Gutten skal lede millioner av buddhister og har allerede skapt diplomatisk bråk med Kina.",
+          "form": "lede",
+          "setning_tr": "Çocuk milyonlarca Budiste önderlik edecek ve şimdiden Çin'le diplomatik gerginliğe yol açtı."
+        },
+        {
+          "no": "tvilling",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "ikiz",
+          "setning": "Familien har ikke avslørt hvilken av de to tvillingene som er blitt buddhistleder, og begge guttene får nå samme opplæring, ifølge AP.",
+          "form": "tvillingene",
+          "setning_tr": "AP'ye göre aile, ikizlerden hangisinin Budist lider olduğunu açıklamadı ve iki çocuk da şimdi aynı eğitimi alıyor."
+        },
+        {
+          "no": "avsløre",
+          "klasse": "verb",
+          "tr": "açığa çıkarmak, açıklamak",
+          "setning": "Familien har ikke avslørt hvilken av de to tvillingene som er blitt buddhistleder, og begge guttene får nå samme opplæring, ifølge AP.",
+          "form": "avslørt",
+          "setning_tr": "AP'ye göre aile, ikizlerden hangisinin Budist lider olduğunu açıklamadı ve iki çocuk da şimdi aynı eğitimi alıyor."
+        },
+        {
+          "no": "bråk",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "gürültü, kavga, gerginlik",
+          "setning": "Gutten skal lede millioner av buddhister og har allerede skapt diplomatisk bråk med Kina.",
+          "form": "bråk",
+          "setning_tr": "Çocuk milyonlarca Budiste önderlik edecek ve şimdiden Çin'le diplomatik gerginliğe yol açtı."
+        }
+      ],
+      "kilde": {
+        "navn": "VG",
+        "url": "https://www.vg.no/nyheter/i/z0rqjv/elleveaaring-blir-mongolias-oeverste-buddhistleder",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Moğolistan'ın yeni Budist lideri kaç yaşında?",
+        "svar": [
+          "11",
+          "19",
+          "61"
+        ],
+        "riktig": 0
+      },
+      "publisert": "2026-12-29T21:48:44+01:00",
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Gandan_Monastery_01.JPG/960px-Gandan_Monastery_01.JPG",
+        "kreditt": "Brücke-Osteuropa",
+        "_original": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Gandan_Monastery_01.JPG",
+        "lisens": "Public domain",
+        "lisens_url": "https://commons.wikimedia.org/wiki/File:Gandan_Monastery_01.JPG",
+        "side": "https://commons.wikimedia.org/wiki/File:Gandan_Monastery_01.JPG",
+        "_tittel": "File:Gandan Monastery 01.JPG",
+        "alt": "Ulanbator'daki Gandan manastırından bir yapı"
+      },
+      "eklendi": "2026-12-30T06:38:02+01:00"
+    }
+  ]
+}

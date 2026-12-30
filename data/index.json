@@ -1,6 +1,41 @@
 {
- "latest": "2026-12-29",
+ "latest": "2026-12-30",
  "issues": [
+  {
+   "dato": "2026-12-30",
+   "nummer": 10,
+   "leder_tr": "2027 vergi kartları hazır; günün dosyası ocak maaşından önce neye bakılacağını anlatıyor. Ayrıca Norveç'teki Mehmet'leri ve Ayşe'leri saydık, sen de adını arayabilirsin.",
+   "anket": {
+    "soru": "Norveç'te adını söylerken ne yaparsın?",
+    "soru_no": "Hva gjør du når du sier navnet ditt i Norge?",
+    "secenekler": [
+     {
+      "tr": "Olduğu gibi söylerim, öğrensinler",
+      "no": "Jeg sier det som det er"
+     },
+     {
+      "tr": "Kolay, kısa bir hâlini söylerim",
+      "no": "Jeg sier en enklere variant"
+     },
+     {
+      "tr": "Hemen harf harf söylerim",
+      "no": "Jeg staver det med en gang"
+     },
+     {
+      "tr": "Adım burada da kolay",
+      "no": "Navnet mitt er lett her også"
+     }
+    ],
+    "haber": "2026-12-30-kac-mehmet"
+   },
+   "kose": {
+    "id": "2026-12-30-kose",
+    "tittel_tr": "Direksiyon başındaki bencillik: Norveçliler neden sinyal vermez?",
+    "tittel_no": "Egoister på hjul",
+    "yazar": "Camilla Svanøe",
+    "gazete": "NRK"
+   }
+  },
   {
    "dato": "2026-12-29",
    "nummer": 9,
@@ -268,6 +303,7 @@
   }
  ],
  "tarihte": [
+  "2027-01-01",
   "2026-12-31",
   "2026-12-30",
   "2026-12-29",

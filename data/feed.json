@@ -1,6 +1,363 @@
 {
- "oppdatert": "2026-12-29T18:49:29+01:00",
+ "oppdatert": "2026-12-30T06:38:02+01:00",
  "haberler": [
+  {
+   "id": "2026-12-30-skattekort-2027",
+   "seksjon": "norge",
+   "tema": "okonomi",
+   "tittel_tr": "2027 vergi kartın hazır: Ocak maaşından önce neye bakmalı?",
+   "tittel_no": "Skattekortet for 2027: Dette bør du sjekke",
+   "publisert": "2026-12-30T06:32:00+01:00",
+   "eklendi": "2026-12-30T06:38:02+01:00",
+   "dato": "2026-12-30",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Sparepenger_p%C3%A5_Norgesglass.jpg/960px-Sparepenger_p%C3%A5_Norgesglass.jpg",
+    "kreditt": "Øyvind Holmstad",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Sparepenger_p%C3%A5_Norgesglass.jpg",
+    "alt": "Kavanozda Norveç kronu"
+   },
+   "konular": [
+    "hak",
+    "is"
+   ],
+   "ilgili": [
+    "2026-12-29-endringer-2027",
+    "2026-12-27-skatt-frist",
+    "2026-12-23-nav-satser"
+   ],
+   "dosya": 5
+  },
+  {
+   "id": "2026-12-30-kac-mehmet",
+   "seksjon": "norge",
+   "tema": "samfunn",
+   "tittel_tr": "Norveç'te kaç Mehmet, kaç Ayşe var? Adını yaz, sen de öğren",
+   "tittel_no": "Hvor mange heter Mehmet og Ayşe i Norge?",
+   "publisert": "2026-12-30T06:30:00+01:00",
+   "eklendi": "2026-12-30T06:38:02+01:00",
+   "dato": "2026-12-30",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Mail_boxes_Flora_Norway_2015-09-14.jpg/960px-Mail_boxes_Flora_Norway_2015-09-14.jpg",
+    "kreditt": "Wolfmann",
+    "_original": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Mail_boxes_Flora_Norway_2015-09-14.jpg",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Mail_boxes_Flora_Norway_2015-09-14.jpg",
+    "_tittel": "File:Mail boxes Flora Norway 2015-09-14.jpg",
+    "alt": "Norveç'te yol kenarında posta kutuları (Flora, 2015)"
+   },
+   "konular": [
+    "eglence"
+   ],
+   "ilgili": [
+    "2026-12-24-kira-ne-kadar"
+   ],
+   "arac": "isim"
+  },
+  {
+   "id": "2026-12-30-trump-cuba-talmodighet",
+   "seksjon": "verden",
+   "tema": "politikk",
+   "tittel_tr": "Trump: Küba'ya sabrımız sınırsız değil, ama görüşmeler «çok iyi»",
+   "tittel_no": "Trump: – USAs tålmodighet er ikke ubegrenset",
+   "publisert": "2026-12-30T05:50:27+01:00",
+   "eklendi": "2026-12-30T06:38:02+01:00",
+   "dato": "2026-12-30",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Avenida_de_La_Independencia_y_Bruron%2C_La_Habana%2C_2023.jpg/960px-Avenida_de_La_Independencia_y_Bruron%2C_La_Habana%2C_2023.jpg",
+    "kreditt": "UnifiedFunctionality",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Avenida_de_La_Independencia_y_Bruron,_La_Habana,_2023.jpg",
+    "alt": "Havana'da bir cadde (arşiv, 2023)"
+   },
+   "ilgili": [
+    "2026-12-29-guterres-cuba",
+    "2026-12-28-cuba-bryter-usa"
+   ]
+  },
+  {
+   "id": "2026-12-30-promille-null",
+   "seksjon": "agder",
+   "tema": "trafikk",
+   "tittel_tr": "138 sürücü üfledi, hiçbirinde alkol çıkmadı: Arendal ve Kristiansand'da temiz gece",
+   "tittel_no": "Ingen hadde promille i kontrollene i Arendal og Kristiansand",
+   "publisert": "2026-12-30T05:30:07+01:00",
+   "eklendi": "2026-12-30T06:38:02+01:00",
+   "dato": "2026-12-30",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Arendal_Mollebakken_b.JPG/960px-Arendal_Mollebakken_b.JPG",
+    "kreditt": "Karl Ragnar Gjertsen Krg",
+    "lisens": "CC BY-SA 3.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Arendal_Mollebakken_b.JPG",
+    "alt": "Arendal, Barbu'da otobüs"
+   },
+   "yer": [
+    "arendal",
+    "kristiansand"
+   ],
+   "ilgili": [
+    "2026-12-29-ruskontroll-kristiansand",
+    "2026-12-28-rus-ulykker"
+   ]
+  },
+  {
+   "id": "2026-12-30-tankbil-gjerstad",
+   "seksjon": "agder",
+   "tema": "samfunn",
+   "tittel_tr": "Gjerstad itfaiyesine 12.500 litrelik tanker: İlk görevi Søndeled yangınıydı",
+   "tittel_no": "Gjerstad har fått ny tankbil",
+   "publisert": "2026-12-30T05:00:00+01:00",
+   "eklendi": "2026-12-30T06:38:02+01:00",
+   "dato": "2026-12-30",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Brannbil_bamble_brannvesen_01.jpg/960px-Brannbil_bamble_brannvesen_01.jpg",
+    "kreditt": "Bamble kommune",
+    "_original": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Brannbil_bamble_brannvesen_01.jpg",
+    "lisens": "CC BY-SA 2.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Brannbil_bamble_brannvesen_01.jpg",
+    "_tittel": "File:Brannbil bamble brannvesen 01.jpg",
+    "alt": "Bamble itfaiyesinin bir aracı (arşiv)"
+   },
+   "yer": [
+    "gjerstad",
+    "risor"
+   ],
+   "ilgili": [
+    "2026-12-27-sondeled-brann"
+   ]
+  },
+  {
+   "id": "2026-12-30-canal-street",
+   "seksjon": "agder",
+   "tema": "kultur",
+   "tittel_tr": "Arendal: Batan Canal Street geri dönüyor gibi",
+   "tittel_no": "Canal Street kan komme tilbake",
+   "publisert": "2026-12-30T04:00:00+01:00",
+   "eklendi": "2026-12-30T06:38:02+01:00",
+   "dato": "2026-12-30",
+   "abonnement": true,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Kanalplassen_Arendal_under_Canal_Street_2015.jpg/960px-Kanalplassen_Arendal_under_Canal_Street_2015.jpg",
+    "kreditt": "Birgit Fostervold",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Kanalplassen_Arendal_under_Canal_Street_2015.jpg",
+    "alt": "Arendal, Kanalplassen (Canal Street 2015)"
+   },
+   "yer": [
+    "arendal"
+   ]
+  },
+  {
+   "id": "2026-12-30-kyiv-natt",
+   "seksjon": "verden",
+   "tema": "krig",
+   "tittel_tr": "Yılbaşı ateşkesi bu akşam başlıyor, Kyiv geceyi yine sığınaklarda geçirdi",
+   "tittel_no": "Kyiv ble angrepet før nyttårsvåpenhvilen",
+   "publisert": "2026-12-30T01:31:00+01:00",
+   "eklendi": "2026-12-30T06:38:02+01:00",
+   "dato": "2026-12-30",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/2019-07-18_Arsenalna_Metro_Station_platform.jpg/960px-2019-07-18_Arsenalna_Metro_Station_platform.jpg",
+    "kreditt": "Maksym Kozlenko",
+    "_original": "https://upload.wikimedia.org/wikipedia/commons/8/8b/2019-07-18_Arsenalna_Metro_Station_platform.jpg",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:2019-07-18_Arsenalna_Metro_Station_platform.jpg",
+    "_tittel": "File:2019-07-18 Arsenalna Metro Station platform.jpg",
+    "alt": "Kyiv'de Arsenalna metro istasyonu (2019)"
+   },
+   "ilgili": [
+    "2026-12-29-ukraina-fanger",
+    "2026-12-26-kyiv-angrep"
+   ]
+  },
+  {
+   "id": "2026-12-30-fyrverkeri-maling",
+   "seksjon": "norge",
+   "tema": "samfunn",
+   "tittel_tr": "Ankete göre çoğunluk açık: Havai fişeği belediye atsın, biz izleyelim",
+   "tittel_no": "Flertall åpner for forbud mot privat fyrverkeri",
+   "publisert": "2026-12-29T23:00:00+01:00",
+   "eklendi": "2026-12-30T06:38:02+01:00",
+   "dato": "2026-12-30",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/BergenFireworks.jpg/960px-BergenFireworks.jpg",
+    "kreditt": "Aqwis",
+    "_original": "https://upload.wikimedia.org/wikipedia/commons/a/a4/BergenFireworks.jpg",
+    "lisens": "CC BY-SA 3.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "side": "https://commons.wikimedia.org/wiki/File:BergenFireworks.jpg",
+    "_tittel": "File:BergenFireworks.jpg",
+    "alt": "Bergen üzerinde havai fişekler"
+   },
+   "ilgili": [
+    "2026-12-27-fyrverkeri-regler",
+    "2026-12-29-oyelege-fyrverkeri"
+   ]
+  },
+  {
+   "id": "2026-12-30-mongolia-gutt",
+   "seksjon": "verden",
+   "tema": "samfunn",
+   "tittel_tr": "11 yaşında, milyonların dinî lideri: Moğolistan'ın yeni Budist önderi bir çocuk",
+   "tittel_no": "Gutt på elleve år blir buddhistleder i Mongolia",
+   "publisert": "2026-12-29T21:48:44+01:00",
+   "eklendi": "2026-12-30T06:38:02+01:00",
+   "dato": "2026-12-30",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Gandan_Monastery_01.JPG/960px-Gandan_Monastery_01.JPG",
+    "kreditt": "Brücke-Osteuropa",
+    "_original": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Gandan_Monastery_01.JPG",
+    "lisens": "Public domain",
+    "lisens_url": "https://commons.wikimedia.org/wiki/File:Gandan_Monastery_01.JPG",
+    "side": "https://commons.wikimedia.org/wiki/File:Gandan_Monastery_01.JPG",
+    "_tittel": "File:Gandan Monastery 01.JPG",
+    "alt": "Ulanbator'daki Gandan manastırından bir yapı"
+   }
+  },
+  {
+   "id": "2026-12-30-ugle-dyreklinikk",
+   "seksjon": "agder",
+   "tema": "natur",
+   "tittel_tr": "Arendal: Bacaya sıkışan baykuş tedavi oldu, Noel'i özgür geçirdi",
+   "tittel_no": "Ugla som satt fast i pipa, er fri igjen",
+   "publisert": "2026-12-29T19:49:04+01:00",
+   "eklendi": "2026-12-30T06:38:02+01:00",
+   "dato": "2026-12-30",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Kattuggla_Tawny_Owl_%2814102917493%29.jpg/960px-Kattuggla_Tawny_Owl_%2814102917493%29.jpg",
+    "kreditt": "Åsa Berndtsson",
+    "_original": "https://upload.wikimedia.org/wikipedia/commons/4/41/Kattuggla_Tawny_Owl_%2814102917493%29.jpg",
+    "lisens": "CC BY 2.0",
+    "lisens_url": "https://creativecommons.org/licenses/by/2.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Kattuggla_Tawny_Owl_(14102917493).jpg",
+    "_tittel": "File:Kattuggla Tawny Owl (14102917493).jpg",
+    "alt": "Alaca baykuş (haberdeki baykuş değil)"
+   },
+   "yer": [
+    "arendal",
+    "tvedestrand"
+   ],
+   "ilgili": [
+    "2026-12-29-ugle-peis",
+    "2026-12-28-anda-dolly"
+   ]
+  },
+  {
+   "id": "2026-12-30-falske-alarmer",
+   "seksjon": "agder",
+   "tema": "samfunn",
+   "tittel_tr": "Grimstad: Boş yere çalan yangın alarmı faturaya dönüşebilir",
+   "tittel_no": "Unødvendige brannalarmer kan koste penger",
+   "publisert": "2026-12-29T18:00:00+01:00",
+   "eklendi": "2026-12-30T06:38:02+01:00",
+   "dato": "2026-12-30",
+   "abonnement": true,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Grimstad_41.JPG/960px-Grimstad_41.JPG",
+    "kreditt": "Colliekar",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Grimstad_41.JPG",
+    "alt": "Grimstad, tepeden"
+   },
+   "yer": [
+    "grimstad"
+   ]
+  },
+  {
+   "id": "2026-12-30-gjovdal-handel",
+   "seksjon": "agder",
+   "tema": "okonomi",
+   "tittel_tr": "Mohammad (22), adını bile duymadığı köyün bakkalını devralıyor",
+   "tittel_no": "Mohammad (22) overtar butikken i Gjøvdal",
+   "publisert": "2026-12-29T16:20:14+01:00",
+   "eklendi": "2026-12-30T06:38:02+01:00",
+   "dato": "2026-12-30",
+   "abonnement": true,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Eppeland.JPG/960px-Eppeland.JPG",
+    "kreditt": "Olav Føreland",
+    "lisens": "CC BY-SA 3.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Eppeland.JPG",
+    "alt": "Åmli, Eppeland"
+   },
+   "yer": [
+    "amli",
+    "tvedestrand"
+   ],
+   "konular": [
+    "is"
+   ]
+  },
+  {
+   "id": "2026-12-30-peterhead-risor",
+   "seksjon": "agder",
+   "tema": "kultur",
+   "tittel_tr": "Risør'deki barın adını taşıyan İskoç kentine gittiler. Halk sordu: «Neden?»",
+   "tittel_no": "Sju venner fra Risør dro til Peterhead i Skottland",
+   "publisert": "2026-12-29T07:00:00+01:00",
+   "eklendi": "2026-12-30T06:38:02+01:00",
+   "dato": "2026-12-30",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Broad_Street_Peterhead_2024.jpg/960px-Broad_Street_Peterhead_2024.jpg",
+    "kreditt": "Seasider53",
+    "_original": "https://upload.wikimedia.org/wikipedia/commons/9/92/Broad_Street_Peterhead_2024.jpg",
+    "lisens": "CC BY 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Broad_Street_Peterhead_2024.jpg",
+    "_tittel": "File:Broad Street Peterhead 2024.jpg",
+    "alt": "Peterhead'in ana caddesi Broad Street, İskoçya (2024)"
+   },
+   "yer": [
+    "risor"
+   ],
+   "konular": [
+    "eglence"
+   ]
+  },
+  {
+   "id": "2026-12-30-parkeringsbot",
+   "seksjon": "norge",
+   "tema": "trafikk",
+   "tittel_tr": "Yanlış park etmek cuma gününden itibaren daha pahalı: 660 yerine 810 kron",
+   "tittel_no": "Det blir dyrere å parkere feil fra nyttår",
+   "publisert": "2026-12-22T12:08:00+01:00",
+   "eklendi": "2026-12-30T06:38:02+01:00",
+   "dato": "2026-12-30",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Parkeringsautomat_ved_fjord.jpg/960px-Parkeringsautomat_ved_fjord.jpg",
+    "kreditt": "Bjørn Erik Pedersen",
+    "_original": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Parkeringsautomat_ved_fjord.jpg",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Parkeringsautomat_ved_fjord.jpg",
+    "_tittel": "File:Parkeringsautomat ved fjord.jpg",
+    "alt": "Norveç'te bir fiyort kenarında park otomatı"
+   },
+   "ilgili": [
+    "2026-12-29-endringer-2027",
+    "2026-12-27-halv-bompris-e39"
+   ]
+  },
   {
    "id": "2026-12-29-dekker-orepropper",
    "seksjon": "norge",
@@ -19,6 +376,7 @@
     "side": "https://commons.wikimedia.org/wiki/File:3M_EARPLUGS_YELLOW.jpg",
     "alt": "Sarı köpük kulak tıkaçları (arşiv)"
    },
+   "oppdatert": "06:38",
    "konular": [
     "eglence"
    ],

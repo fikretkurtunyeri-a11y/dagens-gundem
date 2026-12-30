@@ -1,4 +1,102 @@
 {
+"2026-12-30": [
+{
+"ikon": "✨",
+"tema_tr": "2026'dan aklında ne kaldı?",
+"tema_no": "Hva husker du best fra 2026?",
+"forklaring": "Yılın son iki gününde her kahve molasının konusu. Büyük bir şey anlatman gerekmez, küçük bir mutluluk da yeter.",
+"setninger": [
+{
+"no": "Hva husker du best fra 2026?",
+"tr": "2026'dan en çok neyi hatırlıyorsun?"
+},
+{
+"no": "Fotball-VM var gøy!",
+"tr": "Futbol Dünya Kupası çok eğlenceliydi!"
+},
+{
+"no": "Jeg har fått mange nye venner i år.",
+"tr": "Bu yıl çok yeni arkadaş edindim."
+},
+{
+"no": "Hva gleder du deg til i 2027?",
+"tr": "2027'de neyi iple çekiyorsun?"
+}
+]
+},
+{
+"ikon": "⛷️",
+"tema_tr": "Lindvik uçtu, Norveç sevindi",
+"tema_no": "Så du hopprennet?",
+"forklaring": "Hoppuka, yılbaşı haftasında Almanya ve Avusturya'da yapılan dört kayakla atlama yarışı. Marius Lindvik ilk yarışı dün Oberstdorf'ta açık farkla kazandı.",
+"setninger": [
+{
+"no": "Så du hopprennet i går?",
+"tr": "Dün atlama yarışını izledin mi?"
+},
+{
+"no": "Ja, Lindvik var helt rå!",
+"tr": "Evet, Lindvik müthişti!"
+},
+{
+"no": "Tror du han vinner hele Hoppuka?",
+"tr": "Sence Hoppuka'nın tamamını kazanır mı?"
+},
+{
+"no": "Jeg hadde aldri turt å hoppe selv.",
+"tr": "Ben kendim atlamaya asla cesaret edemezdim."
+}
+]
+},
+{
+"ikon": "🚗",
+"tema_tr": "Norveçliler nasıl araba kullanıyor?",
+"tema_no": "Er nordmenn egoister på hjul?",
+"forklaring": "NRK'daki bir mizah yazısı sinyal vermeyenleri ve yol vermeyenleri iğneledi. Trafikten şikâyet etmek her ülkede en kolay sohbet; bu kez yalnızca ülkeyi değil, kendini de çekiştir.",
+"setninger": [
+{
+"no": "Synes du nordmenn er flinke til å kjøre bil?",
+"tr": "Sence Norveçliler iyi araba kullanıyor mu?"
+},
+{
+"no": "Mange glemmer å bruke blinklys.",
+"tr": "Çoğu sinyal vermeyi unutuyor."
+},
+{
+"no": "Trafikken i Istanbul er mye verre!",
+"tr": "İstanbul'un trafiği çok daha kötü!"
+},
+{
+"no": "Jeg liker ikke å kjøre når det er glatt.",
+"tr": "Yol kaygan olunca araba kullanmayı sevmiyorum."
+}
+]
+},
+{
+"ikon": "💳",
+"tema_tr": "Vergi kartına baktın mı?",
+"tema_no": "Har du sjekket skattekortet?",
+"forklaring": "Ocak maaşından önce iş yerinde sık duyulan bir soru. Bilmediğin kelimeyi sormak için de iyi fırsat: Herkes bir kez borçlu çıkmıştır.",
+"setninger": [
+{
+"no": "Har du sjekket skattekortet for 2027?",
+"tr": "2027 vergi kartına baktın mı?"
+},
+{
+"no": "Nei, det må jeg huske å gjøre!",
+"tr": "Hayır, bunu unutmamam lazım!"
+},
+{
+"no": "I fjor måtte jeg betale restskatt.",
+"tr": "Geçen yıl ek vergi ödemek zorunda kaldım."
+},
+{
+"no": "Kan du vise meg hvordan jeg gjør det?",
+"tr": "Bunun nasıl yapıldığını bana gösterir misin?"
+}
+]
+}
+],
 "2026-12-29": [
 {
 "ikon": "🎆",

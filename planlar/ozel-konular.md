@@ -93,7 +93,7 @@ Henüz yazılmamış olanlar (24 Aralık'ta kaynaktan okundu):
 
 Sitede zaten yazılanlar (yalnızca kısa hatırlatma): NAV tutarları `2026-12-23-nav-satser`, NAV üst itiraz `2026-12-24-nav-anke`, tercüman kuralı `2026-12-23-tolk`, Norgespris `2026-12-23-norgespris` (sipariş 5–20 Ocak), HMS kartı `2026-12-24-hms-kort`.
 
-## 30 Aralık Çarşamba – Norveç'te kaç Mehmet, kaç Ayşe var?
+## 30 Aralık Çarşamba – Norveç'te kaç Mehmet, kaç Ayşe var? – YAYINLANDI
 Fikret onayladı. Neşeli haber, `"seksjon": "norge"`, tema `samfunn`, `"konular": ["eglence"]` ve mutlaka **`"arac": "isim"`**: arama kutusu haberin içinde çıkar, okur kendi adını sitemizde arar. Haber «Rakamlarla Norveç» türünde görünür ve Öğren'deki aynı adlı klasöre kendiliğinden düşer; isim araması o güne kadar Öğren'de yoktur. Metnin sonunda okuru kutuya çağır; dışarı yönlendirme.
 - `kilde`: SSB, [Navn](https://www.ssb.no/navn) (buluttan açılıyor). `publisert` = o sabahın saati. `ord` cümlesi için o sayfadaki Norveççe metin: «Alle navn med mer enn tre navnebærere gir treff i navnesøket.»
 - Sayılar 31 Aralık 2025 durumu; Norveç'te nüfusa kayıtlı olanlar, yalnızca **ilk ad** sayılır. Parantezdeki sayılar adlarda 2013, soyadlarında 2018 sonu. Hepsi `data/isim.json`'da; yazarken oradan ya da `#/isim` sayfasından yeniden bak.
