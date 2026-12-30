@@ -1,6 +1,198 @@
 {
- "oppdatert": "2026-12-30T12:29:00+01:00",
+ "oppdatert": "2026-12-30T18:51:55+01:00",
  "haberler": [
+  {
+   "id": "2026-12-30-sogne-dykkere",
+   "seksjon": "agder",
+   "tema": "natur",
+   "tittel_tr": "Søgne'li dalgıçlar deniz dibini topladı: 15 batık tekne, binden fazla lastik ve bir kar motosikleti",
+   "tittel_no": "Dykkere fant over tusen dekk og en snøskuter i sjøen",
+   "publisert": "2026-12-30T17:05:06+01:00",
+   "eklendi": "2026-12-30T18:51:55+01:00",
+   "dato": "2026-12-30",
+   "abonnement": true,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/H%C3%B8llefjorden.JPG/960px-H%C3%B8llefjorden.JPG",
+    "kreditt": "Soleincitta",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:H%C3%B8llefjorden.JPG",
+    "alt": "Søgne'deki Høllefjorden (arşiv)"
+   },
+   "yer": [
+    "kristiansand"
+   ],
+   "konular": [
+    "eglence"
+   ]
+  },
+  {
+   "id": "2026-12-30-influensa-innlagt",
+   "seksjon": "norge",
+   "tema": "helse",
+   "tittel_tr": "Grip dalgası bitti sanılıyordu: Noel öncesinde hastaneye yatanlar yeniden arttı",
+   "tittel_no": "Flere på sykehus med influensa før jul",
+   "publisert": "2026-12-30T16:14:24+01:00",
+   "eklendi": "2026-12-30T18:51:55+01:00",
+   "dato": "2026-12-30",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Female_doctor_in_blue_uniform_holding_a_protective_medical_mask_closeup.jpg/960px-Female_doctor_in_blue_uniform_holding_a_protective_medical_mask_closeup.jpg",
+    "kreditt": "Shixart1985",
+    "lisens": "CC BY 2.0",
+    "lisens_url": "https://creativecommons.org/licenses/by/2.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Female_doctor_in_blue_uniform_holding_a_protective_medical_mask_closeup.jpg",
+    "alt": "Maske tutan bir sağlık çalışanı"
+   },
+   "ilgili": [
+    "2026-12-27-legevakt-ko",
+    "2026-12-24-sykehus-smitte"
+   ]
+  },
+  {
+   "id": "2026-12-30-gamle-biler",
+   "seksjon": "norge",
+   "tema": "trafikk",
+   "tittel_tr": "Yeni araba rekoru kırıldı, eski arabalar da yolda kaldı: Dörtte biri en az 15 yaşında",
+   "tittel_no": "Hver fjerde bil i Norge er minst 15 år gammel",
+   "publisert": "2026-12-30T16:00:21+01:00",
+   "eklendi": "2026-12-30T18:51:55+01:00",
+   "dato": "2026-12-30",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Fueling_Car.jpg/960px-Fueling_Car.jpg",
+    "kreditt": "Santeri Viinamäki",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Fueling_Car.jpg",
+    "alt": "Bir otomobile benzin dolduran el"
+   }
+  },
+  {
+   "id": "2026-12-30-hunder-flyplasshotell",
+   "seksjon": "verden",
+   "tema": "samfunn",
+   "tittel_tr": "400 köpek yılbaşını havalimanı otelinde geçiriyor: En sessiz yer orası",
+   "tittel_no": "400 hunder feirer nyttår på flyplasshotell",
+   "publisert": "2026-12-30T15:39:46+01:00",
+   "eklendi": "2026-12-30T18:51:55+01:00",
+   "dato": "2026-12-30",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/3_dalmatian_dogs.jpg/960px-3_dalmatian_dogs.jpg",
+    "kreditt": "Love Krittaya",
+    "lisens": "Public domain",
+    "lisens_url": "https://commons.wikimedia.org/wiki/File:3_dalmatian_dogs.jpg",
+    "side": "https://commons.wikimedia.org/wiki/File:3_dalmatian_dogs.jpg",
+    "alt": "Uyuyan üç dalmaçyalı (arşiv; oteldeki köpekler değil)"
+   },
+   "konular": [
+    "eglence"
+   ],
+   "ilgili": [
+    "2026-12-30-fyrverkeri-maling"
+   ]
+  },
+  {
+   "id": "2026-12-30-fangeutveksling",
+   "seksjon": "verden",
+   "tema": "krig",
+   "tittel_tr": "Ateşkesten saatler önce esir takası başladı, Trump ve Putin telefonda konuştu",
+   "tittel_no": "Russland og Ukraina utveksler fanger før våpenhvilen",
+   "publisert": "2026-12-30T14:14:11+01:00",
+   "eklendi": "2026-12-30T18:51:55+01:00",
+   "dato": "2026-12-30",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Independence_square%2C_Kiev%2C_Ukraine.jpg/960px-Independence_square%2C_Kiev%2C_Ukraine.jpg",
+    "kreditt": "Noobuster007",
+    "lisens": "CC BY-SA 3.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Independence_square,_Kiev,_Ukraine.jpg",
+    "alt": "Kyiv'deki Bağımsızlık Meydanı (arşiv, savaştan önce)"
+   },
+   "ilgili": [
+    "2026-12-30-kyiv-natt",
+    "2026-12-29-ukraina-fanger"
+   ]
+  },
+  {
+   "id": "2026-12-30-carlsen-gull",
+   "seksjon": "norge",
+   "tema": "sport",
+   "tittel_tr": "Carlsen İstanbul'da önce hakemlere kızdı, sonra 10. kez şampiyon oldu: Finalde rakibi Ediz Gürel'di",
+   "tittel_no": "Carlsen vant VM-gull i Istanbul etter en krangel med dommerne",
+   "publisert": "2026-12-30T12:22:00+01:00",
+   "eklendi": "2026-12-30T18:51:55+01:00",
+   "dato": "2026-12-30",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/FIDE_World_FR_Chess_Championship_2019_-_Magnus_Carlsen.jpg/960px-FIDE_World_FR_Chess_Championship_2019_-_Magnus_Carlsen.jpg",
+    "kreditt": "Lennart Ootes",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:FIDE_World_FR_Chess_Championship_2019_-_Magnus_Carlsen.jpg",
+    "alt": "Magnus Carlsen satranç tahtasının başında (arşiv, 2019)"
+   },
+   "konular": [
+    "spor",
+    "eglence"
+   ],
+   "ilgili": [
+    "2026-12-29-carlsen-solv"
+   ]
+  },
+  {
+   "id": "2026-12-30-foreldre-edru",
+   "seksjon": "agder",
+   "tema": "samfunn",
+   "tittel_tr": "Kristiansand polisinden anne babalara: Yarın gece havai fişeği ayık bir yetişkin atsın",
+   "tittel_no": "Politiet ber foreldre være edru når de bruker fyrverkeri",
+   "publisert": "2026-12-30T12:20:00+01:00",
+   "eklendi": "2026-12-30T18:51:55+01:00",
+   "dato": "2026-12-30",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/2012-12-31_Wunderkerze_Silvester_01.jpg/960px-2012-12-31_Wunderkerze_Silvester_01.jpg",
+    "kreditt": "Verwandtschaft",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:2012-12-31_Wunderkerze_Silvester_01.jpg",
+    "alt": "Yılbaşında yanan bir maytap (arşiv, 2012)"
+   },
+   "yer": [
+    "kristiansand"
+   ],
+   "ilgili": [
+    "2026-12-27-fyrverkeri-regler",
+    "2026-12-29-oyelege-fyrverkeri"
+   ]
+  },
+  {
+   "id": "2026-12-30-grimstad-dataspill",
+   "seksjon": "agder",
+   "tema": "teknologi",
+   "tittel_tr": "GTA'nın Grimstad şubesi: Ole, bölgeyi bilgisayar oyununa taşıyor",
+   "tittel_no": "Ole lager et dataspill om Grimstad",
+   "publisert": "2026-12-30T11:31:27+01:00",
+   "eklendi": "2026-12-30T18:51:55+01:00",
+   "dato": "2026-12-30",
+   "abonnement": true,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Xbox-360-Wireless-Controller-White.jpg/960px-Xbox-360-Wireless-Controller-White.jpg",
+    "kreditt": "Evan-Amos",
+    "lisens": "Public domain",
+    "lisens_url": "https://commons.wikimedia.org/wiki/File:Xbox-360-Wireless-Controller-White.jpg",
+    "side": "https://commons.wikimedia.org/wiki/File:Xbox-360-Wireless-Controller-White.jpg",
+    "alt": "Bir oyun kumandası (arşiv)"
+   },
+   "yer": [
+    "grimstad"
+   ],
+   "konular": [
+    "eglence"
+   ]
+  },
   {
    "id": "2026-12-30-sol-grimstad",
    "seksjon": "agder",
@@ -651,7 +843,8 @@
     "lisens_url": "https://creativecommons.org/licenses/by/2.0",
     "side": "https://commons.wikimedia.org/wiki/File:A%C3%A7ores_2010-07-21_(5114530767).jpg",
     "alt": "Azor Adaları açıklarında yüzen bir ispermeçet balinası (arşiv, 2010)"
-   }
+   },
+   "oppdatert": "18:51"
   },
   {
    "id": "2026-12-29-pincho-nation",

@@ -1,7 +1,7 @@
 {
   "dato": "2026-12-30",
   "nummer": 10,
-  "oppdatert": "2026-12-30T12:29:00+01:00",
+  "oppdatert": "2026-12-30T18:51:55+01:00",
   "leder_tr": "2027 vergi kartları hazır; günün dosyası ocak maaşından önce neye bakılacağını anlatıyor. Ayrıca Norveç'teki Mehmet'leri ve Ayşe'leri saydık, sen de adını arayabilirsin.",
   "leder_no": "Skattekortet for 2027 er klart. Vi forklarer hva du bør sjekke. Du kan også se hvor mange i Norge som har samme navn som deg.",
   "prat": [
@@ -1922,6 +1922,597 @@
         "alt": "Rus ordusunun S-400 aracı, Moskova'daki geçit töreninde (2010, arşiv)"
       },
       "eklendi": "2026-12-30T12:29:00+01:00"
+    },
+    {
+      "id": "2026-12-30-carlsen-gull",
+      "seksjon": "norge",
+      "tema": "sport",
+      "tittel_tr": "Carlsen İstanbul'da önce hakemlere kızdı, sonra 10. kez şampiyon oldu: Finalde rakibi Ediz Gürel'di",
+      "tittel_no": "Carlsen vant VM-gull i Istanbul etter en krangel med dommerne",
+      "tr": "Magnus Carlsen, İstanbul'daki yıldırım satranç dünya şampiyonasını kazandı. Finalde ev sahibi ülkenin umudu Ediz Gürel'i yendi. Bu, Carlsen'in yıldırım satrançtaki 10. altını, üst üste da beşincisi. Gürel de yarı finalde turnuvanın lideri Hans Niemann'ı elemişti ve salon onu ayakta alkışladı.\n\nAsıl gösteri yarı finaldeydi. Çinli Yu Yangyi ile dört parti berabere bitince iş «armageddon» denen son partiye kaldı. Carlsen, her hamlede fazladan iki saniye verileceğini orada öğrendi ve hiç hoşuna gitmedi. Hakemlere «Size her seferinde bir bakıcı lazım» dedi, üstelik mikrofonlar açıktı. Baş hakem Ivan Syrovyj sakin kaldı: Kurallar önceden yayımlanmıştı ve iki oyuncu için de aynıydı. Carlsen de turnuva öncesindeki toplantıya katılması gerektiğini kabul etti. Bu arada kuralı rakibi de bilmiyormuş.\n\nKadınlarda finalin yıldızı 11 yaşındaki İngiliz Bodhana Sivanandan'dı. Çinli Zhu Jiner'e 3-1 yenildi ve gümüş aldı. «İnşallah bir dahaki sefere altın olur» diyor.",
+      "bakgrunn": "Yıldırım satrançta (lynsjakk) oyuncuların yalnızca birkaç dakikası vardır. Armageddon ise beraberlik bozan tek partidir: beyazın daha çok süresi olur, ama beraberlik siyaha yeter. Carlsen pazartesi günü hızlı satrançta gümüşte kalmıştı.",
+      "no": "Magnus Carlsen er verdensmester i lynsjakk for tiende gang. Mesterskapet var i Istanbul. I semifinalen ble han veldig sint på dommerne. Han likte ikke reglene i det siste partiet. Dommeren sa at reglene var like for alle. Carlsen gikk videre og vant finalen mot Ediz Gürel fra Tyrkia. En jente på 11 år fra England tok sølv i kvinnenes finale.",
+      "ord": [
+        {
+          "no": "lynsjakk",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "yıldırım satranç",
+          "setning": "Magnus Carlsen vant finalen i VM i lynsjakk i Istanbul.",
+          "form": "lynsjakk",
+          "setning_tr": "Magnus Carlsen, İstanbul'daki yıldırım satranç dünya şampiyonasının finalini kazandı."
+        },
+        {
+          "no": "reagere",
+          "klasse": "verb",
+          "tr": "tepki göstermek",
+          "setning": "Han reagerte sterkt på at spillerne ville få tilleggssekunder for hvert trekk, noe som ikke er typisk i armageddon-partier",
+          "form": "reagerte",
+          "setning_tr": "Oyunculara her hamle için ek saniye verilmesine sert tepki gösterdi; bu, armageddon partilerinde alışılmış bir şey değil."
+        },
+        {
+          "no": "trekk",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "hamle",
+          "setning": "Han reagerte sterkt på at spillerne ville få tilleggssekunder for hvert trekk, noe som ikke er typisk i armageddon-partier",
+          "form": "trekk",
+          "setning_tr": "Oyunculara her hamle için ek saniye verilmesine sert tepki gösterdi; bu, armageddon partilerinde alışılmış bir şey değil."
+        },
+        {
+          "no": "remis",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "beraberlik",
+          "setning": "Det tredje partiet endte i remis, noe som sikret Carlsen sitt 10. VM-gull i lynsjakk.",
+          "form": "remis",
+          "setning_tr": "Üçüncü parti berabere bitti; bu da Carlsen'e yıldırım satrançtaki 10. dünya şampiyonluğunu getirdi."
+        }
+      ],
+      "kilde": {
+        "navn": "VG",
+        "url": "https://www.vg.no/sport/i/dJmXwz/carlsen-innledet-vm-skjebnedag-med-remis-frikjennes-etter-niemann-anklager",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Carlsen finalde kimi yendi?",
+        "svar": [
+          "Ediz Gürel",
+          "Hans Niemann",
+          "Yu Yangyi"
+        ],
+        "riktig": 0
+      },
+      "publisert": "2026-12-30T12:22:00+01:00",
+      "konular": [
+        "spor",
+        "eglence"
+      ],
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/FIDE_World_FR_Chess_Championship_2019_-_Magnus_Carlsen.jpg/960px-FIDE_World_FR_Chess_Championship_2019_-_Magnus_Carlsen.jpg",
+        "kreditt": "Lennart Ootes",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:FIDE_World_FR_Chess_Championship_2019_-_Magnus_Carlsen.jpg",
+        "alt": "Magnus Carlsen satranç tahtasının başında (arşiv, 2019)"
+      },
+      "ilgili": [
+        "2026-12-29-carlsen-solv"
+      ],
+      "eklendi": "2026-12-30T18:51:55+01:00"
+    },
+    {
+      "id": "2026-12-30-influensa-innlagt",
+      "seksjon": "norge",
+      "tema": "helse",
+      "tittel_tr": "Grip dalgası bitti sanılıyordu: Noel öncesinde hastaneye yatanlar yeniden arttı",
+      "tittel_no": "Flere på sykehus med influensa før jul",
+      "tr": "Halk Sağlığı Enstitüsü (FHI), Noel'den önce grip dalgasının tepe noktasına ulaştığını düşünüyordu. Çarşamba günü yenilenen rakamlar başka bir şey gösterdi: 50. haftada grip nedeniyle 596 kişi hastaneye yatmıştı. 51. haftada bu sayı 773'e çıktı, Noel haftası olan 52. haftada ise 690 oldu.\n\nCovid-19 nedeniyle yatanlar 51. haftada 333, 52. haftada 366 kişiydi. RS virüsünde sayılar daha düşük: 13'ten 24'e yükseldi. Solunum yolu virüsü çıkan testlerin oranı da son iki haftada arttı.\n\nFHI bu kez yalnızca grafikleri yeniledi. Ayrıntılı bir durum raporu yayımlanmadı, ölümlerle ilgili yeni bir rakam da yok.",
+      "bakgrunn": "Sørlandet hastanesi Noel'den önce grip ve diğer enfeksiyonlar yüzünden ziyaretlere kısıtlama getirmişti. Büyük şehirlerin acil doktor servisleri (legevakt) de tatilde çok yoğundu. Legevakt'a gitmeden önce 116 117'nin aranması isteniyor; hayati tehlikede numara 113.",
+      "no": "Mange er syke med influensa i Norge. I uke 51 ble 773 personer lagt inn på sykehus med influensa. Uka etter var det 690. FHI trodde før jul at toppen var nådd. Men så kom det flere pasienter. Også flere med korona måtte på sykehus i jula.",
+      "ord": [
+        {
+          "no": "sykehusinnleggelse",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "hastaneye yatış",
+          "setning": "I uke 51 og uke 52 ble det henholdsvis registrert 773 og 690 sykehusinnleggelser assosiert med influensa.",
+          "form": "sykehusinnleggelser",
+          "setning_tr": "51. ve 52. haftalarda gripe bağlı sırasıyla 773 ve 690 hastaneye yatış kaydedildi."
+        },
+        {
+          "no": "registrere",
+          "klasse": "verb",
+          "tr": "kaydetmek",
+          "setning": "I uke 51 og uke 52 ble det henholdsvis registrert 773 og 690 sykehusinnleggelser assosiert med influensa.",
+          "form": "registrert",
+          "setning_tr": "51. ve 52. haftalarda gripe bağlı sırasıyla 773 ve 690 hastaneye yatış kaydedildi."
+        },
+        {
+          "no": "økning",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "artış",
+          "setning": "Tallene viser en økning i andel prøver med påviste luftveisvirus de to siste ukene før og inn i jula.",
+          "form": "økning",
+          "setning_tr": "Rakamlar, Noel'den önceki ve Noel'e giren son iki haftada solunum yolu virüsü saptanan testlerin oranında artış olduğunu gösteriyor."
+        },
+        {
+          "no": "til sammenligning",
+          "klasse": "uttrykk",
+          "tr": "karşılaştırmak gerekirse",
+          "setning": "Til sammenligning var det 596 innleggelser i uke 50, da FHI så for seg at toppen var nådd.",
+          "form": "Til sammenligning",
+          "setning_tr": "Karşılaştırmak gerekirse, FHI'nin tepe noktasına ulaşıldığını düşündüğü 50. haftada 596 yatış vardı."
+        }
+      ],
+      "kilde": {
+        "navn": "Agderposten / NTB",
+        "url": "https://www.agderposten.no/nyheter/n/8PBgMx/enda-flere-innlagt-med-influensa-i-foerjula",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "«Økning» ne demek?",
+        "svar": [
+          "Azalma",
+          "Artış",
+          "Ölçüm"
+        ],
+        "riktig": 1
+      },
+      "publisert": "2026-12-30T16:14:24+01:00",
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Female_doctor_in_blue_uniform_holding_a_protective_medical_mask_closeup.jpg/960px-Female_doctor_in_blue_uniform_holding_a_protective_medical_mask_closeup.jpg",
+        "kreditt": "Shixart1985",
+        "lisens": "CC BY 2.0",
+        "lisens_url": "https://creativecommons.org/licenses/by/2.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Female_doctor_in_blue_uniform_holding_a_protective_medical_mask_closeup.jpg",
+        "alt": "Maske tutan bir sağlık çalışanı"
+      },
+      "ilgili": [
+        "2026-12-27-legevakt-ko",
+        "2026-12-24-sykehus-smitte"
+      ],
+      "eklendi": "2026-12-30T18:51:55+01:00"
+    },
+    {
+      "id": "2026-12-30-gamle-biler",
+      "seksjon": "norge",
+      "tema": "trafikk",
+      "tittel_tr": "Yeni araba rekoru kırıldı, eski arabalar da yolda kaldı: Dörtte biri en az 15 yaşında",
+      "tittel_no": "Hver fjerde bil i Norge er minst 15 år gammel",
+      "tr": "Norveç'te iki yıldır üst üste rekor sayıda yeni araba satılıyor. Buna rağmen araçların yaşı düşmüyor: 763.681 otomobil 15 yaşında ya da daha eski. Bu, yaklaşık her dört otomobilden biri demek ve sayı bir yılda yüzde 6 arttı.\n\nKarayolu trafiği bilgi kurumu OFV'nin müdürü Geir Inge Stokke nedenini şöyle açıklıyor: Yeni araba alınınca eskisi hurdaya gitmiyor, yani toplamda daha çok araba oluyor. Ortalama yaş 11,4 yıl. Elektrikliler ortalama dört yaşında, benzinli ve dizeller ise 18'e yaklaşıyor.\n\nArabalar hurdaya da daha geç çıkıyor. 2019'da benzinli bir araba ortalama 19,1 yaşında hurdaya ayrılıyordu, bugün 21,7. Dizelde bu yaş 15,9'dan 18,3'e çıktı. Bu yıl şimdiye kadar 82.597 otomobil hurdaya ayrıldı.",
+      "bakgrunn": "Rakamlar OFV'nin geçici sayıları. Yeni yılda elektrikli arabada KDV kuralı da değişiyor: NTB'ye göre artık fiyatın 150.000 kronu aşan kısmından KDV alınacak, sınır daha önce 300.000 krondu.",
+      "no": "Mange i Norge kjøper nye biler. Men de gamle bilene er fortsatt på veien. Hver fjerde personbil er 15 år eller eldre. En vanlig bil er litt over 11 år gammel. Elbilene er nyere, de er fire år i snitt. Gamle bensinbiler blir nesten 22 år før de blir vraket.",
+      "ord": [
+        {
+          "no": "øke",
+          "klasse": "verb",
+          "tr": "artmak",
+          "setning": "Antallet biler som er minst 15 år gamle, har økt med 6 prosent det siste året.",
+          "form": "økt",
+          "setning_tr": "En az 15 yaşındaki araçların sayısı son bir yılda yüzde 6 arttı."
+        },
+        {
+          "no": "først og fremst",
+          "klasse": "uttrykk",
+          "tr": "her şeyden önce",
+          "setning": "Men når de gamle bilene blir stående, får vi først og fremst flere biler, sier OFV-direktør Geir Inge Stokke i en pressemelding.",
+          "form": "først og fremst",
+          "setning_tr": "OFV müdürü Geir Inge Stokke basın açıklamasında «Ama eski arabalar kalınca her şeyden önce daha çok arabamız oluyor» diyor."
+        },
+        {
+          "no": "vrake",
+          "klasse": "verb",
+          "tr": "hurdaya ayırmak",
+          "setning": "Så langt i år er 82.597 personbiler vraket.",
+          "form": "vraket",
+          "setning_tr": "Bu yıl şimdiye kadar 82.597 otomobil hurdaya ayrıldı."
+        },
+        {
+          "no": "personbil",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "otomobil, binek araç",
+          "setning": "Så langt i år er 82.597 personbiler vraket.",
+          "form": "personbiler",
+          "setning_tr": "Bu yıl şimdiye kadar 82.597 otomobil hurdaya ayrıldı."
+        }
+      ],
+      "kilde": {
+        "navn": "Agderposten / NTB",
+        "url": "https://www.agderposten.no/nyheter/n/qOR0gL/hver-fjerde-personbil-i-norge-er-minst-15-aar-gammel",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Norveç'te otomobillerin ortalama yaşı kaç?",
+        "svar": [
+          "4,1 yıl",
+          "11,4 yıl",
+          "21,7 yıl"
+        ],
+        "riktig": 1
+      },
+      "publisert": "2026-12-30T16:00:21+01:00",
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Fueling_Car.jpg/960px-Fueling_Car.jpg",
+        "kreditt": "Santeri Viinamäki",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Fueling_Car.jpg",
+        "alt": "Bir otomobile benzin dolduran el"
+      },
+      "eklendi": "2026-12-30T18:51:55+01:00"
+    },
+    {
+      "id": "2026-12-30-foreldre-edru",
+      "seksjon": "agder",
+      "tema": "samfunn",
+      "tittel_tr": "Kristiansand polisinden anne babalara: Yarın gece havai fişeği ayık bir yetişkin atsın",
+      "tittel_no": "Politiet ber foreldre være edru når de bruker fyrverkeri",
+      "tr": "Kristiansand polisi yılbaşından önce anne babalara sesleniyor: 18 yaşından küçükler havai fişek atmasın, fişeği atan yetişkin de ayık olsun. Bölüm şefi John Tomas Homme «Yaş sınırının bir nedeni var» diyor.\n\nSørlandet hastanesinden göz doktoru Espen Ringvold'a göre yılbaşındaki havai fişek yaralanmalarının çoğunda alkol var. Afet kurumu DSB, son beş yılda yılda ortalama 33 kişinin yaralandığını kaydetti. Ringvold bir de ertesi günü hatırlatıyor: Yerde kalan fişeklerde patlamamış barut olabilir ve aniden alev alabilir.\n\nAv-og-til adlı kuruluş ise çocukların gözünden bakıyor. Kuruluşun yöneticisi Eli Marie Stavlund'a göre yetişkinlerin «neşeli» bulduğu ortam çocuğu huzursuz edebiliyor, üstelik çocuk sıkılınca kalkıp eve gidemiyor. Çocuklara yetişkinlerin ne kadar içmesinin normal olduğu sorulunca çoğu «sıfır, bir ya da en fazla iki kadeh» diyor.",
+      "bakgrunn": "Grimstad ve Kristiansand belediyelerine göre havai fişek yalnızca 31 Aralık saat 18.00 ile 02.00 arasında atılabiliyor. İki şehirde de yasak bölgeler var; haritalar belediyelerin sitelerinde. Grimstad belediyesine göre maytapta (stjerneskudd) yaş sınırı 16.",
+      "no": "I morgen er det nyttårsaften. Politiet i Kristiansand har et råd til foreldre. Barn under 18 år skal ikke bruke fyrverkeri. Voksne som bruker fyrverkeri, må være edru. Barn kan bli utrygge når voksne drikker mye. De fleste barn sier at null, ett eller to glass er greit.",
+      "ord": [
+        {
+          "no": "ansvar",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "sorumluluk",
+          "setning": "Politiet ber foreldre ta ansvar og passe på at barn under 18 år ikkje brukar fyrverkeri på nyttårsaftan.",
+          "form": "ansvar",
+          "setning_tr": "Polis, anne babalardan sorumluluk almalarını ve 18 yaşından küçük çocukların yılbaşı gecesi havai fişek kullanmamasına dikkat etmelerini istiyor."
+        },
+        {
+          "no": "passe på",
+          "klasse": "uttrykk",
+          "tr": "dikkat etmek, göz kulak olmak",
+          "setning": "Politiet ber foreldre ta ansvar og passe på at barn under 18 år ikkje brukar fyrverkeri på nyttårsaftan.",
+          "form": "passe på",
+          "setning_tr": "Polis, anne babalardan sorumluluk almalarını ve 18 yaşından küçük çocukların yılbaşı gecesi havai fişek kullanmamasına dikkat etmelerini istiyor."
+        },
+        {
+          "no": "voksen (nyn. vaksen)",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "yetişkin",
+          "setning": "– Når vi spør barn kor mykje dei synest det er greitt at vaksne drikk, svarer dei fleste null, eitt eller maks to glas.",
+          "form": "vaksne",
+          "setning_tr": "«Çocuklara yetişkinlerin ne kadar içmesini normal bulduklarını sorduğumuzda çoğu sıfır, bir ya da en fazla iki kadeh diyor.»"
+        },
+        {
+          "no": "utrygg",
+          "klasse": "adj",
+          "tr": "huzursuz, güvende hissetmeyen",
+          "setning": "– Det vi vaksne opplever som god stemning, kan gjere barna utrygge.",
+          "form": "utrygge",
+          "setning_tr": "«Biz yetişkinlerin iyi bir ortam olarak yaşadığı şey çocukları huzursuz edebilir.»"
+        }
+      ],
+      "kilde": {
+        "navn": "NRK Agder",
+        "url": "https://www.nrk.no/artikkel/ber-foreldre-halde-seg-edru-pa-nyttarsaftan-1537151",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Havai fişekte yaş sınırı kaç?",
+        "svar": [
+          "16",
+          "18",
+          "20"
+        ],
+        "riktig": 1
+      },
+      "publisert": "2026-12-30T12:20:00+01:00",
+      "nynorsk": true,
+      "yer": [
+        "kristiansand"
+      ],
+      "ilgili": [
+        "2026-12-27-fyrverkeri-regler",
+        "2026-12-29-oyelege-fyrverkeri"
+      ],
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/2012-12-31_Wunderkerze_Silvester_01.jpg/960px-2012-12-31_Wunderkerze_Silvester_01.jpg",
+        "kreditt": "Verwandtschaft",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:2012-12-31_Wunderkerze_Silvester_01.jpg",
+        "alt": "Yılbaşında yanan bir maytap (arşiv, 2012)"
+      },
+      "eklendi": "2026-12-30T18:51:55+01:00"
+    },
+    {
+      "id": "2026-12-30-sogne-dykkere",
+      "seksjon": "agder",
+      "tema": "natur",
+      "tittel_tr": "Søgne'li dalgıçlar deniz dibini topladı: 15 batık tekne, binden fazla lastik ve bir kar motosikleti",
+      "tittel_no": "Dykkere fant over tusen dekk og en snøskuter i sjøen",
+      "tr": "Deniz dibinde ne ararsan var: Søgne Dalış Kulübü'nün üyeleri 2026'da Kristiansand'ın batısında denizden 15 tekne enkazı ve binden fazla lastik çıkardı. Aralarında bir de kar motosikleti vardı. Kar motosikletinin denizin dibine nasıl indiğini Fædrelandsvennen'in açık bölümü söylemiyor.\n\nHaberin tamamı abonelere açık.",
+      "bakgrunn": "Søgne, 2020'den beri Kristiansand belediyesinin bir parçası. Norveç'te çöpü ya da eski tekneyi denize bırakmak yasak; eski tekneler belediyenin atık merkezlerine teslim edilebiliyor.",
+      "no": "Søgne Dykkerklubb rydder i havet. I 2026 hentet medlemmene opp 15 gamle båter. De fant også over tusen dekk. Den rareste tingen var kanskje en snøskuter. Nå er havbunnen litt renere.",
+      "ord": [
+        {
+          "no": "båtvrak",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "tekne enkazı",
+          "setning": "15 båtvrak, over tusen dekk og en snøskuter.",
+          "form": "båtvrak",
+          "setning_tr": "15 tekne enkazı, binden fazla lastik ve bir kar motosikleti."
+        },
+        {
+          "no": "dekk",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "lastik (araba lastiği)",
+          "setning": "15 båtvrak, over tusen dekk og en snøskuter.",
+          "form": "dekk",
+          "setning_tr": "15 tekne enkazı, binden fazla lastik ve bir kar motosikleti."
+        },
+        {
+          "no": "hente opp",
+          "klasse": "verb",
+          "tr": "yukarı çıkarmak",
+          "setning": "Det var blant det medlemmene i Søgne Dykkerklubb hentet opp fra havbunnen i 2026.",
+          "form": "hentet opp",
+          "setning_tr": "Søgne Dalış Kulübü üyelerinin 2026'da deniz dibinden çıkardıkları arasında bunlar vardı."
+        },
+        {
+          "no": "havbunn",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "deniz dibi",
+          "setning": "Det var blant det medlemmene i Søgne Dykkerklubb hentet opp fra havbunnen i 2026.",
+          "form": "havbunnen",
+          "setning_tr": "Søgne Dalış Kulübü üyelerinin 2026'da deniz dibinden çıkardıkları arasında bunlar vardı."
+        }
+      ],
+      "kilde": {
+        "navn": "Fædrelandsvennen",
+        "url": "https://www.fvn.no/nyheter/lokalt/n/g30oyA/tok-opp-57-tonn-soeppel-fra-sjoeen",
+        "abonnement": true
+      },
+      "quiz": {
+        "q": "«Dekk» burada ne demek?",
+        "svar": [
+          "Güverte",
+          "Lastik",
+          "Örtü"
+        ],
+        "riktig": 1
+      },
+      "publisert": "2026-12-30T17:05:06+01:00",
+      "konular": [
+        "eglence"
+      ],
+      "yer": [
+        "kristiansand"
+      ],
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/H%C3%B8llefjorden.JPG/960px-H%C3%B8llefjorden.JPG",
+        "kreditt": "Soleincitta",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:H%C3%B8llefjorden.JPG",
+        "alt": "Søgne'deki Høllefjorden (arşiv)"
+      },
+      "eklendi": "2026-12-30T18:51:55+01:00"
+    },
+    {
+      "id": "2026-12-30-grimstad-dataspill",
+      "seksjon": "agder",
+      "tema": "teknologi",
+      "tittel_tr": "GTA'nın Grimstad şubesi: Ole, bölgeyi bilgisayar oyununa taşıyor",
+      "tittel_no": "Ole lager et dataspill om Grimstad",
+      "tr": "Los Santos'u, Vice City'yi unut: Sırada Grimstad var. Ole Rødland, «GTA 6» rüzgârından ilham alan bir bilgisayar oyunu geliştiriyor ve şimdi Grimstad çevresini oyuna ekliyor.\n\nZengin olma hayali kurmuyor. Grimstad Adressetidende'ye «Satacağına dair bir umudum yok» diyor. Haberin tamamı abonelere açık.",
+      "bakgrunn": "GTA (Grand Theft Auto), oyuncunun büyük bir şehirde serbestçe dolaştığı dünyaca ünlü bir oyun serisi. Gerçek şehirlerden esinlenen haritalarıyla tanınıyor.",
+      "no": "Ole Rødland lager et dataspill. Han er inspirert av det kjente spillet «GTA 6». Nå lager han Grimstad-området i spillet. Han tror ikke at mange vil kjøpe det. Men han fortsetter likevel.",
+      "ord": [
+        {
+          "no": "utvikle",
+          "klasse": "verb",
+          "tr": "geliştirmek",
+          "setning": "Ole Rødland utvikler et spill inspirert av fenomenet «GTA 6».",
+          "form": "utvikler",
+          "setning_tr": "Ole Rødland, «GTA 6» fenomeninden ilham alan bir oyun geliştiriyor."
+        },
+        {
+          "no": "spill",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "oyun",
+          "setning": "Ole Rødland utvikler et spill inspirert av fenomenet «GTA 6».",
+          "form": "spill",
+          "setning_tr": "Ole Rødland, «GTA 6» fenomeninden ilham alan bir oyun geliştiriyor."
+        },
+        {
+          "no": "stå for tur",
+          "klasse": "uttrykk",
+          "tr": "sırada olmak",
+          "setning": "Nå står Grimstad-området for tur.",
+          "form": "står Grimstad-området for tur",
+          "setning_tr": "Şimdi sırada Grimstad bölgesi var."
+        }
+      ],
+      "kilde": {
+        "navn": "Grimstad Adressetidende",
+        "url": "https://www.gat.no/nyheter/n/oM6zkB/lager-grimstad-i-et-dataspill",
+        "abonnement": true
+      },
+      "quiz": {
+        "q": "«Stå for tur» ne demek?",
+        "svar": [
+          "Sırada olmak",
+          "Tura çıkmak",
+          "Ayakta durmak"
+        ],
+        "riktig": 0
+      },
+      "publisert": "2026-12-30T11:31:27+01:00",
+      "konular": [
+        "eglence"
+      ],
+      "yer": [
+        "grimstad"
+      ],
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Xbox-360-Wireless-Controller-White.jpg/960px-Xbox-360-Wireless-Controller-White.jpg",
+        "kreditt": "Evan-Amos",
+        "lisens": "Public domain",
+        "lisens_url": "https://commons.wikimedia.org/wiki/File:Xbox-360-Wireless-Controller-White.jpg",
+        "side": "https://commons.wikimedia.org/wiki/File:Xbox-360-Wireless-Controller-White.jpg",
+        "alt": "Bir oyun kumandası (arşiv)"
+      },
+      "eklendi": "2026-12-30T18:51:55+01:00"
+    },
+    {
+      "id": "2026-12-30-fangeutveksling",
+      "seksjon": "verden",
+      "tema": "krig",
+      "tittel_tr": "Ateşkesten saatler önce esir takası başladı, Trump ve Putin telefonda konuştu",
+      "tittel_no": "Russland og Ukraina utveksler fanger før våpenhvilen",
+      "tr": "Rusya ve Ukrayna, savaşın en büyük esir takaslarından birine başladı. Haberi Rus devlet medyası verdi. Plana göre iki taraf da 700'er savaş esirini serbest bırakıyor. Geçici ateşkes ise bu gece Norveç saatiyle 22.01'de başlayıp 48 saat sürecek.\n\nABD Başkanı Donald Trump ve Rusya Devlet Başkanı Vladimir Putin de çarşamba günü telefonda konuştu. Trump, Putin'in savaşı bitirmek istediğine dair «güçlü bir hissi» olduğunu yazdı; Avrupalı liderlerin de barış istediğini söyledi.\n\nPutin'in danışmanı Yuri Uşakov'a göre ABD'li temsilciler Steve Witkoff ve Jared Kushner, ocak ayında Abu Dabi'de yeni bir Rusya–Ukrayna barış görüşmesi düzenlemeye çalışıyor.",
+      "bakgrunn": "İki ülke 15–16 Aralık'ta 2000'den fazla esiri değiştirmişti. Ateşkesten önceki gece ise Rusya, Ukrayna'nın enerji tesislerine yüzlerce dron ve füzeyle saldırmıştı. Rusya, Ukrayna'yı 24 Şubat 2022'de her yönden işgale başladı.",
+      "no": "Russland og Ukraina utveksler krigsfanger igjen. Hvert land skal sende hjem 700 personer. I kveld begynner en kort våpenhvile. Den skal vare i to døgn. Trump og Putin har også snakket sammen på telefon. Kanskje blir det nye fredssamtaler i januar.",
+      "ord": [
+        {
+          "no": "krigsfange",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "savaş esiri",
+          "setning": "Landene skal etter planen utveksle 700 krigsfanger hver i timene før en midlertidig våpenhvile begynner.",
+          "form": "krigsfanger",
+          "setning_tr": "Plana göre ülkeler, geçici ateşkesin başlamasından önceki saatlerde 700'er savaş esirini takas edecek."
+        },
+        {
+          "no": "utveksle",
+          "klasse": "verb",
+          "tr": "takas etmek, değiştirmek",
+          "setning": "Landene skal etter planen utveksle 700 krigsfanger hver i timene før en midlertidig våpenhvile begynner.",
+          "form": "utveksle",
+          "setning_tr": "Plana göre ülkeler, geçici ateşkesin başlamasından önceki saatlerde 700'er savaş esirini takas edecek."
+        },
+        {
+          "no": "midlertidig",
+          "klasse": "adj",
+          "tr": "geçici",
+          "setning": "Landene skal etter planen utveksle 700 krigsfanger hver i timene før en midlertidig våpenhvile begynner.",
+          "form": "midlertidig",
+          "setning_tr": "Plana göre ülkeler, geçici ateşkesin başlamasından önceki saatlerde 700'er savaş esirini takas edecek."
+        },
+        {
+          "no": "i gang",
+          "klasse": "uttrykk",
+          "tr": "devam eden, başlamış",
+          "setning": "Russland og Ukraina er i gang med en av de største krigsfangeutvekslingene hittil i krigen, ifølge russiske statlige medier.",
+          "form": "i gang",
+          "setning_tr": "Rus devlet medyasına göre Rusya ve Ukrayna, savaşın şimdiye kadarki en büyük esir takaslarından birine başladı."
+        }
+      ],
+      "kilde": {
+        "navn": "NRK",
+        "url": "https://www.nrk.no/nyheter/russiske-medier_-krigsfangeutveksling-med-ukraina-er-i-gang-1.18099016",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "«Midlertidig» ne demek?",
+        "svar": [
+          "Kalıcı",
+          "Geçici",
+          "Gizli"
+        ],
+        "riktig": 1
+      },
+      "publisert": "2026-12-30T14:14:11+01:00",
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Independence_square%2C_Kiev%2C_Ukraine.jpg/960px-Independence_square%2C_Kiev%2C_Ukraine.jpg",
+        "kreditt": "Noobuster007",
+        "lisens": "CC BY-SA 3.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Independence_square,_Kiev,_Ukraine.jpg",
+        "alt": "Kyiv'deki Bağımsızlık Meydanı (arşiv, savaştan önce)"
+      },
+      "ilgili": [
+        "2026-12-30-kyiv-natt",
+        "2026-12-29-ukraina-fanger"
+      ],
+      "eklendi": "2026-12-30T18:51:55+01:00"
+    },
+    {
+      "id": "2026-12-30-hunder-flyplasshotell",
+      "seksjon": "verden",
+      "tema": "samfunn",
+      "tittel_tr": "400 köpek yılbaşını havalimanı otelinde geçiriyor: En sessiz yer orası",
+      "tittel_no": "400 hunder feirer nyttår på flyplasshotell",
+      "tr": "Yılbaşında sessizlik arayan nereye gider? Danimarkalı köpek sahiplerinin cevabı şaşırtıcı: havalimanına. Bu yıl 400 köpek, sahipleriyle birlikte Kopenhag havalimanındaki Clarion ve Comfort otellerinde kalacak. Bu bir rekor.\n\nMantığı basit: Havalimanının yakınında havai fişek atmak yasak, yılbaşı gecesi uçak da az. Odalar piste bakıyor, camlar üç katlı, duvarlar ses geçirmiyor. Otelin «Happy Dog» adlı kampanyası yaklaşık on yıldır sürüyor ve her yıl on kadar oda ekleniyor.\n\nNorveç'te de birkaç havalimanı oteli benzer bir hizmet sunuyor. Yani uçak kaçırmadan da havalimanında sabahlanabiliyor.",
+      "bakgrunn": "Havai fişek sesi birçok köpeği çok korkutuyor. Norveç'te de her yılbaşı bu konu tartışılıyor; son ankette çoğunluk, fişeği kişilerin değil belediyenin atmasına sıcak baktı.",
+      "no": "Mange hunder er redde for fyrverkeri. I Danmark feirer 400 hunder nyttår på hotell. Hotellene ligger ved flyplassen i København. Der er det ikke lov å skyte opp fyrverkeri. Rommene er stille, og vinduene er tykke. Også noen hoteller i Norge har et slikt tilbud.",
+      "ord": [
+        {
+          "no": "eier",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "sahip",
+          "setning": "400 hunder med eiere har innlosjert seg på hotellene Clarion og Comfort på København lufthavn nyttårsaften.",
+          "form": "eiere",
+          "setning_tr": "Yılbaşı gecesi 400 köpek, sahipleriyle Kopenhag havalimanındaki Clarion ve Comfort otellerine yerleşti."
+        },
+        {
+          "no": "nemlig",
+          "klasse": "adv",
+          "tr": "çünkü, zira",
+          "setning": "Av naturlige årsaker er det nemlig ikke lov å skyte opp fyrverkeri nær flyplassen.",
+          "form": "nemlig",
+          "setning_tr": "Doğal nedenlerle havalimanının yakınında havai fişek atmak yasak çünkü."
+        },
+        {
+          "no": "skyte opp",
+          "klasse": "verb",
+          "tr": "(havai fişek) atmak",
+          "setning": "Av naturlige årsaker er det nemlig ikke lov å skyte opp fyrverkeri nær flyplassen.",
+          "form": "skyte opp",
+          "setning_tr": "Doğal nedenlerle havalimanının yakınında havai fişek atmak yasak çünkü."
+        },
+        {
+          "no": "stille",
+          "klasse": "adj",
+          "tr": "sessiz",
+          "setning": "Med trelags termovinduer og lydisolasjon er det i det hele tatt deilig stille for hundene.",
+          "form": "stille",
+          "setning_tr": "Üç katlı camlar ve ses yalıtımıyla köpekler için ortam gerçekten çok sessiz."
+        }
+      ],
+      "kilde": {
+        "navn": "Fædrelandsvennen / NTB",
+        "url": "https://www.fvn.no/norgeogverden/n/j3z4JA/hundrevis-av-hunder-feirer-nyttaarsaften-paa-flyplasshotell-i-danmark",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Köpekler neden havalimanı oteline gidiyor?",
+        "svar": [
+          "Uçağa binmek için",
+          "Orada havai fişek atılmadığı için",
+          "Oda daha ucuz olduğu için"
+        ],
+        "riktig": 1
+      },
+      "publisert": "2026-12-30T15:39:46+01:00",
+      "konular": [
+        "eglence"
+      ],
+      "ilgili": [
+        "2026-12-30-fyrverkeri-maling"
+      ],
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/3_dalmatian_dogs.jpg/960px-3_dalmatian_dogs.jpg",
+        "kreditt": "Love Krittaya",
+        "lisens": "Public domain",
+        "lisens_url": "https://commons.wikimedia.org/wiki/File:3_dalmatian_dogs.jpg",
+        "side": "https://commons.wikimedia.org/wiki/File:3_dalmatian_dogs.jpg",
+        "alt": "Uyuyan üç dalmaçyalı (arşiv; oteldeki köpekler değil)"
+      },
+      "eklendi": "2026-12-30T18:51:55+01:00"
     }
   ]
 }
