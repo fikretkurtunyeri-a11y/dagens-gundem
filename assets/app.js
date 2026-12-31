@@ -1952,6 +1952,48 @@
   document.body.appendChild(basa);
   (kabuk || window).addEventListener("scroll", () => basa.classList.toggle("show", sayfaY() > 700), { passive: true });
 
+  // ---------- okurken menüler çekilsin (telefon) ----------
+  // Aşağı kaydırınca ya da bir süre dokunulmayınca alt menü ve üstteki yapışkan şerit (düğmeler, «geri dön») gizlenir;
+  // yukarı kaydırınca, ekrana dokununca, sayfanın başında ve sonunda geri gelir. Görünüm: style.css «.menusuz».
+  const HAREKETSIZ = 4e3, dar = matchMedia("(max-width:759px)"), kok = document.documentElement;
+  let capa = 0, bekle = 0, basis = null; // capa: yön değişince ölçünün başladığı yer
+  const sonda = () => { const k = kabuk || kok; return sayfaY() + (kabuk ? k.clientHeight : innerHeight) > k.scrollHeight - 8; };
+  function gizlenebilir() {
+    // Oyunun klavyesi ve kart düğmeleri menünün üstüne dizilidir: orada menü yerinde kalır
+    if (!dar.matches || sayfaY() < 120 || sonda() || /^#\/(gunun-kelimesi|listem\/)/.test(location.hash)) return false;
+    const s = app.querySelector(".chips, .prat-git, .geribar"); // şerit henüz yukarı yapışmadıysa yerinden oynatma
+    return !s || s.getBoundingClientRect().top <= parseFloat(getComputedStyle(s).top) + 1;
+  }
+  function menuGoster() {
+    kok.classList.remove("menusuz"); capa = sayfaY();
+    clearTimeout(bekle);
+    bekle = setTimeout(() => { if (!/^(INPUT|TEXTAREA|SELECT)$/.test((document.activeElement || {}).tagName)) menuGizle(); }, HAREKETSIZ);
+  }
+  function menuGizle() {
+    if (!gizlenebilir()) return;
+    clearTimeout(bekle); kok.classList.add("menusuz"); capa = sayfaY();
+  }
+  kaydiran.addEventListener("scroll", () => {
+    const y = sayfaY();
+    if (kok.classList.contains("menusuz")) {
+      capa = Math.max(capa, y);
+      if (capa - y > 12 || y < 120 || sonda()) menuGoster();
+    } else {
+      capa = Math.min(capa, y);
+      if (y - capa > 12) menuGizle();
+      if (!kok.classList.contains("menusuz")) { const c = capa; menuGoster(); capa = c; } // kaydırırken süre baştan başlar
+    }
+  }, { passive: true });
+  // Kaydırma pointercancel ile biter; pointerup yalnızca gerçek dokunuşta gelir
+  addEventListener("pointerdown", e => { basis = [e.clientX, e.clientY]; if (!kok.classList.contains("menusuz")) menuGoster(); }, { passive: true });
+  addEventListener("pointerup", e => {
+    // Biraz bekle: gelen menü, aynı dokunuşu üzerine almasın
+    if (basis && Math.hypot(e.clientX - basis[0], e.clientY - basis[1]) < 10) setTimeout(menuGoster, 80);
+  }, { passive: true });
+  document.addEventListener("focusin", e => { if (e.target.closest(".menu, .chips, .prat-git, .geribar")) menuGoster(); });
+  document.addEventListener("visibilitychange", () => { if (!document.hidden) menuGoster(); });
+  dar.addEventListener("change", menuGoster);
+
   // ---------- kaldığın yere dönüş ----------
   // 1) Tarayıcının geri tuşu: linke basılırken sayfadaki yer geçmiş kaydına yazılır, geri gelince okunur.
   // 2) Menü sekmeleri: başka sekmeden gelince o sekmede en son bakılan sayfa, kaldığı yerden açılır.
@@ -2207,6 +2249,7 @@
       app.innerHTML = `<p>Bir sorun oldu, sayfayı yenilemeyi dene. <span class="muted">(${esc(e.message)})</span></p>`;
     }
     calisiyor = false;
+    menuGoster(); // her sayfa menülerle açılır
     ekleBak((bolge && arg) || (r === "listem" && arg) || r === "gunun-kelimesi" ? "haber" : r); // kart düğmelerinin üstünü kapatmasın
     if (tekrar) { tekrar = false; route(); }
   }
