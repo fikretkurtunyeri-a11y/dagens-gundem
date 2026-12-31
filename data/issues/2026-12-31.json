@@ -1,7 +1,7 @@
 {
   "dato": "2026-12-31",
   "nummer": 11,
-  "oppdatert": "2026-12-31T06:37:45+01:00",
+  "oppdatert": "2026-12-31T12:28:17+01:00",
   "leder_tr": "Yılın son günü: Bu akşam 19.30'da Kral Haakon'un ilk yılbaşı konuşması var. Agder'de ise hafta sonu nöbetçi diş hekimliği kapanıyor; nereye gidileceğini günün dosyasında anlattık.",
   "leder_no": "Årets siste dag: Kong Haakon holder sin første nyttårstale i kveld. I Agder stenger den offentlige tannlegevakten.",
   "prat": [
@@ -1159,7 +1159,7 @@
       "tema": "krig",
       "tittel_tr": "Ukrayna'da 48 saatlik yılbaşı ateşkesi başladı, Kyiv ondan önce karanlıkta kaldı",
       "tittel_no": "48 timers våpenhvile i Ukraina har startet",
-      "tr": "Rusya ile Ukrayna arasındaki 48 saatlik yılbaşı ateşkesi dün gece Norveç saatiyle 22.00'de başladı. Bu, üzerinde anlaşılan üç kısa ateşkesin ikincisi; üçüncüsü 6–8 Ocak'ta. Aynı anlaşmada 1400 esirin değişimi de var.\n\nAteşkesten hemen önce Rusya büyük bir saldırı yaptı. NRK'nin aktardığına göre 55 füze ve yaklaşık 350 insansız hava aracı kullanıldı; ölen ve yaralananlar var. Kyiv'in neredeyse tamamı dün akşam elektriksizdi.\n\nNRK'ye konuşan gazeteci Anastasiia, evinin salonuna kurduğu çadırda yaşıyor ve haberlerini oradan yazıyor. Salon yaklaşık 14 derece, çadırın içi biraz daha sıcak.",
+      "tr": "Rusya ile Ukrayna arasındaki 48 saatlik yılbaşı ateşkesi dün gece Norveç saatiyle 22.00'de başladı. Bu, üzerinde anlaşılan üç kısa ateşkesin ikincisi; üçüncüsü 6–8 Ocak'ta. Bu sabah 07.30'da ateşkes sürüyordu.\n\nEsir takası da tamamlandı: İki taraf dün ve bugün 350'şer esiri serbest bıraktı, toplam 1400 kişi. NRK'ye göre bu, savaşın en büyük takası. Takası hem Rusya hem Ukrayna Devlet Başkanı Zelenskiy doğruladı.\n\nAteşkesten hemen önce Rusya büyük bir saldırı yaptı. NRK'nin aktardığına göre 55 füze ve yaklaşık 350 insansız hava aracı kullanıldı; ölen ve yaralananlar var. Kyiv'in neredeyse tamamı dün akşam elektriksizdi.\n\nNRK'ye konuşan gazeteci Anastasiia, evinin salonuna kurduğu çadırda yaşıyor ve haberlerini oradan yazıyor. Salon yaklaşık 14 derece, çadırın içi biraz daha sıcak.",
       "bakgrunn": "Kısa ateşkesler savaşı bitirmiyor ama elektrik ve ısıtma hatlarının onarılması için zaman kazandırabiliyor. Rusya kış boyunca Ukrayna'nın enerji tesislerini hedef alıyor.",
       "no": "En ny våpenhvile i Ukraina startet onsdag kveld. Den skal vare i 48 timer. Før våpenhvilen angrep Russland med raketter og droner. Nesten hele Kyiv mistet strømmen. En journalist bor i et telt i stua si for å holde varmen. Den neste våpenhvilen er planlagt 6. januar.",
       "ord": [
@@ -1225,7 +1225,8 @@
         "2026-12-30-fangeutveksling",
         "2026-12-26-kyiv-varme"
       ],
-      "eklendi": "2026-12-31T06:37:45+01:00"
+      "eklendi": "2026-12-31T06:37:45+01:00",
+      "oppdatert": "12:28"
     },
     {
       "id": "2026-12-31-ungarn-jente",
@@ -1368,6 +1369,576 @@
         "2026-12-30-carlsen-gull"
       ],
       "eklendi": "2026-12-31T06:37:45+01:00"
+    },
+    {
+      "id": "2026-12-31-hund-bomberom",
+      "seksjon": "agder",
+      "tema": "natur",
+      "yer": [
+        "lillesand"
+      ],
+      "tittel_tr": "Bu gece köpeğine bir «sığınak» kur: Lillesandlı eğitmenden havai fişek tavsiyeleri",
+      "tittel_no": "Slik får hunden en tryggere nyttårsaften",
+      "tr": "Bu gece herkes gökyüzüne bakarken evdeki dört ayaklılar masanın altına bakacak. Lillesand'daki Hundelykke merkezinden köpek eğitmeni Tonje H. Knutson, NRK'ye geceyi kolaylaştıracak tavsiyeler verdi.\n\nYürüyüşü erken yap ve tasmayı hiç bırakma. Penceresi az bir oda seç, perdeleri kapat; bodrum bu iş için ideal bir «sığınak». Televizyonu, radyoyu ya da müziği aç ki patlamalar bastırılsın. Köpek yanına sokulmak istiyorsa bırak sokulsun, masanın altına çekilmek istiyorsa rahat bırak. Kedi ise bütün gece, hatta yarın da evde kalsın.\n\nEn büyük tehlike kaçmak. Knutson'a göre paniğe kapılıp kaçan bir köpek bir gün içinde bulunmazsa ürkekleşiyor ve yakalaması çok zorlaşıyor. Kendi evinde üç köpek, bir kedi var: Biri bütün patlamaları uyuyarak geçiriyor, biri battaniyenin altına saklanıyor, yaşlı olanla da dağdaki kulübeye gidiliyor.",
+      "bakgrunn": "Havai fişek yalnızca evcil hayvanları korkutmuyor: Geyik ve karacalar kaçarken bitkin düşüp ölebiliyor, kuşlar camlara çarpabiliyor, ahırdaki at ve inekler kendini yaralayabiliyor. Gelecek yıl için tavsiye, ocakta alıştırmaya başlamak: Oyun oynarken çok kısık sesle havai fişek sesi açmak ve sesi yavaş yavaş yükseltmek.",
+      "no": "Mange dyr er redde på nyttårsaften. Gå tur med hunden tidlig på dagen, og bruk bånd. Finn et rom med få vinduer, og trekk for gardinene. Sett på TV eller musikk, så hører hunden mindre av smellene. Katten bør være inne hele kvelden. Hvis hunden vil ligge under bordet, må den få være i fred.",
+      "ord": [
+        {
+          "no": "bånd",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "tasma, bağ",
+          "setning": "Bruk alltid bånd så hunden ikke plutselig stikker av.",
+          "form": "bånd",
+          "setning_tr": "Köpek birden kaçmasın diye her zaman tasma kullan."
+        },
+        {
+          "no": "stikke av",
+          "klasse": "uttrykk",
+          "tr": "kaçmak, sıvışmak",
+          "setning": "Bruk alltid bånd så hunden ikke plutselig stikker av.",
+          "form": "stikker av",
+          "setning_tr": "Köpek birden kaçmasın diye her zaman tasma kullan."
+        },
+        {
+          "no": "skru opp",
+          "klasse": "verb",
+          "tr": "(sesi) açmak, yükseltmek",
+          "setning": "Skru opp lyden på TV-en, radioen eller sett på musikk for å dempe smellene utenfra.",
+          "form": "Skru opp",
+          "setning_tr": "Dışarıdaki patlamaları bastırmak için televizyonun, radyonun sesini yükselt ya da müzik aç."
+        },
+        {
+          "no": "lur",
+          "klasse": "adj",
+          "tr": "akıllıca; kurnaz",
+          "setning": "Det er lurt å holde katter inne hele nyttårsaften – og gjerne dagen etterpå for sikkerhets skyld.",
+          "form": "lurt",
+          "setning_tr": "Kedileri bütün yılbaşı gecesi, tedbir olsun diye ertesi gün de evde tutmak akıllıca olur."
+        }
+      ],
+      "kilde": {
+        "navn": "NRK Sørlandet",
+        "url": "https://www.nrk.no/artikkel/slik-lager-du-et-trygt-bomberom-til-hunden-i-kveld-1537296",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Köpek eğitmenine göre havai fişek gecesi köpek için en iyi yer neresi?",
+        "svar": [
+          "Balkon",
+          "Penceresi az bir oda",
+          "Araba"
+        ],
+        "riktig": 1
+      },
+      "bilde": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Ali_the_pup.jpg",
+        "kreditt": "Madisonminis",
+        "lisens": "CC BY-SA 3.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Ali_the_pup.jpg",
+        "alt": "Koltuğun kenarında uyuklayan bir köpek (arşiv)"
+      },
+      "ilgili": [
+        "2026-12-30-hunder-flyplasshotell",
+        "2026-12-29-oyelege-fyrverkeri"
+      ],
+      "publisert": "2026-12-31T10:44:49+01:00",
+      "eklendi": "2026-12-31T12:28:17+01:00"
+    },
+    {
+      "id": "2026-12-31-parkering-kristiansand",
+      "seksjon": "agder",
+      "tema": "trafikk",
+      "yer": [
+        "kristiansand"
+      ],
+      "tittel_tr": "Kristiansand'da yol kenarına park etmek yine zamlanıyor: Dört yılda neredeyse yüzde 50",
+      "tittel_no": "Dyrere å parkere i Kristiansand",
+      "tr": "Kristiansand'da cadde kenarına park etmek yine pahalanıyor. Fædrelandsvennen'in haberine göre ücretler dört yılda neredeyse yüzde 50 arttı. Gazeteye konuşan Slettheialı Kim Oanh Le ve Kim Nhi Le zammı «aptalca» buluyor.\n\nHaberin tamamı abonelere açık; yeni tarifeyi bu yüzden yazamıyoruz. Güncel ücret park otomatında ve tabelada yazar.",
+      "bakgrunn": "Park cezası da yarın artıyor: Ayrıntısını dün yazmıştık. Yani Kristiansand merkezine arabayla inenler için yeni yıl iki zamla başlıyor.",
+      "no": "Det blir dyrere å parkere i gatene i Kristiansand. Prisen har gått opp nesten 50 prosent på fire år. To personer fra Slettheia sier til avisen at det er dumt. Sjekk prisen på automaten før du går fra bilen.",
+      "ord": [
+        {
+          "no": "gateparkering",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "cadde kenarına park etme",
+          "setning": "Gateparkering i Kristiansand har blitt nesten 50 prosent dyrere på fire år.",
+          "form": "Gateparkering",
+          "setning_tr": "Kristiansand'da cadde kenarına park etmek dört yılda neredeyse yüzde 50 pahalandı."
+        },
+        {
+          "no": "parkere",
+          "klasse": "verb",
+          "tr": "park etmek",
+          "setning": "Nå blir det dyrere å parkere i byen",
+          "form": "parkere",
+          "setning_tr": "Şehirde park etmek artık pahalanıyor"
+        },
+        {
+          "no": "nesten",
+          "klasse": "adv",
+          "tr": "neredeyse",
+          "setning": "Gateparkering i Kristiansand har blitt nesten 50 prosent dyrere på fire år.",
+          "form": "nesten",
+          "setning_tr": "Kristiansand'da cadde kenarına park etmek dört yılda neredeyse yüzde 50 pahalandı."
+        }
+      ],
+      "kilde": {
+        "navn": "Fædrelandsvennen",
+        "url": "https://www.fvn.no/nyheter/lokalt/n/dJmKVJ/naa-blir-det-dyrere-aa-parkere-i-byen",
+        "abonnement": true
+      },
+      "quiz": {
+        "q": "Kristiansand'da cadde kenarına park etmek dört yılda ne kadar pahalandı?",
+        "svar": [
+          "Yaklaşık yüzde 10",
+          "Yaklaşık yüzde 25",
+          "Yaklaşık yüzde 50"
+        ],
+        "riktig": 2
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Parkeringsautomat_ved_fjord.jpg/960px-Parkeringsautomat_ved_fjord.jpg",
+        "kreditt": "Bjørn Erik Pedersen",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Parkeringsautomat_ved_fjord.jpg",
+        "alt": "Norveç'te deniz kenarında bir park otomatı (arşiv)"
+      },
+      "ilgili": [
+        "2026-12-30-parkeringsbot"
+      ],
+      "publisert": "2026-12-31T12:05:23+01:00",
+      "eklendi": "2026-12-31T12:28:17+01:00"
+    },
+    {
+      "id": "2026-12-31-sogne-reke",
+      "seksjon": "agder",
+      "tema": "kultur",
+      "yer": [
+        "kristiansand"
+      ],
+      "konular": [
+        "eglence"
+      ],
+      "tittel_tr": "Søgne'de tepede dev pembe bir karides belirdi: Şaka geleneği bu yıl da tuttu",
+      "tittel_no": "En stor, rosa reke på fjellet i Søgne",
+      "tr": "Tangvall'da eski E39'un göbeğinden geçenler başlarını kaldırınca iki kez bakıyor: Tepede kocaman, pembe bir karides duruyor. Fædrelandsvennen'e göre Søgne'nin Noel ile yılbaşı arasındaki geleneksel şakası böylece bu yıl da yapılmış oldu.\n\nHaberin devamı abonelere açık. Karidesin oraya nasıl çıktığını bilmiyoruz, ama yürüyerek çıkmadığı kesin.",
+      "bakgrunn": "Søgne'de insanlar 1800'lerden beri 26 Aralık civarında komşularına zararsız şakalar yapıyor. Son yıllarda kavşağa oyun parkı fili bırakıldı, tepeye «Hollywood» tarzı harfler dikildi. Hikâyenin tamamını 27 Aralık'ta anlatmıştık.",
+      "no": "Det står en stor, rosa reke på fjellet ved Tangvall i Søgne. Den kan ses fra rundkjøringen. I Søgne er det tradisjon å gjøre morsomme sprell i romjula. Derfor er folk der ganske vant til rare ting.",
+      "ord": [
+        {
+          "no": "reke",
+          "klasse": "subst",
+          "kjonn": "ei",
+          "tr": "karides",
+          "setning": "Ei stor, rosa reke har dukket opp høyt oppe på fjellet ved rundkjøringen på gamle E39 ved Tangvall.",
+          "form": "reke",
+          "setning_tr": "Tangvall'da eski E39'daki göbeğin yanında, tepenin yükseklerinde büyük, pembe bir karides belirdi."
+        },
+        {
+          "no": "dukke opp",
+          "klasse": "verb",
+          "tr": "ortaya çıkmak, belirmek",
+          "setning": "Ei stor, rosa reke har dukket opp høyt oppe på fjellet ved rundkjøringen på gamle E39 ved Tangvall.",
+          "form": "dukket opp",
+          "setning_tr": "Tangvall'da eski E39'daki göbeğin yanında, tepenin yükseklerinde büyük, pembe bir karides belirdi."
+        },
+        {
+          "no": "romjulssprell",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "Noel ile yılbaşı arasında yapılan şaka",
+          "setning": "Dermed har Søgne fått sitt romjulssprell også i år.",
+          "form": "romjulssprell",
+          "setning_tr": "Böylece Søgne, Noel haftası şakasına bu yıl da kavuştu."
+        }
+      ],
+      "kilde": {
+        "navn": "Fædrelandsvennen",
+        "url": "https://www.fvn.no/nyheter/lokalt/n/Vx1EE3/nytt-sprell-i-rampebygda",
+        "abonnement": true
+      },
+      "quiz": {
+        "q": "Søgne'de tepede ne belirdi?",
+        "svar": [
+          "Dev bir karides",
+          "Dev bir hamburger",
+          "Dev bir fil"
+        ],
+        "riktig": 0
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Pandalus_borealis.jpg/960px-Pandalus_borealis.jpg",
+        "kreditt": "Dezidor",
+        "lisens": "CC BY 3.0",
+        "lisens_url": "https://creativecommons.org/licenses/by/3.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Pandalus_borealis.jpg",
+        "alt": "Bir tencere ayıklanmış karides: Søgne'deki bundan epey büyük (arşiv)"
+      },
+      "ilgili": [
+        "2026-12-27-sogne-rampestreker"
+      ],
+      "publisert": "2026-12-31T06:23:56+01:00",
+      "eklendi": "2026-12-31T12:28:17+01:00"
+    },
+    {
+      "id": "2026-12-31-dyrere-billigere",
+      "seksjon": "norge",
+      "tema": "okonomi",
+      "konular": [
+        "hak"
+      ],
+      "nynorsk": true,
+      "tittel_tr": "2027'de cebimiz: Ne ucuzluyor, ne pahalanıyor, neyi henüz kimse bilmiyor?",
+      "tittel_no": "Dette blir billigere og dyrere i 2027",
+      "tr": "NRK, yarın başlayan yılın günlük hayattaki hesabını çıkardı: yedi şey ucuzluyor, yedi şey pahalanıyor, yedisi de belirsiz. 29 Aralık'taki dosyamızda olmayanları öne aldık.\n\nUcuzlayanlar: Kreşin tavan ücreti yaza kadar aynı kalıyor, 1 Ağustos'ta düşüyor. Doktor ve tedavideki katkı payı ile frikort sınırı artmıyor. Malulen emekliler (uføretrygdede) mavi reçetede (blå resept) katkı payı ödemeyecek. Gençlere yeni bir vergi indirimi geliyor. 75 yaşını geçenlerin diş masrafının büyük kısmını yazdan itibaren devletin ödemesi planlanıyor, ama bunun için önce Stortinget'in yasayı değiştirmesi gerekiyor.\n\nPahalananlar: elektriğin taşıma ücreti (nettleie), birçok belediyede su ve kanalizasyon, feribotlar, alkol ve tütün. Çocuk parası (barnetrygd) ile kontantstøtte kesilmiyor ama artmıyor da; fiyatlar yükselince aynı para daha az şeye yetiyor.\n\nBelirsizler: Konut kredisi faizi için ilk işaret 21 Ocak'ta. Emekli ve malullük maaşındaki artış baharda belli olacak. Gıda fiyatlarını en çok etkileyen tarım anlaşması ise 1 Temmuz'da devreye giriyor.",
+      "bakgrunn": "Bu liste NRK'nin genel derlemesi. Tutarlar gelirinize, belediyenize ve ailenize göre değişir; kendi durumunuz için NAV, Skatteetaten, Helsenorge ve belediyenizin sayfasına bakmak gerekir. Norgespris'i sürdürmek isteyenlerin ocakta yeniden sipariş vermesi gerektiğini de daha önce yazmıştık.",
+      "no": "Noe blir billigere i 2027, og noe blir dyrere. Prisen for barnehage går ned 1. august. Egenandelen hos legen blir ikke høyere. Vann og avløp blir dyrere i mange kommuner. Barnetrygden er like høy som i 2026. Når prisene øker, får familiene litt mindre for pengene. Vi vet ennå ikke hva som skjer med renta og matprisene.",
+      "ord": [
+        {
+          "no": "egenandel (nyn. eigenandel)",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "katkı payı",
+          "setning": "I tillegg slepp uføretrygda å betale eigenandel på blå resept.",
+          "form": "eigenandel",
+          "setning_tr": "Ayrıca malulen emekliler mavi reçetede katkı payı ödemekten kurtuluyor."
+        },
+        {
+          "no": "avgjøre (nyn. avgjere)",
+          "klasse": "verb",
+          "tr": "karar vermek, belirlemek",
+          "setning": "Prisane i matbutikken blir ikkje avgjorde ved nyttår.",
+          "form": "avgjorde",
+          "setning_tr": "Marketteki fiyatlar yılbaşında belirlenmiyor."
+        },
+        {
+          "no": "avløp",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "kanalizasyon, atık su",
+          "setning": "Både vatn og avløp blir dyrare fleire stader fordi røyrnettet treng vedlikehald.",
+          "form": "avløp",
+          "setning_tr": "Boru şebekesi bakım istediği için birçok yerde hem su hem kanalizasyon pahalanıyor."
+        },
+        {
+          "no": "vedlikehold (nyn. vedlikehald)",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "bakım, onarım",
+          "setning": "Både vatn og avløp blir dyrare fleire stader fordi røyrnettet treng vedlikehald.",
+          "form": "vedlikehald",
+          "setning_tr": "Boru şebekesi bakım istediği için birçok yerde hem su hem kanalizasyon pahalanıyor."
+        }
+      ],
+      "kilde": {
+        "navn": "NRK",
+        "url": "https://www.nrk.no/artikkel/desse-endringane-slar-ut-i-lommeboka-di-i-2027-1536754",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "2027'de kreşin tavan ücreti ne zaman düşüyor?",
+        "svar": [
+          "1 Ocak",
+          "1 Nisan",
+          "1 Ağustos"
+        ],
+        "riktig": 2
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Rema_1000%2C_Sentrumskvartalet%2C_H%C3%B8nefoss_bru_1D%2C_H%C3%B8nefoss.jpg/960px-Rema_1000%2C_Sentrumskvartalet%2C_H%C3%B8nefoss_bru_1D%2C_H%C3%B8nefoss.jpg",
+        "kreditt": "Ssu",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Rema_1000,_Sentrumskvartalet,_H%C3%B8nefoss_bru_1D,_H%C3%B8nefoss.jpg",
+        "alt": "Rema 1000, Hønefoss"
+      },
+      "ilgili": [
+        "2026-12-29-endringer-2027",
+        "2026-12-23-norgespris",
+        "2026-12-31-hjelm-diesel-2027"
+      ],
+      "publisert": "2026-12-31T11:57:56+01:00",
+      "eklendi": "2026-12-31T12:28:17+01:00"
+    },
+    {
+      "id": "2026-12-31-legevakt-ki",
+      "seksjon": "norge",
+      "tema": "helse",
+      "tittel_tr": "Acil hattının telefonları kilitlendi, Oslo yapay zekâdan şüpheleniyor",
+      "tittel_no": "Legevakten får mange flere telefoner",
+      "tr": "Oslo, Bergen ve Trondheim'da legevakt telefonları susmuyor. Oslo'da son altı aydaki aramalar önceki yılların aynı aylarına göre yüzde 37'ye varan oranda arttı; Bergen'de artış ağustostan beri yüzde 30–45.\n\nKurala göre arayanların yüzde 80'i iki dakika içinde cevap almalı. Oslo'da bu oran ekim ve kasımda yüzde 16 ve 17'ye kadar indi. Binlerce arama cevapsız kaldı.\n\nOslo'nun sağlıktan sorumlu yöneticisi Oluf Ulseth, sağlık bakanına yazdığı mektupta yapay zekâyı işaret ediyor: Artış, arama motorlarının yapay zekâ cevapları göstermeye başladığı döneme denk geliyor. Bunun kanıtlanmadığını kendisi de yazıyor. NRK, Google'a hastalanınca nereyi araması gerektiğini sordu; cevapta 116 117 numarası dört kez geçti. Ulseth, personel bütçesini artırdıklarını ve birçok kişinin aile hekimine ulaşamadığı için aradığını da söylüyor.\n\nDevlet, Helsenorge'de kendi yapay zekâ hizmetini hazırlıyor. Aralarında Oslo'nun da olduğu birkaç belediyede internetten doktor denemesi de başladı.",
+      "bakgrunn": "116 117, bekleyemeyecek ama hayati tehlike taşımayan durumlar içindir; hayati tehlikede numara 113. Gündüz ilk adres aile hekimi (fastlege). Hangi numaranın ne zaman aranacağını 28 Aralık'taki haberimizde anlatmıştık.",
+      "no": "Mange flere ringer til legevakten i Oslo, Bergen og Trondheim. Folk må vente lenge, og noen får ikke svar. Oslo tror at kunstig intelligens kan være en av grunnene. Når folk spør om sykdom på nettet, får de ofte råd om å ringe legevakten. Men dette er ikke bevist. Mange ringer også fordi de ikke får tak i fastlegen.",
+      "ord": [
+        {
+          "no": "pågang",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "yoğun talep, akın",
+          "setning": "Bergen legevakt melder om 30 til 45 prosent større pågang på telefon siden august.",
+          "form": "pågang",
+          "setning_tr": "Bergen legevakt, ağustostan beri telefonda yüzde 30–45 daha fazla yoğunluk bildiriyor."
+        },
+        {
+          "no": "besvare",
+          "klasse": "verb",
+          "tr": "cevaplamak",
+          "setning": "Mange tusen anrop blir ikke besvart.",
+          "form": "besvart",
+          "setning_tr": "Binlerce arama cevaplanmıyor."
+        },
+        {
+          "no": "anrop",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "telefon araması",
+          "setning": "Mange tusen anrop blir ikke besvart.",
+          "form": "anrop",
+          "setning_tr": "Binlerce arama cevaplanmıyor."
+        },
+        {
+          "no": "henvendelse",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "başvuru, arayıp sorma",
+          "setning": "Det har vært en stor økning i henvendelser til legevakten gjennom året.",
+          "form": "henvendelser",
+          "setning_tr": "Yıl boyunca legevakta başvurularda büyük bir artış oldu."
+        }
+      ],
+      "kilde": {
+        "navn": "NRK",
+        "url": "https://www.nrk.no/artikkel/storbylegevaktene-blir-nedringt-ki-far-skylda-1536137",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Kurala göre legevaktı arayanların yüzde 80'i ne kadar sürede cevap almalı?",
+        "svar": [
+          "2 dakika",
+          "10 dakika",
+          "30 dakika"
+        ],
+        "riktig": 0
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Doctors_stethoscope_2.jpg/960px-Doctors_stethoscope_2.jpg",
+        "kreditt": "Stethoscopes",
+        "lisens": "CC BY-SA 3.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Doctors_stethoscope_2.jpg",
+        "alt": "Stetoskop"
+      },
+      "ilgili": [
+        "2026-12-28-legevakt-fastlege",
+        "2026-12-27-legevakt-ko",
+        "2026-12-30-fastlege-venteliste"
+      ],
+      "publisert": "2026-12-31T08:19:05+01:00",
+      "eklendi": "2026-12-31T12:28:17+01:00"
+    },
+    {
+      "id": "2026-12-31-sverige-skyting",
+      "seksjon": "verden",
+      "tema": "krim",
+      "tittel_tr": "İsveç'te silahlı cinayetler dört yılda 62'den 18'e indi",
+      "tittel_no": "Færre blir drept med skytevåpen i Sverige",
+      "tr": "İsveç'te 2022'de 62 kişi ateşli silahla öldürülmüştü. Bu yıl sayı 18. Yani haftada birden fazla cinayetten ayda bir buçuğa inildi. Silahlı olayların tamamı da 400'e yakınken 71'e düştü. Malmö Üniversitesi'nden kriminolog Manne Gerell, düşüşü çok şaşırtıcı bulduğunu söyledi.\n\nNRK'ye göre tek bir sebep yok. Birçok çete lideri yurt dışında yakalandı, polis bütçesi 2020 öncesine göre neredeyse ikiye katlandı. Polis, gençlerin sosyal medyada çetelere çekilmesini daha yakından izliyor; ailelerden ve okullardan gelen ihbarlar için de kaynak ayrıldı. Çetelerle bağlantılı suçların cezası bu yıl iki katına çıkarıldı.\n\nAğır suçlarda ceza yaşının 14'e indirilmesi ise tartışmalı. Etkisi henüz ölçülemedi; bazıları çetelerin bu kez daha küçük çocuklara yönelmesinden korkuyor.",
+      "bakgrunn": "«Svenske tilstander» (İsveç'teki durum), Norveç siyasetinde çete şiddeti ve göç tartışmalarında yıllardır kullanılan bir uyarı sözü. Yeni rakamlar bu tartışmayı da değiştirebilir.",
+      "no": "I 2022 ble 62 personer drept med skytevåpen i Sverige. I 2026 var tallet 18. Det er også mye færre skyteepisoder enn før. Politiet har fått mer penger, og flere gjengledere er tatt. Straffene er også strengere. Forskere sier at det er flere grunner til nedgangen.",
+      "ord": [
+        {
+          "no": "nedgang",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "düşüş, azalma",
+          "setning": "Men æren for nedgangen kan ikke bare tillegges den svenske regjeringen.",
+          "form": "nedgangen",
+          "setning_tr": "Ama düşüşün başarısı yalnızca İsveç hükümetine yazılamaz."
+        },
+        {
+          "no": "pågripe",
+          "klasse": "verb",
+          "tr": "yakalamak, gözaltına almak",
+          "setning": "En rekke gjengledere er pågrepet i utlandet.",
+          "form": "pågrepet",
+          "setning_tr": "Bir dizi çete lideri yurt dışında yakalandı."
+        },
+        {
+          "no": "sammensatt",
+          "klasse": "adj",
+          "tr": "çok yönlü, karmaşık",
+          "setning": "Årsakene er sammensatte.",
+          "form": "sammensatte",
+          "setning_tr": "Sebepler çok yönlü."
+        },
+        {
+          "no": "straff",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "ceza",
+          "setning": "Lovbrudd begått i tilknytning til kriminelle nettverk får nå dobbel straff.",
+          "form": "straff",
+          "setning_tr": "Suç şebekeleriyle bağlantılı işlenen suçlara artık iki kat ceza veriliyor."
+        }
+      ],
+      "kilde": {
+        "navn": "NRK",
+        "url": "https://www.nrk.no/artikkel/er-det-slutt-pa-svenske-tilstander-1537222",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "İsveç'te 2026'da ateşli silahla kaç kişi öldürüldü?",
+        "svar": [
+          "18",
+          "62",
+          "400"
+        ],
+        "riktig": 0
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/2018_Volvo_V90_CC_polis.jpg/960px-2018_Volvo_V90_CC_polis.jpg",
+        "kreditt": "Herranderssvensson",
+        "lisens": "CC BY-SA 3.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "side": "https://commons.wikimedia.org/wiki/File:2018_Volvo_V90_CC_polis.jpg",
+        "alt": "İki İsveç polis arabası (arşiv)"
+      },
+      "publisert": "2026-12-31T09:35:52+01:00",
+      "eklendi": "2026-12-31T12:28:17+01:00"
+    },
+    {
+      "id": "2026-12-31-erzurum-buss",
+      "seksjon": "verden",
+      "tema": "trafikk",
+      "tittel_tr": "Erzurum Tortum'da otobüs uçuruma yuvarlandı: 23 ölü, 25 yaralı",
+      "tittel_no": "23 døde i bussulykke i Tyrkia",
+      "tr": "Türkiye'nin kuzeydoğusunda, Erzurum'un Tortum ilçesinde dün gece bir yolcu otobüsü uçuruma yuvarlandı. İçişleri Bakanı Mustafa Çiftçi, 23 kişinin hayatını kaybettiğini, 25 kişinin yaralandığını açıkladı.\n\nOtobüs, Diyarbakır'dan Gürcistan'a giden yedi otobüslük bir konvoydaydı. Yerel basına göre sürücü buzlu yolda kontrolü kaybetti ve otobüs yaklaşık 50 metreden aşağı düştü.",
+      "bakgrunn": "Bilgiler NTB'nin bu sabahki haberine dayanıyor; sayılar değişebilir. Kazanın kesin sebebi hakkında resmî bir açıklama henüz görmedik.",
+      "no": "En buss kjørte utfor et stup i Erzurum i Tyrkia natt til torsdag. 23 mennesker døde, og 25 ble skadet. Bussen var på vei fra Diyarbakir til Georgia. Det var is på veien, og sjåføren mistet kontrollen.",
+      "ord": [
+        {
+          "no": "miste",
+          "klasse": "verb",
+          "tr": "kaybetmek",
+          "setning": "Dessverre har 23 mennesker mistet livet, og 25 andre er skadet, skriver innenriksminister Mustafa Ciftci på X.",
+          "form": "mistet",
+          "setning_tr": "İçişleri Bakanı Mustafa Çiftçi X'te «Ne yazık ki 23 kişi hayatını kaybetti, 25 kişi yaralandı» diye yazdı."
+        },
+        {
+          "no": "dessverre",
+          "klasse": "adv",
+          "tr": "ne yazık ki",
+          "setning": "Dessverre har 23 mennesker mistet livet, og 25 andre er skadet, skriver innenriksminister Mustafa Ciftci på X.",
+          "form": "Dessverre",
+          "setning_tr": "İçişleri Bakanı Mustafa Çiftçi X'te «Ne yazık ki 23 kişi hayatını kaybetti, 25 kişi yaralandı» diye yazdı."
+        },
+        {
+          "no": "ulykke",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "kaza",
+          "setning": "Ulykken skjedde i distriktet Tortum i provinsen Erzurum i det nordøstre Tyrkia natt til torsdag.",
+          "form": "Ulykken",
+          "setning_tr": "Kaza, perşembeye bağlayan gece Türkiye'nin kuzeydoğusunda, Erzurum'un Tortum ilçesinde oldu."
+        }
+      ],
+      "kilde": {
+        "navn": "NRK / NTB",
+        "url": "https://www.nrk.no/nyheter/over-20-dode-i-bussulykke-i-tyrkia-1.18099111",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Kazadaki otobüs hangi ülkeye gidiyordu?",
+        "svar": [
+          "İran",
+          "Gürcistan",
+          "Bulgaristan"
+        ],
+        "riktig": 1
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Tortum-center.jpg/960px-Tortum-center.jpg",
+        "kreditt": "Bertramz",
+        "lisens": "CC BY-SA 3.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Tortum-center.jpg",
+        "alt": "Tortum'un merkezi (arşiv)"
+      },
+      "publisert": "2026-12-31T06:59:58+01:00",
+      "eklendi": "2026-12-31T12:28:17+01:00"
+    },
+    {
+      "id": "2026-12-31-iran-usa",
+      "seksjon": "verden",
+      "tema": "krig",
+      "tittel_tr": "Trump'ın İran'a yeni saldırıyı tartıştığı yazıldı, Tahran: «Savaşa her zamankinden hazırız»",
+      "tittel_no": "Iran advarer USA mot nye angrep",
+      "tr": "New York Times ve Axios'a göre ABD Başkanı Donald Trump, İran'a yeni saldırı seçeneğini görüşmek için ulusal güvenlik danışmanlarını topladı. Adı açıklanmayan bir Amerikalı yetkiliye göre amaç, İran'ı müzakere masasına döndürmek. Trump henüz karar vermiş değil ve haber resmen doğrulanmadı.\n\nİran Dışişleri Bakanı Abbas Arakçi, ülkesinin savaşa her zamankinden daha hazır olduğunu söyledi ve ABD'yi ciddi bir görüşme girişiminde bulunmamakla suçladı. Petrol fiyatı bu sabah yüzde 5 yükseldi.\n\nİran ordusu son iki günde Hürmüz Boğazı'nda birkaç geminin mayına çarptığını da öne sürüyor. NRK'nin sorduğu Norveç Armatörler Birliği'ne ise bunu gösteren bir bilgi ulaşmadı; bölgedeki deniz trafiğini izleyen İngiliz merkezi de böyle bir saldırı bildirmedi.",
+      "bakgrunn": "Hürmüz Boğazı, dünyadaki petrol taşımacılığının en önemli geçitlerinden biri. Bu yüzden oradaki her gerginlik petrol fiyatına, oradan da pompadaki fiyata yansıyabiliyor.",
+      "no": "Amerikanske medier skriver at Trump vurderer nye angrep mot Iran. Han har ikke bestemt seg ennå. Irans utenriksminister sier at landet er klart for krig. Oljeprisen gikk opp 5 prosent torsdag. Iran sier også at skip er truffet av miner, men dette er ikke bekreftet.",
+      "ord": [
+        {
+          "no": "bestemme seg",
+          "klasse": "uttrykk",
+          "tr": "karar vermek",
+          "setning": "Ifølge kilden skal Trump ennå ikke ha bestemt seg.",
+          "form": "bestemt seg",
+          "setning_tr": "Kaynağa göre Trump henüz karar vermiş değil."
+        },
+        {
+          "no": "angrep",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "saldırı",
+          "setning": "I formiddag steg oljeprisene med 5 prosent av frykt for nye angrep.",
+          "form": "angrep",
+          "setning_tr": "Yeni saldırı korkusuyla petrol fiyatları bu sabah yüzde 5 yükseldi."
+        },
+        {
+          "no": "stige",
+          "klasse": "verb",
+          "tr": "yükselmek",
+          "setning": "I formiddag steg oljeprisene med 5 prosent av frykt for nye angrep.",
+          "form": "steg",
+          "setning_tr": "Yeni saldırı korkusuyla petrol fiyatları bu sabah yüzde 5 yükseldi."
+        },
+        {
+          "no": "foreløpig",
+          "klasse": "adv",
+          "tr": "şimdilik",
+          "setning": "Det er foreløpig ikke noe som tilsier at dette stemmer.",
+          "form": "foreløpig",
+          "setning_tr": "Bunun doğru olduğunu gösteren şimdilik bir şey yok."
+        }
+      ],
+      "kilde": {
+        "navn": "NRK",
+        "url": "https://www.nrk.no/artikkel/iran-advarer-usa-mer-klar-for-krig-enn-noensinne-1537298",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Yeni saldırı korkusuyla petrol fiyatı ne kadar arttı?",
+        "svar": [
+          "Yüzde 1",
+          "Yüzde 5",
+          "Yüzde 15"
+        ],
+        "riktig": 1
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/COP31_-_Abbas_Araghchi_03.jpg/960px-COP31_-_Abbas_Araghchi_03.jpg",
+        "kreditt": "Xuthoria",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:COP31_-_Abbas_Araghchi_03.jpg",
+        "alt": "İran Dışişleri Bakanı Abbas Arakçi, COP31 toplantısında (arşiv)"
+      },
+      "publisert": "2026-12-31T10:11:45+01:00",
+      "eklendi": "2026-12-31T12:28:17+01:00"
     }
   ]
 }

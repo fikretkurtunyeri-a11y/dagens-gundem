@@ -1,6 +1,193 @@
 {
- "oppdatert": "2026-12-31T06:37:45+01:00",
+ "oppdatert": "2026-12-31T12:28:17+01:00",
  "haberler": [
+  {
+   "id": "2026-12-31-parkering-kristiansand",
+   "seksjon": "agder",
+   "tema": "trafikk",
+   "tittel_tr": "Kristiansand'da yol kenarına park etmek yine zamlanıyor: Dört yılda neredeyse yüzde 50",
+   "tittel_no": "Dyrere å parkere i Kristiansand",
+   "publisert": "2026-12-31T12:05:23+01:00",
+   "eklendi": "2026-12-31T12:28:17+01:00",
+   "dato": "2026-12-31",
+   "abonnement": true,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Parkeringsautomat_ved_fjord.jpg/960px-Parkeringsautomat_ved_fjord.jpg",
+    "kreditt": "Bjørn Erik Pedersen",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Parkeringsautomat_ved_fjord.jpg",
+    "alt": "Norveç'te deniz kenarında bir park otomatı (arşiv)"
+   },
+   "yer": [
+    "kristiansand"
+   ],
+   "ilgili": [
+    "2026-12-30-parkeringsbot"
+   ]
+  },
+  {
+   "id": "2026-12-31-dyrere-billigere",
+   "seksjon": "norge",
+   "tema": "okonomi",
+   "tittel_tr": "2027'de cebimiz: Ne ucuzluyor, ne pahalanıyor, neyi henüz kimse bilmiyor?",
+   "tittel_no": "Dette blir billigere og dyrere i 2027",
+   "publisert": "2026-12-31T11:57:56+01:00",
+   "eklendi": "2026-12-31T12:28:17+01:00",
+   "dato": "2026-12-31",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Rema_1000%2C_Sentrumskvartalet%2C_H%C3%B8nefoss_bru_1D%2C_H%C3%B8nefoss.jpg/960px-Rema_1000%2C_Sentrumskvartalet%2C_H%C3%B8nefoss_bru_1D%2C_H%C3%B8nefoss.jpg",
+    "kreditt": "Ssu",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Rema_1000,_Sentrumskvartalet,_H%C3%B8nefoss_bru_1D,_H%C3%B8nefoss.jpg",
+    "alt": "Rema 1000, Hønefoss"
+   },
+   "konular": [
+    "hak"
+   ],
+   "ilgili": [
+    "2026-12-29-endringer-2027",
+    "2026-12-23-norgespris",
+    "2026-12-31-hjelm-diesel-2027"
+   ]
+  },
+  {
+   "id": "2026-12-31-hund-bomberom",
+   "seksjon": "agder",
+   "tema": "natur",
+   "tittel_tr": "Bu gece köpeğine bir «sığınak» kur: Lillesandlı eğitmenden havai fişek tavsiyeleri",
+   "tittel_no": "Slik får hunden en tryggere nyttårsaften",
+   "publisert": "2026-12-31T10:44:49+01:00",
+   "eklendi": "2026-12-31T12:28:17+01:00",
+   "dato": "2026-12-31",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Ali_the_pup.jpg",
+    "kreditt": "Madisonminis",
+    "lisens": "CC BY-SA 3.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Ali_the_pup.jpg",
+    "alt": "Koltuğun kenarında uyuklayan bir köpek (arşiv)"
+   },
+   "yer": [
+    "lillesand"
+   ],
+   "ilgili": [
+    "2026-12-30-hunder-flyplasshotell",
+    "2026-12-29-oyelege-fyrverkeri"
+   ]
+  },
+  {
+   "id": "2026-12-31-iran-usa",
+   "seksjon": "verden",
+   "tema": "krig",
+   "tittel_tr": "Trump'ın İran'a yeni saldırıyı tartıştığı yazıldı, Tahran: «Savaşa her zamankinden hazırız»",
+   "tittel_no": "Iran advarer USA mot nye angrep",
+   "publisert": "2026-12-31T10:11:45+01:00",
+   "eklendi": "2026-12-31T12:28:17+01:00",
+   "dato": "2026-12-31",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/COP31_-_Abbas_Araghchi_03.jpg/960px-COP31_-_Abbas_Araghchi_03.jpg",
+    "kreditt": "Xuthoria",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:COP31_-_Abbas_Araghchi_03.jpg",
+    "alt": "İran Dışişleri Bakanı Abbas Arakçi, COP31 toplantısında (arşiv)"
+   }
+  },
+  {
+   "id": "2026-12-31-sverige-skyting",
+   "seksjon": "verden",
+   "tema": "krim",
+   "tittel_tr": "İsveç'te silahlı cinayetler dört yılda 62'den 18'e indi",
+   "tittel_no": "Færre blir drept med skytevåpen i Sverige",
+   "publisert": "2026-12-31T09:35:52+01:00",
+   "eklendi": "2026-12-31T12:28:17+01:00",
+   "dato": "2026-12-31",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/2018_Volvo_V90_CC_polis.jpg/960px-2018_Volvo_V90_CC_polis.jpg",
+    "kreditt": "Herranderssvensson",
+    "lisens": "CC BY-SA 3.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "side": "https://commons.wikimedia.org/wiki/File:2018_Volvo_V90_CC_polis.jpg",
+    "alt": "İki İsveç polis arabası (arşiv)"
+   }
+  },
+  {
+   "id": "2026-12-31-legevakt-ki",
+   "seksjon": "norge",
+   "tema": "helse",
+   "tittel_tr": "Acil hattının telefonları kilitlendi, Oslo yapay zekâdan şüpheleniyor",
+   "tittel_no": "Legevakten får mange flere telefoner",
+   "publisert": "2026-12-31T08:19:05+01:00",
+   "eklendi": "2026-12-31T12:28:17+01:00",
+   "dato": "2026-12-31",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Doctors_stethoscope_2.jpg/960px-Doctors_stethoscope_2.jpg",
+    "kreditt": "Stethoscopes",
+    "lisens": "CC BY-SA 3.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Doctors_stethoscope_2.jpg",
+    "alt": "Stetoskop"
+   },
+   "ilgili": [
+    "2026-12-28-legevakt-fastlege",
+    "2026-12-27-legevakt-ko",
+    "2026-12-30-fastlege-venteliste"
+   ]
+  },
+  {
+   "id": "2026-12-31-erzurum-buss",
+   "seksjon": "verden",
+   "tema": "trafikk",
+   "tittel_tr": "Erzurum Tortum'da otobüs uçuruma yuvarlandı: 23 ölü, 25 yaralı",
+   "tittel_no": "23 døde i bussulykke i Tyrkia",
+   "publisert": "2026-12-31T06:59:58+01:00",
+   "eklendi": "2026-12-31T12:28:17+01:00",
+   "dato": "2026-12-31",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Tortum-center.jpg/960px-Tortum-center.jpg",
+    "kreditt": "Bertramz",
+    "lisens": "CC BY-SA 3.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Tortum-center.jpg",
+    "alt": "Tortum'un merkezi (arşiv)"
+   }
+  },
+  {
+   "id": "2026-12-31-sogne-reke",
+   "seksjon": "agder",
+   "tema": "kultur",
+   "tittel_tr": "Søgne'de tepede dev pembe bir karides belirdi: Şaka geleneği bu yıl da tuttu",
+   "tittel_no": "En stor, rosa reke på fjellet i Søgne",
+   "publisert": "2026-12-31T06:23:56+01:00",
+   "eklendi": "2026-12-31T12:28:17+01:00",
+   "dato": "2026-12-31",
+   "abonnement": true,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Pandalus_borealis.jpg/960px-Pandalus_borealis.jpg",
+    "kreditt": "Dezidor",
+    "lisens": "CC BY 3.0",
+    "lisens_url": "https://creativecommons.org/licenses/by/3.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Pandalus_borealis.jpg",
+    "alt": "Bir tencere ayıklanmış karides: Søgne'deki bundan epey büyük (arşiv)"
+   },
+   "yer": [
+    "kristiansand"
+   ],
+   "konular": [
+    "eglence"
+   ],
+   "ilgili": [
+    "2026-12-27-sogne-rampestreker"
+   ]
+  },
   {
    "id": "2026-12-31-tannlegevakt",
    "seksjon": "agder",
@@ -161,6 +348,7 @@
     "side": "https://commons.wikimedia.org/wiki/File:Earth_Hour_2010_(4468419282).jpg",
     "alt": "Mum ışığında bir masa"
    },
+   "oppdatert": "12:28",
    "ilgili": [
     "2026-12-30-kyiv-natt",
     "2026-12-30-fangeutveksling",
