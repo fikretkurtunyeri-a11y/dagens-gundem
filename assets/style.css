@@ -769,8 +769,8 @@ details.bg{padding-bottom:1px}
 .kabuk{flex:1;min-height:0;overflow:hidden auto;scroll-behavior:smooth;scroll-padding-top:calc(60px + var(--ust))}
 .kabuklu .tepe,.kabuklu .toast,.kabuklu .basa,.kabuklu .yeni{position:absolute}
 @media (max-width:759px){
-  .kabuklu .menu{position:relative;flex:none}
-  .kabuklu .fbar,.kabuklu .klavye{bottom:0}
+  .kabuklu .menu{position:absolute} /* içeriğin üstünde durur ki gizlenince yeri boş kalmasın; gövde kaymadığı için yerinden oynamaz */
+  .kabuk::after{content:"";display:block;height:calc(70px + var(--alt))}
 }
 @media (prefers-reduced-motion:reduce){.kabuk{scroll-behavior:auto}}
 
@@ -867,3 +867,15 @@ details.bg{padding-bottom:1px}
 .alm .quiz-box{max-width:none}
 .alm-cevap p{margin:14px 0;font-size:16.5px;line-height:1.55}
 @media (min-width:640px){.alm-kartlar{grid-template-columns:1fr 1fr}.alm-veda{grid-template-columns:1fr 1fr}}
+
+/* telefonda okurken menüler çekilir (app.js menuGizle / menuGoster) */
+@media (max-width:759px){
+  .menu,.chips,.prat-git,.geribar{transition:transform .25s ease}
+  .basa{transition:opacity .2s,transform .25s,visibility .2s}
+  .yeni,.ekle{transition:transform .25s ease}
+  .menusuz .menu{transform:translateY(calc(100% + 20px))}
+  .menusuz :is(.chips,.prat-git,.geribar){transform:translateY(calc(-100% - var(--ust)))}
+  .menusuz .basa.show,.menusuz .ekle{transform:translateY(54px)}
+  .menusuz .yeni{transform:translate(-50%,-50px)}
+}
+@media (max-width:759px) and (prefers-reduced-motion:reduce){.menu,.chips,.prat-git,.geribar,.basa,.yeni,.ekle{transition:none}}
