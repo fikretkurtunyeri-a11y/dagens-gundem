@@ -1,6 +1,191 @@
 {
- "oppdatert": "2026-12-31T12:28:17+01:00",
+ "oppdatert": "2026-12-31T18:51:07+01:00",
  "haberler": [
+  {
+   "id": "2026-12-31-norge-osse",
+   "seksjon": "norge",
+   "tema": "politikk",
+   "tittel_tr": "Rusya ile Ukrayna'nın aynı masada oturduğu örgütü yarından itibaren Norveç yönetiyor",
+   "tittel_no": "Norge skal lede OSSE i 2027",
+   "publisert": "2026-12-31T17:08:38+01:00",
+   "eklendi": "2026-12-31T18:51:07+01:00",
+   "dato": "2026-12-31",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/OSCE_Hofburg_Wien_2013.jpg/960px-OSCE_Hofburg_Wien_2013.jpg",
+    "kreditt": "Manfred Werner (Tsui)",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:OSCE_Hofburg_Wien_2013.jpg",
+    "alt": "AGİT'in Viyana'daki binasında tabelası (arşiv, 2013)"
+   }
+  },
+  {
+   "id": "2026-12-31-sondeled-juletrefest",
+   "seksjon": "agder",
+   "tema": "jul",
+   "tittel_tr": "Søndeled'de Noel şenliği doldu taştı, çocukların tek şikâyeti: Dans kısa sürdü",
+   "tittel_no": "Fullt hus på juletrefest i Søndeled",
+   "publisert": "2026-12-31T17:00:00+01:00",
+   "eklendi": "2026-12-31T18:51:07+01:00",
+   "dato": "2026-12-31",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Ris%C3%B8r_S%C3%B8ndeled_kirke_a.JPG/960px-Ris%C3%B8r_S%C3%B8ndeled_kirke_a.JPG",
+    "kreditt": "Krg",
+    "lisens": "CC BY-SA 3.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Ris%C3%B8r_S%C3%B8ndeled_kirke_a.JPG",
+    "alt": "Risør'e bağlı Søndeled'deki kilise (arşiv)"
+   },
+   "yer": [
+    "risor"
+   ],
+   "konular": [
+    "eglence"
+   ],
+   "ilgili": [
+    "2026-12-31-sondeled-musikkorps"
+   ]
+  },
+  {
+   "id": "2026-12-31-taxi-nyttar",
+   "seksjon": "norge",
+   "tema": "trafikk",
+   "tittel_tr": "Bu gece taksi arayacaklara: Adresini bil, yerinden kıpırdama",
+   "tittel_no": "Slik får du taxi på nyttårsnatten",
+   "publisert": "2026-12-31T15:23:20+01:00",
+   "eklendi": "2026-12-31T18:51:07+01:00",
+   "dato": "2026-12-31",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Mercedes-Benz_E-Class_facelift_taxicab_%28Vogts_gate_52_%28cropped%29%29.jpg/960px-Mercedes-Benz_E-Class_facelift_taxicab_%28Vogts_gate_52_%28cropped%29%29.jpg",
+    "kreditt": "Jan-Tore Egge",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_E-Class_facelift_taxicab_(Vogts_gate_52_(cropped)).jpg",
+    "alt": "Oslo'da bir taksi (arşiv)"
+   },
+   "ilgili": [
+    "2026-12-30-sno-nyttarsaften"
+   ]
+  },
+  {
+   "id": "2026-12-31-kharkiv-vapenhvile",
+   "seksjon": "verden",
+   "tema": "krig",
+   "tittel_tr": "Yılbaşı ateşkesi sürerken Harkiv'e saldırı: Bir çocuğun öldüğü bildirildi",
+   "tittel_no": "Barn skal være drept i Kharkiv under våpenhvilen",
+   "publisert": "2026-12-31T14:34:19+01:00",
+   "eklendi": "2026-12-31T18:51:07+01:00",
+   "dato": "2026-12-31",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Hromadianska_Str_11-13_2024_-_01.jpg/960px-Hromadianska_Str_11-13_2024_-_01.jpg",
+    "kreditt": "Serhii Bobok",
+    "lisens": "CC BY 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Hromadianska_Str_11-13_2024_-_01.jpg",
+    "alt": "Harkiv'de bir sokak (arşiv, 2024)"
+   },
+   "ilgili": [
+    "2026-12-31-ukraina-vapenhvile",
+    "2026-12-30-fangeutveksling"
+   ]
+  },
+  {
+   "id": "2026-12-31-manndalen-nissetog",
+   "seksjon": "norge",
+   "tema": "kultur",
+   "tittel_tr": "Yılbaşında süslenmek yok: Manndalen'de herkes elinden geldiğince korkunç olmaya çalışıyor",
+   "tittel_no": "I Manndalen skremmer de bort onde ånder på nyttårsaften",
+   "publisert": "2026-12-31T14:33:36+01:00",
+   "eklendi": "2026-12-31T18:51:07+01:00",
+   "dato": "2026-12-31",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Bryggen_i_Manndalen%2C_1953_-_Norsk_folkemuseum_-_NF.05058-003.jpg/960px-Bryggen_i_Manndalen%2C_1953_-_Norsk_folkemuseum_-_NF.05058-003.jpg",
+    "kreditt": "Asbjørn Nesheim",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Bryggen_i_Manndalen,_1953_-_Norsk_folkemuseum_-_NF.05058-003.jpg",
+    "alt": "Manndalen'de iskele, 1953 (arşiv)"
+   },
+   "konular": [
+    "eglence"
+   ]
+  },
+  {
+   "id": "2026-12-31-cuba-arendal",
+   "seksjon": "agder",
+   "tema": "krig",
+   "tittel_tr": "Arendallı balıkçı, bombalardan birkaç saat önce Küba'dan çıktı",
+   "tittel_no": "Fisker fra Arendal kom ut av Cuba rett før angrepet",
+   "publisert": "2026-12-31T14:25:29+01:00",
+   "eklendi": "2026-12-31T18:51:07+01:00",
+   "dato": "2026-12-31",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Havana_%28Cuba%2C_February_2023%29_-_14.jpg/960px-Havana_%28Cuba%2C_February_2023%29_-_14.jpg",
+    "kreditt": "Bruno Rijsman",
+    "lisens": "CC BY-SA 2.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Havana_(Cuba,_February_2023)_-_14.jpg",
+    "alt": "Havana'da bir meydanda bisikletli biri (arşiv, 2023)"
+   },
+   "yer": [
+    "arendal"
+   ],
+   "ilgili": [
+    "2026-12-29-guterres-cuba",
+    "2026-12-28-cuba-bryter-usa"
+   ]
+  },
+  {
+   "id": "2026-12-31-sno-agder-kveld",
+   "seksjon": "agder",
+   "tema": "vaer",
+   "tittel_tr": "Kar uyarısı genişledi: Agder'de yarın sabah 09.00'a kadar dikkat",
+   "tittel_no": "Mer snø i Agder på nyttårsaften",
+   "publisert": "2026-12-31T12:40:21+01:00",
+   "eklendi": "2026-12-31T18:51:07+01:00",
+   "dato": "2026-12-31",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Froland_IMG_1900_lille_homedal.JPG/960px-Froland_IMG_1900_lille_homedal.JPG",
+    "kreditt": "Bjoertvedt",
+    "lisens": "CC BY-SA 3.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Froland_IMG_1900_lille_homedal.JPG",
+    "alt": "Froland kışın"
+   },
+   "yer": [
+    "agder",
+    "grimstad"
+   ],
+   "ilgili": [
+    "2026-12-30-sno-nyttarsaften"
+   ]
+  },
+  {
+   "id": "2026-12-31-kashmir-skred",
+   "seksjon": "verden",
+   "tema": "natur",
+   "tittel_tr": "Keşmir'de çığ bir köyü yuttu: En az 65 ölü",
+   "tittel_no": "Snøskred tok en hel landsby i Kashmir",
+   "publisert": "2026-12-31T11:52:52+01:00",
+   "eklendi": "2026-12-31T18:51:07+01:00",
+   "dato": "2026-12-31",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Habba_Khatoon.jpg/960px-Habba_Khatoon.jpg",
+    "kreditt": "Zahid samoon",
+    "lisens": "CC BY 3.0",
+    "lisens_url": "https://creativecommons.org/licenses/by/3.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Habba_Khatoon.jpg",
+    "alt": "Keşmir'deki Gurez Vadisi, yazın (arşiv)"
+   }
+  },
   {
    "id": "2026-12-31-parkering-kristiansand",
    "seksjon": "agder",

@@ -1,7 +1,7 @@
 {
   "dato": "2026-12-31",
   "nummer": 11,
-  "oppdatert": "2026-12-31T12:28:17+01:00",
+  "oppdatert": "2026-12-31T18:51:07+01:00",
   "leder_tr": "Yılın son günü: Bu akşam 19.30'da Kral Haakon'un ilk yılbaşı konuşması var. Agder'de ise hafta sonu nöbetçi diş hekimliği kapanıyor; nereye gidileceğini günün dosyasında anlattık.",
   "leder_no": "Årets siste dag: Kong Haakon holder sin første nyttårstale i kveld. I Agder stenger den offentlige tannlegevakten.",
   "prat": [
@@ -1939,6 +1939,581 @@
       },
       "publisert": "2026-12-31T10:11:45+01:00",
       "eklendi": "2026-12-31T12:28:17+01:00"
+    },
+    {
+      "id": "2026-12-31-sno-agder-kveld",
+      "seksjon": "agder",
+      "tema": "vaer",
+      "yer": [
+        "agder",
+        "grimstad"
+      ],
+      "tittel_tr": "Kar uyarısı genişledi: Agder'de yarın sabah 09.00'a kadar dikkat",
+      "tittel_no": "Mer snø i Agder på nyttårsaften",
+      "tr": "Agder'in bazı kesimleri ve Østlandet için sarı kar uyarısı var. Yr'e göre perşembe günü ve cumanın ilk saatlerinde 10–20 santim kar bekleniyor. Uyarı 1 Ocak cuma sabahı 09.00'a kadar geçerli. En çok karın tam nereye yağacağı henüz belli değil.\n\nGrimstad'ın iç kesimleri de sonradan uyarıya eklendi. Kıyıda ise kardan çok sulu kar, belki yağmur olacak. Evje'nin doğusunda, Undeland'daki 42 numaralı yolda bugün epey kar vardı.\n\nBu gece kutlamadan dönecekler için tavsiye şu: Yola fazladan zaman ayırın, doğru lastik kullanın, hızı yola göre ayarlayın. Uçaklar ve toplu taşıma da gecikebilir. Yolların son durumu vegvesen.no/trafikk adresinde.",
+      "bakgrunn": "Sarı uyarı (gult farevarsel) üç basamaklı ölçeğin en altıdır; üstünde turuncu ve kırmızı var. Sarı, «tehlikeli hava» değil, «yerel sorunlar çıkabilir, planını buna göre yap» demek.",
+      "no": "Det er sendt ut gult farevarsel for snø i deler av Agder. Det kan komme 10 til 20 centimeter snø. Ved kysten blir det mer sludd og kanskje regn. Varselet gjelder til klokken 09.00 fredag 1. januar. Det kan bli glatt på veiene, så du bør beregne ekstra tid. Husk riktige dekk, og kjør etter forholdene.",
+      "ord": [
+        {
+          "no": "farevarsel",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "tehlike uyarısı",
+          "setning": "Torsdag har meteorologene utvidet et gult farevarsel for snø slik at det nå også gjelder for indre deler av Grimstad kommune.",
+          "form": "farevarsel",
+          "setning_tr": "Meteorologlar perşembe günü sarı kar uyarısını genişletti; uyarı artık Grimstad belediyesinin iç kesimleri için de geçerli."
+        },
+        {
+          "no": "beregne",
+          "klasse": "verb",
+          "tr": "hesaba katmak, (zaman) ayırmak",
+          "setning": "Beregn ekstra tid til transport og kjøring.",
+          "form": "Beregn",
+          "setning_tr": "Ulaşım ve sürüş için fazladan zaman ayırın."
+        },
+        {
+          "no": "kjøreforhold",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "yol/sürüş koşulları",
+          "setning": "Snøværet er ventet å gi lokalt vanskelige kjøreforhold.",
+          "form": "kjøreforhold",
+          "setning_tr": "Karlı havanın yer yer zor sürüş koşulları yaratması bekleniyor."
+        },
+        {
+          "no": "usikker",
+          "klasse": "adj",
+          "tr": "belirsiz, kesin olmayan",
+          "setning": "Det er fortsatt usikkert hvor de største snømengdene kommer, står det.",
+          "form": "usikkert",
+          "setning_tr": "En çok karın nereye yağacağı hâlâ belirsiz, deniyor."
+        }
+      ],
+      "kilde": {
+        "navn": "Grimstad Adressetidende",
+        "url": "https://www.gat.no/nyheter/n/PvyKgJ/utvider-farevarsel-for-snoe",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Agder için sarı kar uyarısı ne zamana kadar geçerli?",
+        "svar": [
+          "31 Aralık gece yarısına kadar",
+          "1 Ocak 09.00'a kadar",
+          "3 Ocak akşamına kadar"
+        ],
+        "riktig": 1
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Froland_IMG_1900_lille_homedal.JPG/960px-Froland_IMG_1900_lille_homedal.JPG",
+        "kreditt": "Bjoertvedt",
+        "lisens": "CC BY-SA 3.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Froland_IMG_1900_lille_homedal.JPG",
+        "alt": "Froland kışın"
+      },
+      "ilgili": [
+        "2026-12-30-sno-nyttarsaften"
+      ],
+      "publisert": "2026-12-31T12:40:21+01:00",
+      "eklendi": "2026-12-31T18:51:07+01:00"
+    },
+    {
+      "id": "2026-12-31-cuba-arendal",
+      "seksjon": "agder",
+      "tema": "krig",
+      "yer": [
+        "arendal"
+      ],
+      "tittel_tr": "Arendallı balıkçı, bombalardan birkaç saat önce Küba'dan çıktı",
+      "tittel_no": "Fisker fra Arendal kom ut av Cuba rett før angrepet",
+      "tr": "Arendallı balıkçı Atle Nilsen, ABD pazartesi günü Küba'yı bombalamadan yalnızca birkaç saat önce uçakla adadan ayrıldı. NRK'ye «Söylentiler dolaşıyordu ama kimse gerçekten olacağına inanmıyordu» dedi.\n\nNilsen adaya 50'den fazla kez gitti. «Sykler til Cuba» (Küba'ya bisiklet) adlı yardım projesi yaklaşık 30 yılda 11.000'den fazla bisiklet dağıttı. Kendisi de Havana'nın 25 kilometre batısında, askerî bir tesisin yakınında kalıyor; orada birkaç fazladan polis kontrolü dışında bir hareketlilik görmediğini söylüyor.\n\nAnlattığı ülke yavaş yavaş çöküyor: Elektrik mazotla çalışan jeneratörlere bağlı, mazot ise bir yıl önce Venezuela'dan gelen destek kesildiğinden beri çok az. Nilsen saldırıyı «tamamen saçma» buluyor; ona göre yönetim değişecekse bunda Küba halkının kendisi yer almalı. En büyük trajedi olarak da ülkeyi terk eden gençleri görüyor.",
+      "bakgrunn": "ABD ile Küba arasındaki gerginlik 1959 devriminden beri sürüyor. ABD 28 Aralık pazartesi günü adayı bombaladı, Küba da diplomatik ilişkileri kesti. BM Genel Sekreteri saldırıyı uluslararası hukuka aykırı buldu. Bu haberdeki değerlendirmeler Nilsen'in kendi görüşleri.",
+      "no": "Atle Nilsen er fisker og kommer fra Arendal. Han reiste fra Cuba bare noen timer før USA bombet øya. Han har vært der mer enn 50 ganger. Prosjektet hans har delt ut over 11.000 sykler på Cuba. Nilsen sier at landet mangler strøm og diesel. Han synes angrepet er helt absurd. Han er også trist fordi mange unge har reist fra landet.",
+      "ord": [
+        {
+          "no": "rykte",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "söylenti",
+          "setning": "– Ryktene gikk, men det var ingen som trodde det ville skje, sier fisker Atle Nilsen fra Arendal.",
+          "form": "Ryktene",
+          "setning_tr": "«Söylentiler dolaşıyordu ama kimse bunun olacağına inanmıyordu» diyor Arendallı balıkçı Atle Nilsen."
+        },
+        {
+          "no": "utgjøre",
+          "klasse": "verb",
+          "tr": "oluşturmak, teşkil etmek",
+          "setning": "Det er helt utenkelig at den lille, fattige øystaten utgjør noen trussel for USA.",
+          "form": "utgjør",
+          "setning_tr": "Bu küçük, yoksul ada devletinin ABD için bir tehdit oluşturması kesinlikle düşünülemez."
+        },
+        {
+          "no": "trussel",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "tehdit",
+          "setning": "Det er helt utenkelig at den lille, fattige øystaten utgjør noen trussel for USA.",
+          "form": "trussel",
+          "setning_tr": "Bu küçük, yoksul ada devletinin ABD için bir tehdit oluşturması kesinlikle düşünülemez."
+        },
+        {
+          "no": "forsvinne",
+          "klasse": "verb",
+          "tr": "kaybolmak, yok olmak",
+          "setning": "Når dieselen forsvinner så stopper samfunnet helt opp.",
+          "form": "forsvinner",
+          "setning_tr": "Mazot yok olunca toplum tamamen duruyor."
+        }
+      ],
+      "kilde": {
+        "navn": "NRK Agder",
+        "url": "https://www.nrk.no/artikkel/tok-siste-fly-ut-for-angrepet-ryktene-gikk-1537272",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Atle Nilsen'in projesi Küba'da ne dağıttı?",
+        "svar": [
+          "Balık ağı",
+          "Bisiklet",
+          "Güneş paneli"
+        ],
+        "riktig": 1
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Havana_%28Cuba%2C_February_2023%29_-_14.jpg/960px-Havana_%28Cuba%2C_February_2023%29_-_14.jpg",
+        "kreditt": "Bruno Rijsman",
+        "lisens": "CC BY-SA 2.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Havana_(Cuba,_February_2023)_-_14.jpg",
+        "alt": "Havana'da bir meydanda bisikletli biri (arşiv, 2023)"
+      },
+      "ilgili": [
+        "2026-12-29-guterres-cuba",
+        "2026-12-28-cuba-bryter-usa"
+      ],
+      "publisert": "2026-12-31T14:25:29+01:00",
+      "eklendi": "2026-12-31T18:51:07+01:00"
+    },
+    {
+      "id": "2026-12-31-sondeled-juletrefest",
+      "seksjon": "agder",
+      "tema": "jul",
+      "yer": [
+        "risor"
+      ],
+      "konular": [
+        "eglence"
+      ],
+      "tittel_tr": "Søndeled'de Noel şenliği doldu taştı, çocukların tek şikâyeti: Dans kısa sürdü",
+      "tittel_no": "Fullt hus på juletrefest i Søndeled",
+      "tr": "Düzenleyenler salonun yarı boş kalmasından korkuyordu. Salı akşamı Søndeled'deki cemaat evinde ise tek boş sandalye kalmadı. Pandemiden sonra insanları bu tür buluşmalara çekmek zorlaşmış, geçen yıl şenlik hiç yapılamamıştı.\n\nProgram klasikti: birlikte şarkı, sosisli ve dondurma, sonra iki halka hâlinde Noel ağacının çevresinde dönme. Üç şarkıdan sonra durulunca en küçükler hayal kırıklığına uğradı. Çekilişin büyük ödülü tepeleme dolu bir meyve sepetiydi; sonunda Noel Baba da çıkageldi.\n\n11 yaşındaki Helene ile 12 yaşındaki Theodor'a sorarsanız Noel paskalyaya kadar sürebilir. Düzenleyenler şimdiden kararını verdi: Seneye yine yapılacak.",
+      "bakgrunn": "Juletrefest, Noel ile yılbaşı arasındaki günlerde (romjul) ya da ocak başında yapılan eski bir Norveç geleneği. Çocuklar el ele tutuşup ağacın çevresinde şarkı söyleyerek döner; buna «å gå rundt juletreet» denir.",
+      "no": "Tirsdag var det juletrefest på Søndeled. Mange barn og voksne kom, og alle stolene var i bruk. Først sang de sammen, og så spiste de pølser og is. Etterpå gikk de rundt juletreet. De minste barna ville gjerne synge flere sanger. Til slutt kom nissen. Neste år blir det fest igjen.",
+      "ord": [
+        {
+          "no": "juletrefest",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "Noel ağacı şenliği",
+          "setning": "Tirsdag kveld kveld var det juletrefest på menighetshuset på Søndeled, og salen var fylt til randen av forventningsfulle barn.",
+          "form": "juletrefest",
+          "setning_tr": "Salı akşamı Søndeled'deki cemaat evinde Noel ağacı şenliği vardı ve salon heyecanlı çocuklarla ağzına kadar doluydu."
+        },
+        {
+          "no": "samle",
+          "klasse": "verb",
+          "tr": "toplamak, bir araya getirmek",
+          "setning": "– Det er så fint å samle storfamilien her, legger hun til.",
+          "form": "samle",
+          "setning_tr": "«Geniş aileyi burada bir araya getirmek çok güzel» diye ekliyor."
+        },
+        {
+          "no": "hovedpremie",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "büyük ödül",
+          "setning": "Senere var det åresalg med flotte premier, der en stor og overfylt fruktkurv var hovedpremien.",
+          "form": "hovedpremien",
+          "setning_tr": "Sonra güzel ödüllü bir çekiliş vardı; büyük ödül, tepeleme dolu kocaman bir meyve sepetiydi."
+        },
+        {
+          "no": "dukke opp",
+          "klasse": "uttrykk",
+          "tr": "çıkagelmek, ortaya çıkmak",
+          "setning": "Før avslutningen dukket nissen plutselig opp, og det var prikken over i-en for de yngste.",
+          "form": "dukket",
+          "setning_tr": "Bitmeden önce Noel Baba birden çıkageldi; bu da en küçükler için işin tuzu biberi oldu."
+        }
+      ],
+      "kilde": {
+        "navn": "Aust Agder Blad",
+        "url": "https://www.austagderblad.no/fullt-hus-og-endelig-kom-nissen-pa-besok/s/80-6-24259",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Søndeled'deki çekilişin büyük ödülü neydi?",
+        "svar": [
+          "Bir meyve sepeti",
+          "Bir çift kayak",
+          "Bir Noel ağacı"
+        ],
+        "riktig": 0
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Ris%C3%B8r_S%C3%B8ndeled_kirke_a.JPG/960px-Ris%C3%B8r_S%C3%B8ndeled_kirke_a.JPG",
+        "kreditt": "Krg",
+        "lisens": "CC BY-SA 3.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Ris%C3%B8r_S%C3%B8ndeled_kirke_a.JPG",
+        "alt": "Risør'e bağlı Søndeled'deki kilise (arşiv)"
+      },
+      "ilgili": [
+        "2026-12-31-sondeled-musikkorps"
+      ],
+      "publisert": "2026-12-31T17:00:00+01:00",
+      "eklendi": "2026-12-31T18:51:07+01:00"
+    },
+    {
+      "id": "2026-12-31-taxi-nyttar",
+      "seksjon": "norge",
+      "tema": "trafikk",
+      "tittel_tr": "Bu gece taksi arayacaklara: Adresini bil, yerinden kıpırdama",
+      "tittel_no": "Slik får du taxi på nyttårsnatten",
+      "tr": "Yılbaşı gecesi, taksicilerin yıl boyunca en yoğun çalıştığı vardiya. Oslo Taxi'ye göre yığılma gece yarısından hemen sonra başlıyor, saat 01.00 civarında en kötü hâlini alıyor. Tavsiyeleri: Arabayı, ihtiyacın olacağını düşündüğün saatten biraz önce çağır.\n\n25 yılı aşkın süredir direksiyonda olan Gunnar Dolva en sık gördüğü hataları sayıyor. Birincisi, insanlar bulundukları adresi bilmiyor. İkincisi, uygulamadan taksi çağırıp yürümeye başlıyorlar; şoför ise çağrının yapıldığı yere gidiyor. Hem Grenland Taxi hem Oslo Taxi, telefon yerine uygulamayı öneriyor.\n\nFiyat da normal değil: Dolva'ya göre bayram tarifesi olağan fiyatın yaklaşık yüzde 40–45 üstünde. Bir de arka koltuğa bakın; takside en çok unutulan şey cep telefonu.",
+      "bakgrunn": "Haberde konuşanlar Oslo ile Grenland (Skien ve Porsgrunn çevresi) taksicileri; başka yerlerde şirketin fiyatı ve uygulaması farklı olabilir. Ruhsatsız taksiye Norveççede «pirattaxi» denir; polis bunu kesinlikle önermiyor.",
+      "no": "På nyttårsnatten vil svært mange ha taxi samtidig. Det er verst rundt klokken ett. Du bør bestille litt før du trenger bilen. Finn ut hvilken adresse du er på. Bli stående på stedet der du bestilte. Taxi koster mer enn vanlig i natt. Husk også å ta med deg mobilen når du går ut av bilen.",
+      "ord": [
+        {
+          "no": "bestille",
+          "klasse": "verb",
+          "tr": "sipariş etmek, çağırmak, ayırtmak",
+          "setning": "Og hvis du bestiller på app, må du holde deg på plassen der du bestilte.",
+          "form": "bestiller",
+          "setning_tr": "Uygulamadan çağırırsan, çağırdığın yerde kalmalısın."
+        },
+        {
+          "no": "tålmodig",
+          "klasse": "adj",
+          "tr": "sabırlı",
+          "setning": "– Det er ikke noe «hokuspokus» – man må nok bare være tålmodig, sier han.",
+          "form": "tålmodig",
+          "setning_tr": "«Sihirli bir yolu yok, sabırlı olmaktan başka çare yok» diyor."
+        },
+        {
+          "no": "edru",
+          "klasse": "adj",
+          "tr": "ayık",
+          "setning": "– Enten vær edru og kjør bil, eller bestill [taxi] i god tid.",
+          "form": "edru",
+          "setning_tr": "Ya ayık ol ve araba kullan ya da taksiyi epey önceden çağır."
+        },
+        {
+          "no": "ventetid",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "bekleme süresi",
+          "setning": "Nyttårsnatten er årets travleste skift for taxinæringen, og det må forventes ventetid over hele landet.",
+          "form": "ventetid",
+          "setning_tr": "Yılbaşı gecesi taksiciler için yılın en yoğun vardiyası; bütün ülkede bekleme süresi olacağı hesaba katılmalı."
+        }
+      ],
+      "kilde": {
+        "navn": "NRK",
+        "url": "https://www.nrk.no/artikkel/varsler-taxirush-kommer-til-a-bli-vanvittig-trykk-1537290",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Taksi şoförüne göre takside en çok ne unutuluyor?",
+        "svar": [
+          "Şemsiye",
+          "Cep telefonu",
+          "Anahtar"
+        ],
+        "riktig": 1
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Mercedes-Benz_E-Class_facelift_taxicab_%28Vogts_gate_52_%28cropped%29%29.jpg/960px-Mercedes-Benz_E-Class_facelift_taxicab_%28Vogts_gate_52_%28cropped%29%29.jpg",
+        "kreditt": "Jan-Tore Egge",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_E-Class_facelift_taxicab_(Vogts_gate_52_(cropped)).jpg",
+        "alt": "Oslo'da bir taksi (arşiv)"
+      },
+      "ilgili": [
+        "2026-12-30-sno-nyttarsaften"
+      ],
+      "publisert": "2026-12-31T15:23:20+01:00",
+      "eklendi": "2026-12-31T18:51:07+01:00"
+    },
+    {
+      "id": "2026-12-31-norge-osse",
+      "seksjon": "norge",
+      "tema": "politikk",
+      "tittel_tr": "Rusya ile Ukrayna'nın aynı masada oturduğu örgütü yarından itibaren Norveç yönetiyor",
+      "tittel_no": "Norge skal lede OSSE i 2027",
+      "tr": "Norveç, 1 Ocak 2027'de Avrupa Güvenlik ve İşbirliği Teşkilatı'nın (AGİT, Norveççesi OSSE) dönem başkanlığını İsviçre'den devralıyor. Karar son güne kaldı: 57 üye ülkeden herhangi biri bugün saat 17.00'ye kadar veto edebilirdi, eden çıkmadı. Örgütün siyasi lideri Dışişleri Bakanı Espen Barth Eide olacak.\n\nHem Rusya hem Ukrayna üye. Kararların neredeyse hepsi oybirliğiyle alınıyor; bu yüzden başkan ülkenin bakanı sık sık arabuluculuk yapmak zorunda kalıyor. Eide, «Yalnızca bizim gibi düşünenlerle değil, anlaşamadıklarımızla da konuşabileceğimiz yerler olması çok önemli» diyor. Norveç'in bu görevi Ukrayna'nın sağlam bir destekçisi olarak üstlendiğini de vurguluyor.\n\nBaşkanlık 2028'de Azerbaycan'a, 2029'da Avusturya'ya, 2030'da Ermenistan'a geçecek.",
+      "bakgrunn": "Merkezi Viyana'da olan AGİT'in kökleri Soğuk Savaş'a, 1970'lere uzanıyor; Doğu ile Batı konuşabilsin diye kuruldu. Çatışmaları önleme, insan hakları, seçim gözlemciliği ve silah denetimiyle uğraşıyor. ABD, Kanada ve Türkiye de üye.",
+      "no": "Norge skal lede OSSE i 2027. OSSE er en organisasjon for sikkerhet og samarbeid i Europa. Den har 57 medlemsland, og både Russland og Ukraina er med. Utenriksminister Espen Barth Eide blir leder. Han sier at det er viktig å snakke også med dem vi er uenige med. Nesten alle land må være enige når OSSE bestemmer noe. Derfor kan jobben bli vanskelig.",
+      "ord": [
+        {
+          "no": "sikkerhet",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "güvenlik",
+          "setning": "Norge skal lede Organisasjonen for sikkerhet og samarbeid i Europa (OSSE) i 2027.",
+          "form": "sikkerhet",
+          "setning_tr": "Norveç, 2027'de Avrupa Güvenlik ve İşbirliği Teşkilatı'nı yönetecek."
+        },
+        {
+          "no": "lede",
+          "klasse": "verb",
+          "tr": "yönetmek, başkanlık etmek",
+          "setning": "Norge skal lede Organisasjonen for sikkerhet og samarbeid i Europa (OSSE) i 2027.",
+          "form": "lede",
+          "setning_tr": "Norveç, 2027'de Avrupa Güvenlik ve İşbirliği Teşkilatı'nı yönetecek."
+        },
+        {
+          "no": "enstemmig",
+          "klasse": "adj",
+          "tr": "oybirliğiyle",
+          "setning": "Med få unntak må alle beslutninger i OSSE vedtas enstemmig, og utenriksministeren i formannskapslandet må derfor stadig trå til som mekler.",
+          "form": "enstemmig",
+          "setning_tr": "Birkaç istisna dışında OSSE'de bütün kararlar oybirliğiyle alınmalı; bu yüzden başkan ülkenin dışişleri bakanı sık sık arabulucu olarak devreye girmek zorunda."
+        },
+        {
+          "no": "frist",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "son tarih, süre",
+          "setning": "Det er klart etter at ingen av de 57 landene leverte veto mot Norges kandidatur innen fristen, som var nyttårsaften klokken 17.",
+          "form": "fristen",
+          "setning_tr": "57 ülkeden hiçbiri, yılbaşı akşamı saat 17'de dolan süre içinde Norveç'in adaylığını veto etmeyince durum kesinleşti."
+        }
+      ],
+      "kilde": {
+        "navn": "VG",
+        "url": "https://www.vg.no/nyheter/i/M51zJ5/norge-faar-formannsskapet-i-osse",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "AGİT'in (OSSE) kaç üye ülkesi var?",
+        "svar": [
+          "27",
+          "32",
+          "57"
+        ],
+        "riktig": 2
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/OSCE_Hofburg_Wien_2013.jpg/960px-OSCE_Hofburg_Wien_2013.jpg",
+        "kreditt": "Manfred Werner (Tsui)",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:OSCE_Hofburg_Wien_2013.jpg",
+        "alt": "AGİT'in Viyana'daki binasında tabelası (arşiv, 2013)"
+      },
+      "publisert": "2026-12-31T17:08:38+01:00",
+      "eklendi": "2026-12-31T18:51:07+01:00"
+    },
+    {
+      "id": "2026-12-31-manndalen-nissetog",
+      "seksjon": "norge",
+      "tema": "kultur",
+      "konular": [
+        "eglence"
+      ],
+      "tittel_tr": "Yılbaşında süslenmek yok: Manndalen'de herkes elinden geldiğince korkunç olmaya çalışıyor",
+      "tittel_no": "I Manndalen skremmer de bort onde ånder på nyttårsaften",
+      "tr": "Norveç bu akşam takım elbise ve pullu elbise giyerken Kuzey Troms'taki Manndalen köyünde yosun, ren geyiği boynuzu ve eski abajur moda. Büyük küçük herkes ev yapımı korkunç maskelerle köyün içinden yürüyor. Amaç kötü ruhları denize kadar kovalayıp yeni yıla temiz başlamak. Geleneğin Kuzey Samicesi «ođđabeaigállát», Norveççesi «nissetoget».\n\nYazılı olmayan tek kuralı herkes biliyor: Kostüm satın alınmaz. Alan utanır. Malzeme garajdan, tavan arasından çıkar; koyun postu da olur, eski çarşaf da, paskalya yumurtası da.\n\nNRK 2013'te sekiz yaşındaki Signe ile konuşmuştu; Signe yürüyemeyecek kadar yaşlanana dek katılacağına söz vermişti. Bugün 21 yaşında ve sözünü bu yıla kadar tuttu. Bu akşam ise tatilde. «Biraz FOMO var» diyor, seneye geri dönecek.",
+      "bakgrunn": "Geleneğin ne zaman başladığını kimse tam bilmiyor, ama en azından 1900'lerin başından beri var. Manndalen, Kåfjord belediyesinde; Sami kültürünün büyük festivali Riddu Riđđu da burada yapılıyor. Signe'ye göre Norveç'in ya da Sápmi'nin başka hiçbir yerinde benzeri yok.",
+      "no": "I Manndalen i Nord-Troms feirer de nyttår på en spesiell måte. Folk lager skumle masker og kostymer hjemme. De bruker skinn, tang, horn og gamle lampeskjermer. Så går de i tog gjennom bygda. De vil skremme bort onde ånder før det nye året. Det er litt flaut å kjøpe kostymet i butikken. Både barn og voksne er med.",
+      "ord": [
+        {
+          "no": "skremme",
+          "klasse": "verb",
+          "tr": "korkutmak",
+          "setning": "– Vi går i tog gjennom bygda for å skremme bort onde ånder ut til sjøen, slik at vi går inn i det nye året uten ond energi.",
+          "form": "skremme",
+          "setning_tr": "Kötü ruhları korkutup denize kovalamak için köyün içinden alay hâlinde yürüyoruz; böylece yeni yıla kötü enerji olmadan giriyoruz."
+        },
+        {
+          "no": "ånd",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "ruh",
+          "setning": "– Vi går i tog gjennom bygda for å skremme bort onde ånder ut til sjøen, slik at vi går inn i det nye året uten ond energi.",
+          "form": "ånder",
+          "setning_tr": "Kötü ruhları korkutup denize kovalamak için köyün içinden alay hâlinde yürüyoruz; böylece yeni yıla kötü enerji olmadan giriyoruz."
+        },
+        {
+          "no": "skam",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "ayıp, utanç",
+          "setning": "Det er liksom en skam hvis man har kjøpt det, sier Signe.",
+          "form": "skam",
+          "setning_tr": "«Satın aldıysan biraz ayıp sayılıyor» diyor Signe."
+        },
+        {
+          "no": "gå i arv",
+          "klasse": "uttrykk",
+          "tr": "kuşaktan kuşağa geçmek",
+          "setning": "Det er veldig fint å se at tradisjonen går i arv fra generasjon til generasjon, sier hun.",
+          "form": "går i arv",
+          "setning_tr": "«Geleneğin kuşaktan kuşağa geçtiğini görmek çok güzel» diyor."
+        }
+      ],
+      "kilde": {
+        "navn": "NRK",
+        "url": "https://www.nrk.no/artikkel/slik-feires-nyttarsaften-bare-ett-sted-i-hele-norge-1537194",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Manndalen'deki geçidin yazılı olmayan kuralı ne?",
+        "svar": [
+          "Kostüm satın alınmaz",
+          "Kimse konuşmaz",
+          "Herkes kırmızı giyer"
+        ],
+        "riktig": 0
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Bryggen_i_Manndalen%2C_1953_-_Norsk_folkemuseum_-_NF.05058-003.jpg/960px-Bryggen_i_Manndalen%2C_1953_-_Norsk_folkemuseum_-_NF.05058-003.jpg",
+        "kreditt": "Asbjørn Nesheim",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Bryggen_i_Manndalen,_1953_-_Norsk_folkemuseum_-_NF.05058-003.jpg",
+        "alt": "Manndalen'de iskele, 1953 (arşiv)"
+      },
+      "publisert": "2026-12-31T14:33:36+01:00",
+      "eklendi": "2026-12-31T18:51:07+01:00"
+    },
+    {
+      "id": "2026-12-31-kharkiv-vapenhvile",
+      "seksjon": "verden",
+      "tema": "krig",
+      "tittel_tr": "Yılbaşı ateşkesi sürerken Harkiv'e saldırı: Bir çocuğun öldüğü bildirildi",
+      "tittel_no": "Barn skal være drept i Kharkiv under våpenhvilen",
+      "tr": "Ukrayna'nın Harkiv kentinin belediye başkanı Ihor Terehov, kentin yılbaşı ateşkesi sırasında Rus insansız hava araçlarıyla iki kez vurulduğunu söyledi. Telegram'daki açıklamasına göre saldırı bir arabayı hedef aldı; bir çocuk öldü, babası ile kardeşi yaralandı.\n\nRus tarafı da Ukrayna'yı ateşkesi bozmakla suçluyor.",
+      "bakgrunn": "48 saatlik ateşkes dün akşam 22.00'de başlamıştı; anlaşmaya göre yarın akşama kadar sürmesi gerekiyor. Üzerinde anlaşılan üç kısa ateşkesin ikincisi bu, üçüncüsü 6–8 Ocak'ta. Savaşta tarafların açıklamalarını bağımsız olarak doğrulamak çoğu zaman güç.",
+      "no": "Det er våpenhvile mellom Russland og Ukraina i nyttårshelgen. Men ordføreren i Kharkiv sier at russiske droner har angrepet byen to ganger. Et barn skal være drept. Faren og et søsken ble såret. Russland sier at også Ukraina har brutt våpenhvilen.",
+      "ord": [
+        {
+          "no": "angripe",
+          "klasse": "verb",
+          "tr": "saldırmak",
+          "setning": "Ordføreren i den ukrainske byen Kharkiv sier byen er angrepet to ganger av russiske droner under våpenhvilen nyttårsaften.",
+          "form": "angrepet",
+          "setning_tr": "Ukrayna'nın Harkiv kentinin belediye başkanı, kentin yılbaşı ateşkesi sırasında Rus dronlarının iki saldırısına uğradığını söylüyor."
+        },
+        {
+          "no": "søsken",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "kardeş",
+          "setning": "Barnets far og et søsken ble såret i angrepet.",
+          "form": "søsken",
+          "setning_tr": "Çocuğun babası ve bir kardeşi saldırıda yaralandı."
+        },
+        {
+          "no": "brudd",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "ihlal, bozma",
+          "setning": "Også fra russisk hold kommer det beskyldninger om brudd på våpenhvilen fra Ukraina.",
+          "form": "brudd",
+          "setning_tr": "Rus tarafından da Ukrayna'nın ateşkesi ihlal ettiği yönünde suçlamalar geliyor."
+        }
+      ],
+      "kilde": {
+        "navn": "NRK",
+        "url": "https://www.nrk.no/nyheter/barn-skal-vaere-drept-av-russisk-angrep-i-kharkiv-1.18099144",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Yılbaşı ateşkesi kaç saatlik?",
+        "svar": [
+          "24",
+          "48",
+          "72"
+        ],
+        "riktig": 1
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Hromadianska_Str_11-13_2024_-_01.jpg/960px-Hromadianska_Str_11-13_2024_-_01.jpg",
+        "kreditt": "Serhii Bobok",
+        "lisens": "CC BY 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Hromadianska_Str_11-13_2024_-_01.jpg",
+        "alt": "Harkiv'de bir sokak (arşiv, 2024)"
+      },
+      "ilgili": [
+        "2026-12-31-ukraina-vapenhvile",
+        "2026-12-30-fangeutveksling"
+      ],
+      "publisert": "2026-12-31T14:34:19+01:00",
+      "eklendi": "2026-12-31T18:51:07+01:00"
+    },
+    {
+      "id": "2026-12-31-kashmir-skred",
+      "seksjon": "verden",
+      "tema": "natur",
+      "tittel_tr": "Keşmir'de çığ bir köyü yuttu: En az 65 ölü",
+      "tittel_no": "Snøskred tok en hel landsby i Kashmir",
+      "tr": "Hindistan yönetimindeki Keşmir'de, Bandipora bölgesindeki Gurez Vadisi'ne bugün çığ düştü ve bir köyün tamamı kar altında kaldı. İlk açıklamada en az 28 kişinin öldüğü, 40 kişinin kayıp olduğu bildirilmişti; Hintli bakan Jitendra Singh sayının 65'e çıktığını söyledi.\n\nBüyük bir arama kurtarma çalışması sürüyor. Yoğun kar yağışı, sarp arazi ve kesilen iletişim ekiplerin işini çok zorlaştırıyor. Himalayalar'ın eteğindeki bölgeye son on yılı aşkın sürenin en çok karı yağdı; son günlerde yakındaki Sonamarg'da da çığlar düştü.",
+      "bakgrunn": "Sayılar VG'nin aktardığı ilk bilgilere dayanıyor ve değişebilir. Çığ riski, kısa sürede çok kar yağdığında hızla artar; Norveç'te dağlık bölgeler için günlük çığ uyarıları varsom.no sitesinde yayınlanıyor.",
+      "no": "Et stort snøskred har truffet en landsby i Kashmir. Minst 65 mennesker er døde. Husene ligger under store mengder snø. Mange leter etter folk som kan være i live. Arbeidet er vanskelig fordi det fortsatt snør mye.",
+      "ord": [
+        {
+          "no": "snøskred",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "çığ",
+          "setning": "Torsdag gikk et snøskred i Gurez-dalen i Bandipora-distriktet i Kashmir.",
+          "form": "snøskred",
+          "setning_tr": "Perşembe günü Keşmir'in Bandipora bölgesindeki Gurez Vadisi'nde çığ düştü."
+        },
+        {
+          "no": "begrave",
+          "klasse": "verb",
+          "tr": "gömmek",
+          "setning": "Husene er begravd under tonnevis med snø.",
+          "form": "begravd",
+          "setning_tr": "Evler tonlarca karın altına gömülmüş durumda."
+        },
+        {
+          "no": "savne",
+          "klasse": "verb",
+          "tr": "kayıp saymak; özlemek",
+          "setning": "Tidligere ble det meldt at minst 28 personer var funnet døde og at ytterligere 40 var savnet.",
+          "form": "savnet",
+          "setning_tr": "Daha önce en az 28 kişinin ölü bulunduğu, 40 kişinin de kayıp olduğu bildirilmişti."
+        }
+      ],
+      "kilde": {
+        "navn": "VG",
+        "url": "https://www.vg.no/nyheter/i/Xo6Kx7/flere-titalls-mennesker-tatt-av-snoeskred-i-kashmir",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Çığ hangi bölgede düştü?",
+        "svar": [
+          "Keşmir",
+          "Nepal",
+          "Tibet"
+        ],
+        "riktig": 0
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Habba_Khatoon.jpg/960px-Habba_Khatoon.jpg",
+        "kreditt": "Zahid samoon",
+        "lisens": "CC BY 3.0",
+        "lisens_url": "https://creativecommons.org/licenses/by/3.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Habba_Khatoon.jpg",
+        "alt": "Keşmir'deki Gurez Vadisi, yazın (arşiv)"
+      },
+      "publisert": "2026-12-31T11:52:52+01:00",
+      "eklendi": "2026-12-31T18:51:07+01:00"
     }
   ]
 }
