@@ -1,4 +1,102 @@
 {
+"2026-12-31": [
+{
+"ikon": "👑",
+"tema_tr": "Kralın ilk yılbaşı konuşması",
+"tema_no": "Kongens første nyttårstale",
+"forklaring": "Bu akşam 19.30'da NRK1'de. Yarın ve pazartesi iş yerinde mutlaka konuşulur; birkaç dakikasını izlemek bile yeter.",
+"setninger": [
+{
+"no": "Så du kongens nyttårstale?",
+"tr": "Kralın yılbaşı konuşmasını izledin mi?"
+},
+{
+"no": "Hva syntes du om talen?",
+"tr": "Konuşmayı nasıl buldun?"
+},
+{
+"no": "Han snakket tydelig, så jeg forsto mye.",
+"tr": "Açık konuştu, o yüzden çoğunu anladım."
+},
+{
+"no": "Det var rart uten kong Harald.",
+"tr": "Kral Harald olmadan tuhaftı."
+}
+]
+},
+{
+"ikon": "🥂",
+"tema_tr": "«Godt nytt år» ne zaman, nasıl denir?",
+"tema_no": "Godt nytt år!",
+"forklaring": "Gece yarısından önce «Godt nyttår når den tid kommer» (vakti gelince iyi yıllar) da denir. Yeni yılda ilk karşılaştığın kişiye ocak ortasına kadar söyleyebilirsin.",
+"setninger": [
+{
+"no": "Godt nytt år!",
+"tr": "İyi yıllar!"
+},
+{
+"no": "Takk, i like måte!",
+"tr": "Teşekkürler, sana da!"
+},
+{
+"no": "Takk for det gamle!",
+"tr": "Geçen yıl için teşekkürler!"
+},
+{
+"no": "Hvordan feiret dere?",
+"tr": "Siz nasıl kutladınız?"
+}
+]
+},
+{
+"ikon": "📱",
+"tema_tr": "Hiç yanlış kişiye Vipps attın mı?",
+"tema_no": "Har du vippset til feil person?",
+"forklaring": "NRK'deki 1000 kronluk yanlış hediye haberi güzel bir sohbet açar; herkesin bir Vipps hikâyesi vardır.",
+"setninger": [
+{
+"no": "Har du noen gang vippset til feil person?",
+"tr": "Hiç yanlış kişiye Vipps'ten para gönderdin mi?"
+},
+{
+"no": "Ja, men jeg fikk pengene tilbake.",
+"tr": "Evet ama parayı geri aldım."
+},
+{
+"no": "Jeg sjekker alltid navnet to ganger.",
+"tr": "Ben adı hep iki kez kontrol ederim."
+},
+{
+"no": "Uff, så dumt!",
+"tr": "Tüh, ne kötü!"
+}
+]
+},
+{
+"ikon": "🦷",
+"tema_tr": "Diş hekiminden korkar mısın?",
+"tema_no": "Er du redd for tannlegen?",
+"forklaring": "Agder'de nöbetçi diş hekimliği kapanırken bu konu da gündemde. Norveçliler diş hekimi fiyatından şikâyet etmeyi de sever.",
+"setninger": [
+{
+"no": "Er du redd for tannlegen?",
+"tr": "Diş hekiminden korkar mısın?"
+},
+{
+"no": "Litt, men mest for regningen!",
+"tr": "Biraz, ama en çok faturadan!"
+},
+{
+"no": "Kjenner du en god tannlege her?",
+"tr": "Burada iyi bir diş hekimi biliyor musun?"
+},
+{
+"no": "Jeg må bestille time på mandag.",
+"tr": "Pazartesi randevu almam lazım."
+}
+]
+}
+],
 "2026-12-30": [
 {
 "ikon": "✨",

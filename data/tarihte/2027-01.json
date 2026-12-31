@@ -70,5 +70,77 @@
     "url": "https://en.wikipedia.org/wiki/Draupner_wave"
    }
   }
+ ],
+ "2027-01-02": [
+  {
+   "yil": "1850",
+   "yer": "norge",
+   "tur": "ilginc",
+   "ikon": "🎭",
+   "tittel_tr": "Bergen'de Norveççe tiyatro perdesini açtı",
+   "tittel_no": "Det norske Theater åpnet i Bergen",
+   "tr": "O yıllarda Norveç sahnelerinde Danca hâkimdi. Ünlü kemancı Ole Bull, Norveçli oyuncuların kendi diliyle oynayacağı bir tiyatro istedi ve öncülük etti. Det norske Theater 2 Ocak 1850'de Ludvig Holberg'in bir komedisiyle açıldı. Genç Henrik Ibsen de burada çalıştı; tiyatro 1863'te iflas edip kapandı.",
+   "no": "Det norske Theater åpnet i Bergen 2. januar 1850. Fiolinisten Ole Bull sto bak teateret. Henrik Ibsen jobbet også der.",
+   "kilde": {
+    "navn": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Det_norske_Theater_(Bergen)"
+   }
+  },
+  {
+   "yil": "1903",
+   "yer": "dunya",
+   "tur": "ilginc",
+   "ikon": "🎂",
+   "tittel_tr": "119 yıl yaşayan kadın doğdu: Kane Tanaka",
+   "tittel_no": "Kane Tanaka ble født",
+   "tr": "Japonya'da 2 Ocak 1903'te doğan Kane Tanaka, 2018'de dünyanın yaşayan en yaşlı insanı oldu. Boş zamanlarında Othello denen kutu oyununu oynamayı severdi. 19 Nisan 2022'de, 119 yaşını 107 gün geçmişken hayatını kaybetti.",
+   "no": "Kane Tanaka ble født i Japan i 1903. Hun ble 119 år gammel. I flere år var hun verdens eldste person.",
+   "kilde": {
+    "navn": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Kane_Tanaka"
+   }
+  },
+  {
+   "yil": "1913",
+   "yer": "norge",
+   "tur": "ciddi",
+   "ikon": "🎟️",
+   "tittel_tr": "Nynorsk tiyatrosu ilk turnesine Kristiansand'da başladı",
+   "tittel_no": "Det Norske Teatret startet i Kristiansand",
+   "tr": "Nynorsk oynayan Det Norske Teatret, 1912'de kuruldu; kurucuları arasında yazar Hulda Garborg vardı. Ekip ilk turnesine 2 Ocak 1913'te Kristiansand'da çıktı ve Ivar Aasen'in «Ervingen» oyununu sahneledi. Oslo'daki resmi açılış aynı yıl 6 Ekim'de, Kral VII. Haakon'un önünde yapıldı. Tiyatro bugün hâlâ açık.",
+   "no": "Det Norske Teatret spiller på nynorsk. I 1913 spilte de for første gang på turné i Kristiansand. Teateret finnes fortsatt i Oslo.",
+   "kilde": {
+    "navn": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Det_Norske_Teatret"
+   }
+  },
+  {
+   "yil": "1917",
+   "yer": "norge",
+   "tur": "komik",
+   "ikon": "🩰",
+   "tittel_tr": "Kristiansund'lu Eva, Rus balerin «Vera» oluverdi",
+   "tittel_no": "Danseren Vera Zorina ble født",
+   "tr": "Eva Brigitta Hartwig 2 Ocak 1917'de Berlin'de doğdu; annesi Norveçliydi ve Kristiansund'da büyüdü. 1933'te ünlü Ballet Russe topluluğuna girdi ama bir sorun vardı: Orada yalnızca Rus adları kullanılıyordu. O da Vera Zorina oldu. Bu adla Hollywood'a kadar gitti.",
+   "no": "Vera Zorina het egentlig Eva Brigitta Hartwig. Hun vokste opp i Kristiansund. Hun måtte ta et russisk navn da hun ble ballettdanser.",
+   "kilde": {
+    "navn": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Vera_Zorina"
+   }
+  },
+  {
+   "yil": "1959",
+   "yer": "dunya",
+   "tur": "ilginc",
+   "ikon": "🚀",
+   "tittel_tr": "Ay'ı ıskaladı, tarihe geçti: Luna 1",
+   "tittel_no": "Luna 1 bommet på månen",
+   "tr": "Sovyetler Birliği Luna 1'i 2 Ocak 1959'da Ay'a doğru fırlattı. Araç 4 Ocak'ta Ay'ın 5.995 kilometre yakınından geçip gitti. Ama bu ıskalama bir ilk oldu: Luna 1, Güneş'in çevresinde dönen ilk insan yapımı araç. Takma adı «Meçta», yani «Hayal»; Güneş'in çevresini 450 günde dolaşıyor.",
+   "no": "Luna 1 skulle til månen i 1959, men bommet. I stedet gikk den i bane rundt sola. Det var første gang et romfartøy gjorde det.",
+   "kilde": {
+    "navn": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Luna_1"
+   }
+  }
  ]
 }

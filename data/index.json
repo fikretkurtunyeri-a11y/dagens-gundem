@@ -1,6 +1,41 @@
 {
- "latest": "2026-12-30",
+ "latest": "2026-12-31",
  "issues": [
+  {
+   "dato": "2026-12-31",
+   "nummer": 11,
+   "leder_tr": "Yılın son günü: Bu akşam 19.30'da Kral Haakon'un ilk yılbaşı konuşması var. Agder'de ise hafta sonu nöbetçi diş hekimliği kapanıyor; nereye gidileceğini günün dosyasında anlattık.",
+   "anket": {
+    "soru": "Bu akşam Kral Haakon'un ilk yılbaşı konuşmasını izleyecek misin?",
+    "soru_no": "Skal du se kong Haakons første nyttårstale i kveld?",
+    "secenekler": [
+     {
+      "tr": "Evet, canlı izlerim",
+      "no": "Ja, direkte"
+     },
+     {
+      "tr": "Sonra özetine bakarım",
+      "no": "Jeg ser et sammendrag senere"
+     },
+     {
+      "tr": "Hayır",
+      "no": "Nei"
+     },
+     {
+      "tr": "Haberim yoktu",
+      "no": "Jeg visste ikke om den"
+     }
+    ],
+    "haber": "2026-12-31-kong-haakon-nyttarstale"
+   },
+   "kose": {
+    "id": "2026-12-31-kose",
+    "tittel_tr": "Yeni yıla yanımızda getirdiğimiz hikâyeler",
+    "tittel_no": "Historiene vi tar med oss inn i det nye året",
+    "yazar": "Ingrid Lund",
+    "gazete": "Fædrelandsvennen"
+   }
+  },
   {
    "dato": "2026-12-30",
    "nummer": 10,
@@ -303,6 +338,7 @@
   }
  ],
  "tarihte": [
+  "2027-01-02",
   "2027-01-01",
   "2026-12-31",
   "2026-12-30",

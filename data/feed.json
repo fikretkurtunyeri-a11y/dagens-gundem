@@ -1,6 +1,344 @@
 {
- "oppdatert": "2026-12-30T18:51:55+01:00",
+ "oppdatert": "2026-12-31T06:37:45+01:00",
  "haberler": [
+  {
+   "id": "2026-12-31-tannlegevakt",
+   "seksjon": "agder",
+   "tema": "helse",
+   "tittel_tr": "Agder'de hafta sonu nöbetçi diş hekimi yılbaşında kapanıyor",
+   "tittel_no": "Den offentlige tannlegevakten i Agder stenger ved nyttår",
+   "publisert": "2026-12-31T06:30:00+01:00",
+   "eklendi": "2026-12-31T06:37:45+01:00",
+   "dato": "2026-12-31",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Behandlungsraum_der_Zahnmedizinischen_Klinik_in_Mannheim_%28ZKW%29.jpg/960px-Behandlungsraum_der_Zahnmedizinischen_Klinik_in_Mannheim_%28ZKW%29.jpg",
+    "kreditt": "Dr. Dr. Valentin",
+    "lisens": "CC BY-SA 3.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Behandlungsraum_der_Zahnmedizinischen_Klinik_in_Mannheim_(ZKW).jpg",
+    "alt": "Boş bir diş muayene odası (Almanya, arşiv)"
+   },
+   "yer": [
+    "agder",
+    "kristiansand",
+    "arendal"
+   ],
+   "konular": [
+    "hak"
+   ],
+   "ilgili": [
+    "2026-12-28-legevakt-fastlege"
+   ],
+   "dosya": 5
+  },
+  {
+   "id": "2026-12-31-kong-haakon-nyttarstale",
+   "seksjon": "norge",
+   "tema": "kultur",
+   "tittel_tr": "Bu akşam 19.30'da bir ilk: Kral Haakon'un yılbaşı konuşması",
+   "tittel_no": "Kong Haakon holder sin første nyttårstale i kveld",
+   "publisert": "2026-12-31T06:00:00+01:00",
+   "eklendi": "2026-12-31T06:37:45+01:00",
+   "dato": "2026-12-31",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Haakon_and_Harald_V_in_2025.jpg/960px-Haakon_and_Harald_V_in_2025.jpg",
+    "kreditt": "Sámediggi Sametinget",
+    "lisens": "CC BY 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Haakon_and_Harald_V_in_2025.jpg",
+    "alt": "Haakon ve Kral Harald, 2025 (arşiv)"
+   },
+   "konular": [
+    "toplum"
+   ],
+   "ilgili": [
+    "2026-12-25-kong-haakon-intervju"
+   ]
+  },
+  {
+   "id": "2026-12-31-arets-navn",
+   "seksjon": "agder",
+   "tema": "samfunn",
+   "tittel_tr": "Agderposten okurları seçti: Yılın kişisi, oyun parkı için uğraşan iki kız kardeş",
+   "tittel_no": "To søstre er Årets navn i Agderposten",
+   "publisert": "2026-12-31T03:00:00Z",
+   "eklendi": "2026-12-31T06:37:45+01:00",
+   "dato": "2026-12-31",
+   "abonnement": true,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Husev%C3%A5g_Husev%C3%A5g%C3%B8y_Nordfjord_tunliweb_14.jpg/960px-Husev%C3%A5g_Husev%C3%A5g%C3%B8y_Nordfjord_tunliweb_14.jpg",
+    "kreditt": "Svein-Magne Tunli - tunliweb.no",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Husev%C3%A5g_Husev%C3%A5g%C3%B8y_Nordfjord_tunliweb_14.jpg",
+    "alt": "Husevåg'da eski okul ve salıncaklar"
+   },
+   "yer": [
+    "arendal"
+   ]
+  },
+  {
+   "id": "2026-12-31-ungarn-jente",
+   "seksjon": "verden",
+   "tema": "krim",
+   "tittel_tr": "Macaristan'da 9 yaşındaki Roman kız silahla öldürüldü",
+   "tittel_no": "Ni år gammel romjente drept i Ungarn",
+   "publisert": "2026-12-31T02:31:18Z",
+   "eklendi": "2026-12-31T06:37:45+01:00",
+   "dato": "2026-12-31",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Tourists_in_a_mist_sprayer%2C_Hungarian_Parliament_Building.jpg/960px-Tourists_in_a_mist_sprayer%2C_Hungarian_Parliament_Building.jpg",
+    "kreditt": "Jules Verne Times Two",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Tourists_in_a_mist_sprayer,_Hungarian_Parliament_Building.jpg",
+    "alt": "Budapeşte’deki parlamento binası"
+   }
+  },
+  {
+   "id": "2026-12-31-flekkeroy-buss",
+   "seksjon": "agder",
+   "tema": "trafikk",
+   "tittel_tr": "Flekkerøy'e gidenler dikkat: Otobüs bu gece göbekteki duraklarda durmuyor",
+   "tittel_no": "Bussen stopper ikke ved rundkjøringa på Flekkerøy i kveld",
+   "publisert": "2026-12-30T21:29:47Z",
+   "eklendi": "2026-12-31T06:37:45+01:00",
+   "dato": "2026-12-31",
+   "abonnement": true,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Nettbuss_S%C3%B8r_Kristiansand.JPG/960px-Nettbuss_S%C3%B8r_Kristiansand.JPG",
+    "kreditt": "Carsten R D",
+    "lisens": "CC BY-SA 3.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Nettbuss_S%C3%B8r_Kristiansand.JPG",
+    "alt": "Kristiansand'da otobüs durağı (2014)"
+   },
+   "yer": [
+    "kristiansand"
+   ]
+  },
+  {
+   "id": "2026-12-31-sondeled-musikkorps",
+   "seksjon": "agder",
+   "tema": "kultur",
+   "tittel_tr": "70 yaşında, son notayı çaldı: Søndeled bandosu kapandı",
+   "tittel_no": "Søndeled Musikkorps er lagt ned etter 70 år",
+   "publisert": "2026-12-30T21:21:38+01:00",
+   "eklendi": "2026-12-31T06:37:45+01:00",
+   "dato": "2026-12-31",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/17._mai_feiring_i_Grimstad_i_regnv%C3%A6r.jpg/960px-17._mai_feiring_i_Grimstad_i_regnv%C3%A6r.jpg",
+    "kreditt": "Sivbenteu",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:17._mai_feiring_i_Grimstad_i_regnv%C3%A6r.jpg",
+    "alt": "17 Mayıs'ta yağmurda yürüyen Grimstad Musikkorps (Søndeled bandosu değil, arşiv)"
+   },
+   "yer": [
+    "risor",
+    "gjerstad"
+   ]
+  },
+  {
+   "id": "2026-12-31-ukraina-vapenhvile",
+   "seksjon": "verden",
+   "tema": "krig",
+   "tittel_tr": "Ukrayna'da 48 saatlik yılbaşı ateşkesi başladı, Kyiv ondan önce karanlıkta kaldı",
+   "tittel_no": "48 timers våpenhvile i Ukraina har startet",
+   "publisert": "2026-12-30T19:16:01Z",
+   "eklendi": "2026-12-31T06:37:45+01:00",
+   "dato": "2026-12-31",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Earth_Hour_2010_%284468419282%29.jpg/960px-Earth_Hour_2010_%284468419282%29.jpg",
+    "kreditt": "Jesro Christoffer Cena from Sperrebotn, Norway",
+    "lisens": "CC BY 2.0",
+    "lisens_url": "https://creativecommons.org/licenses/by/2.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Earth_Hour_2010_(4468419282).jpg",
+    "alt": "Mum ışığında bir masa"
+   },
+   "ilgili": [
+    "2026-12-30-kyiv-natt",
+    "2026-12-30-fangeutveksling",
+    "2026-12-26-kyiv-varme"
+   ]
+  },
+  {
+   "id": "2026-12-31-bodhana-sjakk",
+   "seksjon": "verden",
+   "tema": "sport",
+   "tittel_tr": "11 yaşında dünya finaline çıktı, bir dakikalık hakem hatası olay oldu",
+   "tittel_no": "11-åring i VM-finale fikk ett minutt for lite",
+   "publisert": "2026-12-30T18:58:42Z",
+   "eklendi": "2026-12-31T06:37:45+01:00",
+   "dato": "2026-12-31",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Chess_clock.jpg/960px-Chess_clock.jpg",
+    "kreditt": "Thomas Depenbusch",
+    "lisens": "CC BY 2.0",
+    "lisens_url": "https://creativecommons.org/licenses/by/2.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Chess_clock.jpg",
+    "alt": "Bir satranç saati (arşiv)"
+   },
+   "ilgili": [
+    "2026-12-30-carlsen-gull"
+   ]
+  },
+  {
+   "id": "2026-12-31-vipps-feil",
+   "seksjon": "norge",
+   "tema": "okonomi",
+   "tittel_tr": "Noel hediyesini yanlış kişiye Vipps'ledi, 1000 kron geri gelmedi",
+   "tittel_no": "Hun vippset julegaven til feil person",
+   "publisert": "2026-12-30T18:03:52Z",
+   "eklendi": "2026-12-31T06:37:45+01:00",
+   "dato": "2026-12-31",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Grythengen-dill-dall_02.jpg/960px-Grythengen-dill-dall_02.jpg",
+    "kreditt": "Øyvind Holmstad",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Grythengen-dill-dall_02.jpg",
+    "alt": "Norveç bozuk paraları"
+   },
+   "yer": [
+    "kristiansand"
+   ],
+   "ilgili": [
+    "2026-12-28-smykker-finn",
+    "2026-12-25-vipps-julaften"
+   ]
+  },
+  {
+   "id": "2026-12-31-dyrlege-slutter",
+   "seksjon": "agder",
+   "tema": "samfunn",
+   "tittel_tr": "41 yılın ardından veteriner Magne Aartun muayenehanesini kapatıyor",
+   "tittel_no": "Dyrlegen slutter etter 41 år",
+   "publisert": "2026-12-30T17:00:00Z",
+   "eklendi": "2026-12-31T06:37:45+01:00",
+   "dato": "2026-12-31",
+   "abonnement": true,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Lillesand_-_panoramio.jpg/960px-Lillesand_-_panoramio.jpg",
+    "kreditt": "Espen Skibbuvollen",
+    "lisens": "CC BY 3.0",
+    "lisens_url": "https://creativecommons.org/licenses/by/3.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Lillesand_-_panoramio.jpg",
+    "alt": "Lillesand kıyısı"
+   },
+   "yer": [
+    "lillesand",
+    "grimstad"
+   ]
+  },
+  {
+   "id": "2026-12-31-nes-verk-fyrverkeri",
+   "seksjon": "agder",
+   "tema": "samfunn",
+   "tittel_tr": "Havai fişeğe 13 kişi gelince: Nes Verk yılbaşı geleneğini bıraktı",
+   "tittel_no": "Nes Verk dropper nyttårsrakettene",
+   "publisert": "2026-12-30T13:24:46+01:00",
+   "eklendi": "2026-12-31T06:37:45+01:00",
+   "dato": "2026-12-31",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Tvedestrand_Brygga_2000.jpg/960px-Tvedestrand_Brygga_2000.jpg",
+    "kreditt": "OleKj",
+    "lisens": "CC BY-SA 3.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Tvedestrand_Brygga_2000.jpg",
+    "alt": "Tvedestrand iskelesi (2000)"
+   },
+   "yer": [
+    "tvedestrand"
+   ],
+   "konular": [
+    "eglence"
+   ]
+  },
+  {
+   "id": "2026-12-31-hjemmebakeri",
+   "seksjon": "norge",
+   "tema": "mat",
+   "tittel_tr": "Cuma günleri işe gitmiyor, ekmek pişiriyor: «İzinliyim demek yanlış olur»",
+   "tittel_no": "Frederik jobber mindre for å bake brød hjemme",
+   "publisert": "2026-12-30T10:53:27Z",
+   "eklendi": "2026-12-31T06:37:45+01:00",
+   "dato": "2026-12-31",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Sourdough_Bread_Loaf.jpg/960px-Sourdough_Bread_Loaf.jpg",
+    "kreditt": "Agelaia",
+    "lisens": "CC BY 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Sourdough_Bread_Loaf.jpg",
+    "alt": "Ekşi mayalı bir ekmek (arşiv)"
+   },
+   "konular": [
+    "is",
+    "eglence"
+   ],
+   "etki": true
+  },
+  {
+   "id": "2026-12-31-hjelm-diesel-2027",
+   "seksjon": "norge",
+   "tema": "trafikk",
+   "tittel_tr": "Kask, mazot, üniversite puanı: yarın değişen küçük ama önemli şeyler",
+   "tittel_no": "Hjelmpåbud på ATV og billigere diesel fra nyttår",
+   "publisert": "2026-12-30T09:08:27Z",
+   "eklendi": "2026-12-31T06:37:45+01:00",
+   "dato": "2026-12-31",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/ATV_Adventure_at_Mt_Mayon%2C_Albay%2C_Philippines.jpg/960px-ATV_Adventure_at_Mt_Mayon%2C_Albay%2C_Philippines.jpg",
+    "kreditt": "Jtepace",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:ATV_Adventure_at_Mt_Mayon,_Albay,_Philippines.jpg",
+    "alt": "ATV denen dört tekerlekli arazi motosikletleri (Filipinler, arşiv)"
+   },
+   "konular": [
+    "egitim"
+   ],
+   "ilgili": [
+    "2026-12-29-endringer-2027"
+   ]
+  },
+  {
+   "id": "2026-12-31-udi-valutaregister",
+   "seksjon": "norge",
+   "tema": "rett",
+   "tittel_tr": "Hükümetten iki öneri: UDI para transferlerini görebilsin, sığınma kaydında telefon incelensin",
+   "tittel_no": "Regjeringen foreslår nye regler for UDI og asylregistrering",
+   "publisert": "2026-12-21T09:00:00+01:00",
+   "eklendi": "2026-12-31T06:37:45+01:00",
+   "dato": "2026-12-31",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/161129-Dulles-OFO-Ops-GF-005_%2830519293034%29.jpg/960px-161129-Dulles-OFO-Ops-GF-005_%2830519293034%29.jpg",
+    "kreditt": "U.S. Customs and Border Protection",
+    "lisens": "Public domain",
+    "lisens_url": "https://commons.wikimedia.org/wiki/File:161129-Dulles-OFO-Ops-GF-005_(30519293034).jpg",
+    "side": "https://commons.wikimedia.org/wiki/File:161129-Dulles-OFO-Ops-GF-005_(30519293034).jpg",
+    "alt": "Parmak izi okuyucuya konan bir el"
+   },
+   "konular": [
+    "hak"
+   ],
+   "ilgili": [
+    "2026-12-24-flyttegrense",
+    "2026-12-24-une-identitet"
+   ],
+   "etki": true
+  },
   {
    "id": "2026-12-30-sogne-dykkere",
    "seksjon": "agder",

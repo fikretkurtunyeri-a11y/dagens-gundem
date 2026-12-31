@@ -26,5 +26,19 @@
   "artikkel": "2026-12-29-barnehage-ingen-enighet",
   "tittel_tr": "Kreş grevinde anlaşma çıkmadı: 4 Ocak'ta 44 kreş daha katılıyor",
   "url": "https://www.vg.no/nyheter/i/nLwE8a/barnehagestreiken-fortsetter-paa-nyaaret"
+ },
+ "2027-01-03": {
+  "no": "endre",
+  "klasse": "verb",
+  "kjonn": null,
+  "form": "endres",
+  "tr": "değiştirmek",
+  "setning": "I henhold til husleieloven kan husleien endres tidligst ett år etter forrige leiefastsetting.",
+  "setning_tr": "Kira yasasına göre kira, en erken bir önceki belirlemeden bir yıl sonra değiştirilebilir.",
+  "seksjon": "norge",
+  "dato": "2026-12-24",
+  "artikkel": "2026-12-24-kira-ne-kadar",
+  "tittel_tr": "Norveç'te kira ne kadar?",
+  "url": "https://www.ssb.no/priser-og-prisindekser/boligpriser-og-boligprisindekser/statistikk/leiemarkedsundersokelsen"
  }
 }
