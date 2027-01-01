@@ -4,6 +4,7 @@
 Run after adding or editing an issue:  python3 scripts/build.py
 Validates every issue so a broken JSON never reaches the site.
 """
+import collections
 import hashlib
 import html as htmllib
 import datetime
@@ -436,6 +437,26 @@ def validate_depth(a, navn):
         validate_sources(a["etki"].get("kaynaklar"), f"{hvor} etki")
 
 
+def validate_jobs(a, navn):
+    """Optional job ads ("ilanlar"); "son" (deadline) is left out when the ad has none."""
+    if "ilanlar" not in a:
+        return
+    hvor = f"{navn}: {a['id']} ilanlar"
+    if not isinstance(a["ilanlar"], list) or not a["ilanlar"]:
+        fail(f"{hvor} må være en liste med minst én annonse")
+    for x in a["ilanlar"]:
+        for k in ("is_tr", "is_no", "isveren", "yer", "url"):
+            if not x.get(k):
+                fail(f"{hvor} mangler '{k}'")
+        if not x["url"].startswith("https://"):
+            fail(f"{hvor}: url må være https")
+        if "son" in x:
+            try:
+                datetime.date.fromisoformat(x["son"])
+            except (TypeError, ValueError):
+                fail(f"{hvor}: 'son' må være YYYY-MM-DD")
+
+
 def validate_related(issue, all_ids):
     for a in issue.get("artikler", []):
         ilgili = a.get("ilgili", [])
@@ -521,6 +542,7 @@ def validate(issue, path):
             fail(f"{path.name}: {a['id']} kilde.url må starte med https://")
         validate_words(a, path.name)
         validate_depth(a, path.name)
+        validate_jobs(a, path.name)
         q = a.get("quiz")
         if q and not (0 <= q.get("riktig", -1) < len(q.get("svar", []))):
             fail(f"{path.name}: {a['id']} quiz.riktig utenfor svar")
@@ -601,10 +623,14 @@ def main():
     print(f"OK: {len(issues)} utgave(r), {len(words)} ord, siste {index['latest']}")
     if not issues[0].get("anket"):
         print("NOT: günün anketi yok (sabah güncellemesinde eklenir)")
-    if not any(a.get("dosya") for a in issues[0].get("artikler", [])):
-        print("NOT: günün dosyası yok (sabah güncellemesinde eklenir)")
-    if not issues[0].get("kose"):
-        print("NOT: günün köşe yazısı yok (sabah güncellemesinde eklenir)")
+    bugun = issues[0].get("artikler", [])
+    adet = collections.Counter(a["seksjon"] for a in bugun)
+    print(f"Bugün: {len(bugun)} haber (Norveç {adet['norge']}, Agder {adet['agder']}, dünya {adet['verden']}); günlük hedef 40–50")
+    ukedag = datetime.date.fromisoformat(issues[0]["dato"]).weekday()
+    if ukedag in (1, 3) and not any(a.get("dosya") for a in bugun):
+        print("NOT: günün dosyası yok (salı ve perşembe sabahı eklenir)")
+    if ukedag == 6 and not issues[0].get("kose"):
+        print("NOT: haftanın köşe yazısı yok (pazar sabahı eklenir)")
     stamp_assets(feed["oppdatert"])
 
 
