@@ -1,12 +1,207 @@
 {
- "oppdatert": "2027-01-01T12:31:43+01:00",
+ "oppdatert": "2027-01-01T18:53:23+01:00",
  "haberler": [
+  {
+   "id": "2027-01-01-dagens-gundem-buyuyor",
+   "seksjon": "norge",
+   "tema": "nyheter",
+   "tittel_tr": "Siz istediniz, çoğalttık: Dagens Gündem büyüyor",
+   "tittel_no": "Dagens Gündem blir større",
+   "publisert": "2027-01-01T18:53:23+01:00",
+   "eklendi": "2027-01-01T18:53:23+01:00",
+   "dato": "2027-01-01",
+   "abonnement": false,
+   "duyuru": true
+  },
+  {
+   "id": "2027-01-01-lindvik-hoppuka",
+   "seksjon": "norge",
+   "tema": "sport",
+   "tittel_tr": "Lindvik üçüncü oldu, farkı açtı; antrenörü ise rüzgârda «Öleceğim sandım» dedi",
+   "tittel_no": "Lindvik leder hoppuka etter et dramatisk renn",
+   "publisert": "2027-01-01T17:11:11+01:00",
+   "eklendi": "2027-01-01T18:53:23+01:00",
+   "dato": "2027-01-01",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Marius_Lindvik_M_2nd_run_Lillehammer_22-11-26_%283%29.jpg/960px-Marius_Lindvik_M_2nd_run_Lillehammer_22-11-26_%283%29.jpg",
+    "kreditt": "Tournasol7",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Marius_Lindvik_M_2nd_run_Lillehammer_22-11-26_(3).jpg",
+    "alt": "Marius Lindvik, Lillehammer'deki yarışta (22 Kasım 2026)"
+   },
+   "ilgili": [
+    "2026-12-28-kvandal-hoppuka"
+   ]
+  },
+  {
+   "id": "2027-01-01-start-gudde",
+   "seksjon": "agder",
+   "tema": "sport",
+   "tittel_tr": "Start yıla Hollandalı takviyeyle girdi: Jesper Gudde oyuncu alımının başında",
+   "tittel_no": "Start ansetter Jesper Gudde fra Nederland",
+   "publisert": "2027-01-01T14:59:36+01:00",
+   "eklendi": "2027-01-01T18:53:23+01:00",
+   "dato": "2027-01-01",
+   "abonnement": true,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/S%C3%B8r-Arena-1.jpg/960px-S%C3%B8r-Arena-1.jpg",
+    "kreditt": "Havstad112",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:S%C3%B8r-Arena-1.jpg",
+    "alt": "Start'ın sahası Sør Arena, Kristiansand (arşiv)"
+   },
+   "yer": [
+    "kristiansand"
+   ]
+  },
+  {
+   "id": "2027-01-01-storbritannia-tobakk",
+   "seksjon": "verden",
+   "tema": "helse",
+   "tittel_tr": "Britanya'da 2009 ve sonrası doğumlulara ömür boyu sigara satışı yok",
+   "tittel_no": "Britiske barn får aldri kjøpe tobakk",
+   "publisert": "2027-01-01T13:45:02+01:00",
+   "eklendi": "2027-01-01T18:53:23+01:00",
+   "dato": "2027-01-01",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Ash_tray.jpg/960px-Ash_tray.jpg",
+    "kreditt": "Astronautilus",
+    "lisens": "CC BY 2.0",
+    "lisens_url": "https://creativecommons.org/licenses/by/2.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Ash_tray.jpg",
+    "alt": "Küllükte sigara izmaritleri (arşiv)"
+   }
+  },
+  {
+   "id": "2027-01-01-ahmadiyya-dugnad",
+   "seksjon": "norge",
+   "tema": "samfunn",
+   "tittel_tr": "Herkes uyurken onlar süpürdü: 10 yaşındaki Farez yılbaşı çöplerini topladı",
+   "tittel_no": "Farez (10) ryddet søppel etter nyttårsaften",
+   "publisert": "2027-01-01T13:43:25+01:00",
+   "eklendi": "2027-01-01T18:53:23+01:00",
+   "dato": "2027-01-01",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Frogner_park_Pond_during_winter.jpg/960px-Frogner_park_Pond_during_winter.jpg",
+    "kreditt": "Lisabethwasp",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Frogner_park_Pond_during_winter.jpg",
+    "alt": "Oslo'da Frogner Parkı, kışın (arşiv)"
+   },
+   "yer": [
+    "kristiansand"
+   ],
+   "ilgili": [
+    "2027-01-01-fyrverkeri-natt"
+   ]
+  },
+  {
+   "id": "2027-01-01-langrenn-agder",
+   "seksjon": "agder",
+   "tema": "sport",
+   "tittel_tr": "Agder'de sezonun ilk kayak izleri açıldı: Høgås'ta ekip sabah erkenden yola çıktı",
+   "tittel_no": "Nå er det skispor i indre Agder",
+   "publisert": "2027-01-01T13:19:12+01:00",
+   "eklendi": "2027-01-01T18:53:23+01:00",
+   "dato": "2027-01-01",
+   "abonnement": true,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Lysl%C3%B8ypa_Stathelle_%285415893660%29.jpg/960px-Lysl%C3%B8ypa_Stathelle_%285415893660%29.jpg",
+    "kreditt": "Bamble kommune",
+    "lisens": "CC BY-SA 2.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Lysl%C3%B8ypa_Stathelle_(5415893660).jpg",
+    "alt": "Işıklı kayak pisti, Stathelle (arşiv)"
+   },
+   "yer": [
+    "agder"
+   ],
+   "ilgili": [
+    "2026-12-24-bua-ski"
+   ]
+  },
+  {
+   "id": "2027-01-01-romsoppel",
+   "seksjon": "norge",
+   "tema": "teknologi",
+   "tittel_tr": "Biz havai fişeğe bakarken üstümüzden 51 parça uzay çöpü geçiyordu",
+   "tittel_no": "Romsøppel over Norge på nyttårsaften",
+   "publisert": "2027-01-01T13:17:50+01:00",
+   "eklendi": "2027-01-01T18:53:23+01:00",
+   "dato": "2027-01-01",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Debris-LEO1280.jpg/960px-Debris-LEO1280.jpg",
+    "kreditt": "NASA",
+    "lisens": "Public domain",
+    "lisens_url": "https://commons.wikimedia.org/wiki/File:Debris-LEO1280.jpg",
+    "side": "https://commons.wikimedia.org/wiki/File:Debris-LEO1280.jpg",
+    "alt": "Dünyanın çevresindeki uzay çöplerini gösteren NASA çizimi; noktalar gerçek boyutunda değil"
+   },
+   "konular": [
+    "eglence"
+   ]
+  },
+  {
+   "id": "2027-01-01-turistskatt",
+   "seksjon": "norge",
+   "tema": "okonomi",
+   "tittel_tr": "Lofoten'de gecelemek artık vergili olabilir: 11 belediye turistten ücret alabilecek",
+   "tittel_no": "Nå kan elleve kommuner ta betalt av turister",
+   "publisert": "2027-01-01T12:34:54+01:00",
+   "eklendi": "2027-01-01T18:53:23+01:00",
+   "dato": "2027-01-01",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Fjord_and_mountains_in_Svolv%C3%A6r.jpg/960px-Fjord_and_mountains_in_Svolv%C3%A6r.jpg",
+    "kreditt": "Soldatnytt from Oslo, Norway",
+    "lisens": "CC BY 2.0",
+    "lisens_url": "https://creativecommons.org/licenses/by/2.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Fjord_and_mountains_in_Svolv%C3%A6r.jpg",
+    "alt": "Lofoten, Svolvær (arşiv)"
+   },
+   "ilgili": [
+    "2026-12-31-dyrere-billigere"
+   ]
+  },
+  {
+   "id": "2027-01-01-carlsen-baby",
+   "seksjon": "norge",
+   "tema": "sport",
+   "tittel_tr": "Carlsen'in yeni yıl hamlesi: Aile dört kişi oluyor",
+   "tittel_no": "Magnus Carlsen skal bli far igjen",
+   "publisert": "2027-01-01T12:32:05+01:00",
+   "eklendi": "2027-01-01T18:53:23+01:00",
+   "dato": "2027-01-01",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Magnus_Carlsen_in_2025.jpg/960px-Magnus_Carlsen_in_2025.jpg",
+    "kreditt": "Miroslav.vajdic",
+    "lisens": "CC BY 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Magnus_Carlsen_in_2025.jpg",
+    "alt": "Magnus Carlsen, 2025",
+    "odak": 0
+   },
+   "konular": [
+    "eglence"
+   ],
+   "ilgili": [
+    "2026-12-30-carlsen-gull"
+   ]
+  },
   {
    "id": "2027-01-01-oyeskader",
    "seksjon": "norge",
    "tema": "helse",
-   "tittel_tr": "Yılbaşı gecesinin bilançosu: 10 kişi gözünden yaralandı, biri 15 yaşından küçük",
-   "tittel_no": "Ti personer fikk øyeskader av fyrverkeri",
+   "tittel_tr": "Yılbaşı gecesinin bilançosu: 12 kişi gözünden yaralandı, ağır yaralılardan biri çocuk",
+   "tittel_no": "Tolv personer fikk øyeskader av fyrverkeri",
    "publisert": "2027-01-01T11:51:04+01:00",
    "eklendi": "2027-01-01T12:31:43+01:00",
    "dato": "2027-01-01",
@@ -19,6 +214,7 @@
     "side": "https://commons.wikimedia.org/wiki/File:Eielson_eye_exam.JPG",
     "alt": "Göz muayenesi (arşiv, haberle ilgisi yok)"
    },
+   "oppdatert": "18:53",
    "ilgili": [
     "2026-12-29-oyelege-fyrverkeri",
     "2027-01-01-fyrverkeriforbud-lillesand"
@@ -105,8 +301,8 @@
    "id": "2027-01-01-gaza-tretten",
    "seksjon": "verden",
    "tema": "krig",
-   "tittel_tr": "Gazze'de yeni yılın ilk günü: İsrail saldırılarında 13 kişi öldü",
-   "tittel_no": "Tretten mennesker ble drept i Gaza",
+   "tittel_tr": "Gazze'de yeni yılın ilk günü: İsrail saldırılarında en az 18 kişi öldü",
+   "tittel_no": "Minst 18 mennesker ble drept i Gaza",
    "publisert": "2027-01-01T09:52:15+01:00",
    "eklendi": "2027-01-01T12:31:43+01:00",
    "dato": "2027-01-01",
@@ -119,6 +315,7 @@
     "side": "https://commons.wikimedia.org/wiki/File:Images_of_war_23-25_from_Gaza,_by_Jaber_Badwen,_IMG_6099.jpg",
     "alt": "Gazze Şeridi’nde yıkılmış binalar (arşiv)"
    },
+   "oppdatert": "18:53",
    "ilgili": [
     "2026-12-25-gaza-julaften"
    ]

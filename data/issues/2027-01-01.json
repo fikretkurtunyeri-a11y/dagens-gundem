@@ -1,7 +1,7 @@
 {
   "dato": "2027-01-01",
   "nummer": 12,
-  "oppdatert": "2027-01-01T12:31:43+01:00",
+  "oppdatert": "2027-01-01T18:53:23+01:00",
   "leder_tr": "Yeni yıl Arendal'da bir bebekle başladı, E39'da gişe yarıya indi. Mesleğinin ne kadar kazandırdığını da bugün kendin arayabilirsin.",
   "leder_no": "Godt nytt år! I dag: årets første baby i Agder, halv bompris på E39 og hva folk tjener i Norge.",
   "prat": [
@@ -1466,11 +1466,11 @@
       "id": "2027-01-01-oyeskader",
       "seksjon": "norge",
       "tema": "helse",
-      "tittel_tr": "Yılbaşı gecesinin bilançosu: 10 kişi gözünden yaralandı, biri 15 yaşından küçük",
-      "tittel_no": "Ti personer fikk øyeskader av fyrverkeri",
-      "tr": "Havai fişek yüzünden bu yılbaşında ülke genelinde 10 kişi gözünden yaralandı. Dördünün yaralanması ağır, altısınınki orta derecede. Ağır yaralananların ikisi fişeği atan değil, yalnızca seyreden kişilerdi; biri 15 yaşından küçük bir çocuk.\n\nRakamları, bütün ülkedeki vakaları toplayan Bergen'deki Haukeland hastanesinin göz doktoru Lasse Mulstad Skrivervik açıkladı. Ona göre son yıllarda sayı hep 10 civarında, ama bu yıl iki seyircinin ağır yaralanması dikkat çekiyor. Fişeğin altındaki zemin kötüyse, hazırlık eksikse ya da ürün bozuksa risk her zaman var.\n\nGeçen yıl da 10 kişi yaralanmıştı; 2024'ü 2025'e bağlayan gece ise sayı 7 ile rekor düzeyde düşüktü. 2005'ten bugüne toplam 311 göz yaralanması kaydedildi.",
+      "tittel_tr": "Yılbaşı gecesinin bilançosu: 12 kişi gözünden yaralandı, ağır yaralılardan biri çocuk",
+      "tittel_no": "Tolv personer fikk øyeskader av fyrverkeri",
+      "tr": "Havai fişek yüzünden bu yılbaşında ülke genelinde 12 kişi gözünden yaralandı; sayı akşam saatlerinde 10'dan 12'ye çıktı. Dördünün yaralanması ağır, sekizininki orta derecede. Ağır yaralananların ikisi fişeği atan değil, yalnızca seyreden kişilerdi: bir kadın ve 15 yaşından küçük bir çocuk. Çocuk koruyucu gözlük takıyordu.\n\nRakamları, bütün ülkedeki vakaları toplayan Bergen'deki Haukeland hastanesinin göz doktoru Lasse Mulstad Skrivervik açıkladı. Ona göre gözlük birçok yaralanmayı önlüyor ya da hafifletiyor, ama fişek göze doğrudan ya da çok yakından gelirse yetmeyebiliyor. Ağır yaralananların iyi görme ihtimali düşük.\n\nGeçen yıl 10 kişi yaralanmıştı; 2024'ü 2025'e bağlayan gece ise sayı 7 ile rekor düzeyde düşüktü. 2005'ten bugüne toplam 313 göz yaralanması kaydedildi. Görme engelliler derneği Blindeforbundet, özel havai fişeğin gelecek yılbaşından itibaren bütün ülkede yasaklanmasını istiyor.",
       "bakgrunn": "2005'te yaralanmalar çok artınca Norveç, çubuklu roketleri yasakladı ve en ağır göz yaralanmaları belirgin biçimde azaldı. NRK'ye göre yaralananlar genellikle alkol almış erkekler. Özel havai fişeğin tümüyle yasaklanması her yıl yeniden tartışılıyor; Lillesand'da da böyle bir öneri var.",
-      "no": "Ti personer fikk skader i øynene på nyttårsaften. Fire av dem har alvorlige skader. To av de fire var tilskuere. En av dem er et barn under 15 år. Skadene kommer fra hele landet. I fjor var tallet også ti. Legen sier at det alltid er en risiko med fyrverkeri.",
+      "no": "Tolv personer fikk skader i øynene på nyttårsaften. Fire av dem har alvorlige skader. To av de fire var tilskuere. En av dem er et barn under 15 år. Skadene kommer fra hele landet. I fjor var tallet ti. Legen sier at det alltid er en risiko med fyrverkeri. Blindeforbundet vil ha et forbud i hele Norge.",
       "nynorsk": true,
       "ord": [
         {
@@ -1510,7 +1510,7 @@
       ],
       "kilde": {
         "navn": "NRK",
-        "url": "https://www.nrk.no/artikkel/10-personar-fekk-augeskader-pa-nyttarsaftan-1537330",
+        "url": "https://www.nrk.no/artikkel/12-personar-fekk-augeskadar-pa-nyttarsaftan-1537330",
         "abonnement": false
       },
       "quiz": {
@@ -1535,7 +1535,8 @@
         "2027-01-01-fyrverkeriforbud-lillesand"
       ],
       "publisert": "2027-01-01T11:51:04+01:00",
-      "eklendi": "2027-01-01T12:31:43+01:00"
+      "eklendi": "2027-01-01T12:31:43+01:00",
+      "oppdatert": "18:53"
     },
     {
       "id": "2027-01-01-klaebo-sprint",
@@ -1764,11 +1765,11 @@
       "id": "2027-01-01-gaza-tretten",
       "seksjon": "verden",
       "tema": "krig",
-      "tittel_tr": "Gazze'de yeni yılın ilk günü: İsrail saldırılarında 13 kişi öldü",
-      "tittel_no": "Tretten mennesker ble drept i Gaza",
-      "tr": "Gazze'deki kurtarma ekiplerine göre yılın ilk gününde İsrail'in hava saldırılarında ve açılan ateşte 13 kişi öldü; ikisi çocuk.\n\nİsrail ordusu, Deir el-Balah ve Gazze kentine hava saldırısı düzenlediğini AFP'ye doğruladı, hedefin teröristler olduğunu öne sürdü. Taraflar Ekim 2025'te ateşkes yapmıştı, ama NRK'nin haberine göre İsrail o günden beri neredeyse her gün saldırı düzenliyor.",
-      "bakgrunn": "Savaş, Hamas'ın 7 Ekim 2023'teki saldırısının ardından başladı. NRK'ye göre o günden bu yana 65 binden fazla Filistinli öldürüldü.",
-      "no": "Tretten mennesker ble drept i Gaza på årets første dag. To av dem var barn. Det sier redningsarbeidere i Gaza. Israel sier at målet var terrorister. Det har vært en avtale om våpenhvile siden oktober 2025. Men det er fortsatt angrep nesten hver dag.",
+      "tittel_tr": "Gazze'de yeni yılın ilk günü: İsrail saldırılarında en az 18 kişi öldü",
+      "tittel_no": "Minst 18 mennesker ble drept i Gaza",
+      "tr": "Filistinli yetkililere göre yılın ilk gününde İsrail saldırılarında en az 18 kişi öldü; gün içinde sayı 13'ten yükseldi. Gazze kentinde bir evin vurulmasıyla ambulans şoförü Waleed al-Khalili ve ailesinden altı kişi hayatını kaybetti; aralarında 15 ve 4 yaşındaki iki oğlu da var.\n\nİsrail ordusu, Deir el-Balah ve Gazze kentine hava saldırısı düzenlediğini AFP'ye doğruladı, hedefin Hamas savaşçıları olduğunu söyledi, ayrıntı vermedi. AP'ye göre bu, Gadi Eisenkot'un 10 Aralık'ta İsrail başbakanı olmasından bu yana bir günde bildirilen en yüksek ölü sayısı.\n\nTaraflar Ekim 2025'te ateşkes yapmıştı, ama İsrail o günden beri neredeyse her gün saldırı düzenliyor. Gazze'deki sağlık yetkililerine göre ateşkesten bu yana 1800'den fazla Filistinli öldü.",
+      "bakgrunn": "Savaş, Hamas'ın 7 Ekim 2023'te İsrail'de 1200 kişiyi öldürdüğü saldırının ardından başladı. VG'ye göre o günden bu yana Gazze'de, 22 bini çocuk 75 bin kişi öldürüldü. Gazze'deki sağlık yetkilileri Hamas yönetimine bağlı; BM onların rakamlarını güvenilir buluyor.",
+      "no": "Minst 18 mennesker ble drept i Gaza på årets første dag. Sju av dem var fra samme familie. To av dem var barn. Det sier palestinske kilder. Israel sier at målet var Hamas. Det har vært en avtale om våpenhvile siden oktober 2025. Men det er fortsatt angrep nesten hver dag.",
       "ord": [
         {
           "no": "angrep",
@@ -1822,7 +1823,612 @@
         "2026-12-25-gaza-julaften"
       ],
       "publisert": "2027-01-01T09:52:15+01:00",
-      "eklendi": "2027-01-01T12:31:43+01:00"
+      "eklendi": "2027-01-01T12:31:43+01:00",
+      "oppdatert": "18:53"
+    },
+    {
+      "id": "2027-01-01-dagens-gundem-buyuyor",
+      "duyuru": true,
+      "seksjon": "norge",
+      "tema": "nyheter",
+      "tittel_tr": "Siz istediniz, çoğalttık: Dagens Gündem büyüyor",
+      "tittel_no": "Dagens Gündem blir større",
+      "tr": "«Haberler çabuk bitiyor» dediniz, haklıydınız. Yarından itibaren her gün 25–30 yerine 40'tan fazla haber hazırlamayı hedefliyoruz.",
+      "bolumler": [
+        {
+          "baslik": "Ne zaman?",
+          "metin": "Günde üç kez: sabah 07.00, öğlen 12.45 ve akşam 19.00 civarı."
+        },
+        {
+          "baslik": "Neler geliyor?",
+          "metin": "Agder'den daha çok haber, yerel spor ve belediye duyuruları. Pazartesi ve perşembe Agder'den iş ilanları. Türkiye'den, Avrupa'dan ve teknoloji dünyasından haberler.\nArada birkaç sürprizimiz de olacak, onları şimdilik söylemiyoruz."
+        },
+        {
+          "baslik": "Siteyi telefonunuza ekleyin",
+          "metin": "Günde üç kez yeni haber geleceği için Dagens Gündem elinizin altında olsun. Ana ekranınıza ekleyince uygulama gibi, tek dokunuşla açılır; adresi aramanız gerekmez. Ücretsizdir, mağazadan bir şey indirmezsiniz ve telefonunuzda neredeyse hiç yer kaplamaz.",
+          "dugme": "ekle"
+        },
+        {
+          "baslik": "Sizden bir ricamız var",
+          "metin": "Hangi haberleri daha çok görmek istersiniz? Merak ettiğiniz bir konu, eksik bulduğunuz bir şey var mı? «Bize yaz»a dokunun, bir cümle bile yeter.\nSiteyi seviyorsanız bir arkadaşınıza da gönderin. İyi ki varsınız, mutlu yıllar!",
+          "dugme": "yaz"
+        }
+      ],
+      "no": "Dagens Gündem blir større! Fra i morgen vil vi lage mer enn 40 nyheter hver dag. Vi oppdaterer siden tre ganger om dagen: morgen, midt på dagen og kveld. Du får også lese om jobber, sport og teknologi. Legg gjerne siden til på Hjem-skjermen på telefonen. Da åpner du den med ett trykk. Hva vil du lese mer om? Skriv til oss!",
+      "kilde": {
+        "navn": "Dagens Gündem",
+        "url": "https://dagensgundem.web.app/",
+        "abonnement": false
+      },
+      "publisert": "2027-01-01T18:53:23+01:00",
+      "ord": [],
+      "bakgrunn": "",
+      "eklendi": "2027-01-01T18:53:23+01:00"
+    },
+    {
+      "id": "2027-01-01-ahmadiyya-dugnad",
+      "seksjon": "norge",
+      "tema": "samfunn",
+      "yer": [
+        "kristiansand"
+      ],
+      "tittel_tr": "Herkes uyurken onlar süpürdü: 10 yaşındaki Farez yılbaşı çöplerini topladı",
+      "tittel_no": "Farez (10) ryddet søppel etter nyttårsaften",
+      "tr": "Oslo yılbaşı gecesinin yorgunluğunu atarken Farez Nasir (10) gün ağarırken Frogner Parkı'ndaydı. Yorgun musun diye soran NRK muhabirine başını salladı: Temizlemeyi seviyorlar, çünkü yoksa park kirli kalıyor.\n\nFarez, Ahmadiyya Müslüman Cemaati'nin gönüllülerinden biri. Küçük cemaat 2004'ten beri her 1 Ocak'ta ülkenin dört bir yanında havai fişek artıklarını ve boş bira kutularını topluyor; bu yıl 16 yerde çalıştılar. Güne sabah namazıyla başlıyor, sonra birkaç saat çöp topluyorlar. Belediyeler malzeme veriyor ve torbaları alıyor.\n\nFrogner Parkı'nda bu yıl 12 kişi yetti. İmam Musawer Ahmed Shahid, 20 yıl önce 20–30 kişiyle saatlerce uğraştıklarını, şimdi işin daha çabuk bittiğini söylüyor. Ona göre bunda kötü hava ve Oslo merkezindeki havai fişek yasağı da etkili.\n\nKristiansand'da ise tablo tersine: Oradaki ekipten Khuram Rai, bu yılın en çok çöp gördükleri yıllardan biri olduğunu anlatıyor.",
+      "bakgrunn": "Birlikte, para almadan yapılan ortak işe Norveç'te «dugnad» denir; apartmanlarda, okullarda ve spor kulüplerinde çok yaygındır. İmam, yeni yıla topluma bir şey vererek başlamak istediklerini, temizliğin dinlerinde de önemli bir yeri olduğunu söylüyor.",
+      "no": "Farez er ti år. Tidlig første nyttårsdag ryddet han søppel i Frognerparken i Oslo. Han hjalp til sammen med elleve andre fra Ahmadiyya Muslimsk Trossamfunn. De har gjort dette hvert år siden 2004. I år ryddet de 16 steder i Norge. I Oslo var det ikke så mye søppel. Men i Kristiansand var det mer enn vanlig. De vil starte året med en god handling.",
+      "ord": [
+        {
+          "no": "rydde",
+          "klasse": "verb",
+          "tr": "toplamak, temizlemek",
+          "setning": "– Vi liker å rydde opp, for hvis ikke er parken skitten, sier han.",
+          "form": "rydde",
+          "setning_tr": "«Temizlemeyi seviyoruz, çünkü yoksa park kirli kalıyor» diyor."
+        },
+        {
+          "no": "søppel",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "çöp",
+          "setning": "Det var ikke store mengder søppel i Frognerparken denne gangen, men noen lass ble det.",
+          "form": "søppel",
+          "setning_tr": "Bu sefer Frogner Parkı'nda çok çöp yoktu, ama yine de birkaç yük çıktı."
+        },
+        {
+          "no": "handling",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "davranış, eylem",
+          "setning": "– Vi ønsker å starte det nye året med en god handling, sier Rai",
+          "form": "handling",
+          "setning_tr": "«Yeni yıla iyi bir davranışla başlamak istiyoruz» diyor Rai."
+        },
+        {
+          "no": "skitten",
+          "klasse": "adj",
+          "tr": "kirli",
+          "setning": "– Vi liker å rydde opp, for hvis ikke er parken skitten, sier han.",
+          "form": "skitten",
+          "setning_tr": "«Temizlemeyi seviyoruz, çünkü yoksa park kirli kalıyor» diyor."
+        }
+      ],
+      "kilde": {
+        "navn": "NRK",
+        "url": "https://www.nrk.no/artikkel/ti-ar-gamle-farez-rydder-opp-etter-nyttarsaften-1537372",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Ahmadiyya cemaati yılbaşı temizliğini ne zamandan beri yapıyor?",
+        "svar": [
+          "2004",
+          "2015",
+          "2026"
+        ],
+        "riktig": 0
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Frogner_park_Pond_during_winter.jpg/960px-Frogner_park_Pond_during_winter.jpg",
+        "kreditt": "Lisabethwasp",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Frogner_park_Pond_during_winter.jpg",
+        "alt": "Oslo'da Frogner Parkı, kışın (arşiv)"
+      },
+      "ilgili": [
+        "2027-01-01-fyrverkeri-natt"
+      ],
+      "publisert": "2027-01-01T13:43:25+01:00",
+      "eklendi": "2027-01-01T18:53:23+01:00"
+    },
+    {
+      "id": "2027-01-01-langrenn-agder",
+      "seksjon": "agder",
+      "tema": "sport",
+      "yer": [
+        "agder"
+      ],
+      "tittel_tr": "Agder'de sezonun ilk kayak izleri açıldı: Høgås'ta ekip sabah erkenden yola çıktı",
+      "tittel_no": "Nå er det skispor i indre Agder",
+      "tr": "Yağan kar işe yaradı: Yılın ilk gününde Agder'in iç kesimlerinde birkaç yerde kayaklı koşu izleri açıldı. Fædrelandsvennen'in haberine göre Høgås'ta izleri açan Geir Magne Feed sabah erkenden makinenin başındaydı ve bunlar onun bu sezon açtığı ilk izler. Haberin devamı abonelere açık.\n\nKayağı olmayana not: Norveç'te birçok belediyede kayak ve kış malzemesi BUA'dan ücretsiz ödünç alınabiliyor. Grimstad'daki BUA'da 200'den fazla kayak ve snowboard hazır; rezervasyon yok, önce gelen alıyor.",
+      "bakgrunn": "Kayaklı koşu (langrenn) Norveç'in en yaygın kış sporlarından biri. Özel bir makineyle karda açılan iki paralel çizgiye «spor» ya da «løype» denir. Yürüyerek gidenlerin bu izlerin üstüne basmaması beklenir; iz bozulunca kayak yapmak zorlaşır.",
+      "no": "Det har kommet snø i Agder. Første nyttårsdag ble det laget skispor flere steder i indre Agder. På Høgås startet Geir Magne Feed tidlig om morgenen. Nå kan folk gå på ski. Har du ikke ski? På BUA kan du låne utstyr gratis.",
+      "ord": [
+        {
+          "no": "langrennsspor",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "kayaklı koşu izi",
+          "setning": "Første nyttårsdag er det kjørt opp langrennsspor flere steder i indre Agder.",
+          "form": "langrennsspor",
+          "setning_tr": "Yılın ilk gününde Agder'in iç kesimlerinde birkaç yerde kayaklı koşu izi açıldı."
+        },
+        {
+          "no": "kjøre opp",
+          "klasse": "uttrykk",
+          "tr": "(makineyle) iz açmak",
+          "setning": "Første nyttårsdag er det kjørt opp langrennsspor flere steder i indre Agder.",
+          "form": "kjørt opp",
+          "setning_tr": "Yılın ilk gününde Agder'in iç kesimlerinde birkaç yerde kayaklı koşu izi açıldı."
+        },
+        {
+          "no": "tidlig",
+          "klasse": "adv",
+          "tr": "erken",
+          "setning": "På Høgås var løypekjører Geir Magne Feed tidlig oppe.",
+          "form": "tidlig",
+          "setning_tr": "Høgås'ta izleri açan Geir Magne Feed erkenden ayaktaydı."
+        }
+      ],
+      "kilde": {
+        "navn": "Fædrelandsvennen",
+        "url": "https://www.fvn.no/nyheter/n/2v3Lby/kjoerte-opp-langrennssesongens-foerste-spor",
+        "abonnement": true
+      },
+      "quiz": {
+        "q": "«Langrennsspor» nedir?",
+        "svar": [
+          "Kayak pistindeki teleferik",
+          "Kayaklı koşu için karda açılan iz",
+          "Karda yürüyüş ayakkabısı"
+        ],
+        "riktig": 1
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Lysl%C3%B8ypa_Stathelle_%285415893660%29.jpg/960px-Lysl%C3%B8ypa_Stathelle_%285415893660%29.jpg",
+        "kreditt": "Bamble kommune",
+        "lisens": "CC BY-SA 2.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Lysl%C3%B8ypa_Stathelle_(5415893660).jpg",
+        "alt": "Işıklı kayak pisti, Stathelle (arşiv)"
+      },
+      "ilgili": [
+        "2026-12-24-bua-ski"
+      ],
+      "publisert": "2027-01-01T13:19:12+01:00",
+      "eklendi": "2027-01-01T18:53:23+01:00"
+    },
+    {
+      "id": "2027-01-01-start-gudde",
+      "seksjon": "agder",
+      "tema": "sport",
+      "yer": [
+        "kristiansand"
+      ],
+      "tittel_tr": "Start yıla Hollandalı takviyeyle girdi: Jesper Gudde oyuncu alımının başında",
+      "tittel_no": "Start ansetter Jesper Gudde fra Nederland",
+      "tr": "Kristiansand'ın futbol takımı Start, kulüpte yeni bir görev için Hollanda'dan birini işe aldı. Jesper Gudde (36), oyuncu alımından ve oyuncularla ilgili günlük işlerin düzeninden sorumlu olacak. Yani sahaya çıkmayacak, ama sahaya kimin çıkacağında payı olacak.\n\nFædrelandsvennen'in haberinin devamı abonelere açık.",
+      "bakgrunn": "Norveç'te futbol sezonu ilkbaharda başlayıp sonbaharda biter; bu yüzden kış, kulüplerin kadro kurduğu dönemdir.",
+      "no": "Fotballklubben Start har ansatt Jesper Gudde. Han er 36 år og kommer fra Nederland. Han skal hjelpe klubben med å finne nye spillere. Han får også ansvar for det praktiske rundt spillerne. Start holder til i Kristiansand.",
+      "ord": [
+        {
+          "no": "ansvar",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "sorumluluk",
+          "setning": "Jesper Gudde (36) fra Nederland får ansvar for rekruttering og spillerlogistikk i Start.",
+          "form": "ansvar",
+          "setning_tr": "Hollandalı Jesper Gudde (36), Start'ta oyuncu alımı ve oyuncu işlerinin düzeninden sorumlu oluyor."
+        },
+        {
+          "no": "rekruttering",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "işe alma, (burada) oyuncu bulma",
+          "setning": "Jesper Gudde (36) fra Nederland får ansvar for rekruttering og spillerlogistikk i Start.",
+          "form": "rekruttering",
+          "setning_tr": "Hollandalı Jesper Gudde (36), Start'ta oyuncu alımı ve oyuncu işlerinin düzeninden sorumlu oluyor."
+        },
+        {
+          "no": "få",
+          "klasse": "verb",
+          "tr": "almak, edinmek",
+          "setning": "Jesper Gudde (36) fra Nederland får ansvar for rekruttering og spillerlogistikk i Start.",
+          "form": "får",
+          "setning_tr": "Hollandalı Jesper Gudde (36), Start'ta oyuncu alımı ve oyuncu işlerinin düzeninden sorumlu oluyor."
+        }
+      ],
+      "kilde": {
+        "navn": "Fædrelandsvennen",
+        "url": "https://www.fvn.no/sport/start/n/Oy3G1l/start-ansetter-nederlender-i-ny-noekkelrolle-avgjoerende-at-vi-tar-steg",
+        "abonnement": true
+      },
+      "quiz": {
+        "q": "Jesper Gudde Start'ta ne iş yapacak?",
+        "svar": [
+          "Kaleci olacak",
+          "Oyuncu alımından sorumlu olacak",
+          "Stadyumu yönetecek"
+        ],
+        "riktig": 1
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/S%C3%B8r-Arena-1.jpg/960px-S%C3%B8r-Arena-1.jpg",
+        "kreditt": "Havstad112",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:S%C3%B8r-Arena-1.jpg",
+        "alt": "Start'ın sahası Sør Arena, Kristiansand (arşiv)"
+      },
+      "publisert": "2027-01-01T14:59:36+01:00",
+      "eklendi": "2027-01-01T18:53:23+01:00"
+    },
+    {
+      "id": "2027-01-01-turistskatt",
+      "seksjon": "norge",
+      "tema": "okonomi",
+      "tittel_tr": "Lofoten'de gecelemek artık vergili olabilir: 11 belediye turistten ücret alabilecek",
+      "tittel_no": "Nå kan elleve kommuner ta betalt av turister",
+      "tr": "Norveç'te turist vergisi dönemi bugün başladı. Turizmin özellikle yorduğu belediyeler, geceleyen turistlerden ücret (overnattingsavgift) alabiliyor. Bunun için parayı nereye harcayacaklarını gösteren planlarının onaylanmış olması gerekiyor.\n\nŞimdiye kadar 11 belediye onay aldı, 10'u kuzeyde: Tromsø, Lyngen, Senja, Vågan, Vestvågøy, Flakstad, Moskenes, Værøy, Røst ve Vega. On birincisi, Møre og Romsdal'daki Stranda. Agder'den belediye listede yok.\n\nTicaret ve Sanayi Bakanı Cecilie Myrseth (Ap), paranın yerelde gereken işlere gideceğini söylüyor; örnek olarak patikaların düzenlenmesini ve çöp toplamayı veriyor.\n\nBugün bir ücret daha yürürlüğe girdi: Turizmden çok etkilenen belediyeler, limanlarına gelen yolcu gemilerinden yolcu başına en çok 50 kron alabilecek.",
+      "bakgrunn": "Norveç'te bugüne kadar geceleme vergisi yoktu. Turist sayısının çok arttığı küçük yerlerde yolların, tuvaletlerin ve çöplerin masrafı belediyeye kalıyor; yeni ücret bu yükü ziyaretçilerle paylaşmayı amaçlıyor. Tatil planlayanlar, kalacakları belediyenin ücreti başlatıp başlatmadığına bakabilir.",
+      "no": "Fra i dag kan noen kommuner ta betalt av turister. Turistene må betale litt ekstra når de overnatter. Elleve kommuner har fått ja. Ti av dem ligger i Nord-Norge, for eksempel Tromsø og kommunene i Lofoten. Pengene skal brukes til stier og søppel. Kommuner kan også kreve opptil 50 kroner for hver passasjer på cruiseskip.",
+      "ord": [
+        {
+          "no": "avgift",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "ücret, harç",
+          "setning": "Kommunene øygruppa Lofoten ligger i, kan nå kreve avgift fra turistene.",
+          "form": "avgift",
+          "setning_tr": "Lofoten adalarının bağlı olduğu belediyeler artık turistlerden ücret isteyebiliyor."
+        },
+        {
+          "no": "kreve",
+          "klasse": "verb",
+          "tr": "istemek, talep etmek",
+          "setning": "Nå kan de spesielt belastede kreve skatt for å bøte på trykket.",
+          "form": "kreve",
+          "setning_tr": "Artık yükü en ağır olanlar, baskıyı hafifletmek için vergi isteyebiliyor."
+        },
+        {
+          "no": "tre i kraft",
+          "klasse": "uttrykk",
+          "tr": "yürürlüğe girmek",
+          "setning": "Også cruise-avgiften trer i kraft fra 1. nyttårsdag.",
+          "form": "trer i kraft",
+          "setning_tr": "Yolcu gemisi ücreti de 1 Ocak'tan itibaren yürürlüğe giriyor."
+        },
+        {
+          "no": "reisemål",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "gezi yeri, tatil noktası",
+          "setning": "– Nord-Norge er et populært reisemål, også midt på vinteren.",
+          "form": "reisemål",
+          "setning_tr": "«Kuzey Norveç, kışın ortasında bile sevilen bir gezi yeri.»"
+        }
+      ],
+      "kilde": {
+        "navn": "Agderposten/NTB",
+        "url": "https://www.agderposten.no/nyheter/n/Xo6vOb/naa-kan-kommuner-kreve-turistskatt",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Yolcu gemilerinde yolcu başına en çok ne kadar alınabilecek?",
+        "svar": [
+          "15 kron",
+          "50 kron",
+          "500 kron"
+        ],
+        "riktig": 1
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Fjord_and_mountains_in_Svolv%C3%A6r.jpg/960px-Fjord_and_mountains_in_Svolv%C3%A6r.jpg",
+        "kreditt": "Soldatnytt from Oslo, Norway",
+        "lisens": "CC BY 2.0",
+        "lisens_url": "https://creativecommons.org/licenses/by/2.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Fjord_and_mountains_in_Svolv%C3%A6r.jpg",
+        "alt": "Lofoten, Svolvær (arşiv)"
+      },
+      "ilgili": [
+        "2026-12-31-dyrere-billigere"
+      ],
+      "publisert": "2027-01-01T12:34:54+01:00",
+      "eklendi": "2027-01-01T18:53:23+01:00"
+    },
+    {
+      "id": "2027-01-01-storbritannia-tobakk",
+      "seksjon": "verden",
+      "tema": "helse",
+      "tittel_tr": "Britanya'da 2009 ve sonrası doğumlulara ömür boyu sigara satışı yok",
+      "tittel_no": "Britiske barn får aldri kjøpe tobakk",
+      "tr": "Britanya'da bugünden itibaren 1 Ocak 2009'da ya da sonra doğan kimseye sigara ve tütün satılamıyor. Yasak onlar büyüyünce de kalkmıyor: Yaş sınırı her yıl bir yaş yükseliyor. Yetişkinlerin onlar için tütün satın alması da yasak. Kural İngiltere, İskoçya, Galler ve Kuzey İrlanda'da geçerli.\n\nYasak sigara içmeyi değil, satışı hedefliyor; elektronik sigara ve nikotin poşetleri kapsam dışında. Hükümet, 2100'e kadar 155 bin ölümün önleneceğini hesaplıyor. Karşı çıkanlar ise yetişkinlerin özgürlüğünün kısıtlandığını ve kaçak satışın artabileceğini söylüyor.\n\nŞu anda böyle bir kuşak yasağı olan yalnızca iki ülke var: Britanya ve Maldivler. Yeni Zelanda da karar almış, ama hükümet değişince yasak başlamadan iptal edilmişti.",
+      "bakgrunn": "Norveç'te böyle bir yasak yok. Yasa nisan ayında kabul edildiğinde kalp ve akciğer hastaları derneği LHL ile Kreftforeningen, Norveç'in de aynı yolu izlemesini istemişti. Hükümet o zaman böyle bir planı olmadığını söylemişti. Örgütlere göre tütün Norveç'te her yıl yaklaşık 5000 can alıyor.",
+      "no": "Storbritannia har fått en ny lov. Butikkene kan ikke selge tobakk til personer som er født i 2009 eller senere. Forbudet gjelder også når de blir voksne. Det er fortsatt lov å røyke. Myndighetene tror at loven kan redde 155 000 liv fram til år 2100. Noen er kritiske og frykter mer ulovlig salg. Norge har ikke et slikt forbud.",
+      "ord": [
+        {
+          "no": "forbud",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "yasak",
+          "setning": "Forbudet gjelder salg av tobakk, ikke selve røykingen.",
+          "form": "Forbudet",
+          "setning_tr": "Yasak tütün satışını kapsıyor, sigara içmeyi değil."
+        },
+        {
+          "no": "aldersgrense",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "yaş sınırı",
+          "setning": "Aldersgrensen skal øke med ett år hvert år.",
+          "form": "Aldersgrensen",
+          "setning_tr": "Yaş sınırı her yıl bir yaş artacak."
+        },
+        {
+          "no": "spare",
+          "klasse": "verb",
+          "tr": "kurtarmak, tasarruf etmek",
+          "setning": "Britiske myndigheter mener tiltaket kan spare 155.000 liv innen 2100, mens kritikere frykter mer ulovlig handel.",
+          "form": "spare",
+          "setning_tr": "Britanya yetkilileri bu adımın 2100'e kadar 155 bin hayat kurtarabileceğini düşünüyor, eleştirenler ise kaçak ticaretin artmasından korkuyor."
+        },
+        {
+          "no": "røyke",
+          "klasse": "verb",
+          "tr": "sigara içmek",
+          "setning": "Det er fortsatt lovlig å røyke.",
+          "form": "røyke",
+          "setning_tr": "Sigara içmek hâlâ yasal."
+        }
+      ],
+      "kilde": {
+        "navn": "VG",
+        "url": "https://www.vg.no/nyheter/i/M514vr/naa-starter-britenes-livslange-tobakkssalgsforbud",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Britanya'daki yeni yasa neyi yasaklıyor?",
+        "svar": [
+          "Sokakta sigara içmeyi",
+          "Elektronik sigarayı",
+          "2009 ve sonrası doğumlulara tütün satışını"
+        ],
+        "riktig": 2
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Ash_tray.jpg/960px-Ash_tray.jpg",
+        "kreditt": "Astronautilus",
+        "lisens": "CC BY 2.0",
+        "lisens_url": "https://creativecommons.org/licenses/by/2.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Ash_tray.jpg",
+        "alt": "Küllükte sigara izmaritleri (arşiv)"
+      },
+      "publisert": "2027-01-01T13:45:02+01:00",
+      "eklendi": "2027-01-01T18:53:23+01:00"
+    },
+    {
+      "id": "2027-01-01-lindvik-hoppuka",
+      "seksjon": "norge",
+      "tema": "sport",
+      "tittel_tr": "Lindvik üçüncü oldu, farkı açtı; antrenörü ise rüzgârda «Öleceğim sandım» dedi",
+      "tittel_no": "Lindvik leder hoppuka etter et dramatisk renn",
+      "tr": "Almanya'nın Garmisch-Partenkirchen kasabasındaki geleneksel yılbaşı atlayışını rüzgâr yönetti. Norveçli Marius Lindvik 130 metreyle üçüncü oldu ve Hoppuka genel sıralamasında ikincinin 26,1 puan önüne geçti. İsviçreli Gregor Deschwanden günü birinci bitirdi, genelde de ikinci sırada.\n\nRüzgâr ikinci turu iptal ettirdi; yarış zaten bir saatten fazla öne alınmıştı. En büyük rakip Sloven Domen Prevc yan ve arka rüzgârda yalnızca 124,5 metre atlayıp 25. oldu. Takımının antrenörü, Prevc'e adil davranılmadığını söyledi. Prevc ise sakindi: Bu sporda bazen böyle olur.\n\nGünün en korkunç anını Norveç'in baş antrenörü Rune Velta yaşadı. Hentbol sahası büyüklüğündeki rüzgâr perdesi koptu ve ondan yaklaşık iki metre uzakta durdu. Velta, bir süre hayatından endişe ettiğini anlattı.\n\nSıradaki yarış pazar günü Innsbruck'ta.",
+      "bakgrunn": "Hoppuka (Dört Tepe Turnuvası), her yıl yılbaşı döneminde Almanya ve Avusturya'da dört yarışta yapılır; puanlar toplanır, kazanan «altın kartal» kupasını alır. Atlayıcılara zor rüzgâr için ek puan verilir; Lindvik bugün 24,1 puan aldı.",
+      "no": "Marius Lindvik ble nummer tre i Garmisch-Partenkirchen i Tyskland. Han leder nå hoppuka med 26,1 poeng. Det blåste så mye at det bare ble én omgang. Treneren Rune Velta var veldig redd. Et stort vindseil falt ned og stoppet to meter fra ham. Ingen ble skadet. Neste renn er i Innsbruck på søndag.",
+      "ord": [
+        {
+          "no": "vindkast",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "ani rüzgâr, hamle",
+          "setning": "For det var kraftige vindkast som preget nyttårshopprennet i Garmisch-Partenkirchen.",
+          "form": "vindkast",
+          "setning_tr": "Çünkü Garmisch-Partenkirchen'deki yılbaşı atlayışına sert rüzgârlar damga vurdu."
+        },
+        {
+          "no": "avlyse",
+          "klasse": "verb",
+          "tr": "iptal etmek",
+          "setning": "Så ble finaleomgangen avlyst.",
+          "form": "avlyst",
+          "setning_tr": "Sonra final turu iptal edildi."
+        },
+        {
+          "no": "rettferdig",
+          "klasse": "adj",
+          "tr": "adil",
+          "setning": "– Det var aldri helt rettferdig, men jeg fikk jo mer poeng enn Domen (Prevc) også da.",
+          "form": "rettferdig",
+          "setning_tr": "«Hiçbir zaman tam adil değildi, ama Domen'den (Prevc) de fazla puan aldım.»"
+        },
+        {
+          "no": "redd",
+          "klasse": "adj",
+          "tr": "korkmuş",
+          "setning": "Jeg var redd for mitt eget liv en stund.",
+          "form": "redd",
+          "setning_tr": "Bir süre kendi hayatım için korktum."
+        }
+      ],
+      "kilde": {
+        "navn": "NRK",
+        "url": "https://www.nrk.no/artikkel/vinddrama-for-landslagstreneren-trodde-jeg-skulle-do-1537381",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Yılbaşı atlayışında neden yalnızca bir tur yapıldı?",
+        "svar": [
+          "Kar yağmadığı için",
+          "Çok sert rüzgâr olduğu için",
+          "Sporcular hastalandığı için"
+        ],
+        "riktig": 1
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Marius_Lindvik_M_2nd_run_Lillehammer_22-11-26_%283%29.jpg/960px-Marius_Lindvik_M_2nd_run_Lillehammer_22-11-26_%283%29.jpg",
+        "kreditt": "Tournasol7",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Marius_Lindvik_M_2nd_run_Lillehammer_22-11-26_(3).jpg",
+        "alt": "Marius Lindvik, Lillehammer'deki yarışta (22 Kasım 2026)"
+      },
+      "ilgili": [
+        "2026-12-28-kvandal-hoppuka"
+      ],
+      "publisert": "2027-01-01T17:11:11+01:00",
+      "eklendi": "2027-01-01T18:53:23+01:00"
+    },
+    {
+      "id": "2027-01-01-romsoppel",
+      "seksjon": "norge",
+      "tema": "teknologi",
+      "konular": [
+        "eglence"
+      ],
+      "tittel_tr": "Biz havai fişeğe bakarken üstümüzden 51 parça uzay çöpü geçiyordu",
+      "tittel_no": "Romsøppel over Norge på nyttårsaften",
+      "tr": "Gece yarısı başınızı kaldırdığınızda yalnızca havai fişek gördünüz, ama gökyüzü sandığınızdan kalabalıktı. NRK'nin hesabına göre saat 12'yi vurduğunda Norveç'in üstünde en az 51 parça uzay çöpü vardı. 31 Aralık'ın tamamında en az 9667 ayrı parça geçti, hem de toplam 50 bin kez.\n\nBunlardan biri, Trøndelag'ın yaklaşık 870 kilometre üstünden geçen 20 kiloluk bir roket parçasıydı; 1986'dan beri orada. En yaşlı konuk ise 1960'ta fırlatılan bir Amerikan roketinin kalıntısı: 67 yıldır dönüyor. Norveç uzay dairesine göre o yükseklikten düşmesi yaklaşık 2000 yıl sürebilir.\n\nAma işin ciddi yanı da var. Çok hızlı uçtukları için bir santimetrelik parça bile bir uyduyu bozabiliyor; yol tarifi, hava durumu ve iletişim bu uydulara bağlı. Çöplerin çoğu Çin, ABD ve eski Sovyetler Birliği'nden kalma. Norveç de bu kalabalığa küçük bir katkı yapmış durumda.",
+      "bakgrunn": "Uzay çöpü; kullanılmayan uydular, roket parçaları ve çarpışmalardan kalan kırıntılardır. Parçaların çoğu dünyaya düşerken atmosferde yanar, bazıları yere ulaşır: 2024'te biri Florida'da bir evin çatısını deldi, geçen ekimde dokuz metrelik bir roket parçası Endonezya'da bir palmiye tarlasına düştü.",
+      "no": "På nyttårsaften så mange på fyrverkeri. Men høyere oppe fløy det også søppel. Klokka tolv var minst 51 biter romsøppel over Norge. Det er gamle satellitter og deler av raketter. Den eldste biten ble skutt opp i 1960. En liten bit kan ødelegge en satellitt, fordi den går veldig fort. Ingen søppelbil kan hente søppelet der oppe.",
+      "ord": [
+        {
+          "no": "romsøppel",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "uzay çöpü",
+          "setning": "Og akkurat idet klokka slår tolv, er det minst 51 gjenstander med romsøppel over Norge.",
+          "form": "romsøppel",
+          "setning_tr": "Ve saat tam 12'yi vururken Norveç'in üstünde en az 51 parça uzay çöpü var."
+        },
+        {
+          "no": "ødelegge",
+          "klasse": "verb",
+          "tr": "bozmak, yok etmek",
+          "setning": "– Fragmenter på én centimeter eller mer kan ødelegge en satellitt, sier Yngvild Linnea Andalsvik.",
+          "form": "ødelegge",
+          "setning_tr": "«Bir santimetre ve daha büyük parçalar bir uyduyu bozabilir» diyor Yngvild Linnea Andalsvik."
+        },
+        {
+          "no": "gjenstand",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "nesne, eşya",
+          "setning": "Og akkurat idet klokka slår tolv, er det minst 51 gjenstander med romsøppel over Norge.",
+          "form": "gjenstander",
+          "setning_tr": "Ve saat tam 12'yi vururken Norveç'in üstünde en az 51 parça uzay çöpü var."
+        },
+        {
+          "no": "bane",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "yörünge, yol",
+          "setning": "Beskyttelsesskjoldet går fortsatt i bane rundt jorda.",
+          "form": "bane",
+          "setning_tr": "Koruma kalkanı hâlâ dünyanın çevresinde dönüyor."
+        }
+      ],
+      "kilde": {
+        "navn": "NRK",
+        "url": "https://www.nrk.no/artikkel/sa-mye-romsoppel-svevet-over-norge-pa-nyttarsaften-1535630",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Gece yarısı Norveç'in üstünde en az kaç parça uzay çöpü vardı?",
+        "svar": [
+          "5",
+          "51",
+          "5100"
+        ],
+        "riktig": 1
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Debris-LEO1280.jpg/960px-Debris-LEO1280.jpg",
+        "kreditt": "NASA",
+        "lisens": "Public domain",
+        "lisens_url": "https://commons.wikimedia.org/wiki/File:Debris-LEO1280.jpg",
+        "side": "https://commons.wikimedia.org/wiki/File:Debris-LEO1280.jpg",
+        "alt": "Dünyanın çevresindeki uzay çöplerini gösteren NASA çizimi; noktalar gerçek boyutunda değil"
+      },
+      "publisert": "2027-01-01T13:17:50+01:00",
+      "eklendi": "2027-01-01T18:53:23+01:00"
+    },
+    {
+      "id": "2027-01-01-carlsen-baby",
+      "seksjon": "norge",
+      "tema": "sport",
+      "konular": [
+        "eglence"
+      ],
+      "tittel_tr": "Carlsen'in yeni yıl hamlesi: Aile dört kişi oluyor",
+      "tittel_no": "Magnus Carlsen skal bli far igjen",
+      "tr": "Daha birkaç gün önce İstanbul'da 10. yıldırım satranç şampiyonluğunu kazanan Magnus Carlsen (36), yıla bir müjdeyle girdi. Instagram'da eşi Ella Victoria'nın karnına sarıldığı bir fotoğraf paylaştı ve altına yazdı: «Dördümüzden mutlu yıllar.» Yani ikinci çocuk yolda.\n\nÇift Ocak 2025'te evlendi, ilk oğulları da aynı yılın 27 Eylül'ünde doğdu. Bebeğin ne zaman beklendiği yazılmadı.",
+      "bakgrunn": "Carlsen klasik satrançta beş kez dünya şampiyonu oldu, 2021'deki zaferinden sonra o unvanı kendi isteğiyle bıraktı. Hızlı satrançta 6, yıldırım satrançta 10 dünya şampiyonluğu var.",
+      "no": "Magnus Carlsen har gode nyheter. Han og kona Ella Victoria venter sitt andre barn. De fortalte det på Instagram første nyttårsdag. «Godt nytt år fra alle fire», skrev Carlsen. Paret har en sønn fra før. Noen dager tidligere ble Carlsen verdensmester i lynsjakk.",
+      "ord": [
+        {
+          "no": "vente",
+          "klasse": "verb",
+          "tr": "beklemek",
+          "setning": "Paret venter nå sitt andre barn.",
+          "form": "venter",
+          "setning_tr": "Çift şimdi ikinci çocuğunu bekliyor."
+        },
+        {
+          "no": "gift",
+          "klasse": "adj",
+          "tr": "evli",
+          "setning": "Gift med Ella Victoria Carlsen i januar 2025.",
+          "form": "Gift",
+          "setning_tr": "Ocak 2025'te Ella Victoria Carlsen ile evlendi."
+        },
+        {
+          "no": "nyhet",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "haber",
+          "setning": "På årets første dag kommer sjakkspilleren Magnus Carlsen med gode nyheter.",
+          "form": "nyheter",
+          "setning_tr": "Yılın ilk gününde satranççı Magnus Carlsen güzel bir haber veriyor."
+        }
+      ],
+      "kilde": {
+        "navn": "NRK",
+        "url": "https://www.nrk.no/artikkel/magnus-carlsen-skal-bli-far-igjen-1537376",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Carlsen paylaştığı fotoğrafın altına ne yazdı?",
+        "svar": [
+          "«Şah mat»",
+          "«Dördümüzden mutlu yıllar»",
+          "«Artık emekliyim»"
+        ],
+        "riktig": 1
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Magnus_Carlsen_in_2025.jpg/960px-Magnus_Carlsen_in_2025.jpg",
+        "kreditt": "Miroslav.vajdic",
+        "lisens": "CC BY 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Magnus_Carlsen_in_2025.jpg",
+        "alt": "Magnus Carlsen, 2025",
+        "odak": 0
+      },
+      "ilgili": [
+        "2026-12-30-carlsen-gull"
+      ],
+      "publisert": "2027-01-01T12:32:05+01:00",
+      "eklendi": "2027-01-01T18:53:23+01:00"
     }
   ]
 }
