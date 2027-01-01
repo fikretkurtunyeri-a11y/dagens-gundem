@@ -43,7 +43,7 @@ Kullanıcı teknik iş yapmaz: git, commit, push, yayın tamamen Claude'da.
 - Haftalık quiz otomatik: o ISO haftasındaki sayıların `quiz` soruları + kelime soruları. Ayrı dosya yok. Cevaptan sonra «İlgili haber» satırı çıkar (Fikret istedi, 2026-12-23; cevabı ele vermesin diye önceden görünmez); haberden geri dönen aynı soruda devam eder.
 
 ## Güncellemeler (Europe/Oslo): sabah, öğlen, akşam
-- **Hedef (Fikret onayladı, 2027-01-01; 2 Ocak sabahından itibaren; 1 Ocak akşamı son kez 6–8): günde toplam 40–50 haber.** Sabah 16–18, öğlen 12–16, akşam 12–16. Sayı o gün kolay bulunan iyi habere göre değişir: haber çoksa 50'ye, azsa 40'a yakın. 40'a ulaşmak için önce aşağıdaki «Konu alanları»na bak; yine yoksa daha az olsun, önemsiz ya da eski haberle doldurma. Build'in «Bugün: … haber» satırı toplamı gösterir.
+- **Hedef (Fikret onayladı, 2027-01-01; 2 Ocak sabahından itibaren): günde toplam 40–50 haber.** Sabah 16–18, öğlen 12–16, akşam 12–16. Sayı o gün kolay bulunan iyi habere göre değişir: haber çoksa 50'ye, azsa 40'a yakın. 40'a ulaşmak için önce aşağıdaki «Konu alanları»na bak; yine yoksa daha az olsun, önemsiz ya da eski haberle doldurma. Build'in «Bugün: … haber» satırı toplamı gösterir.
 - **Konu alanları (Fikret'in listesi, 2027-01-01)**: Agder'den yeterli haber çıkmıyorsa Norveç gündemiyle tamamla. Her güncellemede bunların birkaçına bak, bir günde hepsini zorlama; aynı alana yığılma:
   - **Yerel spor**: Arendal Fotball, Jerv, Start, ØIF Arendal, çocuk ve gençlik takımları; maç sonucu, transfer, turnuva. Kısa haber yeter.
   - **Belediye duyuruları**: okul, kreş, yol, su, toplantı, kurs, etkinlik, başvuru tarihi. Okurun işine yarayan gerçek duyuru; toplantı tutanağı değil.
