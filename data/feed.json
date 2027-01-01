@@ -1,6 +1,195 @@
 {
- "oppdatert": "2027-01-01T06:39:33+01:00",
+ "oppdatert": "2027-01-01T12:31:43+01:00",
  "haberler": [
+  {
+   "id": "2027-01-01-oyeskader",
+   "seksjon": "norge",
+   "tema": "helse",
+   "tittel_tr": "Yılbaşı gecesinin bilançosu: 10 kişi gözünden yaralandı, biri 15 yaşından küçük",
+   "tittel_no": "Ti personer fikk øyeskader av fyrverkeri",
+   "publisert": "2027-01-01T11:51:04+01:00",
+   "eklendi": "2027-01-01T12:31:43+01:00",
+   "dato": "2027-01-01",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Eielson_eye_exam.JPG/960px-Eielson_eye_exam.JPG",
+    "kreditt": "U.S. Air Force photo/Staff Sgt. Christopher Boitz",
+    "lisens": "Public domain",
+    "lisens_url": "https://commons.wikimedia.org/wiki/File:Eielson_eye_exam.JPG",
+    "side": "https://commons.wikimedia.org/wiki/File:Eielson_eye_exam.JPG",
+    "alt": "Göz muayenesi (arşiv, haberle ilgisi yok)"
+   },
+   "ilgili": [
+    "2026-12-29-oyelege-fyrverkeri",
+    "2027-01-01-fyrverkeriforbud-lillesand"
+   ]
+  },
+  {
+   "id": "2027-01-01-parorende-eldre",
+   "seksjon": "norge",
+   "tema": "helse",
+   "tittel_tr": "Yaşlısına evde bakanlar tükeniyor: «Bir noktada yıkılıyorlar»",
+   "tittel_no": "Mange som hjelper eldre hjemme, blir utslitte",
+   "publisert": "2027-01-01T11:24:27+01:00",
+   "eklendi": "2027-01-01T12:31:43+01:00",
+   "dato": "2027-01-01",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Abilds%C3%B8_sykehjem_%282016-07-30%29.jpg/960px-Abilds%C3%B8_sykehjem_%282016-07-30%29.jpg",
+    "kreditt": "Kjetil Ree",
+    "lisens": "CC BY-SA 3.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Abilds%C3%B8_sykehjem_(2016-07-30).jpg",
+    "alt": "Oslo'daki Abildsø bakımevi (arşiv, 2016)"
+   },
+   "konular": [
+    "is"
+   ],
+   "ilgili": [
+    "2026-12-23-hjemmebesok-arendal",
+    "2026-12-29-pleiere-lillesand"
+   ]
+  },
+  {
+   "id": "2027-01-01-pinky-dyreparken",
+   "seksjon": "agder",
+   "tema": "kultur",
+   "tittel_tr": "İş ilanı: 9–13 yaşında, şarkı söyleyen, korsandan korkmayan bir çocuk aranıyor",
+   "tittel_no": "Dyreparken søker en ny Pinky",
+   "publisert": "2027-01-01T10:33:15+01:00",
+   "eklendi": "2027-01-01T12:31:43+01:00",
+   "dato": "2027-01-01",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Abra_Havn_1.JPG/960px-Abra_Havn_1.JPG",
+    "kreditt": "CarstenR",
+    "lisens": "CC BY-SA 3.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Abra_Havn_1.JPG",
+    "alt": "Kristiansand'daki Dyreparken'de Abra Havn'ın girişi (arşiv)"
+   },
+   "yer": [
+    "kristiansand"
+   ],
+   "konular": [
+    "eglence"
+   ]
+  },
+  {
+   "id": "2027-01-01-hoyballer-sogne",
+   "seksjon": "agder",
+   "tema": "krim",
+   "tittel_tr": "Søgne'de saman balyaları yandı: Polis havai fişekten şüpheleniyor",
+   "tittel_no": "Høyballer brant i Søgne etter nyttårsnatta",
+   "publisert": "2027-01-01T10:28:22+01:00",
+   "eklendi": "2027-01-01T12:31:43+01:00",
+   "dato": "2027-01-01",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Fire_engine_truck_%28brannbil%29_Scania_380_Ziegler_Vestfold_interkommunale_brannvesen_T%C3%B8nsberg_Norway_2019-08-23_IMG_0149_2.jpg/960px-Fire_engine_truck_%28brannbil%29_Scania_380_Ziegler_Vestfold_interkommunale_brannvesen_T%C3%B8nsberg_Norway_2019-08-23_IMG_0149_2.jpg",
+    "kreditt": "Wolfmann",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Fire_engine_truck_(brannbil)_Scania_380_Ziegler_Vestfold_interkommunale_brannvesen_T%C3%B8nsberg_Norway_2019-08-23_IMG_0149_2.jpg",
+    "alt": "Tønsberg'de itfaiye aracı (2019)"
+   },
+   "yer": [
+    "kristiansand",
+    "agder"
+   ],
+   "ilgili": [
+    "2027-01-01-fyrverkeri-natt"
+   ]
+  },
+  {
+   "id": "2027-01-01-gaza-tretten",
+   "seksjon": "verden",
+   "tema": "krig",
+   "tittel_tr": "Gazze'de yeni yılın ilk günü: İsrail saldırılarında 13 kişi öldü",
+   "tittel_no": "Tretten mennesker ble drept i Gaza",
+   "publisert": "2027-01-01T09:52:15+01:00",
+   "eklendi": "2027-01-01T12:31:43+01:00",
+   "dato": "2027-01-01",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Images_of_war_23-25_from_Gaza%2C_by_Jaber_Badwen%2C_IMG_6099.jpg/960px-Images_of_war_23-25_from_Gaza%2C_by_Jaber_Badwen%2C_IMG_6099.jpg",
+    "kreditt": "Jaber Jehad Badwan",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Images_of_war_23-25_from_Gaza,_by_Jaber_Badwen,_IMG_6099.jpg",
+    "alt": "Gazze Şeridi’nde yıkılmış binalar (arşiv)"
+   },
+   "ilgili": [
+    "2026-12-25-gaza-julaften"
+   ]
+  },
+  {
+   "id": "2027-01-01-ukraina-seks-drept",
+   "seksjon": "verden",
+   "tema": "krig",
+   "tittel_tr": "Ukrayna: Yılbaşı ateşkesinde altı sivil öldü, ateşkes bu akşam bitiyor",
+   "tittel_no": "Ukraina: Seks sivile ble drept under våpenhvilen",
+   "publisert": "2027-01-01T09:39:05+01:00",
+   "eklendi": "2027-01-01T12:31:43+01:00",
+   "dato": "2027-01-01",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/111_Kharkiv_School_in_winter_2019_%2801%29.jpg/960px-111_Kharkiv_School_in_winter_2019_%2801%29.jpg",
+    "kreditt": "Kharkivian (Сергій Петров)",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:111_Kharkiv_School_in_winter_2019_(01).jpg",
+    "alt": "Harkiv'de karlı bir okul bahçesi (arşiv, 2019)"
+   },
+   "ilgili": [
+    "2026-12-31-kharkiv-vapenhvile",
+    "2026-12-31-ukraina-vapenhvile"
+   ]
+  },
+  {
+   "id": "2027-01-01-klaebo-sprint",
+   "seksjon": "norge",
+   "tema": "sport",
+   "tittel_tr": "Klæbo yıla zaferle başladı: «Her yönden esen» rüzgârda sprinti kazandı",
+   "tittel_no": "Klæbo vant den første etappen i Tour de Ski",
+   "publisert": "2027-01-01T08:21:05+01:00",
+   "eklendi": "2027-01-01T12:31:43+01:00",
+   "dato": "2027-01-01",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/20180127_FIS_NC_WC_Seefeld_Johannes_H%C3%B8sflot_Kl%C3%A6bo_850_0850.jpg/960px-20180127_FIS_NC_WC_Seefeld_Johannes_H%C3%B8sflot_Kl%C3%A6bo_850_0850.jpg",
+    "kreditt": "Granada",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:20180127_FIS_NC_WC_Seefeld_Johannes_H%C3%B8sflot_Kl%C3%A6bo_850_0850.jpg",
+    "alt": "Johannes Høsflot Klæbo, Seefeld 2018 (arşiv)"
+   },
+   "ilgili": [
+    "2027-01-01-tour-de-ski-firtina"
+   ]
+  },
+  {
+   "id": "2027-01-01-fotgjengere-omkommet",
+   "seksjon": "norge",
+   "tema": "trafikk",
+   "tittel_tr": "Norveç yollarında 2026'da 109 kişi öldü: Yaya ölümleri on yılın en yüksek düzeyinde",
+   "tittel_no": "109 mennesker døde i trafikken i 2026",
+   "publisert": "2027-01-01T07:45:26+01:00",
+   "eklendi": "2027-01-01T12:31:43+01:00",
+   "dato": "2027-01-01",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Allehelgens_gate_and_Christies_gate_streets_in_central_Bergen%2C_Norway_2018-03-17.jpg/960px-Allehelgens_gate_and_Christies_gate_streets_in_central_Bergen%2C_Norway_2018-03-17.jpg",
+    "kreditt": "Wolfmann",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Allehelgens_gate_and_Christies_gate_streets_in_central_Bergen,_Norway_2018-03-17.jpg",
+    "alt": "Bergen merkezinde yaya geçidi (arşiv, 2018)"
+   },
+   "ilgili": [
+    "2026-12-28-rus-ulykker"
+   ]
+  },
   {
    "id": "2027-01-01-kim-ne-kadar-kazaniyor",
    "seksjon": "norge",
@@ -145,6 +334,7 @@
     "side": "https://commons.wikimedia.org/wiki/File:Walking_female_with_stroller_and_dogs.JPG",
     "alt": "Bebek arabasıyla yürüyen bir kadın"
    },
+   "oppdatert": "12:31",
    "yer": [
     "arendal"
    ]
