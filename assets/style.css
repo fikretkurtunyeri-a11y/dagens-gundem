@@ -890,3 +890,5 @@ details.bg{padding-bottom:1px}
 .ilan:focus-visible{outline:3px solid var(--navy-2);outline-offset:2px}
 .ilan.bitti{background:#f3f3f1;border-color:#dcdcd8;color:#63666b}
 .ilan.bitti i,.ilan.bitti span{color:#63666b}
+
+.sec-duyuru{--sec:#a3293a}

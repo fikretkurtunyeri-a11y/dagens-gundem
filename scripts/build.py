@@ -62,7 +62,7 @@ def build_feed(issues, rakamlar):
             item = {k: a[k] for k in ("id", "seksjon", "tema", "tittel_tr", "tittel_no", "publisert", "eklendi")}
             item["dato"] = i["dato"]
             item["abonnement"] = bool(a["kilde"].get("abonnement"))
-            for k in ("bilde", "galeri", "oppdatert", "yer", "konular", "ilgili", "arac"):
+            for k in ("bilde", "galeri", "oppdatert", "yer", "konular", "ilgili", "arac", "duyuru"):
                 if a.get(k):
                     item[k] = a[k]
             if a.get("dosya"):
@@ -84,6 +84,8 @@ def build_search(issues, rakamlar):
         for a in i.get("artikler", []):
             words = " ".join(w["no"] for w in a["ord"])
             d, etki = a.get("dosya") or {}, a.get("etki") or {}
+            if a.get("duyuru"):
+                d = {"bolumler": a["bolumler"]}
             ek = [d.get("no", "")] + [b["baslik"] + " " + b["metin"] for b in d.get("bolumler", [])]
             ek += [x["s"] + " " + x["c"] for x in etki.get("sorular", [])]
             if a.get("rakam"):
@@ -308,7 +310,7 @@ def build_share_pages(issues, almanak):
         for a in with_kose(i):
             ozet = a["tr"].split("\n")[0]
             img = (a.get("bilde") or {}).get("url") or (
-                f"{SITE}assets/galeri/{a['galeri']}.jpg" if a.get("galeri") else f"{SITE}assets/paylas/{a['tema']}.jpg")
+                f"{SITE}assets/galeri/{a['galeri']}.jpg" if a.get("galeri") else f"{SITE}assets/paylas/{'duyuru' if a.get('duyuru') else a['tema']}.jpg")
             to = f"../#/haber/{a['id']}"
             (out / f"{a['id']}.html").write_text(f"""<!DOCTYPE html>
 <html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
@@ -518,7 +520,14 @@ def validate(issue, path):
         fail(f"{path.name}: bare én sak per dag kan ha 'dosya'")
     ids = set()
     for a in issue.get("artikler", []):
+        if a.get("duyuru"):  # sitenin kendi duyurusu: kelime, bakgrunn ve dış kaynak yok
+            a.setdefault("ord", [])
+            a.setdefault("bakgrunn", "")
+            if not a.get("bolumler") or any(not b.get("baslik") or not b.get("metin") or b.get("dugme", "ekle") not in ("ekle", "yaz") for b in a["bolumler"]):
+                fail(f"{path.name}: {a['id']} duyuru trenger 'bolumler' med 'baslik' og 'metin' ('dugme': ekle | yaz)")
         for k in REQUIRED:
+            if a.get("duyuru") and k in ("ord", "bakgrunn"):
+                continue
             if k not in a or a[k] in ("", None, []):
                 fail(f"{path.name}: artikkel {a.get('id')} mangler '{k}'")
         if a["seksjon"] not in SECTIONS:
@@ -623,7 +632,7 @@ def main():
     print(f"OK: {len(issues)} utgave(r), {len(words)} ord, siste {index['latest']}")
     if not issues[0].get("anket"):
         print("NOT: günün anketi yok (sabah güncellemesinde eklenir)")
-    bugun = issues[0].get("artikler", [])
+    bugun = [a for a in issues[0].get("artikler", []) if not a.get("duyuru")]
     adet = collections.Counter(a["seksjon"] for a in bugun)
     print(f"Bugün: {len(bugun)} haber (Norveç {adet['norge']}, Agder {adet['agder']}, dünya {adet['verden']}); günlük hedef 40–50")
     ukedag = datetime.date.fromisoformat(issues[0]["dato"]).weekday()

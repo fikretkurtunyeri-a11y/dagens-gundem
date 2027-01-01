@@ -1,0 +1,35 @@
+{
+  "id": "2027-01-01-dagens-gundem-buyuyor",
+  "duyuru": true,
+  "seksjon": "norge",
+  "tema": "nyheter",
+  "tittel_tr": "Siz istediniz, çoğalttık: Dagens Gündem büyüyor",
+  "tittel_no": "Dagens Gündem blir større",
+  "tr": "«Haberler çabuk bitiyor» dediniz, haklıydınız. Yarından itibaren her gün 25–30 yerine 40'tan fazla haber hazırlamayı hedefliyoruz.",
+  "bolumler": [
+    {
+      "baslik": "Ne zaman?",
+      "metin": "Günde üç kez: sabah 07.00, öğlen 12.45 ve akşam 19.00 civarı."
+    },
+    {
+      "baslik": "Neler geliyor?",
+      "metin": "Agder'den daha çok haber, yerel spor ve belediye duyuruları. Pazartesi ve perşembe Agder'den iş ilanları. Türkiye'den, Avrupa'dan ve teknoloji dünyasından haberler.\nArada birkaç sürprizimiz de olacak, onları şimdilik söylemiyoruz."
+    },
+    {
+      "baslik": "Siteyi telefonunuza ekleyin",
+      "metin": "Günde üç kez yeni haber geleceği için Dagens Gündem elinizin altında olsun. Ana ekranınıza ekleyince uygulama gibi, tek dokunuşla açılır; adresi aramanız gerekmez. Ücretsizdir, mağazadan bir şey indirmezsiniz ve telefonunuzda neredeyse hiç yer kaplamaz.",
+      "dugme": "ekle"
+    },
+    {
+      "baslik": "Sizden bir ricamız var",
+      "metin": "Hangi haberleri daha çok görmek istersiniz? Merak ettiğiniz bir konu, eksik bulduğunuz bir şey var mı? «Bize yaz»a dokunun, bir cümle bile yeter.\nSiteyi seviyorsanız bir arkadaşınıza da gönderin. İyi ki varsınız, mutlu yıllar!",
+      "dugme": "yaz"
+    }
+  ],
+  "no": "Dagens Gündem blir større! Fra i morgen vil vi lage mer enn 40 nyheter hver dag. Vi oppdaterer siden tre ganger om dagen: morgen, midt på dagen og kveld. Du får også lese om jobber, sport og teknologi. Legg gjerne siden til på Hjem-skjermen på telefonen. Da åpner du den med ett trykk. Hva vil du lese mer om? Skriv til oss!",
+  "kilde": {
+    "navn": "Dagens Gündem",
+    "url": "https://dagensgundem.web.app/",
+    "abonnement": false
+  }
+}

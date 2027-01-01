@@ -283,6 +283,7 @@
   }
   // Künyesiz görsel: küçük kartlar ve galerideki çizimler (açıklaması Hakkında sayfasında).
   function kucukGorsel(a) {
+    if (a.duyuru) return `<span class="photo"><img src="assets/paylas/duyuru.jpg" alt="Dagens Gündem logosu" loading="lazy" decoding="async"></span>`;
     const url = gorselUrl(a);
     return url ? `<span class="photo" data-tema="${esc(a.tema)}"><img src="${esc(url)}" alt="" loading="lazy" decoding="async"></span>` : cizim(a.tema);
   }
@@ -302,7 +303,8 @@
   // Yayınlanan her biri Öğren'deki #/rakamlar klasöründe kalır; haberi çıkmayan konu orada görünmez.
   const RAKAM_TURU = { key: "rakam", tr: "🔢 Rakamlarla Norveç", no: "Norge i tall" };
   const rakamMi = a => !!(a.rakam || a.arac);
-  const secOf = a => a.almanak ? { key: "almanak", tr: `📖 ${almYil(a)} Almanağı`, no: "Årskavalkade" } : rakamMi(a) ? RAKAM_TURU : SECTIONS.find(s => s.key === a.seksjon) || SECTIONS[0];
+  const DUYURU = { key: "duyuru", tr: "📣 Bizden haber", no: "Fra oss" }; // sitenin kendi duyurusu (haberde "duyuru": true)
+  const secOf = a => a.duyuru ? DUYURU : a.almanak ? { key: "almanak", tr: `📖 ${almYil(a)} Almanağı`, no: "Årskavalkade" } : rakamMi(a) ? RAKAM_TURU : SECTIONS.find(s => s.key === a.seksjon) || SECTIONS[0];
   // a: data/feed.json'daki haber; orada "dosya" alanı okuma süresidir (dakika).
   const dosyaKart = (a, ust = "📂 Günün dosyası") => `<a class="kose-kart sec-dosya" href="#/haber/${esc(a.id)}"><small>${esc(ust)}</small><b>${esc(a.tittel_tr)}</b><i lang="nb">${esc(a.tittel_no)}</i><span>${a.dosya} dakikalık okuma</span></a>`;
   const dosyaPill = `<span class="pill p-dosya">Günün dosyası</span>`;
@@ -501,6 +503,13 @@
   }
   const paylasKutusu = (a, ne) => `<div class="paylas"><span>Bu ${ne} arkadaşına gönder</span><a class="btn wa" href="${esc(waUrl(a))}" target="_blank" rel="noopener">WhatsApp</a><button class="btn alt" data-paylas="${esc(a.id)}" data-baslik="${esc(a.tittel_tr)}">Paylaş</button></div>`;
 
+  // Sitenin kendi duyurusu: bölümler ve istenirse çalışan düğme ("dugme": "ekle" | "yaz")
+  const duyuruDugme = {
+    ekle: () => uygulamada ? "" : telefon ? `<p><button class="btn" data-ekle>Telefonuma ekle</button></p>` : `<p class="muted">Siteyi telefonunuzda açtığınızda burada «Telefonuma ekle» düğmesi çıkar.</p>`,
+    yaz: () => `<p><a class="btn" href="${esc(yazUrl)}">Bize yaz</a></p>`
+  };
+  const duyuruView = l => `<section class="dosya">${l.map(b => `<h2>${esc(b.baslik)}</h2>${paragraf(b.metin)}${b.dugme ? duyuruDugme[b.dugme]() : ""}`).join("")}</section>`;
+
   // İş ilanları: haberin "ilanlar" alanı. Son günü geçen ilan soluk görünür.
   const ilanView = l => `<section class="ilanlar" aria-label="İş ilanları">${l.map(x => {
     const bitti = x.son && x.son < gunOnce(0);
@@ -537,6 +546,7 @@
         <p class="no-title" lang="nb">${esc(a.tittel_no)}</p>
         ${rk ? rkAna(rk) : ""}
         ${a.tr.split(/\n+/).map(p => `<p class="tr-text">${esc(p)}</p>`).join("")}
+        ${a.duyuru ? duyuruView(a.bolumler) : ""}
         ${aracView(a)}
         ${a.ilanlar ? ilanView(a.ilanlar) : ""}
         ${rk ? rk.bloklar.map(rkBlok).join("") : ""}
@@ -546,7 +556,7 @@
         ${a.bakgrunn ? `<details class="bg"><summary>Bakgrunn – arka plan ve neden önemli</summary>${paragraf(a.bakgrunn)}</details>` : ""}
         ${a.no ? `<div class="no-box"><span class="lbl">Lett norsk · A2–B1</span><div lang="nb">${paragraf(a.dosya ? a.dosya.no : a.no)}</div></div>` : ""}
         ${kelimeKutusu(a, dato)}
-        <div class="src"><a href="${esc(safeUrl(a.kilde.url))}" target="_blank" rel="noopener">${rk ? "Kaynak" : "Orijinal haber"}: ${esc(a.kilde.navn)} ↗</a>${a.kilde.abonnement ? plusPill : ""}${nyn}</div>
+        ${a.duyuru ? `<p class="src">Dagens Gündem’in kendi duyurusu.</p>` : `<div class="src"><a href="${esc(safeUrl(a.kilde.url))}" target="_blank" rel="noopener">${rk ? "Kaynak" : "Orijinal haber"}: ${esc(a.kilde.navn)} ↗</a>${a.kilde.abonnement ? plusPill : ""}${nyn}</div>`}
         ${rk ? kaynakSatiri(rk.kaynaklar) : ""}
         ${tepkiYeri(a.id)}
         ${paylasKutusu(a, "haberi")}
@@ -595,7 +605,7 @@
 
   async function renderFeed(key, shown) {
     const feed = await getFeed();
-    const list = key ? feed.haberler.filter(a => a.seksjon === key) : feed.haberler;
+    const list = key ? feed.haberler.filter(a => a.seksjon === key && !a.duyuru) : feed.haberler;
     let n = Math.max(SAYFA, shown || 0);
     suzgec = key;
     const chips = [{ route: "", tr: "Hepsi" }, ...SECTIONS].map(s =>
