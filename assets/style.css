@@ -879,3 +879,14 @@ details.bg{padding-bottom:1px}
   .menusuz .yeni{transform:translate(-50%,-50px)}
 }
 @media (max-width:759px) and (prefers-reduced-motion:reduce){.menu,.chips,.prat-git,.geribar,.basa,.yeni,.ekle{transition:none}}
+
+/* İş ilanları (haberin içinde) */
+.ilanlar{display:grid;gap:10px;margin:18px 0}
+.ilan{display:block;padding:13px 15px;background:#eef5ee;border:1px solid #c6dcc8;border-radius:12px;color:var(--ink);text-decoration:none}
+.ilan b{display:block;font-size:17.5px;line-height:1.3}
+.ilan i,.ilan span{display:block;margin-top:3px;font-size:15px;line-height:1.4;color:var(--navy-2)}
+.ilan small{display:block;margin-top:7px;font-size:14px;font-weight:700}
+.ilan:active{background:#e0ece1}
+.ilan:focus-visible{outline:3px solid var(--navy-2);outline-offset:2px}
+.ilan.bitti{background:#f3f3f1;border-color:#dcdcd8;color:#63666b}
+.ilan.bitti i,.ilan.bitti span{color:#63666b}

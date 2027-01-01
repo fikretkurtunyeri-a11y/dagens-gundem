@@ -501,11 +501,17 @@
   }
   const paylasKutusu = (a, ne) => `<div class="paylas"><span>Bu ${ne} arkadaşına gönder</span><a class="btn wa" href="${esc(waUrl(a))}" target="_blank" rel="noopener">WhatsApp</a><button class="btn alt" data-paylas="${esc(a.id)}" data-baslik="${esc(a.tittel_tr)}">Paylaş</button></div>`;
 
-  // Günün köşe yazısı: gerçek bir yazarın görüşü, bizim özetimiz. Veri günün dosyasındaki "kose" alanında.
-  const koseKart = (k, ust = "✍️ Günün köşe yazısı") => `<a class="kose-kart sec-kose" href="#/haber/${esc(k.id)}"><small>${esc(ust)}</small><b>${esc(k.tittel_tr)}</b><i lang="nb">${esc(k.tittel_no)}</i><span>${esc(k.yazar)} · ${esc(k.gazete)}</span></a>`;
+  // İş ilanları: haberin "ilanlar" alanı. Son günü geçen ilan soluk görünür.
+  const ilanView = l => `<section class="ilanlar" aria-label="İş ilanları">${l.map(x => {
+    const bitti = x.son && x.son < gunOnce(0);
+    return `<a class="ilan${bitti ? " bitti" : ""}" href="${esc(safeUrl(x.url))}" target="_blank" rel="noopener"><b>${esc(x.is_tr)}</b><i lang="nb">${esc(x.is_no)}</i><span>${esc(x.isveren)} · ${esc(x.yer)}</span>${x.not ? `<span>${esc(x.not)}</span>` : ""}<small>${bitti ? "Süresi doldu" : x.son ? `Son başvuru: ${esc(trShort(x.son))}` : "Başvuru: en kısa sürede"} ↗</small></a>`;
+  }).join("")}</section>`;
+
+  // Haftanın köşe yazısı: gerçek bir yazarın görüşü, bizim özetimiz. Veri günün dosyasındaki "kose" alanında.
+  const koseKart = (k, ust = "✍️ Haftanın köşe yazısı") => `<a class="kose-kart sec-kose" href="#/haber/${esc(k.id)}"><small>${esc(ust)}</small><b>${esc(k.tittel_tr)}</b><i lang="nb">${esc(k.tittel_no)}</i><span>${esc(k.yazar)} · ${esc(k.gazete)}</span></a>`;
   function koseView(k, dato) {
     return `<article class="card story kose sec-kose"><div class="card-body">
-        <div class="fmeta"><span class="bolge">✍️ Günün köşe yazısı</span>${timeTag(k.publisert)}<span lang="nb">${esc(k.tur)}</span></div>
+        <div class="fmeta"><span class="bolge">✍️ Köşe yazısı</span>${timeTag(k.publisert)}<span lang="nb">${esc(k.tur)}</span></div>
         <h1>${esc(k.tittel_tr)}</h1>
         <p class="no-title" lang="nb">${esc(k.tittel_no)}</p>
         <p class="kose-yazar"><b>${esc(k.yazar)}</b><span>${esc(k.yazar_kim)} · ${esc(k.kilde.navn)}</span></p>
@@ -532,6 +538,7 @@
         ${rk ? rkAna(rk) : ""}
         ${a.tr.split(/\n+/).map(p => `<p class="tr-text">${esc(p)}</p>`).join("")}
         ${aracView(a)}
+        ${a.ilanlar ? ilanView(a.ilanlar) : ""}
         ${rk ? rk.bloklar.map(rkBlok).join("") : ""}
         ${rakamMi(a) ? `<a class="rk-kalici" href="#/rakamlar">📌 Bu haber kaybolmaz: Öğren'de, <b>Rakamlarla Norveç</b> bölümünde hep durur.</a>` : ""}
         ${a.dosya ? dosyaView(a.dosya) : ""}
@@ -1029,7 +1036,7 @@
       ${await almOgren()}
       ${await tbKart()}
       ${rakam ? rkKart(rakam) : ""}
-      ${dosya ? dosyaKart(dosya) : ""}
+      ${dosya ? dosyaKart(dosya, dosya.dato === is.dato ? undefined : `📂 Günün dosyası · ${trShort(dosya.dato)}`) : ""}
       ${koseler.length ? koseKart(koseler[0].kose) : ""}
       <div class="hub">
         <a href="#/quiz"><span class="ti">🎯</span><b>Haftalık quiz</b><span>Bu haftanın haberleri ve kelimeleri</span></a>
@@ -1049,14 +1056,14 @@
   // Bütün günün dosyaları, yeniden eskiye
   const dosyaListe = async () => (await getFeed()).haberler.filter(a => a.dosya).sort((a, b) => b.dato.localeCompare(a.dato));
   async function renderDosyalar() {
-    app.innerHTML = back + `<div class="sechead"><h1>📂 Günün dosyası</h1><p class="muted">Her gün uzun ve ayrıntılı anlattığımız haberler. Hepsi burada birikir.</p></div>
+    app.innerHTML = back + `<div class="sechead"><h1>📂 Günün dosyası</h1><p class="muted">Haftada birkaç kez bir konuyu uzun ve ayrıntılı anlatırız. Hepsi burada birikir.</p></div>
       <div class="kose-liste">${(await dosyaListe()).map(a => dosyaKart(a, trDate(a.dato))).join("") || `<p class="muted">Henüz dosya yok.</p>`}</div>`;
   }
 
   // Bütün köşe yazıları, yeniden eskiye
   async function renderKoseler() {
     const liste = (await getIndex()).issues.filter(i => i.kose);
-    app.innerHTML = back + `<div class="sechead"><h1>✍️ Köşe yazıları</h1><p class="muted">Norveç basınından her sabah seçtiğimiz görüş yazıları. Türkçe ve basit Norveççe özetleriyle.</p></div>
+    app.innerHTML = back + `<div class="sechead"><h1>✍️ Köşe yazıları</h1><p class="muted">Norveç basınından her pazar seçtiğimiz görüş yazıları. Türkçe ve basit Norveççe özetleriyle.</p></div>
       <div class="kose-liste">${liste.map(i => koseKart(i.kose, trDate(i.dato))).join("") || `<p class="muted">Henüz köşe yazısı yok.</p>`}</div>`;
   }
 
@@ -1840,7 +1847,7 @@
     app.innerHTML = back + `<div class="prose"><div class="sechead"><h1>ℹ️ Hakkında</h1></div>
       <p><b>Dagens Gündem</b>, Norveç'te yaşayan Türkçe konuşanlar için yarı Türkçe yarı Norveççe bir haber sitesidir. Amaç: Norveç, Agder (Arendal, Grimstad, Lillesand, Kristiansand, Tvedestrand, Risør ve çevresi) ve dünya gündemini takip etmek, Norveçlilerle bu konularda sohbet edebilmek ve bu arada Norveççeyi geliştirmek.</p>
       <h2>Nasıl kullanılır?</h2>
-      <ul><li><b>Haberler</b>: bütün haberler tek akışta. Son güncellemede eklenenler en üstte, önceki güncellemeler altında. Haberin üstündeki saat, orijinal haberin yayınlandığı saattir. Üstteki düğmelerle Norveç, Agder ya da Dünya haberlerini süzebilirsin.</li><li><b>Habere dokununca</b>: Türkçe özet, arka plan (Bakgrunn), basit Norveççe metin, önemli kelimeler ve orijinal haberin linki açılır. En altta ilgili ya da sıradaki haberler durur. Geri dönünce kaldığın yerden devam edersin.</li><li><b>Günün dosyası</b>: her gün bir haberi uzun ve ayrıntılı anlatırız. Haberlerin arasında bulursun; eskileri Öğren sayfasında, «Günün dosyası» altında birikir.</li><li><b>Bu beni nasıl etkiler?</b>: hak, para ve iş haberlerinde kısa soru ve cevaplar; ne değişiyor, ne zaman başlıyor, nereye başvurulur. Bilgiler resmi kaynaklardan alınır.</li><li><b>Günün köşe yazısı</b>: her sabah Norveç basınındaki görüş yazılarından birini seçer, Türkçe ve basit Norveççe özetleriz. Yazarın adı ve yazının aslı her zaman verilir. Görüşler yazara aittir, sitenin görüşü değildir. Eskileri Öğren sayfasında, «Köşe yazıları» altında.</li><li><b>Småprat</b> (Norveççede «havadan sudan sohbet»): Norveçlilerle bugün konuşabileceğin konular ve hazır cümleler. Üstteki düğmelerle önceki günlerin konularına ve hiç eskimeyen konulara («Her zaman») geçersin; başlığa dokununca cümleler açılır.</li><li><b>Günün kelimesi</b>: haberlerimizden seçilen Norveççe kelimeyi 6 denemede bulursun. Yeşil harfin yeri doğrudur, sarı harf kelimede başka yerdedir, gri harf kelimede yoktur. Bir kutuya dokunup harfi oraya yazabilirsin. İpucu alabilir ya da kelimeyi doğrudan gösterebilirsin. Her gece yeni bir kelime gelir.</li><li><b>Günün 3 sorusu</b>: o günün haberlerinden bir dakikalık küçük quiz.</li><li><b>Tarihte bugün</b>: aynı tarihte geçmişte neler olmuş? Her gün çoğu Norveç'ten birkaç olay, Türkçe ve basit Norveççe. Haberlerin arasında ve Öğren sayfasında; önceki günler de orada.</li><li><b>Rakamlarla Norveç</b>: rakamlarla anlatılan haberler; büyük bir sayı, grafikler ve tablolar, bazen de kendi aramanı yapabileceğin bir kutu. Kutulara yazdıkların cihazından çıkmaz, saklanmaz. Bu haberler Öğren sayfasında, «Rakamlarla Norveç» altında kalır. Kaynak her haberin altında yazar; çoğu, Norveç İstatistik Kurumu (SSB).</li><li><b>Almanak</b>: yılın son günlerinde geride kalan yılı bölüm bölüm anlatırız: Norveç, hayatımızı etkileyen kurallar, Agder, spor ve son gün bütün yıl. Fotoğraflarla, Türkçe ve basit Norveççe. Öğren sayfasında kalır.</li><li><b>Öğren</b>: günün kelimesi, günün 3 sorusu, tarihte bugün, rakamlarla Norveç, günün dosyaları, köşe yazıları, haftalık quiz, kelime arşivi ve kendi kelime listen.</li><li><b>Keşfet</b>: Haberler sayfasının üstündeki 🔍 düğmesi. Eski yeni bütün haberlerde kelime, konu, yer ya da kişi adıyla ararsın; istersen gün de seçersin.</li><li><b>Paylaş</b>: haberin üstündeki ya da altındaki düğmeyle haberi arkadaşlarına gönderirsin.</li></ul>
+      <ul><li><b>Haberler</b>: bütün haberler tek akışta. Son güncellemede eklenenler en üstte, önceki güncellemeler altında. Haberin üstündeki saat, orijinal haberin yayınlandığı saattir. Üstteki düğmelerle Norveç, Agder ya da Dünya haberlerini süzebilirsin.</li><li><b>Habere dokununca</b>: Türkçe özet, arka plan (Bakgrunn), basit Norveççe metin, önemli kelimeler ve orijinal haberin linki açılır. En altta ilgili ya da sıradaki haberler durur. Geri dönünce kaldığın yerden devam edersin.</li><li><b>Günün dosyası</b>: haftada birkaç kez bir haberi uzun ve ayrıntılı anlatırız. Haberlerin arasında bulursun; eskileri Öğren sayfasında, «Günün dosyası» altında birikir.</li><li><b>Bu beni nasıl etkiler?</b>: hak, para ve iş haberlerinde kısa soru ve cevaplar; ne değişiyor, ne zaman başlıyor, nereye başvurulur. Bilgiler resmi kaynaklardan alınır.</li><li><b>Haftanın köşe yazısı</b>: her pazar Norveç basınındaki görüş yazılarından birini seçer, Türkçe ve basit Norveççe özetleriz. Yazarın adı ve yazının aslı her zaman verilir. Görüşler yazara aittir, sitenin görüşü değildir. Eskileri Öğren sayfasında, «Köşe yazıları» altında.</li><li><b>Småprat</b> (Norveççede «havadan sudan sohbet»): Norveçlilerle bugün konuşabileceğin konular ve hazır cümleler. Üstteki düğmelerle önceki günlerin konularına ve hiç eskimeyen konulara («Her zaman») geçersin; başlığa dokununca cümleler açılır.</li><li><b>Günün kelimesi</b>: haberlerimizden seçilen Norveççe kelimeyi 6 denemede bulursun. Yeşil harfin yeri doğrudur, sarı harf kelimede başka yerdedir, gri harf kelimede yoktur. Bir kutuya dokunup harfi oraya yazabilirsin. İpucu alabilir ya da kelimeyi doğrudan gösterebilirsin. Her gece yeni bir kelime gelir.</li><li><b>Günün 3 sorusu</b>: o günün haberlerinden bir dakikalık küçük quiz.</li><li><b>Tarihte bugün</b>: aynı tarihte geçmişte neler olmuş? Her gün çoğu Norveç'ten birkaç olay, Türkçe ve basit Norveççe. Haberlerin arasında ve Öğren sayfasında; önceki günler de orada.</li><li><b>Rakamlarla Norveç</b>: rakamlarla anlatılan haberler; büyük bir sayı, grafikler ve tablolar, bazen de kendi aramanı yapabileceğin bir kutu. Kutulara yazdıkların cihazından çıkmaz, saklanmaz. Bu haberler Öğren sayfasında, «Rakamlarla Norveç» altında kalır. Kaynak her haberin altında yazar; çoğu, Norveç İstatistik Kurumu (SSB).</li><li><b>Almanak</b>: yılın son günlerinde geride kalan yılı bölüm bölüm anlatırız: Norveç, hayatımızı etkileyen kurallar, Agder, spor ve son gün bütün yıl. Fotoğraflarla, Türkçe ve basit Norveççe. Öğren sayfasında kalır.</li><li><b>Öğren</b>: günün kelimesi, günün 3 sorusu, tarihte bugün, rakamlarla Norveç, günün dosyaları, köşe yazıları, haftalık quiz, kelime arşivi ve kendi kelime listen.</li><li><b>Keşfet</b>: Haberler sayfasının üstündeki 🔍 düğmesi. Eski yeni bütün haberlerde kelime, konu, yer ya da kişi adıyla ararsın; istersen gün de seçersin.</li><li><b>Paylaş</b>: haberin üstündeki ya da altındaki düğmeyle haberi arkadaşlarına gönderirsin.</li></ul>
       <h2>Kelimeler</h2>
       <p>İsimlerin artikeli parantez içinde (ör. <i>sluttpakke (en)</i>), fiiller «å» ile yazılır ve arşivde ayrı bölümde durur. Kelimeye dokununca Türkçesi açılır. Kelimenin haberde geçtiği cümlede kelime kalın yazılır.</p>
       <h2>Ne zaman yenilenir?</h2>
