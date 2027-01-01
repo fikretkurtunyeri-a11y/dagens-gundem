@@ -1,0 +1,253 @@
+{
+ "sayi": 55800,
+ "birim": "kron",
+ "sayi_tr": "Norveç'te ortanca aylık maaş, vergiden önce (2025)",
+ "sayi_no": "Medianlønn per måned i Norge, før skatt (2025)",
+ "bloklar": [
+  {
+   "tip": "cubuk",
+   "baslik": "Hangi iş ne kadar kazandırıyor?",
+   "alt": "Ortanca aylık maaş, vergiden önce, kron, 2025",
+   "veri": [
+    {
+     "ad": "Uzman doktor",
+     "deger": 107160
+    },
+    {
+     "ad": "Yazılımcı",
+     "deger": 77420
+    },
+    {
+     "ad": "Hemşire",
+     "deger": 57830
+    },
+    {
+     "ad": "Bütün işler",
+     "deger": 55800,
+     "vurgu": true
+    },
+    {
+     "ad": "Elektrikçi",
+     "deger": 54930
+    },
+    {
+     "ad": "Helsefagarbeider",
+     "deger": 51430
+    },
+    {
+     "ad": "Otobüs şoförü",
+     "deger": 47270
+    },
+    {
+     "ad": "Mağaza çalışanı",
+     "deger": 42020
+    },
+    {
+     "ad": "Temizlikçi",
+     "deger": 41180
+    },
+    {
+     "ad": "Garson",
+     "deger": 37350
+    }
+   ],
+   "not": "Yarı zamanlı işler tam zamanlıya çevrildi. Sabit maaş, değişken ekler ve ikramiye dahil; fazla mesai parası dahil değil."
+  },
+  {
+   "tip": "metin",
+   "baslik": "Tam zamanlıya çevrilmiş ne demek?",
+   "metin": "Rakam, o işte tam zamanlı çalışılsaydı çıkacak maaşı gösteriyor. Oysa birçok kişi daha az saat çalışıyor. Temizlikte ortanca haftalık anlaşma 22,5 saat, mağazada yalnızca 11,5 saat.\n\nYani mağazada 42.020 kron yazması, çalışanların yarısının eline o kadar geçtiği anlamına gelmiyor. Saat azsa maaş da o oranda azalıyor, üstüne bir de vergi kesiliyor."
+  },
+  {
+   "tip": "tablo",
+   "baslik": "Aynı işte az ve çok kazananlar",
+   "alt": "Aylık maaş, vergiden önce, kron, 2025",
+   "basliklar": [
+    "İş",
+    "Alt çeyrek",
+    "Ortanca",
+    "Üst çeyrek"
+   ],
+   "satirlar": [
+    [
+     "Bütün işler",
+     45650,
+     55800,
+     69940
+    ],
+    [
+     "Hemşire",
+     52030,
+     57830,
+     63040
+    ],
+    [
+     "Helsefagarbeider",
+     45860,
+     51430,
+     55380
+    ],
+    [
+     "Marangoz",
+     43680,
+     47900,
+     52810
+    ],
+    [
+     "Otobüs şoförü",
+     44810,
+     47270,
+     49740
+    ],
+    [
+     "Kamyon/TIR şoförü",
+     42840,
+     47260,
+     53510
+    ],
+    [
+     "Mağaza",
+     34230,
+     42020,
+     45240
+    ],
+    [
+     "Aşçı",
+     37410,
+     41610,
+     47640
+    ],
+    [
+     "Kreş/SFO asistanı",
+     37680,
+     41610,
+     44830
+    ],
+    [
+     "Temizlik",
+     38480,
+     41180,
+     44530
+    ],
+    [
+     "Garson",
+     34100,
+     37350,
+     41190
+    ]
+   ],
+   "not": "Alt çeyrek: İşlerin dörtte biri bundan az kazandırıyor. Üst çeyrek: Dörtte biri bundan çok kazandırıyor."
+  },
+  {
+   "tip": "cizgi",
+   "baslik": "Dokuz yılda maaşlar",
+   "alt": "Ortanca aylık maaş, kron",
+   "x": [
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "seriler": [
+    {
+     "ad": "Bütün işler",
+     "deger": [
+      39490,
+      40450,
+      41560,
+      43170,
+      44150,
+      45830,
+      47680,
+      50660,
+      53490,
+      55800
+     ]
+    },
+    {
+     "ad": "Temizlik",
+     "deger": [
+      30000,
+      30750,
+      31540,
+      32610,
+      32740,
+      34100,
+      35570,
+      37670,
+      39580,
+      41180
+     ]
+    }
+   ],
+   "not": "Rakamlar fiyat artışından arındırılmadı. Maaş arttı, ama aynı yıllarda fiyatlar da yükseldi."
+  },
+  {
+   "tip": "cubuk",
+   "baslik": "Agder'de oturanlar ne kazanıyor?",
+   "alt": "O belediyede oturanların ortanca aylık maaşı, kron, 2025",
+   "veri": [
+    {
+     "ad": "Bütün ülke",
+     "deger": 55800
+    },
+    {
+     "ad": "Lillesand",
+     "deger": 55280
+    },
+    {
+     "ad": "Kristiansand",
+     "deger": 55020
+    },
+    {
+     "ad": "Arendal",
+     "deger": 54830,
+     "vurgu": true
+    },
+    {
+     "ad": "Grimstad",
+     "deger": 54300
+    },
+    {
+     "ad": "Risør",
+     "deger": 54130
+    },
+    {
+     "ad": "Tvedestrand",
+     "deger": 52880
+    }
+   ],
+   "not": "Kişinin oturduğu yere göre; iş başka bir belediyede olabilir. Örneğin Lillesand'daki iş yerlerinde ortanca 52.280 kron."
+  },
+  {
+   "tip": "metin",
+   "baslik": "Kadın ve erkek farkı",
+   "metin": "Bütün işlerde kadınların ortanca maaşı 54.020, erkeklerinki 57.830 kron. Aynı işe bakınca fark küçülüyor: Temizlikte ikisi de 41.180 kron. Helsefagarbeider olarak çalışan kadınlar 51.490, erkekler 51.140 kron kazanıyor. Mağazada kadınlar 41.690, erkekler 42.650 kron."
+  },
+  {
+   "tip": "metin",
+   "baslik": "Bu rakamla ne yapabilirsin?",
+   "metin": "Maaş görüşmesine giderken elinde bir ölçü olur. Ama ortanca maaş bir hak değil, yalnızca bir karşılaştırma. Deneyim, eğitim, vardiya ve iş yeri de maaşı değiştirir.\n\nTemizlik, inşaat, otel ve lokanta gibi bazı sektörlerde ise yasal bir alt sınır var (minstelønn). Onun güncel tutarlarını Arbeidstilsynet yayınlıyor."
+  }
+ ],
+ "kaynaklar": [
+  {
+   "navn": "SSB tablo 11418: mesleklere göre maaş",
+   "url": "https://www.ssb.no/statbank/table/11418"
+  },
+  {
+   "navn": "SSB tablo 12852: belediyelere göre maaş",
+   "url": "https://www.ssb.no/statbank/table/12852"
+  },
+  {
+   "navn": "SSB: Hva er vanlig lønn i Norge?",
+   "url": "https://www.ssb.no/arbeid-og-lonn/lonn-og-arbeidskraftkostnader/artikler/hva-er-vanlig-lonn-i-norge"
+  }
+ ]
+}

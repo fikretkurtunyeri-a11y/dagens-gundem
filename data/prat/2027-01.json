@@ -1,0 +1,100 @@
+{
+"2027-01-01": [
+{
+"ikon": "🥳",
+"tema_tr": "Yılbaşı gecesi nasıl geçti?",
+"tema_no": "Hvordan var nyttårsaften?",
+"forklaring": "Bugünden itibaren herkesin soracağı soru. Evde uyuyarak geçirdiysen de gayet iyi bir cevap bu.",
+"setninger": [
+{
+"no": "Hvordan feiret du nyttårsaften?",
+"tr": "Yılbaşı gecesini nasıl kutladın?"
+},
+{
+"no": "Vi var hjemme og spiste god mat.",
+"tr": "Evdeydik, güzel yemek yedik."
+},
+{
+"no": "Jeg sovnet før klokken tolv!",
+"tr": "Saat on ikiden önce uyuyakaldım!"
+},
+{
+"no": "Var det mye fyrverkeri der du bor?",
+"tr": "Senin oturduğun yerde çok havai fişek var mıydı?"
+}
+]
+},
+{
+"ikon": "🗓️",
+"tema_tr": "2027'nin cimri takvimi",
+"tema_no": "Få røde dager i 2027",
+"forklaring": "1 Mayıs cumartesi, 17 Mayıs ise 2. pinsedag ile aynı gün. İş yerinde izin planı konuşulurken bu konu mutlaka açılır.",
+"setninger": [
+{
+"no": "Har du sett kalenderen for 2027?",
+"tr": "2027 takvimini gördün mü?"
+},
+{
+"no": "Det er nesten ingen langhelger i år.",
+"tr": "Bu yıl neredeyse hiç uzun hafta sonu yok."
+},
+{
+"no": "Når skal du ha ferie?",
+"tr": "İznin ne zaman?"
+},
+{
+"no": "Jeg vil gjerne ha fri i juli.",
+"tr": "Temmuzda izinli olmak istiyorum."
+}
+]
+},
+{
+"ikon": "⛷️",
+"tema_tr": "Yeni yıl, yeni kayak turu",
+"tema_no": "Tour de Ski og hoppuka",
+"forklaring": "1 Ocak'ta birçok evde televizyon kayağa açıktır. Sonucu bilmesen de rüzgâr yüzünden öne alınan yarışı sorabilirsin.",
+"setninger": [
+{
+"no": "Så du Tour de Ski i dag?",
+"tr": "Bugün Tour de Ski'yi izledin mi?"
+},
+{
+"no": "Det blåste så mye at de startet tidligere.",
+"tr": "O kadar rüzgâr vardı ki erken başladılar."
+},
+{
+"no": "Tror du Lindvik vinner hoppuka?",
+"tr": "Sence Lindvik Hoppuka'yı kazanır mı?"
+},
+{
+"no": "Jeg kan ikke gå på ski, men jeg liker å se på.",
+"tr": "Kayak yapamam ama izlemeyi severim."
+}
+]
+},
+{
+"ikon": "👶",
+"tema_tr": "Yılın ilk bebeği",
+"tema_no": "Årets første baby",
+"forklaring": "Agder'de yılın ilk bebeği Arendal'da doğdu. Herkesin gülümsediği, kolay bir sohbet konusu.",
+"setninger": [
+{
+"no": "Har du hørt om årets første baby?",
+"tr": "Yılın ilk bebeğini duydun mu?"
+},
+{
+"no": "Hun ble født tolv minutter over midnatt.",
+"tr": "Gece yarısını on iki dakika geçe doğdu."
+},
+{
+"no": "Det er en fin dag å ha bursdag på.",
+"tr": "Doğum günü için güzel bir gün."
+},
+{
+"no": "Når har du bursdag?",
+"tr": "Senin doğum günün ne zaman?"
+}
+]
+}
+]
+}

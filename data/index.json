@@ -1,6 +1,41 @@
 {
- "latest": "2026-12-31",
+ "latest": "2027-01-01",
  "issues": [
+  {
+   "dato": "2027-01-01",
+   "nummer": 12,
+   "leder_tr": "Yeni yıl Arendal'da bir bebekle başladı, E39'da gişe yarıya indi. Mesleğinin ne kadar kazandırdığını da bugün kendin arayabilirsin.",
+   "anket": {
+    "soru": "2027'de izninin çoğunu ne zaman kullanmak istersin?",
+    "soru_no": "Når vil du helst ta ferie i 2027?",
+    "secenekler": [
+     {
+      "tr": "Yazın",
+      "no": "Om sommeren"
+     },
+     {
+      "tr": "İlkbaharda",
+      "no": "Om våren"
+     },
+     {
+      "tr": "Sonbahar ya da kışın",
+      "no": "Om høsten eller vinteren"
+     },
+     {
+      "tr": "Henüz bilmiyorum",
+      "no": "Jeg vet ikke ennå"
+     }
+    ],
+    "haber": "2027-01-01-kirmizi-gunler-2027"
+   },
+   "kose": {
+    "id": "2027-01-01-kose",
+    "tittel_tr": "Kimse istemedi ama benim de bir yılbaşı konuşmam var",
+    "tittel_no": "Kjære landsmenn!",
+    "yazar": "Ken André Ottesen",
+    "gazete": "NRK Ytring"
+   }
+  },
   {
    "dato": "2026-12-31",
    "nummer": 11,
@@ -338,6 +373,7 @@
   }
  ],
  "tarihte": [
+  "2027-01-03",
   "2027-01-02",
   "2027-01-01",
   "2026-12-31",

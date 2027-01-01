@@ -1,0 +1,1238 @@
+{
+  "dato": "2027-01-01",
+  "nummer": 12,
+  "oppdatert": "2027-01-01T06:39:33+01:00",
+  "leder_tr": "Yeni yıl Arendal'da bir bebekle başladı, E39'da gişe yarıya indi. Mesleğinin ne kadar kazandırdığını da bugün kendin arayabilirsin.",
+  "leder_no": "Godt nytt år! I dag: årets første baby i Agder, halv bompris på E39 og hva folk tjener i Norge.",
+  "prat": [
+    {
+      "ikon": "🥳",
+      "tema_tr": "Yılbaşı gecesi nasıl geçti?",
+      "tema_no": "Hvordan var nyttårsaften?",
+      "forklaring": "Bugünden itibaren herkesin soracağı soru. Evde uyuyarak geçirdiysen de gayet iyi bir cevap bu.",
+      "setninger": [
+        {
+          "no": "Hvordan feiret du nyttårsaften?",
+          "tr": "Yılbaşı gecesini nasıl kutladın?"
+        },
+        {
+          "no": "Vi var hjemme og spiste god mat.",
+          "tr": "Evdeydik, güzel yemek yedik."
+        },
+        {
+          "no": "Jeg sovnet før klokken tolv!",
+          "tr": "Saat on ikiden önce uyuyakaldım!"
+        },
+        {
+          "no": "Var det mye fyrverkeri der du bor?",
+          "tr": "Senin oturduğun yerde çok havai fişek var mıydı?"
+        }
+      ]
+    },
+    {
+      "ikon": "🗓️",
+      "tema_tr": "2027'nin cimri takvimi",
+      "tema_no": "Få røde dager i 2027",
+      "forklaring": "1 Mayıs cumartesi, 17 Mayıs ise 2. pinsedag ile aynı gün. İş yerinde izin planı konuşulurken bu konu mutlaka açılır.",
+      "setninger": [
+        {
+          "no": "Har du sett kalenderen for 2027?",
+          "tr": "2027 takvimini gördün mü?"
+        },
+        {
+          "no": "Det er nesten ingen langhelger i år.",
+          "tr": "Bu yıl neredeyse hiç uzun hafta sonu yok."
+        },
+        {
+          "no": "Når skal du ha ferie?",
+          "tr": "İznin ne zaman?"
+        },
+        {
+          "no": "Jeg vil gjerne ha fri i juli.",
+          "tr": "Temmuzda izinli olmak istiyorum."
+        }
+      ]
+    },
+    {
+      "ikon": "⛷️",
+      "tema_tr": "Yeni yıl, yeni kayak turu",
+      "tema_no": "Tour de Ski og hoppuka",
+      "forklaring": "1 Ocak'ta birçok evde televizyon kayağa açıktır. Sonucu bilmesen de rüzgâr yüzünden öne alınan yarışı sorabilirsin.",
+      "setninger": [
+        {
+          "no": "Så du Tour de Ski i dag?",
+          "tr": "Bugün Tour de Ski'yi izledin mi?"
+        },
+        {
+          "no": "Det blåste så mye at de startet tidligere.",
+          "tr": "O kadar rüzgâr vardı ki erken başladılar."
+        },
+        {
+          "no": "Tror du Lindvik vinner hoppuka?",
+          "tr": "Sence Lindvik Hoppuka'yı kazanır mı?"
+        },
+        {
+          "no": "Jeg kan ikke gå på ski, men jeg liker å se på.",
+          "tr": "Kayak yapamam ama izlemeyi severim."
+        }
+      ]
+    },
+    {
+      "ikon": "👶",
+      "tema_tr": "Yılın ilk bebeği",
+      "tema_no": "Årets første baby",
+      "forklaring": "Agder'de yılın ilk bebeği Arendal'da doğdu. Herkesin gülümsediği, kolay bir sohbet konusu.",
+      "setninger": [
+        {
+          "no": "Har du hørt om årets første baby?",
+          "tr": "Yılın ilk bebeğini duydun mu?"
+        },
+        {
+          "no": "Hun ble født tolv minutter over midnatt.",
+          "tr": "Gece yarısını on iki dakika geçe doğdu."
+        },
+        {
+          "no": "Det er en fin dag å ha bursdag på.",
+          "tr": "Doğum günü için güzel bir gün."
+        },
+        {
+          "no": "Når har du bursdag?",
+          "tr": "Senin doğum günün ne zaman?"
+        }
+      ]
+    }
+  ],
+  "anket": {
+    "soru": "2027'de izninin çoğunu ne zaman kullanmak istersin?",
+    "soru_no": "Når vil du helst ta ferie i 2027?",
+    "secenekler": [
+      {
+        "tr": "Yazın",
+        "no": "Om sommeren"
+      },
+      {
+        "tr": "İlkbaharda",
+        "no": "Om våren"
+      },
+      {
+        "tr": "Sonbahar ya da kışın",
+        "no": "Om høsten eller vinteren"
+      },
+      {
+        "tr": "Henüz bilmiyorum",
+        "no": "Jeg vet ikke ennå"
+      }
+    ],
+    "haber": "2027-01-01-kirmizi-gunler-2027"
+  },
+  "kose": {
+    "id": "2027-01-01-kose",
+    "tur": "Kronikk",
+    "tema": "samfunn",
+    "yazar": "Ken André Ottesen",
+    "yazar_kim": "Gazeteci ve komedyen, Toten’li",
+    "tittel_tr": "Kimse istemedi ama benim de bir yılbaşı konuşmam var",
+    "tittel_no": "Kjære landsmenn!",
+    "tr": "Kralın yılbaşı konuşması var, başbakanın da. Ken André Ottesen'den kimse böyle bir şey istemedi, ama o bunu küçük bir ayrıntı sayıyor ve 2027 için dileklerini sıralıyor. İlki şu: Her sabah bir seçim yapıyoruz. Somurtmak mı, gülümsemek mi; kavga aramak mı, çözüm aramak mı, buna kendimiz karar verebiliriz.\n\nYazara göre karışık sorunların hızlı çözümü yok. Siyasetçiler de hakaret işitince sihirli güçler kazanmıyor. Yerel siyasetçileri beğenmeyen kendisi aday olsun, buna hevesi yoksa en azından aday olanlar hakkında nasıl konuştuğunu düşünsün. Televizyondaki yarışmalara ayrılan vaktin bir kısmı da mahalleye gitse iyi olur.\n\nAsıl çağrısı sessiz çoğunluğa: Yorumlarda birine saldırıldığında susma. Ottesen, farklı görüşlerin bir arada durabilmesini sağlıklı toplumun işareti sayıyor ve insanların birbirine duyduğu güveni ülkenin en değerli kaynağı olarak görüyor. 2027'den isteği, kutuplaşmanın yerini köprü kurmanın alması.",
+    "alinti": {
+      "no": "Jeg håper 2027 blir året der vi får litt mer innestemme enn utestemme i det offentlige ordskiftet.",
+      "tr": "Umarım 2027, kamusal tartışmada dışarı sesinden çok içeri sesini duyduğumuz yıl olur."
+    },
+    "no": "Ken André Ottesen har noen ønsker for 2027. Han sier at vi kan velge å være positive. Store problemer har ingen raske løsninger. Han ber folk snakke penere om politikere. Hvis noen blir hetset på nettet, bør vi si fra. Tillit mellom folk er svært viktig, mener han.",
+    "bakgrunn": "Ottesen parti adına değil, sıradan bir vatandaş ve mizahçı olarak yazıyor. «Innestemme» (içeri sesi), Norveç'te kreşte çocuklara öğretilen bir kelime: içeride alçak sesle konuşulur. Karşı görüş de var: Bazıları, sert eleştirinin iktidardakileri dikkatli tuttuğunu ve «kibar ol» çağrısının haklı öfkeyi susturabileceğini söylüyor.",
+    "ord": [
+      {
+        "no": "tillit",
+        "klasse": "subst",
+        "kjonn": "en",
+        "tr": "güven",
+        "setning": "Tillit er det norske samfunnets viktigste ressurs, og den må forvaltes som det.",
+        "form": "Tillit",
+        "setning_tr": "Güven, Norveç toplumunun en önemli kaynağıdır ve öyle yönetilmelidir."
+      },
+      {
+        "no": "løse",
+        "klasse": "verb",
+        "tr": "çözmek",
+        "setning": "Og de løses over tid.",
+        "form": "løses",
+        "setning_tr": "Ve zamanla çözülürler."
+      },
+      {
+        "no": "bidrag",
+        "klasse": "subst",
+        "kjonn": "et",
+        "tr": "katkı",
+        "setning": "Still deg foran baderomsspeilet, se deg selv i øynene og si: Hva skal mitt bidrag til samfunnet være i dag?",
+        "form": "bidrag",
+        "setning_tr": "Banyo aynasının önüne geç, kendi gözlerinin içine bak ve şöyle de: Bugün topluma katkım ne olacak?"
+      },
+      {
+        "no": "ta til motmæle",
+        "klasse": "uttrykk",
+        "tr": "karşı çıkmak, itiraz etmek",
+        "setning": "Jeg håper 2027 blir året der du som til nå har sittet på hendene dine når medmennesker hetses i kommentarfeltene, tar til motmæle.",
+        "form": "tar til motmæle",
+        "setning_tr": "Umarım 2027, yorumlarda insanlara saldırılırken bugüne kadar eli kolu bağlı duran senin karşı çıktığın yıl olur."
+      }
+    ],
+    "kilde": {
+      "navn": "NRK Ytring",
+      "url": "https://www.nrk.no/artikkel/kjare-landsmenn-1535737",
+      "abonnement": false
+    },
+    "publisert": "2026-12-31T07:48:55+01:00",
+    "bilde": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/25-02-27_Stormyra_vinter_05.jpg/960px-25-02-27_Stormyra_vinter_05.jpg",
+      "kreditt": "Øyvind Holmstad",
+      "lisens": "CC BY-SA 4.0",
+      "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "side": "https://commons.wikimedia.org/wiki/File:25-02-27_Stormyra_vinter_05.jpg",
+      "alt": "Totenåsen'de kış"
+    }
+  },
+  "artikler": [
+    {
+      "id": "2027-01-01-kim-ne-kadar-kazaniyor",
+      "seksjon": "norge",
+      "tema": "okonomi",
+      "konular": [
+        "is"
+      ],
+      "tittel_tr": "Norveç'te kim ne kadar kazanıyor? Mesleğini yaz, rakamı gör",
+      "tittel_no": "Hva tjener folk i Norge? Søk på yrket ditt",
+      "tr": "Norveç'te maaş sormak biraz ayıp sayılır, ama istatistik kurumu SSB sormaktan çekinmiyor. En yeni rakama göre ortanca maaş ayda 55.800 kron. Yani işlerin yarısı bundan az, yarısı bundan çok kazandırıyor.\n\nRakamlar vergiden önceki maaşı gösteriyor ve yarı zamanlı işler tam zamanlıya çevrilerek hesaplanıyor. Fazla mesai parası dahil değil. Temizlikte ortanca 41.180 kron, mağazada 42.020, otobüs şoförlüğünde 47.270, helsefagarbeider olarak çalışanlarda 51.430, hemşirelikte 57.830 kron. Ortalama ise 62.070 kron, ama SSB'ye göre işlerin yüzde 63'ü bu ortalamanın altında kalıyor.\n\nKendi mesleğini merak ediyorsan aşağıdaki kutuya Türkçe ya da Norveççe yaz, ortanca maaşı hemen çıksın. Yazdığın hiçbir yere kaydedilmiyor.",
+      "bakgrunn": "Ortalama, çok yüksek maaşlar yüzünden yukarı çekilir. Bu yüzden «normal» maaşı anlamak için ortancaya (medianlønn) bakmak daha doğru olur. Rakamlar Kasım 2025'e ait ve Şubat 2026'da yayınlandı; SSB bunları yılda bir kez yeniliyor.",
+      "no": "Medianlønnen i Norge var 55 800 kroner i måneden i 2025. Det betyr at halvparten av jobbene har lavere lønn, og halvparten har høyere. Tallet er før skatt. En renholder har en medianlønn på 41 180 kroner. En sykepleier har 57 830 kroner. Mange jobber deltid, og da blir lønnen lavere. Gjennomsnittet er høyere enn medianen. Noen få med svært høy lønn trekker det opp.",
+      "ord": [
+        {
+          "no": "gjennomsnitt",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "ortalama",
+          "setning": "Dette kan forklares med at jobbene med de høyeste lønningene drar opp gjennomsnittet til alle.",
+          "form": "gjennomsnittet",
+          "setning_tr": "Bu, en yüksek maaşlı işlerin herkesin ortalamasını yukarı çekmesiyle açıklanabilir."
+        },
+        {
+          "no": "flertall",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "çoğunluk",
+          "setning": "Lønnen til flertallet av alle jobber ligger med andre ord under snittet.",
+          "form": "flertallet",
+          "setning_tr": "Başka bir deyişle bütün işlerin çoğunluğunun maaşı ortalamanın altında."
+        },
+        {
+          "no": "sammenligne",
+          "klasse": "verb",
+          "tr": "karşılaştırmak",
+          "setning": "Når vi sammenligner lønnsnivået mellom to jobber, må vi ta hensyn til arbeidstiden for å gjøre lønnen deres sammenlignbar.",
+          "form": "sammenligner",
+          "setning_tr": "İki işin maaş düzeyini karşılaştırırken, maaşların karşılaştırılabilir olması için çalışma süresini hesaba katmamız gerekir."
+        },
+        {
+          "no": "ta hensyn til",
+          "klasse": "uttrykk",
+          "tr": "hesaba katmak, dikkate almak",
+          "setning": "Når vi tar med deltidsjobber må vi ta hensyn til at den totale lønnen påvirkes av forskjeller i arbeidet tid mellom jobber, og derfor ser vi på heltidsekvivalentene.",
+          "form": "ta hensyn til",
+          "setning_tr": "Yarı zamanlı işleri kattığımızda toplam maaşın işler arasındaki süre farkından etkilendiğini hesaba katmamız gerekir; bu yüzden tam zamanlı karşılığına bakıyoruz."
+        }
+      ],
+      "kilde": {
+        "navn": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/lonn-og-arbeidskraftkostnader/statistikk/lonn",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Ortanca maaş (medianlønn) ne demek?",
+        "svar": [
+          "İşlerin yarısının altında, yarısının üstünde kaldığı maaş",
+          "En yüksek maaşla en düşük maaşın toplamı",
+          "Yasadaki en düşük maaş"
+        ],
+        "riktig": 0
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Reingj%C3%B8ringsutstyr_Vasketralle_Vaskemiddel_Jif_S%C3%B8ppelsekk_B%C3%B8tter_Sprayflasker_Kost_Poser_Mikrofibermopper_Feiekost_Misc_floor_cleaning_equipment_etc_Toalett_Skole_Primary_school_Voss_Vestland_Norway_2019-11-21_1002.jpg/960px-thumbnail.jpg",
+        "kreditt": "Wolfmann",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Reingj%C3%B8ringsutstyr_Vasketralle_Vaskemiddel_Jif_S%C3%B8ppelsekk_B%C3%B8tter_Sprayflasker_Kost_Poser_Mikrofibermopper_Feiekost_Misc_floor_cleaning_equipment_etc_Toalett_Skole_Primary_school_Voss_Vestland_Norway_2019-11-21_1002.jpg",
+        "alt": "Bir okulda temizlik arabası, kovalar ve paspaslar (Voss, arşiv)"
+      },
+      "publisert": "2027-01-01T06:30:00+01:00",
+      "rakam": "maas",
+      "arac": "maas",
+      "ilgili": [
+        "2026-12-23-minstelonn",
+        "2026-12-24-kira-ne-kadar"
+      ],
+      "eklendi": "2027-01-01T06:39:33+01:00"
+    },
+    {
+      "id": "2027-01-01-kirmizi-gunler-2027",
+      "seksjon": "norge",
+      "tema": "rett",
+      "konular": [
+        "hak",
+        "is"
+      ],
+      "tittel_tr": "2027'de kırmızı günler hafta sonuna kaçıyor: Takvim, bayramlar ve izin hakkın",
+      "tittel_no": "Røde dager i 2027: Mange faller i helgen",
+      "tr": "Yeni takvimi açıp uzun hafta sonu arayanlar için haber pek iyi değil. 1 Mayıs cumartesi, 25 Aralık cumartesi, 26 Aralık pazar. 17 Mayıs ise Pinse'nin ikinci günüyle (2. pinsedag) aynı pazartesiye düşüyor: iki kırmızı gün, tek tatil.\n\nBugün dahil, hafta içine denk gelen yalnızca altı kırmızı gün var. Lillesands-Posten de yılın bu konuda alışılmadık kadar cimri olduğunu yazdı.\n\nTeselli şu: Doğru yere konan birkaç izin günü yine uzun tatil yapıyor. Aşağıdaki dosyada bütün tarihleri, Ramazan ve Kurban bayramlarını, Arendal'daki okul tatillerini ve yasanın izin için ne dediğini topladık.",
+      "bakgrunn": "Norveç'te cumartesi ya da pazara düşen resmi tatil, hafta içine kaydırılmaz. İzin hakkı ise yasayla (ferieloven) korunur ve takvimden bağımsızdır. Kendi durumunuz için Arbeidstilsynet'in resmi sayfasına ve iş sözleşmenize bakmak gerekir.",
+      "no": "I 2027 faller mange røde dager i helgen. 1. mai er en lørdag. 17. mai er samme dag som 2. pinsedag. Bare seks røde dager er på hverdager. Alle arbeidstakere har rett til minst 25 virkedager ferie.",
+      "ord": [
+        {
+          "no": "virkedag",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "iş günü (pazartesi–cumartesi)",
+          "setning": "Søndager og helligdager regnes ikke som virkedager.",
+          "form": "virkedager",
+          "setning_tr": "Pazar günleri ve resmi tatiller iş günü sayılmaz."
+        },
+        {
+          "no": "utsette",
+          "klasse": "verb",
+          "tr": "ertelemek",
+          "setning": "Du kan kreve å få utsatt ferien til senere i året.",
+          "form": "utsatt",
+          "setning_tr": "İznin yılın ilerisine ertelenmesini isteyebilirsin."
+        },
+        {
+          "no": "plikt",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "yükümlülük, görev",
+          "setning": "Arbeidstakere har rett og plikt til å avvikle full ferie.",
+          "form": "plikt",
+          "setning_tr": "Çalışanların izninin tamamını kullanmak hem hakkı hem görevidir."
+        },
+        {
+          "no": "sammenhengende",
+          "klasse": "adj",
+          "tr": "kesintisiz, aralıksız",
+          "setning": "kan kreve å få avvikle tre uker sammenhengende ferie i løpet av hovedferieperioden 1. juni–30. september",
+          "form": "sammenhengende",
+          "setning_tr": "1 Haziran–30 Eylül arasındaki ana izin döneminde üç hafta kesintisiz izin kullanmayı isteyebilir"
+        }
+      ],
+      "kilde": {
+        "navn": "Arbeidstilsynet",
+        "url": "https://www.arbeidstilsynet.no/arbeidstid-og-organisering/ferie/",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "2027'de 17 Mayıs hangi günle çakışıyor?",
+        "svar": [
+          "2. pinsedag",
+          "Paskalya pazartesisi",
+          "1. juledag"
+        ],
+        "riktig": 0
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Aspholmen%2C_Mandal.jpg/960px-Aspholmen%2C_Mandal.jpg",
+        "kreditt": "Ssu",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Aspholmen,_Mandal.jpg",
+        "alt": "Mandal açıklarında Aspholmen adası"
+      },
+      "publisert": "2027-01-01T06:30:00+01:00",
+      "ilgili": [
+        "2026-12-25-rode-dager",
+        "2026-12-24-jobbsporsmal"
+      ],
+      "dosya": {
+        "bolumler": [
+          {
+            "baslik": "2027'nin kırmızı günleri",
+            "metin": "Hafta içine düşenler: 1 Ocak cuma (bugün), 25 Mart perşembe (skjærtorsdag), 26 Mart cuma (langfredag), 29 Mart pazartesi (2. påskedag), 6 Mayıs perşembe (Kristi himmelfartsdag) ve 17 Mayıs pazartesi (Grunnlovsdagen ve 2. pinsedag).\nHafta sonuna düşenler: 28 Mart pazar (1. påskedag), 1 Mayıs cumartesi, 16 Mayıs pazar (1. pinsedag), 25 Aralık cumartesi ve 26 Aralık pazar.\n24 Aralık cuma. O gün resmi tatil değil, ama birçok iş yeri erken kapanıyor."
+          },
+          {
+            "baslik": "Birkaç günle uzun tatil",
+            "metin": "Hesap, pazartesi–cuma çalışanlar için. Paskalya'dan önceki 22, 23 ve 24 Mart'ta izin alan, 20 Mart'tan 29 Mart'a kadar on gün boş kalıyor.\n7 Mayıs cuma yılın en kârlı günü: Perşembe zaten tatil, tek günlük izinle dört gün çıkıyor. 15–17 Mayıs ise hiç izin kullanmadan üç günlük hafta sonu. 18–21 Mayıs'ı da ekleyen dokuz gün dinleniyor.\nKüçük bir uyarı: Yasa, izni tek tek günlere bölme hakkı vermiyor. Bunun için işverenle anlaşmak gerekiyor."
+          },
+          {
+            "baslik": "Ramazan ve Kurban bayramı ne zaman?",
+            "metin": "Diyanet takvimine göre Ramazan 8 Şubat pazartesi başlıyor, Ramazan Bayramı'nın ilk günü 9 Mart salı. Kurban Bayramı 16 Mayıs pazar günü; ikinci gün 17 Mayıs'a, yani zaten tatil olan pazartesiye denk geliyor. Başka takvim kullanan camilerde tarih değişebilir.\nBu günler Norveç'te resmi tatil değil. Ama trossamfunnsloven'in 18. maddesi, kutsal günleri resmi tatillerden farklı olanlara yılda iki güne kadar işten ve okuldan izin hakkı tanıyor. İşveren, bu sürenin sonradan çalışılarak tamamlanmasını isteyebiliyor."
+          },
+          {
+            "baslik": "Yılda kaç gün izin var?",
+            "metin": "Arbeidstilsynet'e göre herkesin yılda en az 25 virkedag izin hakkı var. Dikkat: Bu hesapta cumartesi de iş günü sayılıyor. Yani 25 gün beş hafta değil, dört hafta artı bir gün demek. Haftada üç gün çalışan biri o üç günü izinli geçirirse bir hafta kullanmış oluyor.\nBirçok iş yerinde toplu sözleşmeyle (tariffavtale) beşinci hafta da veriliyor. O yıl 60 yaşını dolduranların ve daha büyüklerin bir hafta ek izni var; zamanını kendileri seçiyor, işverene en az iki hafta önce haber veriyorlar.\nGeçen yıl hiç çalışmamış olan da izin kullanabiliyor, ama o yıl için feriepenger almıyor."
+          },
+          {
+            "baslik": "İzin zamanına kim karar veriyor?",
+            "metin": "İşveren konuyu çalışanla konuşmak zorunda. Anlaşma çıkmazsa son sözü işveren söylüyor. Ama çalışanın da isteyebileceği şeyler var: 1 Haziran–30 Eylül arasında üç hafta kesintisiz izin, kalan yedi günün bir arada verilmesi ve tarihlerin kural olarak en az iki ay önceden bildirilmesi.\nİzinden önce ya da izin sırasında hastalanan, günlerini erteletebiliyor. Bunun için yüzde 100 raporlu olmak ve doktor belgesi sunmak gerekiyor.\nYılda en çok 12 gün, anlaşmayla ertesi yıla aktarılabiliyor. Kullanılmayan yasal izin paraya çevrilemiyor; tek istisna işten ayrılmak."
+          },
+          {
+            "baslik": "Feriepenger: izin parası nasıl işliyor?",
+            "metin": "Norveç'te izin, aslında maaşsız boş zaman. Yerine feriepenger geliyor. Bu para bir önceki yıl kazanılıyor: 2027'de alacağın, 2026'daki kazancına göre hesaplanıyor. Oran en az yüzde 10,2; toplu sözleşmede genelde yüzde 12; 60 yaş üstünde en az yüzde 12,5.\nÖrnek: 2026'da 300.000 kron kazanan biri için yüzde 10,2'lik oran 30.600 kron, yüzde 12'lik oran 36.000 kron eder.\nÖdeme çoğu iş yerinde haziranda yapılıyor. Para vergiye tabi, ama genelde o ay vergi kesilmiyor; fark yılın öteki aylarında alınıyor.\nFeriepenger'i saat ücretinin içine katmak, toplu sözleşmede yazmıyorsa yasak. NAV'dan gelen feriepenger en geç mayıs sonunda ödeniyor; dagpenger alanların ferietillegg'i ise haziran sonuna kadar."
+          },
+          {
+            "baslik": "Arendal'da okul tatilleri",
+            "metin": "Belediye okullarında ders 5 Ocak salı başlıyor, voksenopplæring'de 4 Ocak pazartesi. Kış tatili 22–26 Şubat. Paskalya tatili 22–30 Mart; voksenopplæring'de paskalyadan sonraki ilk ders günü 1 Nisan. 6 ve 7 Mayıs ile 17 Mayıs da boş.\nYaz tatilinden önceki son gün 18 Haziran cuma, yeni okul yılı 19 Ağustos perşembe. Sonbahar tatili 4–8 Ekim. Noel'den önceki son ders günü 21 Aralık salı.\nIntroduksjonsprogram katılımcılarının takvimi ayrı; onu kendi okulundan öğrenmek gerekiyor."
+          },
+          {
+            "baslik": "Gelecek yıla bakış",
+            "metin": "Noel 2027 de cimri: 24 Aralık cuma, iki Noel günü hafta sonu, 1 Ocak 2028 ise cumartesi. 27–31 Aralık arasını boş geçirmek isteyen beş iş günü izin kullanacak.\nYaz izni için takvim daha yakın: Tarihleri iki ay önceden öğrenme kuralı, haziran başında izne çıkacak biri için nisan başı demek. Birçok iş yeri istekleri bundan çok önce topluyor. Kimin hangi haftayı alacağı konusunda yasada sıra kuralı yok; aynı haftayı birkaç kişi isterse son kararı işveren veriyor."
+          }
+        ],
+        "no": "I 2027 er det få røde dager på hverdager. 1. mai er en lørdag, og 1. juledag er også en lørdag. 17. mai er samme dag som 2. pinsedag. Alle arbeidstakere har rett til minst 25 virkedager ferie. Lørdag teller som virkedag, så det er fire uker og én dag. Mange har fem uker på grunn av tariffavtalen. Du kan kreve tre uker ferie på rad om sommeren. Arbeidsgiveren skal snakke med deg før ferien blir bestemt. Blir dere ikke enige, bestemmer arbeidsgiveren. Hvis du blir syk i ferien, kan du få nye feriedager. Da må du ha legeerklæring. Feriepengene tjener du opp året før. De fleste får dem i juni. Har du andre religiøse høytider, kan du få fri inntil to dager i året.",
+        "kaynaklar": [
+          {
+            "navn": "Arbeidstilsynet: ferie",
+            "url": "https://www.arbeidstilsynet.no/arbeidstid-og-organisering/ferie/"
+          },
+          {
+            "navn": "Arbeidstilsynet: feriepenger",
+            "url": "https://www.arbeidstilsynet.no/arbeidstid-og-organisering/ferie/feriepenger/"
+          },
+          {
+            "navn": "NAV: feriepenger",
+            "url": "https://www.nav.no/feriepenger"
+          },
+          {
+            "navn": "SNL: helligdagsarbeid",
+            "url": "https://snl.no/helligdagsarbeid"
+          },
+          {
+            "navn": "Arendal voksenopplæring: skolerute",
+            "url": "https://www.arendal.kommune.no/avo/om-arendal-voksenopplaring/skoleruta-for-arendal-voksenopplaring"
+          },
+          {
+            "navn": "Norwegian: helligdager 2027",
+            "url": "https://www.norwegian.com/no/ferietyper/helligdager-2027/"
+          },
+          {
+            "navn": "Millî Gazete: Ramazan Bayramı 2027",
+            "url": "https://www.milligazete.com.tr/2027-ramazan-bayrami-kac-gun-surecek-arefe-hangi-gun-ilk-bayram-namazi-ne-zaman"
+          },
+          {
+            "navn": "Milliyet: Kurban Bayramı 2027",
+            "url": "https://www.milliyet.com.tr/galeri/2027-kurban-bayrami-kurban-bayrami-ne-zaman-kurban-bayrami-tatili-kac-gun-7727149"
+          },
+          {
+            "navn": "Lillesands-Posten (abone)",
+            "url": "https://www.lp.no/nyheter/n/R1yWpO/fullstendig-helligdagsapokalypse-i-2027-ingen-bonusfridager"
+          }
+        ]
+      },
+      "eklendi": "2027-01-01T06:39:33+01:00"
+    },
+    {
+      "id": "2027-01-01-kongens-tale",
+      "seksjon": "norge",
+      "tema": "samfunn",
+      "tittel_tr": "Kral Haakon'un ilk yılbaşı konuşması: «Mükemmel olmak gerekmiyor»",
+      "tittel_no": "Kong Haakon holdt sin første nyttårstale",
+      "tr": "Kral Haakon dün akşam ilk kez yılbaşı konuşması yaptı ve söze babasıyla başladı. Kral Harald geçen yılki son konuşmasında herkese bir öneri bırakmıştı: Her güne, neye şükrettiğini sorarak başla. Yeni kral bu soruyu aldı ve bütün konuşmasını onun üstüne kurdu.\n\n28 Ağustos'ta babasını kaybeden Haakon, 2026'da bir yakınını yitiren herkese sıcak bir selam gönderdi. Kraliçe Mette-Marit'in haziranda geçirdiği akciğer naklinden sonra hayat için ne kadar minnettar olduklarını anlattı. «Mükemmel olmak gerekmiyor, elinden geleni yapan sıradan bir insan olmak yeter» dedi.\n\nCenazede Ukrayna cumhurbaşkanı ve başka liderlerle birlikte «Fred over jorden» diye şarkı söylemenin onu çok etkilediğini, bunu ortak bir barış umudu olarak hissettiğini söyledi. Ağustosta Nidaros Katedrali'nde kral ve kraliçe için kutsama töreni yapılacak; ardından ülkeyi gezecekler.\n\nYorumlar genelde olumlu. Tarihçi Trond Norén Isaksen konuşmayı kişisel ve modern buldu. Retorik uzmanı Kjell Terje Ringdal ise daha cesur sözler beklediğini söyledi.",
+      "bakgrunn": "Kralın yılbaşı konuşması Norveç'te milyonların bildiği bir gelenek. Kralın siyasi gücü yok; sözleri daha çok birlik mesajı taşır. Haakon VIII, babası Harald V'in ölümüyle Ağustos 2026'da tahta çıktı.",
+      "no": "Kong Haakon holdt sin første nyttårstale i går. Han snakket om faren sin, kong Harald, som døde i august. Han snakket også om å være takknemlig. Dronning Mette-Marit fikk nye lunger i juni. Kongen sendte en varm tanke til alle som har mistet noen. Han sa at man ikke trenger å være perfekt. I august skal kongeparet til Nidarosdomen i Trondheim.",
+      "ord": [
+        {
+          "no": "oppmerksom",
+          "klasse": "adj",
+          "tr": "dikkatli, farkında",
+          "setning": "Kanskje er det sånn – i hvert fall er det sånn for oss – at når livet er litt ekstra tøft, blir vi også mer oppmerksomme på de gode tingene, på alt som er verdt å takke for.",
+          "form": "oppmerksomme",
+          "setning_tr": "Belki de öyledir, en azından bizim için öyle: Hayat biraz daha zorlaştığında iyi şeylerin, şükretmeye değer her şeyin daha çok farkına varıyoruz."
+        },
+        {
+          "no": "foreslå",
+          "klasse": "verb",
+          "tr": "önermek",
+          "setning": "Han satt akkurat her jeg sitter nå og foreslo at vi skulle begynne hver dag i det nye året med å spørre oss selv:",
+          "form": "foreslo",
+          "setning_tr": "Tam benim şimdi oturduğum yerde oturuyordu ve yeni yılın her gününe kendimize sorarak başlamamızı önerdi:"
+        },
+        {
+          "no": "håp",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "umut",
+          "setning": "Der og da kjentes det som en forankring i noe vi alle deler: et håp om fred",
+          "form": "håp",
+          "setning_tr": "O an bu, hepimizin paylaştığı bir şeye tutunmak gibi geldi: barış umuduna"
+        },
+        {
+          "no": "nytteløs",
+          "klasse": "adj",
+          "tr": "boşuna, faydasız",
+          "setning": "Av og til kan det virke nytteløst med samtaler og diplomati.",
+          "form": "nytteløst",
+          "setning_tr": "Bazen görüşmeler ve diplomasi boşuna gibi görünebilir."
+        }
+      ],
+      "kilde": {
+        "navn": "VG",
+        "url": "https://www.vg.no/rampelys/i/kM32Bv/kong-haakon-viii-holder-sin-foerste-nyttaarstale-som-norges-konge",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Kral Haakon konuşmasını hangi duygu üzerine kurdu?",
+        "svar": [
+          "Minnettarlık",
+          "Öfke",
+          "Merak"
+        ],
+        "riktig": 0
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Prince_Sverre_Magnus_Crown_Prince_Haakon_Crown_Princess_Mette-Marit_Queen_Sonja_King_Harald_V_17_mai_2026_Vadim_Chuprina.jpg/960px-Prince_Sverre_Magnus_Crown_Prince_Haakon_Crown_Princess_Mette-Marit_Queen_Sonja_King_Harald_V_17_mai_2026_Vadim_Chuprina.jpg",
+        "kreditt": "Vadim Chuprina",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Prince_Sverre_Magnus_Crown_Prince_Haakon_Crown_Princess_Mette-Marit_Queen_Sonja_King_Harald_V_17_mai_2026_Vadim_Chuprina.jpg",
+        "alt": "Kral Harald (en sağda) ailesiyle Saray’ın balkonunda, 17 Mayıs 2026"
+      },
+      "ilgili": [
+        "2026-12-31-kong-haakon-nyttarstale"
+      ],
+      "publisert": "2026-12-31T19:29:08+01:00",
+      "eklendi": "2027-01-01T06:39:33+01:00"
+    },
+    {
+      "id": "2027-01-01-tour-de-ski-firtina",
+      "seksjon": "norge",
+      "tema": "sport",
+      "konular": [
+        "eglence"
+      ],
+      "tittel_tr": "Fırtına geliyor, yarış öne alındı: Klæbo bugün kahvaltı saatinde kayıyor",
+      "tittel_no": "Tour de Ski starter tidligere på grunn av vind",
+      "tr": "Yeni yılın ilk sabahı uyumak isteyen kayakseverlere kötü haber: Tour de Ski bugün saat 08.30'da başlıyor. Sıralama turu 11.45'teydi, ama Fransa'daki Les Rousses için saniyede 30 metreye varan rüzgâr bekleniyor. Hava gün içinde kötüleşeceği için yarış öne alındı, finaller de saat 10'da.\n\nDünkü antrenmanda dolu, kar ve rüzgâr vardı. Johannes Høsflot Klæbo durumu kibarca özetledi: «Beni daha güzel karşıladıkları olmuştu.» Trøndelag'lı Emil Iversen ise keyifli: Rüzgâr ve biraz kar varsa kendini evinde hissediyormuş. Yine de dışarıda yalnızca Norveçlilerin kaydığını görünce biraz şüphelenmiş.\n\nTur sekiz etap ve 10 Ocak'ta İtalya'nın Val di Fiemme kasabasında bitiyor. Bugün Almanya'nın Garmisch kentinde de yılbaşı atlayışı var. Hoppuka'nın ilk yarışını kazanan Marius Lindvik, elemede 138 metreyle dördüncü oldu; bütün Norveçli erkekler yarışıyor.",
+      "bakgrunn": "Tour de Ski, her yıl ocak başında günlerce süren bir kayaklı koşu turu. Garmisch'teki nyttårshopprenn de birçok Norveçli için yılın ilk günü televizyon karşısında geçen bir gelenek.",
+      "no": "Tour de Ski starter i Frankrike i dag. Det er ventet svært sterk vind. Derfor starter rennet allerede klokken 08.30. Johannes Høsflot Klæbo trente i hagl og snø i går. Emil Iversen fra Trøndelag synes at det er som hjemme. I Garmisch er det nyttårshopprenn i dag. Der er Marius Lindvik med.",
+      "ord": [
+        {
+          "no": "hagl",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "dolu",
+          "setning": "Nå er vi midt inne i en haglbyge med 30 sekundmeter i kastene.",
+          "form": "hagl",
+          "setning_tr": "Şu an rüzgârın saniyede 30 metreye çıktığı bir dolu sağanağının tam ortasındayız."
+        },
+        {
+          "no": "ønske velkommen",
+          "klasse": "uttrykk",
+          "tr": "hoş geldin demek, karşılamak",
+          "setning": "Jeg har blitt ønsket bedre velkommen, det har jeg",
+          "form": "ønsket bedre velkommen",
+          "setning_tr": "Beni daha güzel karşıladıkları olmuştu, evet"
+        },
+        {
+          "no": "blåse",
+          "klasse": "verb",
+          "tr": "(rüzgâr) esmek",
+          "setning": "Det skal blåse og være litt snø.",
+          "form": "blåse",
+          "setning_tr": "Rüzgâr esmeli, biraz da kar olmalı."
+        },
+        {
+          "no": "trygg",
+          "klasse": "adj",
+          "tr": "güvenli",
+          "setning": "Så om det er trygt å være her, vet jeg ikke",
+          "form": "trygt",
+          "setning_tr": "Yani burada olmak güvenli mi, bilmiyorum"
+        }
+      ],
+      "kilde": {
+        "navn": "VG",
+        "url": "https://www.vg.no/sport/i/8PBner/tour-de-ski-verre-enn-verre-for-johannes-hoesflot-klaebo-og-de-andre",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Tour de Ski'nin ilk yarışı neden öne alındı?",
+        "svar": [
+          "Kuvvetli rüzgâr beklendiği için",
+          "Kar olmadığı için",
+          "Televizyon yayını yüzünden"
+        ],
+        "riktig": 0
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/2018-01-13_FIS-Skiweltcup_Dresden_2018_%28Prolog_M%C3%A4nner%29_by_Sandro_Halank%E2%80%93027.jpg/960px-2018-01-13_FIS-Skiweltcup_Dresden_2018_%28Prolog_M%C3%A4nner%29_by_Sandro_Halank%E2%80%93027.jpg",
+        "kreditt": "Sandro Halank",
+        "lisens": "CC BY-SA 3.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "side": "https://commons.wikimedia.org/wiki/File:2018-01-13_FIS-Skiweltcup_Dresden_2018_(Prolog_M%C3%A4nner)_by_Sandro_Halank%E2%80%93027.jpg",
+        "alt": "Johannes Høsflot Klæbo, Dresden 2018"
+      },
+      "publisert": "2026-12-31T10:14:25+01:00",
+      "eklendi": "2027-01-01T06:39:33+01:00"
+    },
+    {
+      "id": "2027-01-01-nyttarsbarn-arendal",
+      "seksjon": "agder",
+      "tema": "samfunn",
+      "yer": [
+        "arendal"
+      ],
+      "tittel_tr": "Agder'de yılın ilk bebeği Arendal'da doğdu: Adı Smera",
+      "tittel_no": "Årets første baby i Agder ble født i Arendal",
+      "tr": "Saat 00.12'yi gösterdiğinde Arendal'daki Sørlandet hastanesinde yeni yılın en güzel haberi geldi: bir kız bebek. Ailesi ona Smera adını vermeyi düşünüyor. Babası Fædrelandsvennen'e bebeğin, annenin ve kendisinin iyi olduğunu, çok mutlu olduklarını ve yıla harika başladıklarını söyledi.\n\nSmera'nın bütün Norveç'te yılın ilk bebeği olup olmadığı henüz belli değil; bazı hastaneler doğumları ancak bu sabah açıklıyor. Ama Sørlandet hastanesinin bu işte tecrübesi var: Geçen yıl ülkenin ilk bebeği de bu hastanenin Kristiansand'daki bölümünde doğmuştu.",
+      "bakgrunn": "Norveç'te gazeteler her 1 Ocak'ta yılın ilk bebeğini (nyttårsbarnet) haber yapar. Sørlandet sykehus'un Arendal, Kristiansand ve Flekkefjord'da hastaneleri var.",
+      "no": "Årets første baby i Agder er en jente. Hun ble født på sykehuset i Arendal klokken 00.12. Foreldrene vil kalle henne Smera. Mor, far og barn har det bra. Vi vet ikke ennå om hun er den første i hele Norge.",
+      "ord": [
+        {
+          "no": "velskapt",
+          "klasse": "adj",
+          "tr": "sağlıklı, sapasağlam (bebek)",
+          "setning": "Vi har fått ei velskapt jente, vi har tenkt å kalle henne Smera",
+          "form": "velskapt",
+          "setning_tr": "Sapasağlam bir kızımız oldu, adını Smera koymayı düşünüyoruz"
+        },
+        {
+          "no": "kalle",
+          "klasse": "verb",
+          "tr": "adlandırmak, isim vermek",
+          "setning": "Vi har fått ei velskapt jente, vi har tenkt å kalle henne Smera",
+          "form": "kalle",
+          "setning_tr": "Sapasağlam bir kızımız oldu, adını Smera koymayı düşünüyoruz"
+        },
+        {
+          "no": "uklar",
+          "klasse": "adj",
+          "tr": "belirsiz",
+          "setning": "Det er fortsatt uklart om årets nyttårsbarn i Agder også blir årets nyttårsbarn i Norge, da enkelte sykehus ikke opplyser om fødsler før fredag formiddag.",
+          "form": "uklart",
+          "setning_tr": "Agder'de yılın ilk bebeğinin Norveç'in de ilk bebeği olup olmadığı henüz belirsiz, çünkü bazı hastaneler doğumları cuma öğleden önceye kadar açıklamıyor."
+        },
+        {
+          "no": "fødsel",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "doğum",
+          "setning": "Det er fortsatt uklart om årets nyttårsbarn i Agder også blir årets nyttårsbarn i Norge, da enkelte sykehus ikke opplyser om fødsler før fredag formiddag.",
+          "form": "fødsler",
+          "setning_tr": "Agder'de yılın ilk bebeğinin Norveç'in de ilk bebeği olup olmadığı henüz belirsiz, çünkü bazı hastaneler doğumları cuma öğleden önceye kadar açıklamıyor."
+        }
+      ],
+      "kilde": {
+        "navn": "VG / NTB",
+        "url": "https://www.vg.no/nyheter/i/2v3LG4/nyttaarsbarnet-paa-soerlandet-sykehus-er-ei-jente",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Agder'de yılın ilk bebeği nerede doğdu?",
+        "svar": [
+          "Arendal",
+          "Kristiansand",
+          "Flekkefjord"
+        ],
+        "riktig": 0
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Walking_female_with_stroller_and_dogs.JPG/960px-Walking_female_with_stroller_and_dogs.JPG",
+        "kreditt": "Peter van der Sluijs",
+        "lisens": "CC BY-SA 3.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Walking_female_with_stroller_and_dogs.JPG",
+        "alt": "Bebek arabasıyla yürüyen bir kadın"
+      },
+      "publisert": "2027-01-01T02:41:39+01:00",
+      "eklendi": "2027-01-01T06:39:33+01:00"
+    },
+    {
+      "id": "2027-01-01-e39-yari-fiyat",
+      "seksjon": "agder",
+      "tema": "trafikk",
+      "yer": [
+        "kristiansand",
+        "agder"
+      ],
+      "tittel_tr": "E39'da gişe bugün yarı fiyat: 110 yerine 55 kron, ama ne kadar sürecek?",
+      "tittel_no": "Halv bompris på E39 fra i dag",
+      "tr": "Kristiansand–Mandal arasını sık kullananlar yeni yıla ucuz başladı. Autopass'lı benzinli ya da dizel otomobil için geçiş bugünden itibaren 110 değil 55 kron. İndirim şimdilik altı aylık bir deneme.\n\nAmaç, ücretsiz eski yolu seçen sürücüleri otoyola çekmek. Gişe geliri düşerse farkı Agder il yönetimi ödeyecek. Høgskolen i Molde'den ulaşım araştırmacısı Eivind Tveter ise umutlu değil: Ona göre trafik biraz artar, ama kaybı karşılayacak kadar değil.\n\nFiyatlar yaza kadar eski hâline dönebilir. Uzun vadede daha da yükselebilir: Ferde'nin NRK için yaptığı hesaba göre otoyol Lyngdal'a kadar bitince Kristiansand–Lyngdal arası autopass'lı benzinli otomobile 267 krona, indirimsiz 334 krona çıkabilir.",
+      "bakgrunn": "Norveç'te yeni yolların parası çoğu zaman gişelerle toplanır. Çoğu yerde eski yola da gişe konur; Agder il meclisi buna karşı çıktığı için burada eski yol ücretsiz kaldı.",
+      "no": "Fra i dag er det halv pris i bommen mellom Kristiansand og Mandal. En bensinbil med autopass betaler 55 kroner. Før kostet det 110 kroner. Prøven varer i seks måneder. Mange kjører den gamle veien fordi den er gratis. Politikerne håper at flere vil velge motorveien nå. En forsker tror ikke at trafikken øker nok.",
+      "ord": [
+        {
+          "no": "unngå",
+          "klasse": "verb",
+          "tr": "kaçınmak",
+          "setning": "Mange bilister velger i dag den gamle veien for å unngå bompenger, ettersom det ikke er sideveisbom der.",
+          "form": "unngå",
+          "setning_tr": "Birçok sürücü bugün gişe ücretinden kaçınmak için eski yolu seçiyor, çünkü orada yan yol gişesi yok."
+        },
+        {
+          "no": "vare",
+          "klasse": "verb",
+          "tr": "sürmek (süre)",
+          "setning": "Ordningen skal i første omgang vare i seks måneder.",
+          "form": "vare",
+          "setning_tr": "Uygulama ilk aşamada altı ay sürecek."
+        },
+        {
+          "no": "vesentlig",
+          "klasse": "adj",
+          "tr": "önemli ölçüde",
+          "setning": "I 2027 er det i hvert fall én ting som ble vesentlig billigere.",
+          "form": "vesentlig",
+          "setning_tr": "2027’de en azından bir şey önemli ölçüde ucuzladı."
+        },
+        {
+          "no": "bomtakst",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "gişe ücreti",
+          "setning": "Det er forståelig at mange ikke liker det, men hvis man skal ha så høye bomtakser på en ny vei, så er det vanskelig å se for seg noen annen praktisk løsning.",
+          "form": "bomtakser",
+          "setning_tr": "Birçok kişinin bundan hoşlanmaması anlaşılır, ama yeni bir yolda bu kadar yüksek gişe ücreti olacaksa başka pratik bir çözüm düşünmek zor."
+        }
+      ],
+      "kilde": {
+        "navn": "NRK Sørlandet",
+        "url": "https://www.nrk.no/artikkel/na-er-bomprisen-halvert-gleden-kan-bli-kortvarig-1537254",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Yarı fiyat denemesi ne kadar sürecek?",
+        "svar": [
+          "Altı ay",
+          "Bir yıl",
+          "İki hafta"
+        ],
+        "riktig": 0
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Trysfjordenbrua2.jpg/960px-Trysfjordenbrua2.jpg",
+        "kreditt": "Kristin Jona",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Trysfjordenbrua2.jpg",
+        "alt": "E39'un yeni bölümündeki Trysfjord köprüsü (arşiv)"
+      },
+      "ilgili": [
+        "2026-12-27-halv-bompris-e39"
+      ],
+      "publisert": "2027-01-01T00:39:22+01:00",
+      "eklendi": "2027-01-01T06:39:33+01:00"
+    },
+    {
+      "id": "2027-01-01-barnehagemat-tvedestrand",
+      "seksjon": "agder",
+      "tema": "okonomi",
+      "konular": [
+        "hak"
+      ],
+      "yer": [
+        "tvedestrand"
+      ],
+      "tittel_tr": "Tvedestrand'da kreş yemeği bugünden itibaren ayda 130 kron daha pahalı",
+      "tittel_no": "Maten i barnehagen blir dyrere i Tvedestrand",
+      "tr": "Tvedestrand'ın belediye kreşlerinde yemek parası (kostpenger) bugün arttı: çocuk başına ayda 670 krondan 800 krona. Belediye meclisi kararı 16 Aralık'ta aldı.\n\nBelediye, her birimde tasarruf yapılması gerektiğini, çocukların yanındaki personeli azaltmamak için ödemeleri artırmayı seçtiğini yazıyor. Alınan paranın mutfak giderinin ancak bir bölümünü karşıladığı da duyuruda belirtiliyor.\n\nArtış burada bitmeyebilir: 1 Ocak 2028'den itibaren 220 kronluk bir zam daha planlanıyor. O zaman ücret ayda 1.020 kron olacak.",
+      "bakgrunn": "Kreşte iki ayrı ödeme var: kreş yeri için ödenen aylık ücret (foreldrebetaling) ve yemek parası. Belediyeler yemek parasını alabilir, ama bu para gerçek yemek giderini karşılamak için olmalı. Kendi faturanız için belediyeye ya da kreşe sormak gerekir.",
+      "no": "Maten i de kommunale barnehagene i Tvedestrand blir dyrere. Foreldre betaler nå 800 kroner i måneden for hvert barn. Før betalte de 670 kroner. Kommunen må spare penger. Den vil ikke kutte ansatte i barnehagene. I 2028 kan prisen øke til 1020 kroner.",
+      "ord": [
+        {
+          "no": "bemanning",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "personel (sayısı)",
+          "setning": "For å unngå å ta ut verdifull bemanning rundt barna har kommunestyret valgt å øke prisene på brukerbetalinger.",
+          "form": "bemanning",
+          "setning_tr": "Belediye meclisi, çocukların çevresindeki değerli personeli azaltmamak için kullanıcı ödemelerini artırmayı seçti."
+        },
+        {
+          "no": "øke",
+          "klasse": "verb",
+          "tr": "artırmak, artmak",
+          "setning": "Denne økes med 130 kr fra og med 1. januar 2027 til 800 kr pr barn pr måned.",
+          "form": "økes",
+          "setning_tr": "Bu, 1 Ocak 2027’den itibaren 130 kron artırılarak çocuk başına ayda 800 krona çıkarılıyor."
+        },
+        {
+          "no": "foresatt",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "veli",
+          "setning": "Kommunen har lov til å kreve inn kostpenger fra foresatte for å finansiere tilberedning og servering av mat i barnehagene.",
+          "form": "foresatte",
+          "setning_tr": "Belediyenin, kreşlerde yemeğin hazırlanıp sunulmasını finanse etmek için velilerden yemek parası almasına izin var."
+        }
+      ],
+      "kilde": {
+        "navn": "Tvedestrand kommune",
+        "url": "https://www.tvedestrand.kommune.no/informasjon-og-kunngjoringer-fra-kommunen/angaende-kommunestyrets-vedtak-om-kostpris-kommunal-barnehage-tvedestrand-kommune.38826.aspx",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Tvedestrand'da kreş yemeği artık ayda kaç kron?",
+        "svar": [
+          "800",
+          "670",
+          "1.020"
+        ],
+        "riktig": 0
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Tvedestrand_med_kirken_og_middelskolen.jpg/960px-Tvedestrand_med_kirken_og_middelskolen.jpg",
+        "kreditt": "Far min",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Tvedestrand_med_kirken_og_middelskolen.jpg",
+        "alt": "Tvedestrand’ın beyaz ahşap evleri ve kilisesi"
+      },
+      "publisert": "2026-12-18T09:00:00+01:00",
+      "ilgili": [
+        "2026-12-23-sfo-tvedestrand"
+      ],
+      "etki": {
+        "sorular": [
+          {
+            "s": "Ne kadar ödeniyor?",
+            "c": "Çocuk başına ayda 800 kron. Dün bitene kadar 670 krondu, yani fark ayda 130 kron."
+          },
+          {
+            "s": "Hangi kreşlerde geçerli?",
+            "c": "Karar Tvedestrand'ın belediye kreşleri için. Duyuruda özel kreşlerden söz edilmiyor."
+          },
+          {
+            "s": "Kreş ücretinin kendisi de değişti mi?",
+            "c": "Bu duyuru yalnızca yemek parasını anlatıyor; aylık kreş ücretiyle ilgili bir şey yazmıyor."
+          },
+          {
+            "s": "Yeni zam gelecek mi?",
+            "c": "1 Ocak 2028'den itibaren 220 kronluk bir artış daha planlanıyor. O zaman ayda 1.020 kron olacak."
+          }
+        ],
+        "kaynaklar": [
+          {
+            "navn": "Tvedestrand kommune",
+            "url": "https://www.tvedestrand.kommune.no/informasjon-og-kunngjoringer-fra-kommunen/angaende-kommunestyrets-vedtak-om-kostpris-kommunal-barnehage-tvedestrand-kommune.38826.aspx"
+          }
+        ]
+      },
+      "eklendi": "2027-01-01T06:39:33+01:00"
+    },
+    {
+      "id": "2027-01-01-e18-akland",
+      "seksjon": "agder",
+      "tema": "trafikk",
+      "yer": [
+        "risor"
+      ],
+      "tittel_tr": "Risør yakınında E18'de gece kazası: Arabadaki dört kişi iyi",
+      "tittel_no": "Trafikkulykke på E18 ved Akland",
+      "tr": "Dün gece saat 03.37'de polise, E18'de Akland yakınında bir kaza haberi geldi. İçinde dört kişi bulunan bir otomobil yoldan kısmen çıkmış ve yolda kalmıştı.\n\nSağlık ekibi dört kişiyi de kontrol etti, hepsi olay yerinden evine gönderildi. Araç çekildi ve saat 04.45'te trafik normale döndü. Polis olayla ilgili dosya açtı; kazanın nedeni haberde yazmıyor.",
+      "bakgrunn": "Akland, E18'den Risør'e dönülen kavşağın bulunduğu yer. Ocak gecelerinde Agder'de yollar sık sık buzlanır.",
+      "no": "Det var en ulykke på E18 ved Akland i natt. En bil med fire personer kjørte delvis av veien. Helsepersonell sjekket alle fire. Ingen ble alvorlig skadet. Klokken 04.45 gikk trafikken som normalt igjen.",
+      "ord": [
+        {
+          "no": "rykke ut",
+          "klasse": "uttrykk",
+          "tr": "(ekip) olay yerine gitmek",
+          "setning": "Politiet i Agder rykket natt til fredag ut til melding om en trafikkulykke på E18 ved Akland.",
+          "form": "rykket natt til fredag ut",
+          "setning_tr": "Agder polisi cumaya bağlayan gece E18’de Akland yakınındaki bir trafik kazası ihbarına gitti."
+        },
+        {
+          "no": "personskade",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "yaralanma",
+          "setning": "Det er ikke meldt om alvorlig personskade.",
+          "form": "personskade",
+          "setning_tr": "Ciddi yaralanma bildirilmedi."
+        },
+        {
+          "no": "opprette",
+          "klasse": "verb",
+          "tr": "açmak, oluşturmak",
+          "setning": "De skriver også at de oppretter sak på hendelsen.",
+          "form": "oppretter",
+          "setning_tr": "Olayla ilgili dosya açtıklarını da yazıyorlar."
+        }
+      ],
+      "kilde": {
+        "navn": "Aust Agder Blad",
+        "url": "https://www.austagderblad.no/trafikkulykke-pa-e18-ved-akland/s/80-6-24700",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Akland'daki kazada arabada kaç kişi vardı?",
+        "svar": [
+          "Dört",
+          "İki",
+          "Yedi"
+        ],
+        "riktig": 0
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/E18_ved_G%C3%A5setj%C3%B8nn_-_panoramio_%281%29.jpg/960px-E18_ved_G%C3%A5setj%C3%B8nn_-_panoramio_%281%29.jpg",
+        "kreditt": "Espen Skibbuvollen",
+        "lisens": "CC BY 3.0",
+        "lisens_url": "https://creativecommons.org/licenses/by/3.0",
+        "side": "https://commons.wikimedia.org/wiki/File:E18_ved_G%C3%A5setj%C3%B8nn_-_panoramio_(1).jpg",
+        "alt": "E18, Gåsetjønn yakınında (arşiv; kazanın olduğu yer değil)"
+      },
+      "publisert": "2027-01-01T03:58:37+01:00",
+      "eklendi": "2027-01-01T06:39:33+01:00"
+    },
+    {
+      "id": "2027-01-01-fyrverkeri-natt",
+      "seksjon": "agder",
+      "tema": "krim",
+      "yer": [
+        "arendal",
+        "froland",
+        "agder"
+      ],
+      "tittel_tr": "Agder'de yılbaşı gecesi: Gençler arabalara ve birbirine havai fişek attı",
+      "tittel_no": "Ungdommer skjøt fyrverkeri mot biler og bygg i Agder",
+      "tr": "Agder polisi dün gece havai fişeklerle ilgili birçok ihbar aldı. Polisten Lena Aanensen, gençlerin arabalara, binalara ve birbirine fişek attığını söyledi.\n\nFroland'da fişekler yere paralel atıldı ve bir bisikletliye az kalsın isabet ediyordu; yaşı küçük bir çocuk hakkında şikâyet var. Farsund'da havai fişekler ateşe atıldı. Polis bütün olaylarda aileleri aradı. Arendal'da ise gece yarısından sonra Pollen çevresinde fişek atmaya çalışan üç kişi merkezden uzaklaştırıldı, ikisi reşit değildi.\n\nAanensen ailelerden dışarıdaki çocuklarıyla sık sık haberleşmelerini istiyor. Yetişkinlerin küçüklere havai fişek almaması gerektiğini de hatırlatıyor: Yaş sınırının bir nedeni var.\n\nÜlkenin başka yerlerinde de gece yoğundu. Oslo polisi yedi saatte yaklaşık 200 olaya gitti; Lillestrøm'de 300 kadar genç bir parkta toplandı.",
+      "bakgrunn": "Norveç'te havai fişek satın almak için 18 yaşını doldurmuş olmak gerekiyor ve yalnızca yılbaşı akşamının belirli saatlerinde atılabiliyor. Birçok belediye merkezinde ise tamamen yasak.",
+      "no": "Politiet i Agder fikk mange meldinger om fyrverkeri i natt. Ungdommer skjøt mot biler, bygg og hverandre. I Froland ble en syklist nesten truffet. I Arendal måtte tre personer forlate sentrum. Politiet ringte til foreldrene. Voksne skal ikke kjøpe fyrverkeri til barn, sier politiet.",
+      "ord": [
+        {
+          "no": "uvettig",
+          "klasse": "adj",
+          "tr": "sorumsuz, akılsızca",
+          "setning": "I Agder fikk politiet mange meldinger om uvettig bruk av fyrverkeri.",
+          "form": "uvettig",
+          "setning_tr": "Agder’de polis, havai fişeklerin sorumsuzca kullanıldığına dair birçok ihbar aldı."
+        },
+        {
+          "no": "treffe",
+          "klasse": "verb",
+          "tr": "isabet etmek, vurmak",
+          "setning": "En mindreårig gutt er anmeldt etter at en syklist nesten ble truffet.",
+          "form": "truffet",
+          "setning_tr": "Bir bisikletliye neredeyse isabet etmesinin ardından reşit olmayan bir erkek çocuk hakkında şikâyet yapıldı."
+        },
+        {
+          "no": "aldersgrense",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "yaş sınırı",
+          "setning": "Det har en aldersgrense av en grunn",
+          "form": "aldersgrense",
+          "setning_tr": "Yaş sınırının bir nedeni var"
+        },
+        {
+          "no": "varsle",
+          "klasse": "verb",
+          "tr": "haber vermek, bildirmek",
+          "setning": "Foresatte ble varslet i samtlige saker.",
+          "form": "varslet",
+          "setning_tr": "Bütün olaylarda velilere haber verildi."
+        }
+      ],
+      "kilde": {
+        "navn": "VG",
+        "url": "https://www.vg.no/nyheter/i/dJm6Wj/fyrverkeritroebbel-flere-steder-i-landet",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Agder polisi yetişkinlerden ne istedi?",
+        "svar": [
+          "Küçüklere havai fişek almamalarını",
+          "Arabayla evde kalmalarını",
+          "Fişekleri polise satmalarını"
+        ],
+        "riktig": 0
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Fyrverkeri_i_Rens%C3%A5sparken.jpg/960px-Fyrverkeri_i_Rens%C3%A5sparken.jpg",
+        "kreditt": "Steinar André Nilsen",
+        "lisens": "CC BY-SA 3.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Fyrverkeri_i_Rens%C3%A5sparken.jpg",
+        "alt": "Rensåsparken'de havai fişekler (arşiv)"
+      },
+      "ilgili": [
+        "2026-12-27-fyrverkeri-regler",
+        "2026-12-28-fyrverkeri-grimstad"
+      ],
+      "publisert": "2026-12-31T21:37:29+01:00",
+      "eklendi": "2027-01-01T06:39:33+01:00"
+    },
+    {
+      "id": "2027-01-01-fyrverkeriforbud-lillesand",
+      "seksjon": "agder",
+      "tema": "politikk",
+      "yer": [
+        "lillesand"
+      ],
+      "tittel_tr": "Lillesand'da öneri: Özel havai fişek bütün belediyede yasaklansın",
+      "tittel_no": "Forslag om å forby privat fyrverkeri i hele Lillesand",
+      "tr": "Lillesand'da bir vatandaş önerisi (innbyggerforslag) başlatıldı: Özel kişilerin havai fişek atması bütün belediyede yasaklansın. Lillesands-Posten'in haberine göre öneri 23 Aralık'ta (lille julaften) açıldı. Haberin devamı abonelere açık.\n\nTartışma yalnızca Lillesand'a özgü değil; bu kış birçok belediyede benzer öneriler gündeme geldi.",
+      "bakgrunn": "Innbyggerforslag, belediyede yaşayanların imza toplayarak bir konuyu belediye meclisine taşımasını sağlayan bir yoldur. Yeterli destek gelirse meclis öneriyi görüşmek zorundadır; yasak ancak meclis karar verirse gelir.",
+      "no": "En innbygger i Lillesand vil stoppe privat fyrverkeri. Forslaget gjelder hele kommunen. Det startet 23. desember. Hvis mange nok skriver under, må kommunestyret behandle saken.",
+      "ord": [
+        {
+          "no": "innbyggerforslag",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "vatandaş önerisi",
+          "setning": "Lille julaften ble det startet et innbyggerforslag om å forby privat oppskyting av fyrverkeri i hele Lillesand.",
+          "form": "innbyggerforslag",
+          "setning_tr": "23 Aralık’ta, bütün Lillesand’da özel havai fişek atılmasını yasaklamak için bir vatandaş önerisi başlatıldı."
+        },
+        {
+          "no": "forby",
+          "klasse": "verb",
+          "tr": "yasaklamak",
+          "setning": "Lille julaften ble det startet et innbyggerforslag om å forby privat oppskyting av fyrverkeri i hele Lillesand.",
+          "form": "forby",
+          "setning_tr": "23 Aralık’ta, bütün Lillesand’da özel havai fişek atılmasını yasaklamak için bir vatandaş önerisi başlatıldı."
+        },
+        {
+          "no": "lille julaften",
+          "klasse": "uttrykk",
+          "tr": "23 Aralık akşamı",
+          "setning": "Lille julaften ble det startet et innbyggerforslag om å forby privat oppskyting av fyrverkeri i hele Lillesand.",
+          "form": "Lille julaften",
+          "setning_tr": "23 Aralık’ta, bütün Lillesand’da özel havai fişek atılmasını yasaklamak için bir vatandaş önerisi başlatıldı."
+        }
+      ],
+      "kilde": {
+        "navn": "Lillesands-Posten",
+        "url": "https://www.lp.no/nyheter/n/8PBgpA/vil-forby-privat-fyrverkeri-i-hele-lillesand",
+        "abonnement": true
+      },
+      "quiz": {
+        "q": "Innbyggerforslag nedir?",
+        "svar": [
+          "Belediyede yaşayanların meclise sunduğu öneri",
+          "Polisin verdiği ceza",
+          "Belediyenin yılbaşı kutlaması"
+        ],
+        "riktig": 0
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Lillesand_kirke.jpg/960px-Lillesand_kirke.jpg",
+        "kreditt": "GuoJunjun",
+        "lisens": "CC BY-SA 3.0 no",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0/no/deed.en",
+        "side": "https://commons.wikimedia.org/wiki/File:Lillesand_kirke.jpg",
+        "alt": "Lillesand Kilisesi"
+      },
+      "ilgili": [
+        "2026-12-23-fyrverkeri",
+        "2026-12-30-fyrverkeri-maling"
+      ],
+      "publisert": "2026-12-31T10:45:00+01:00",
+      "eklendi": "2027-01-01T06:39:33+01:00"
+    },
+    {
+      "id": "2027-01-01-trump-mar-a-lago",
+      "seksjon": "verden",
+      "tema": "krig",
+      "tittel_tr": "Trump: İsrail istihbaratı, Küba dronlarının Mar-a-Lago'yu hedef alabileceğini bildirdi",
+      "tittel_no": "Trump: Mar-a-Lago kunne være mål for droner",
+      "tr": "ABD Başkanı Donald Trump, İsrail istihbaratından Küba dronlarının Florida'daki evi Mar-a-Lago'ya gönderilebileceği bilgisini aldığını söyledi. Açıklamayı NBC News'e yaptı.\n\nTrump'a göre tehlike yok, çünkü durumdan haberleri var ve savunmaları çok güçlü. Bilmeselerdi tehlikeli olurdu, dedi. Reuters daha önce adı açıklanmayan kaynaklara dayanarak aynı uyarıyı yazmıştı. NRK'nin haberinde bilgiyi doğrulayan bağımsız bir kaynak ya da Küba'nın cevabı yer almıyor.",
+      "bakgrunn": "ABD, Noel'den sonra Havana limanındaki askeri tesisleri vurdu, Küba da diplomatik ilişkileri kesti. Trump bir yandan görüşmelerin iyi gittiğini, bir yandan sabrının sınırsız olmadığını söylüyor.",
+      "no": "Donald Trump sier at han fikk en advarsel fra Israel. Cubanske droner kunne bli sendt mot Mar-a-Lago. Det er hjemmet hans i Florida. Trump sier at det ikke er farlig fordi de vet om det. USA og Cuba har en alvorlig konflikt nå.",
+      "ord": [
+        {
+          "no": "etterretning",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "istihbarat",
+          "setning": "Donald Trump fikk opplysninger fra israelsk etterretning om at cubanske droner kunne sendes mot Mar-a-Lago.",
+          "form": "etterretning",
+          "setning_tr": "Donald Trump, İsrail istihbaratından Küba dronlarının Mar-a-Lago’ya gönderilebileceği bilgisini aldı."
+        },
+        {
+          "no": "opplysning",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "bilgi",
+          "setning": "Donald Trump fikk opplysninger fra israelsk etterretning om at cubanske droner kunne sendes mot Mar-a-Lago.",
+          "form": "opplysninger",
+          "setning_tr": "Donald Trump, İsrail istihbaratından Küba dronlarının Mar-a-Lago’ya gönderilebileceği bilgisini aldı."
+        },
+        {
+          "no": "vite",
+          "klasse": "verb",
+          "tr": "bilmek",
+          "setning": "Hvis vi ikke hadde visst om det, ville det ha vært farlig.",
+          "form": "visst",
+          "setning_tr": "Bundan haberimiz olmasaydı tehlikeli olurdu."
+        }
+      ],
+      "kilde": {
+        "navn": "NRK / NTB",
+        "url": "https://www.nrk.no/nyheter/trump_-fikk-opplysninger-om-at-mar-a-lago-kunne-vaere-mal-for-droner-1.18099193",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Trump bu bilgiyi kimden aldığını söyledi?",
+        "svar": [
+          "İsrail istihbaratından",
+          "Küba hükümetinden",
+          "NATO'dan"
+        ],
+        "riktig": 0
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Mar-a-Lago%2C_Palm_Beach._FL%2C_US.jpg/960px-Mar-a-Lago%2C_Palm_Beach._FL%2C_US.jpg",
+        "kreditt": "Jud McCranie",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Mar-a-Lago,_Palm_Beach._FL,_US.jpg",
+        "alt": "Trump'ın Palm Beach'teki evi Mar-a-Lago (arşiv)"
+      },
+      "ilgili": [
+        "2026-12-30-trump-cuba-talmodighet",
+        "2026-12-28-usa-angrep-cuba"
+      ],
+      "publisert": "2027-01-01T05:36:25+01:00",
+      "eklendi": "2027-01-01T06:39:33+01:00"
+    },
+    {
+      "id": "2027-01-01-elvis-las-vegas",
+      "seksjon": "verden",
+      "tema": "kultur",
+      "konular": [
+        "eglence"
+      ],
+      "tittel_tr": "Elvis binayı terk etmemiş: Las Vegas'ta yeniden sahneye çıkıyor",
+      "tittel_no": "Elvis skal «opptre» i Las Vegas igjen",
+      "tr": "Elvis Presley 1977'de öldü, ama bu sonbaharda konser veriyor. TMZ'ye göre Las Vegas'taki Fontainebleau otelinde onun dijital hâlinin başrolde olduğu büyük bir gösteri açılacak. Bir kaynağa göre teknoloji, bildiğimiz hologramdan çok daha ileri.\n\nBiletler 8 Ocak'ta satışa çıkıyor; kral yaşasaydı o gün 92 yaşına girecekti. Hakları yöneten şirket kasımda bir de marka başvurusu yapmış: «ELVATAR». Evet, Elvis ile avatarın birleşimi.\n\nAdres de boşuna seçilmemiş. Elvis 1969–1976 arasında Las Vegas'ta 636 kez kapalı gişe sahneye çıktı; o meşhur parlak kostümler de o yıllardan. Ölümünden sonra sahneye dönen ilk yıldız değil: Rapçi Tupac 2012'de Coachella'da aynısını yapmıştı.",
+      "bakgrunn": "ABD'de konserlerin sonunda seyirciye salonun boşalabileceğini anlatmak için «Elvis has left the building» (Elvis binayı terk etti) denirdi. Ölmüş sanatçıları teknolojiyle sahneye çıkarmak ise etik açıdan tartışılıyor.",
+      "no": "Elvis Presley døde i 1977. Nå kommer han «tilbake» i Las Vegas. Et stort show med en digital Elvis starter høsten 2027. Billettene kommer 8. januar. Da ville Elvis ha fylt 92 år. Firmaet vil bruke navnet «ELVATAR». Elvis hadde 636 utsolgte konserter i Las Vegas.",
+      "ord": [
+        {
+          "no": "forestilling",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "gösteri",
+          "setning": "En teknologisk avansert Elvis-forestilling skal etter planen ha premiere i Las Vegas høsten 2027.",
+          "form": "forestilling",
+          "setning_tr": "Teknolojik olarak ileri bir Elvis gösterisinin 2027 sonbaharında Las Vegas’ta ilk kez sahnelenmesi planlanıyor."
+        },
+        {
+          "no": "utsolgt",
+          "klasse": "adj",
+          "tr": "biletleri tükenmiş",
+          "setning": "Elvis holdt 636 utsolgte konserter i Las Vegas mellom 1969 og 1976.",
+          "form": "utsolgte",
+          "setning_tr": "Elvis 1969 ile 1976 arasında Las Vegas’ta biletleri tükenen 636 konser verdi."
+        },
+        {
+          "no": "fylle år",
+          "klasse": "uttrykk",
+          "tr": "yaşına girmek",
+          "setning": "8. januar ville Elvis Presley ha fylt 92 år.",
+          "form": "fylt 92 år",
+          "setning_tr": "Elvis Presley 8 Ocak’ta 92 yaşına girecekti."
+        },
+        {
+          "no": "legge ut",
+          "klasse": "verb",
+          "tr": "(satışa) çıkarmak, yayınlamak",
+          "setning": "Samme dag skal billettene legges ut for salg til en storstilt produksjon med den avdøde superstjernen i hovedrollen.",
+          "form": "legges ut",
+          "setning_tr": "Aynı gün, başrolünde ölmüş süper yıldızın olduğu büyük bir yapımın biletleri satışa çıkarılacak."
+        }
+      ],
+      "kilde": {
+        "navn": "VG",
+        "url": "https://www.vg.no/rampelys/i/oM64O0/elvis-presley-skal-vekkes-til-live-i-las-vegas",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Elvis gösterisi için başvurulan marka adı ne?",
+        "svar": [
+          "ELVATAR",
+          "ROBOELVIS",
+          "ELVIS 2.0"
+        ],
+        "riktig": 0
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Elvis_Presley_1970.jpg/960px-Elvis_Presley_1970.jpg",
+        "kreditt": "Ollie Atkins, chief White House photographer at the time. See ARC record.",
+        "lisens": "Public domain",
+        "lisens_url": "https://commons.wikimedia.org/wiki/File:Elvis_Presley_1970.jpg",
+        "side": "https://commons.wikimedia.org/wiki/File:Elvis_Presley_1970.jpg",
+        "alt": "Elvis Presley, 1970"
+      },
+      "publisert": "2027-01-01T04:52:23+01:00",
+      "eklendi": "2027-01-01T06:39:33+01:00"
+    },
+    {
+      "id": "2027-01-01-gladnyheter-2026",
+      "seksjon": "verden",
+      "tema": "natur",
+      "konular": [
+        "eglence"
+      ],
+      "tittel_tr": "Tuz Gölü'nde 12.800 yavru flamingo: 2026'nın gözden kaçan güzel haberleri",
+      "tittel_no": "Gladnyheter fra 2026: 12 800 flamingounger i Tyrkia",
+      "tr": "2026 deyince akla hep kötü haberler mi geliyor? NRK yılın son gününde güzelleri topladı, listede Türkiye de var. Beş yıl önce neredeyse kuruyan ve binlerce flamingo yavrusunun öldüğü Tuz Gölü'nde bu yıl 12.800 yavru yumurtadan çıktı; son beş yılın en yüksek sayısı. Yavrular henüz pembe değil, gri. Pembelik yaşla geliyor.\n\nKongo'nun Virunga Ulusal Parkı'nda nesli tehlikedeki dağ gorilleri bu yıl iki kez ikiz doğurdu. Meksika'da kral kelebeklerinin sayısı geçen kış yüzde 64 arttı. Kuzey Norveç'te 26 kutup tilkisi yavrusu doğaya bırakıldı. Hırvatistan, 30 yıllık temizlikten sonra mayınsız ilan edildi. Birleşmiş Milletler'e göre yeni HIV vakaları da 30 yılı aşkın sürenin en düşük düzeyinde.\n\nVe yılın en parlak anı: Londra'daki Pitbull konserine 22.141 kişi kel kafa bonesiyle geldi, dünya rekoru kırıldı.",
+      "bakgrunn": "Flamingoların pembe rengi yedikleri küçük su canlılarından gelir; yavrular bu yüzden gri doğar. Tuz Gölü, Türkiye'nin en önemli flamingo üreme alanlarından biri.",
+      "no": "Mye godt skjedde også i 2026. Ved Tuz-sjøen i Tyrkia ble 12 800 flamingounger født. Ungene er grå først og blir rosa senere. I Kongo fikk gorillaer tvillinger to ganger. Kroatia er nå fritt for miner. I London kom 22 141 mennesker på konsert med skallehette. Det ble verdensrekord.",
+      "ord": [
+        {
+          "no": "unge",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "yavru, çocuk",
+          "setning": "For fem år siden tørket saltsjøen nesten ut, og tusenvis av flamingounger døde.",
+          "form": "flamingounger",
+          "setning_tr": "Beş yıl önce tuz gölü neredeyse kurudu ve binlerce flamingo yavrusu öldü."
+        },
+        {
+          "no": "tørke ut",
+          "klasse": "uttrykk",
+          "tr": "kurumak",
+          "setning": "For fem år siden tørket saltsjøen nesten ut, og tusenvis av flamingounger døde.",
+          "form": "tørket saltsjøen nesten ut",
+          "setning_tr": "Beş yıl önce tuz gölü neredeyse kurudu ve binlerce flamingo yavrusu öldü."
+        },
+        {
+          "no": "bestand",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "(hayvan) nüfusu",
+          "setning": "Bestanden steg med 64 prosent sist vinter.",
+          "form": "Bestanden",
+          "setning_tr": "Nüfus geçen kış yüzde 64 arttı."
+        },
+        {
+          "no": "stige",
+          "klasse": "verb",
+          "tr": "artmak, yükselmek",
+          "setning": "Bestanden steg med 64 prosent sist vinter.",
+          "form": "steg",
+          "setning_tr": "Nüfus geçen kış yüzde 64 arttı."
+        }
+      ],
+      "kilde": {
+        "navn": "NRK",
+        "url": "https://www.nrk.no/artikkel/hurra-for-2026-ja-faktisk-1537263",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Yavru flamingolar ne renk olur?",
+        "svar": [
+          "Gri",
+          "Pembe",
+          "Sarı"
+        ],
+        "riktig": 0
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Flamingolar.jpg/960px-Flamingolar.jpg",
+        "kreditt": "MUSTAFA TOR",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Flamingolar.jpg",
+        "alt": "Tuz Gölü'nde flamingolar (arşiv)"
+      },
+      "publisert": "2026-12-31T17:08:41+01:00",
+      "eklendi": "2027-01-01T06:39:33+01:00"
+    }
+  ]
+}
