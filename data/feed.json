@@ -1,6 +1,409 @@
 {
- "oppdatert": "2027-01-01T18:53:23+01:00",
+ "oppdatert": "2027-01-02T06:34:26+01:00",
  "haberler": [
+  {
+   "id": "2027-01-02-bilskilt",
+   "seksjon": "norge",
+   "tema": "trafikk",
+   "tittel_tr": "PD’li araba nereden geliyor? Norveç plakasının şifresi",
+   "tittel_no": "Hva betyr bokstavene på bilskiltet?",
+   "publisert": "2027-01-02T06:30:00+01:00",
+   "eklendi": "2027-01-02T06:34:26+01:00",
+   "dato": "2027-01-02",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Alle_skilttyper_samlet.jpg/960px-Alle_skilttyper_samlet.jpg",
+    "kreditt": "Alexanderjoahansen198",
+    "lisens": "CC BY-SA 3.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Alle_skilttyper_samlet.jpg",
+    "alt": "Norveç’teki plaka türlerinden örnekler: beyaz, yeşil, mavi, kırmızı, siyah ve sarı"
+   },
+   "konular": [
+    "eglence",
+    "ulasim"
+   ],
+   "arac": "plaka"
+  },
+  {
+   "id": "2027-01-02-daria-konditor",
+   "seksjon": "agder",
+   "tema": "mat",
+   "tittel_tr": "«Normal bir iş bul» dediler, o pastalarına güvendi: Daria'nın Grimstad'da artık kendi mutfağı var",
+   "tittel_no": "Daria satset på sitt eget konditorkjøkken",
+   "publisert": "2027-01-02T05:00:00+01:00",
+   "eklendi": "2027-01-02T06:34:26+01:00",
+   "dato": "2027-01-02",
+   "abonnement": true,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Konditor_bei_der_Arbeit_BMK.jpg/960px-Konditor_bei_der_Arbeit_BMK.jpg",
+    "kreditt": "BMK",
+    "lisens": "CC BY-SA 3.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Konditor_bei_der_Arbeit_BMK.jpg",
+    "alt": "İş başında bir pastacı (arşiv; haberdeki kişi değil)"
+   },
+   "yer": [
+    "grimstad"
+   ],
+   "konular": [
+    "is"
+   ]
+  },
+  {
+   "id": "2027-01-02-dyrehage-julepark",
+   "seksjon": "agder",
+   "tema": "jul",
+   "tittel_tr": "Gjerstad'daki küçük hayvan bahçesi Noel'de doldu taştı: 5.000'e yakın ziyaretçi",
+   "tittel_no": "Nesten 5000 besøkte Juleparken",
+   "publisert": "2027-01-02T05:00:00+01:00",
+   "eklendi": "2027-01-02T06:34:26+01:00",
+   "dato": "2027-01-02",
+   "abonnement": true,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Brokelandsheia.jpg/960px-Brokelandsheia.jpg",
+    "kreditt": "Far min",
+    "lisens": "CC BY 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Brokelandsheia.jpg",
+    "alt": "Gjerstad, Brokelandsheia"
+   },
+   "yer": [
+    "gjerstad"
+   ],
+   "konular": [
+    "eglence"
+   ]
+  },
+  {
+   "id": "2027-01-02-nav-bilskade",
+   "seksjon": "agder",
+   "tema": "utdanning",
+   "tittel_tr": "Lillesand: NAV'dan oto tamirhanesine, oradan meslek belgesine",
+   "tittel_no": "Fra NAV til fagbrev i bilbransjen",
+   "publisert": "2027-01-02T04:00:00+01:00",
+   "eklendi": "2027-01-02T06:34:26+01:00",
+   "dato": "2027-01-02",
+   "abonnement": true,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Kverneland_Bil_Oslo_-_Mekonomen.jpg/960px-Kverneland_Bil_Oslo_-_Mekonomen.jpg",
+    "kreditt": "Kjetil Ree",
+    "lisens": "CC BY-SA 3.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Kverneland_Bil_Oslo_-_Mekonomen.jpg",
+    "alt": "Oslo'da bir oto servis binası (arşiv; haberdeki yer değil)"
+   },
+   "yer": [
+    "lillesand"
+   ],
+   "konular": [
+    "is"
+   ]
+  },
+  {
+   "id": "2027-01-02-luftrom",
+   "seksjon": "verden",
+   "tema": "trafikk",
+   "tittel_tr": "Gökyüzü kapandı: Dubai uçakları İstanbul'a yönlendirildi",
+   "tittel_no": "Luftrommet er stengt i flere land i Midtøsten",
+   "publisert": "2027-01-02T02:50:49+01:00",
+   "eklendi": "2027-01-02T06:34:26+01:00",
+   "dato": "2027-01-02",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/AEROPORT_ISTANBUL_-_TURQUIE_-_3.jpg/960px-AEROPORT_ISTANBUL_-_TURQUIE_-_3.jpg",
+    "kreditt": "Fawaz.tairou",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:AEROPORT_ISTANBUL_-_TURQUIE_-_3.jpg",
+    "alt": "İstanbul Havalimanı'nda bir uçağın penceresinden kanat ve pist (arşiv)",
+    "odak": 55
+   },
+   "konular": [
+    "ulasim"
+   ],
+   "ilgili": [
+    "2027-01-02-iran-angrep"
+   ]
+  },
+  {
+   "id": "2027-01-02-iran-angrep",
+   "seksjon": "verden",
+   "tema": "krig",
+   "tittel_tr": "ABD ve İsrail gece İran'a saldırdı, İran füzeyle karşılık verdi",
+   "tittel_no": "USA og Israel har angrepet Iran",
+   "publisert": "2027-01-01T23:51:36+01:00",
+   "eklendi": "2027-01-02T06:34:26+01:00",
+   "dato": "2027-01-02",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Tehran_skyline-_Alborz_Mountains_on_background-20150401.jpg/960px-Tehran_skyline-_Alborz_Mountains_on_background-20150401.jpg",
+    "kreditt": "Mhsheikholeslami",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Tehran_skyline-_Alborz_Mountains_on_background-20150401.jpg",
+    "alt": "Tahran'dan genel görünüm (arşiv, 2015)"
+   },
+   "ilgili": [
+    "2026-12-31-iran-usa",
+    "2027-01-02-luftrom"
+   ]
+  },
+  {
+   "id": "2027-01-02-sykehus-brann",
+   "seksjon": "agder",
+   "tema": "krim",
+   "tittel_tr": "Kristiansand'daki hastanede gece yangını: Bazı hastalar başka yere taşındı",
+   "tittel_no": "Brann på sykehuset i Kristiansand",
+   "publisert": "2027-01-01T23:51:00+01:00",
+   "eklendi": "2027-01-02T06:34:26+01:00",
+   "dato": "2027-01-02",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/SCANIA_Fire_rescue_truck_BRANNBIL_Mannskapsbil_Brann-_og_redningskj%C3%B8ret%C3%B8y_2017_Vestfold_interkommunale_brannvesen_Brannvesenet_C-1.1.1._LJ_80130_Tj%C3%B8me_NORWAY_2021-07-12_IMG_8587.jpg/960px-thumbnail.jpg",
+    "kreditt": "Wolfmann",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:SCANIA_Fire_rescue_truck_BRANNBIL_Mannskapsbil_Brann-_og_redningskj%C3%B8ret%C3%B8y_2017_Vestfold_interkommunale_brannvesen_Brannvesenet_C-1.1.1._LJ_80130_Tj%C3%B8me_NORWAY_2021-07-12_IMG_8587.jpg",
+    "alt": "Norveç itfaiye aracı (2021)"
+   },
+   "yer": [
+    "kristiansand"
+   ],
+   "konular": [
+    "saglik"
+   ]
+  },
+  {
+   "id": "2027-01-02-klinikk-hausken",
+   "seksjon": "norge",
+   "tema": "teknologi",
+   "tittel_tr": "Tüp bebek kliniğine siber saldırı: Hastaların yazışmaları çalınmış olabilir",
+   "tittel_no": "Fertilitetsklinikk utsatt for dataangrep",
+   "publisert": "2027-01-01T22:57:58+01:00",
+   "eklendi": "2027-01-02T06:34:26+01:00",
+   "dato": "2027-01-02",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/CERN_Server_03.jpg/960px-CERN_Server_03.jpg",
+    "kreditt": "Florian Hirzinger - www.fh-ap.com",
+    "lisens": "CC BY-SA 3.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "side": "https://commons.wikimedia.org/wiki/File:CERN_Server_03.jpg",
+    "alt": "Bir veri merkezinin içi (CERN, İsviçre)"
+   },
+   "konular": [
+    "saglik"
+   ]
+  },
+  {
+   "id": "2027-01-02-kashmir-umar",
+   "seksjon": "verden",
+   "tema": "natur",
+   "tittel_tr": "Beş gün karın altında kaldı, sağ çıktı: Keşmir'de Umar'ın kurtuluşu",
+   "tittel_no": "17-åring funnet i live etter fem dager i snøen",
+   "publisert": "2027-01-01T22:29:53+01:00",
+   "eklendi": "2027-01-02T06:34:26+01:00",
+   "dato": "2027-01-02",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Gurez_Valley_02.jpg/960px-Gurez_Valley_02.jpg",
+    "kreditt": "Journo Mohsin",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Gurez_Valley_02.jpg",
+    "alt": "Keşmir'de Gurez vadisinden bir köy, yazın (arşiv)"
+   },
+   "ilgili": [
+    "2026-12-31-kashmir-skred"
+   ]
+  },
+  {
+   "id": "2027-01-02-sno-e18",
+   "seksjon": "agder",
+   "tema": "vaer",
+   "tittel_tr": "Kar E18'i kayganlaştırdı: Arendal ve Grimstad'da arabalar yoldan çıktı, pazar güneş bekleniyor",
+   "tittel_no": "Snø og glatt vei på E18",
+   "publisert": "2027-01-01T20:41:00+01:00",
+   "eklendi": "2027-01-02T06:34:26+01:00",
+   "dato": "2027-01-02",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/E18_at_Harebakken_Arendal.jpg/960px-E18_at_Harebakken_Arendal.jpg",
+    "kreditt": "Karl Ragnar Gjertsen Krg",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:E18_at_Harebakken_Arendal.jpg",
+    "alt": "Arendal, Harebakken'de E18 (2009)"
+   },
+   "yer": [
+    "arendal",
+    "grimstad"
+   ],
+   "konular": [
+    "ulasim"
+   ]
+  },
+  {
+   "id": "2027-01-02-ssk-venteliste",
+   "seksjon": "agder",
+   "tema": "helse",
+   "tittel_tr": "Başbakan Agder'deki hastaneyi övdü: Varis ameliyatı oldu, ertesi gün işe gitti",
+   "tittel_no": "Støre skrøt av Sørlandet sykehus",
+   "publisert": "2027-01-01T19:50:00+01:00",
+   "eklendi": "2027-01-02T06:34:26+01:00",
+   "dato": "2027-01-02",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/SSK-hovedinngang.JPG/960px-SSK-hovedinngang.JPG",
+    "kreditt": "Carsten R D",
+    "lisens": "CC BY-SA 3.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "side": "https://commons.wikimedia.org/wiki/File:SSK-hovedinngang.JPG",
+    "alt": "Kristiansand'daki Sørlandet hastanesinin girişi"
+   },
+   "yer": [
+    "kristiansand",
+    "agder"
+   ],
+   "ilgili": [
+    "2027-01-02-store-eldrekraften"
+   ]
+  },
+  {
+   "id": "2027-01-02-store-eldrekraften",
+   "seksjon": "norge",
+   "tema": "helse",
+   "tittel_tr": "Støre'nin yılbaşı konuşması: «Yaşlı dalgası demeyelim, yaşlı gücü diyelim»",
+   "tittel_no": "Støre: «Eldrekraften», ikke «eldrebølgen»",
+   "publisert": "2027-01-01T19:21:18+01:00",
+   "eklendi": "2027-01-02T06:34:26+01:00",
+   "dato": "2027-01-02",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/European_Arctic_Summit_13%E2%80%9314_September_2026_%2855525068942%29.jpg/960px-European_Arctic_Summit_13%E2%80%9314_September_2026_%2855525068942%29.jpg",
+    "kreditt": "FinnishGovernment",
+    "lisens": "CC BY 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:European_Arctic_Summit_13%E2%80%9314_September_2026_(55525068942).jpg",
+    "alt": "Jonas Gahr Støre (solda) Finlandiya'da bir zirvede, Eylül 2026",
+    "odak": 12
+   },
+   "konular": [
+    "siyaset"
+   ],
+   "ilgili": [
+    "2027-01-01-parorende-eldre",
+    "2027-01-01-kongens-tale"
+   ]
+  },
+  {
+   "id": "2027-01-02-amli-fjellet",
+   "seksjon": "agder",
+   "tema": "natur",
+   "tittel_tr": "Yeni yıla dağda girdi, sabah kar yolunu kapattı: Åmli'de kurtarma",
+   "tittel_no": "Mann hentet ned fra fjellet i Åmli",
+   "publisert": "2027-01-01T15:31:43+01:00",
+   "eklendi": "2027-01-02T06:34:26+01:00",
+   "dato": "2027-01-02",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Aamli_IMG_1979_nidelva_rv41_haugelandsfjell_476m.JPG/960px-Aamli_IMG_1979_nidelva_rv41_haugelandsfjell_476m.JPG",
+    "kreditt": "Bjoertvedt",
+    "lisens": "CC BY-SA 3.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Aamli_IMG_1979_nidelva_rv41_haugelandsfjell_476m.JPG",
+    "alt": "Åmli'de kış, Nidelva nehri ve Haugelandsfjell (arşiv; kurtarmanın olduğu dağ değil)"
+   },
+   "yer": [
+    "amli"
+   ]
+  },
+  {
+   "id": "2027-01-02-hellas-some",
+   "seksjon": "verden",
+   "tema": "teknologi",
+   "tittel_tr": "AB'de bir ilk: Yunanistan'da 15 yaş altına sosyal medya kapandı",
+   "tittel_no": "Hellas stenger sosiale medier for barn under 15",
+   "publisert": "2027-01-01T10:37:23+01:00",
+   "eklendi": "2027-01-02T06:34:26+01:00",
+   "dato": "2027-01-02",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Greek_Parliament_and_Syntagma_Square.jpg/960px-Greek_Parliament_and_Syntagma_Square.jpg",
+    "kreditt": "Annatsach",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Greek_Parliament_and_Syntagma_Square.jpg",
+    "alt": "Atina'da Sintagma Meydanı ve Yunanistan parlamentosu, gece (arşiv)"
+   },
+   "konular": [
+    "egitim"
+   ]
+  },
+  {
+   "id": "2027-01-02-tyrkia-utreiseavgift",
+   "seksjon": "verden",
+   "tema": "okonomi",
+   "tittel_tr": "Türkiye'den çıkış harcı 1.590 lira oldu: Yurt dışında oturma izni olan ödemiyor",
+   "tittel_no": "Dyrere å reise ut av Tyrkia",
+   "publisert": "2027-01-01T07:04:51+01:00",
+   "eklendi": "2027-01-02T06:34:26+01:00",
+   "dato": "2027-01-02",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Koh_Lipe%2C_Adang-Rawi_Archipelago%2C_Thailand_2025_-_Stack_of_passports.jpg/960px-Koh_Lipe%2C_Adang-Rawi_Archipelago%2C_Thailand_2025_-_Stack_of_passports.jpg",
+    "kreditt": "Sharon Hahn Darlin",
+    "lisens": "CC BY 2.0",
+    "lisens_url": "https://creativecommons.org/licenses/by/2.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Koh_Lipe,_Adang-Rawi_Archipelago,_Thailand_2025_-_Stack_of_passports.jpg",
+    "alt": "Bir gişede farklı ülkelerin pasaportları (arşiv, Tayland)"
+   },
+   "konular": [
+    "hak"
+   ]
+  },
+  {
+   "id": "2027-01-02-kulde-dodsfall",
+   "seksjon": "norge",
+   "tema": "helse",
+   "tittel_tr": "Norveç'te soğuk, sıcaktan 90 kat fazla can alıyor; üstelik tehlikeli olan eksi 20 değil",
+   "tittel_no": "Kulde tar flere liv enn varme i Norge",
+   "publisert": "2027-01-01T00:01:00+01:00",
+   "eklendi": "2027-01-02T06:34:26+01:00",
+   "dato": "2027-01-02",
+   "abonnement": false,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/25-02-27_Stormyra_vinter_05.jpg/960px-25-02-27_Stormyra_vinter_05.jpg",
+    "kreditt": "Øyvind Holmstad",
+    "lisens": "CC BY-SA 4.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "side": "https://commons.wikimedia.org/wiki/File:25-02-27_Stormyra_vinter_05.jpg",
+    "alt": "Totenåsen'de kış"
+   }
+  },
+  {
+   "id": "2027-01-02-preben-odd",
+   "seksjon": "agder",
+   "tema": "sport",
+   "tittel_tr": "Risørlü Preben, Odd'un yeni antrenör ekibinde",
+   "tittel_no": "Preben fra Risør blir trener i Odd",
+   "publisert": "2026-12-31T10:00:00+01:00",
+   "eklendi": "2027-01-02T06:34:26+01:00",
+   "dato": "2027-01-02",
+   "abonnement": true,
+   "bilde": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Skagerak_Arena_with_snow.jpg/960px-Skagerak_Arena_with_snow.jpg",
+    "kreditt": "Rune Mathisen from Skien, Norway",
+    "lisens": "CC BY-SA 2.0",
+    "lisens_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "side": "https://commons.wikimedia.org/wiki/File:Skagerak_Arena_with_snow.jpg",
+    "alt": "Odd'un sahası Skagerak Arena karda, Skien (arşiv)"
+   },
+   "yer": [
+    "risor"
+   ]
+  },
   {
    "id": "2027-01-01-dagens-gundem-buyuyor",
    "seksjon": "norge",

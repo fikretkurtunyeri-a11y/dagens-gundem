@@ -1,0 +1,1307 @@
+{
+  "dato": "2027-01-02",
+  "nummer": 13,
+  "oppdatert": "2027-01-02T06:34:26+01:00",
+  "leder_tr": "Gece İran'da savaş yeniden başladı, gelişmeleri sade ve dikkatli özetledik. Evde ise kar, kaygan yollar ve plakadaki harflerin sırrı var.",
+  "leder_no": "I natt ble Iran angrepet av USA og Israel. Her hjemme snør det, og du kan lære hva bokstavene på bilskiltet betyr.",
+  "prat": [
+    {
+      "ikon": "❄️",
+      "tema_tr": "Yollar kaygan mıydı?",
+      "tema_no": "Var det glatt på veien?",
+      "forklaring": "Dün akşam E18'de arabalar yoldan çıktı, bugün herkes yol durumunu konuşacak. «Glatt» kelimesini bil: kaygan.",
+      "setninger": [
+        {
+          "no": "Var det glatt på veien i dag?",
+          "tr": "Bugün yol kaygan mıydı?"
+        },
+        {
+          "no": "Ja, jeg kjørte veldig sakte.",
+          "tr": "Evet, çok yavaş sürdüm."
+        },
+        {
+          "no": "Jeg måtte måke snø før jeg kunne kjøre.",
+          "tr": "Yola çıkmadan önce kar küremem gerekti."
+        },
+        {
+          "no": "De sier at det blir sol på søndag.",
+          "tr": "Pazar günü güneş çıkacakmış."
+        }
+      ]
+    },
+    {
+      "ikon": "📱",
+      "tema_tr": "Çocuklara sosyal medya yasaklansın mı?",
+      "tema_no": "Aldersgrense på sosiale medier",
+      "forklaring": "Yunanistan 15 yaş altına yasakladı, Norveç'te de 16 yaş önerisi Storting'de. Çocuğu olan herkesin bir fikri var.",
+      "setninger": [
+        {
+          "no": "Hva synes du om en aldersgrense på sosiale medier?",
+          "tr": "Sosyal medyaya yaş sınırı konmasına ne dersin?"
+        },
+        {
+          "no": "Jeg synes det er en god idé.",
+          "tr": "Bence iyi fikir."
+        },
+        {
+          "no": "Jeg tror barna finner en vei rundt det.",
+          "tr": "Bence çocuklar bir yolunu bulur."
+        },
+        {
+          "no": "Hvor gammel var din sønn da han fikk mobil?",
+          "tr": "Oğlun telefon aldığında kaç yaşındaydı?"
+        }
+      ]
+    },
+    {
+      "ikon": "🎄",
+      "tema_tr": "Ağacı ne zaman kaldırıyorsunuz?",
+      "tema_no": "Når tar dere ned juletreet?",
+      "forklaring": "Ocağın ilk günlerinin klasik sorusu. Kimi hemen kaldırır, kimi 13 Ocak'a («tjuende dag jul») kadar bekler. Ağacın yoksa da sohbete katılabilirsin.",
+      "setninger": [
+        {
+          "no": "Har dere tatt ned juletreet?",
+          "tr": "Noel ağacını kaldırdınız mı?"
+        },
+        {
+          "no": "Nei, vi venter til tjuende dag jul.",
+          "tr": "Hayır, Noel'in yirminci gününü bekliyoruz."
+        },
+        {
+          "no": "Vi har ikke juletre, men jeg liker lysene i byen.",
+          "tr": "Bizim ağacımız yok ama şehirdeki ışıkları seviyorum."
+        },
+        {
+          "no": "Det blir litt mørkt når lysene er borte.",
+          "tr": "Işıklar gidince biraz karanlık oluyor."
+        }
+      ]
+    },
+    {
+      "ikon": "🚗",
+      "tema_tr": "Bu araba nereden?",
+      "tema_no": "Hvor er bilen fra?",
+      "forklaring": "Uzun yolda çocuklarla da oynanır: plakadaki iki harfe bak, arabanın ilk nerede kaydedildiğini tahmin et.",
+      "setninger": [
+        {
+          "no": "Se, den bilen har PD på skiltet!",
+          "tr": "Bak, şu arabanın plakasında PD var!"
+        },
+        {
+          "no": "Da er den nok fra Arendal.",
+          "tr": "O zaman herhalde Arendal'dan."
+        },
+        {
+          "no": "Bilen min er fra Oslo, men jeg er ikke det.",
+          "tr": "Arabam Oslo'dan ama ben değilim."
+        }
+      ]
+    }
+  ],
+  "anket": {
+    "soru": "Çocuklara belli bir yaşa kadar sosyal medya yasak olsun mu?",
+    "soru_no": "Bør det være forbudt for barn å bruke sosiale medier?",
+    "secenekler": [
+      {
+        "tr": "Evet, yasak olsun",
+        "no": "Ja, det bør være forbudt"
+      },
+      {
+        "tr": "Anne baba karar versin",
+        "no": "Foreldrene bør bestemme"
+      },
+      {
+        "tr": "Hayır, yasak çözüm değil",
+        "no": "Nei, forbud hjelper ikke"
+      },
+      {
+        "tr": "Emin değilim",
+        "no": "Jeg er usikker"
+      }
+    ],
+    "haber": "2027-01-02-hellas-some"
+  },
+  "artikler": [
+    {
+      "id": "2027-01-02-iran-angrep",
+      "seksjon": "verden",
+      "tema": "krig",
+      "tittel_tr": "ABD ve İsrail gece İran'a saldırdı, İran füzeyle karşılık verdi",
+      "tittel_no": "USA og Israel har angrepet Iran",
+      "tr": "ABD ve İsrail, cumartesiye bağlayan gece İran'a geniş çaplı bir hava saldırısı başlattı. Başkan Donald Trump saldırıyı doğruladı ve «bitmesine daha çok var» dedi. İsrail Başbakanı Gadi Eisenkot hedefin İran'ın nükleer ve askerî kapasitesi olduğunu, operasyonun uzun sürebileceğini söyledi. Tahran'da ve başka kentlerde patlamalar duyuldu.\n\nİran, İsrail'e füze attı ve bölgedeki Amerikan üslerine İHA gönderdiğini açıkladı. Devrim Muhafızları; İsrail, Kuveyt, Suudi Arabistan, Katar ve Birleşik Arap Emirlikleri'ndeki hedefleri vurduğunu söylüyor. İran medyası, başmüzakereci Ali Bagheri Kani ile eski nükleer müzakereci Said Celili'nin öldüğünü bildirdi. Trump, New York Times'a hedeflerden birinin İran'ın dinî lideri Mojtaba Hamaney'in katılacağı bir toplantı olduğunu söyledi; Hamaney'in durumu belli değil.\n\nFordow nükleer tesisi de vuruldu. İran atom enerjisi kurumuna göre radyoaktif sızıntı tehlikesi yok. ABD ordusu, «bütün bombaların anası» denen dev bombayı bir İran adasında kullandığını açıkladı. İran, BM Güvenlik Konseyi'nin acilen toplanmasını istedi.",
+      "bakgrunn": "Bilgiler bu sabah erken saatlere ait ve hızla değişiyor; tarafların iddialarının çoğu bağımsız olarak doğrulanmış değil. ABD ile İran arasında 2026'nın başında da savaş çıkmıştı.\n\nNorveç'te UDI ve UNE, İran'a geri gönderme durdurmasını geçen eylülde kaldırmıştı. Bu sabah UDI'nin haber sayfasında gece yaşananlarla ilgili yeni bir karar görmedik; kendi durumu için UDI'nin sayfasına bakılmalı.",
+      "no": "USA og Israel angrep Iran natt til lørdag. Det var eksplosjoner i Teheran og flere andre byer. Iran svarte med å skyte missiler mot Israel. Iranske medier sier at to kjente politikere er drept. Et atomanlegg ble også truffet. Iran sier at det ikke er fare for stråling. President Trump sier at angrepene ikke er over. Iran ber om et møte i FN.",
+      "ord": [
+        {
+          "no": "angrep",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "saldırı",
+          "setning": "USA og Israel har iverksatt et omfattende militært angrep mot Iran natt til lørdag.",
+          "form": "angrep",
+          "setning_tr": "ABD ve İsrail cumartesiye bağlayan gece İran'a karşı geniş çaplı bir askerî saldırı başlattı."
+        },
+        {
+          "no": "skyte",
+          "klasse": "verb",
+          "tr": "ateş etmek, (füze) atmak",
+          "setning": "Iran har svart med å skyte missiler mot Israel, og Irans revolusjonsgarde truer med et «knusende svar».",
+          "form": "skyte",
+          "setning_tr": "İran buna İsrail'e füze atarak karşılık verdi, İran Devrim Muhafızları da «ezici bir yanıt»la tehdit ediyor."
+        },
+        {
+          "no": "true",
+          "klasse": "verb",
+          "tr": "tehdit etmek",
+          "setning": "Iran har svart med å skyte missiler mot Israel, og Irans revolusjonsgarde truer med et «knusende svar».",
+          "form": "truer",
+          "setning_tr": "İran buna İsrail'e füze atarak karşılık verdi, İran Devrim Muhafızları da «ezici bir yanıt»la tehdit ediyor."
+        },
+        {
+          "no": "luftrom",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "hava sahası",
+          "setning": "Det er meldt om eksplosjoner en rekke steder i Iran, og luftrommet over både Iran og Israel er stengt.",
+          "form": "luftrommet",
+          "setning_tr": "İran'ın birçok yerinden patlama haberleri geldi, hem İran'ın hem İsrail'in hava sahası kapalı."
+        }
+      ],
+      "kilde": {
+        "navn": "NRK",
+        "url": "https://www.nrk.no/artikkel/usa-og-israel-har-angrepet-iran-1537395",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "İran, saldırıdan sonra hangi kurumun acilen toplanmasını istedi?",
+        "svar": [
+          "NATO",
+          "BM Güvenlik Konseyi",
+          "Avrupa Birliği"
+        ],
+        "riktig": 1
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Tehran_skyline-_Alborz_Mountains_on_background-20150401.jpg/960px-Tehran_skyline-_Alborz_Mountains_on_background-20150401.jpg",
+        "kreditt": "Mhsheikholeslami",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Tehran_skyline-_Alborz_Mountains_on_background-20150401.jpg",
+        "alt": "Tahran'dan genel görünüm (arşiv, 2015)"
+      },
+      "ilgili": [
+        "2026-12-31-iran-usa",
+        "2027-01-02-luftrom"
+      ],
+      "publisert": "2027-01-01T23:51:36+01:00",
+      "eklendi": "2027-01-02T06:34:26+01:00"
+    },
+    {
+      "id": "2027-01-02-luftrom",
+      "seksjon": "verden",
+      "tema": "trafikk",
+      "tittel_tr": "Gökyüzü kapandı: Dubai uçakları İstanbul'a yönlendirildi",
+      "tittel_no": "Luftrommet er stengt i flere land i Midtøsten",
+      "tr": "Gece başlayan saldırıların ardından Ortadoğu'da hava trafiği altüst oldu. İran, Irak ve Suriye hava sahasını tamamen ya da kısmen kapattı. İsrail'de sivil uçuşlar yeni bir duyuruya kadar durdu. Dubai havalimanında da uçuşlar gecikiyor ya da iptal ediliyor.\n\nTürk basınına göre Irak'a ve Suriye'ye giden bazı Türk uçakları İstanbul'a geri döndü. Emirates ve flydubai'nin bazı uçakları da İstanbul'a yönlendirildi; ilk bilgilere göre yedi uçağın inmesi bekleniyordu. Ürdün, hava sahasına füze girdiğini açıkladı. Suudi Arabistan ve Kuveyt de füze uyarısı verdi.\n\nBu hafta sonu Körfez üzerinden aktarmalı ya da bölgeye uçuşu olanlar, evden çıkmadan önce havayolunun sayfasından son duruma bakmalı.",
+      "bakgrunn": "Bilgiler cumartesi sabahının erken saatlerine ait; kapatma süreleri uzayabilir ya da kısalabilir. Hava sahası bilgileri ABC News (Avustralya), BusinessToday ve 12punto'dan. Dubai ve Doha, Avrupa ile Asya arasındaki en büyük aktarma noktaları olduğu için buradaki aksama Norveç'ten uçanları da etkileyebilir.",
+      "no": "Flere land i Midtøsten har stengt luftrommet. Det skjedde etter angrepene mot Iran i natt. Noen fly til Irak og Syria måtte snu og fly tilbake til Istanbul. Fly til Dubai ble også sendt til Istanbul. Skal du reise i helgen? Sjekk flyselskapets nettside før du drar.",
+      "ord": [
+        {
+          "no": "varsel",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "uyarı, bildirim",
+          "setning": "Flere land i Midtøsten har sendt ut varsler om missiler etter USA og Israels angrep på Iran natt til lørdag.",
+          "form": "varsler",
+          "setning_tr": "ABD ve İsrail'in cumartesiye bağlayan gece İran'a saldırmasının ardından Ortadoğu'da birkaç ülke füze uyarısı verdi."
+        },
+        {
+          "no": "oppheve",
+          "klasse": "verb",
+          "tr": "kaldırmak, sona erdirmek",
+          "setning": "Også sivilforsvaret i Saudi-Arabia sendte ut et lignende varsel, som også ble opphevet raskt.",
+          "form": "opphevet",
+          "setning_tr": "Suudi Arabistan'da sivil savunma da benzer bir uyarı verdi, o da çabuk kaldırıldı."
+        },
+        {
+          "no": "håndtere",
+          "klasse": "verb",
+          "tr": "üstesinden gelmek, müdahale etmek",
+          "setning": "Kuwait sier de jobber med å håndtere en missiltrussel i kjølvannet av angrepet på Iran, og Jordan sier de har registrert missiler i sitt luftrom.",
+          "form": "håndtere",
+          "setning_tr": "Kuveyt, İran'a saldırının ardından gelen bir füze tehdidine müdahale ettiğini söylüyor; Ürdün de hava sahasında füze tespit ettiğini bildiriyor."
+        }
+      ],
+      "kilde": {
+        "navn": "NRK / NTB",
+        "url": "https://www.nrk.no/nyheter/missilalarm-flere-steder-i-midtosten-1.18099228",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Emirates'in bazı uçakları hangi kente yönlendirildi?",
+        "svar": [
+          "Oslo",
+          "Atina",
+          "İstanbul"
+        ],
+        "riktig": 2
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/AEROPORT_ISTANBUL_-_TURQUIE_-_3.jpg/960px-AEROPORT_ISTANBUL_-_TURQUIE_-_3.jpg",
+        "kreditt": "Fawaz.tairou",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:AEROPORT_ISTANBUL_-_TURQUIE_-_3.jpg",
+        "alt": "İstanbul Havalimanı'nda bir uçağın penceresinden kanat ve pist (arşiv)",
+        "odak": 55
+      },
+      "konular": [
+        "ulasim"
+      ],
+      "ilgili": [
+        "2027-01-02-iran-angrep"
+      ],
+      "publisert": "2027-01-02T02:50:49+01:00",
+      "eklendi": "2027-01-02T06:34:26+01:00"
+    },
+    {
+      "id": "2027-01-02-kashmir-umar",
+      "seksjon": "verden",
+      "tema": "natur",
+      "tittel_tr": "Beş gün karın altında kaldı, sağ çıktı: Keşmir'de Umar'ın kurtuluşu",
+      "tittel_no": "17-åring funnet i live etter fem dager i snøen",
+      "tr": "Hindistan yönetimindeki Keşmir'de çığın yuttuğu köyden, beş gün sonra bir iyi haber geldi: 17 yaşındaki Umar karın altından canlı çıkarıldı. Bir gün önce de 12 yaşındaki Suhail kurtarılmıştı. Komşu köyden Abdul Qayoom Lone buna «yeni bir mucize» diyor.\n\nAma acı büyük. Bölgedeki çığlarda ölenlerin sayısı 72'ye çıktı, 10 kişi hâlâ kayıp. Çığ 27 Aralık'ta düştü, yoğun kar telefon hattını kestiği için yetkililerin haberi ancak dört gün sonra oldu. O zamana kadar komşu köylerden 50'den fazla kişi, çıplak elleri ve birkaç kürekle kazdı.\n\nKöyde kışı geçirenlerin bir kısmı, çığa daha dayanıklı sandıkları evlere sığınmıştı. En ağır hasar gören iki evde 71 kişi vardı. Hint ordusuna göre 100'den fazla kişi güvenli yere taşındı.",
+      "bakgrunn": "Gurez vadisi, Hindistan ile Pakistan arasındaki kontrol hattının yakınında, kışın yolu kapanan bir bölge. Bir köyün günlerce haber veremeden karın altında kalması, uyarı sistemlerinin neden işlemediği tartışmasını başlattı. Bölge yönetimi, çığı bilip beklediği suçlamasını reddediyor.",
+      "no": "Et stort snøskred traff en landsby i Kashmir 27. desember. Mobilnettet virket ikke, og ingen kunne ringe etter hjelp. Folk fra nabolandsbyene gravde med hendene. Etter fem dager fant de Umar (17) i live. Minst 72 mennesker er døde etter skredene. Ti er fortsatt savnet.",
+      "ord": [
+        {
+          "no": "redde",
+          "klasse": "verb",
+          "tr": "kurtarmak",
+          "setning": "En 17 år gammel gutt ble reddet i live fra landsbyen.",
+          "form": "reddet",
+          "setning_tr": "17 yaşında bir erkek çocuk köyden sağ kurtarıldı."
+        },
+        {
+          "no": "grave",
+          "klasse": "verb",
+          "tr": "kazmak",
+          "setning": "Med bare hendene og noen få spader begynte de å grave etter overlevende.",
+          "form": "grave",
+          "setning_tr": "Çıplak elleri ve birkaç kürekle sağ kalanları aramak için kazmaya başladılar."
+        },
+        {
+          "no": "savne",
+          "klasse": "verb",
+          "tr": "kayıp olarak aramak, özlemek",
+          "setning": "Ti er fortsatt savnet.",
+          "form": "savnet",
+          "setning_tr": "On kişi hâlâ kayıp."
+        },
+        {
+          "no": "spade",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "kürek",
+          "setning": "Med bare hendene og noen få spader begynte de å grave etter overlevende.",
+          "form": "spader",
+          "setning_tr": "Çıplak elleri ve birkaç kürekle sağ kalanları aramak için kazmaya başladılar."
+        }
+      ],
+      "kilde": {
+        "navn": "VG",
+        "url": "https://www.vg.no/nyheter/i/r8WB2R/snoeskred-i-kashmir-17-aar-gammel-gutt-reddet-i-live",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Umar çığdan kaç gün sonra sağ bulundu?",
+        "svar": [
+          "İki",
+          "Beş",
+          "On"
+        ],
+        "riktig": 1
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Gurez_Valley_02.jpg/960px-Gurez_Valley_02.jpg",
+        "kreditt": "Journo Mohsin",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Gurez_Valley_02.jpg",
+        "alt": "Keşmir'de Gurez vadisinden bir köy, yazın (arşiv)"
+      },
+      "ilgili": [
+        "2026-12-31-kashmir-skred"
+      ],
+      "publisert": "2027-01-01T22:29:53+01:00",
+      "eklendi": "2027-01-02T06:34:26+01:00"
+    },
+    {
+      "id": "2027-01-02-hellas-some",
+      "seksjon": "verden",
+      "tema": "teknologi",
+      "tittel_tr": "AB'de bir ilk: Yunanistan'da 15 yaş altına sosyal medya kapandı",
+      "tittel_no": "Hellas stenger sosiale medier for barn under 15",
+      "tr": "Yunanistan, 1 Ocak'tan itibaren 15 yaşından küçüklere sosyal medyayı yasaklayan ilk Avrupa Birliği ülkesi oldu. Facebook, Instagram ve TikTok gibi platformlar kapsamda; yalnızca yeni hesap açmak değil, eskisini kullanmak da yasak. Anne babanın izni de bir şeyi değiştirmiyor. WhatsApp ve Viber gibi mesajlaşma uygulamaları ise kapsam dışında.\n\nYaşa doğum yılına göre bakılıyor: 2012 ve öncesinde doğanlar girebiliyor. Yaşı kontrol etmek platformun işi; kurala uymayan şirkete dünya çapındaki cirosunun yüzde 6'sına kadar ceza kesilebiliyor. Çocuklara ve anne babalara ceza yok. Hesaplar bir gecede silinmeyecek: Meta ve TikTok, kapatma işini şubat sonuna kadar bitirmeyi planlıyor.\n\nHerkes ikna olmuş değil. Çocuk psikiyatristi Athanasios Kanellopoulos'a göre gençler gizlice girmeye devam edecek, başları derde girince de büyüklere söylemeyecek.",
+      "bakgrunn": "Norveç de benzer bir yolda, ama orada yasa henüz çıkmadı. Hükümet 18 Aralık'ta Storting'e bir yasa önerisi gönderdi: çocuk, 16 yaşına gireceği yılın başına kadar «zararlı» sayılan sosyal medyaya giremeyecek. Hükümetin hedefi 1 Temmuz 2027. Öneride çocuklara ve anne babalara ceza yok, sorumluluk platformlarda. Avustralya'da 16 yaş sınırı Aralık 2025'ten beri uygulanıyor.",
+      "no": "Hellas har fått en ny lov fra 1. januar. Barn under 15 år får ikke bruke sosiale medier som Instagram og TikTok. Selskapene må sjekke hvor gamle brukerne er. Barn og foreldre får ingen straff. I Norge vil regjeringen ha en grense på 16 år. Stortinget har ikke bestemt seg ennå.",
+      "ord": [
+        {
+          "no": "aldersgrense",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "yaş sınırı",
+          "setning": "Barn og foreldre skal ikkje straffast for å bryte aldersgrensa.",
+          "form": "aldersgrensa",
+          "setning_tr": "Çocuklar ve anne babalar yaş sınırını aştıkları için cezalandırılmayacak. (Norveç'teki öneri)"
+        },
+        {
+          "no": "bryte",
+          "klasse": "verb",
+          "tr": "(kuralı) çiğnemek, kırmak",
+          "setning": "Barn og foreldre skal ikkje straffast for å bryte aldersgrensa.",
+          "form": "bryte",
+          "setning_tr": "Çocuklar ve anne babalar yaş sınırını aştıkları için cezalandırılmayacak. (Norveç'teki öneri)"
+        },
+        {
+          "no": "krav",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "şart, talep",
+          "setning": "Aldersgrensa blir eit tydeleg krav i norsk lov.",
+          "form": "krav",
+          "setning_tr": "Yaş sınırı Norveç yasasında açık bir şart oluyor. (öneri)"
+        }
+      ],
+      "kilde": {
+        "navn": "Euronews Türkçe",
+        "url": "https://tr.euronews.com/2027/01/01/abde-ilk-yunanistan-15-yas-altina-sosyal-medya-yasagi-getirdi",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Yunanistan'daki yasakta yaşı kontrol etmek kimin görevi?",
+        "svar": [
+          "Okulların",
+          "Anne babaların",
+          "Platformların"
+        ],
+        "riktig": 2
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Greek_Parliament_and_Syntagma_Square.jpg/960px-Greek_Parliament_and_Syntagma_Square.jpg",
+        "kreditt": "Annatsach",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Greek_Parliament_and_Syntagma_Square.jpg",
+        "alt": "Atina'da Sintagma Meydanı ve Yunanistan parlamentosu, gece (arşiv)"
+      },
+      "konular": [
+        "egitim"
+      ],
+      "publisert": "2027-01-01T10:37:23+01:00",
+      "eklendi": "2027-01-02T06:34:26+01:00"
+    },
+    {
+      "id": "2027-01-02-tyrkia-utreiseavgift",
+      "seksjon": "verden",
+      "tema": "okonomi",
+      "tittel_tr": "Türkiye'den çıkış harcı 1.590 lira oldu: Yurt dışında oturma izni olan ödemiyor",
+      "tittel_no": "Dyrere å reise ut av Tyrkia",
+      "tr": "Türkiye'den yurt dışına çıkarken ödenen harç 1 Ocak'ta 1.250 liradan 1.590 liraya yükseldi. Eski tutarı önceden ödeyenler 10 Ocak'ın sonuna kadar çıkarsa fark ödemiyor.\n\nNorveç'te yaşayanlar için önemli ayrıntı şu: tebliğe göre, çıkış tarihinde yurt dışında oturma izni bulunanlar harçtan muaf. Bunu belgelemek gerekiyor, yani oturma kartı yanında olmalı. 7 yaşını doldurmamış çocuklar da ödemiyor.\n\nBir zam da telefonda: yurt dışından getirilen telefonu Türkiye'de kullanmak için ödenen kayıt ücreti 54.258 liradan 69.358 liraya çıktı.",
+      "bakgrunn": "Harç, Türkiye'den çıkışta ödenen bir vergi. Muafiyetler, Gelir İdaresi'nin Aralık 2024'te Resmî Gazete'de yayımlanan uygulama tebliğinde sayılıyor; kapsamı ve istenen belgeyi yola çıkmadan önce gib.gov.tr'den kontrol etmek en sağlıklısı. Tutarlar her yıl yeniden değerleme oranına göre artıyor; bu yılki oran yüzde 27,83.",
+      "no": "Mange i Tyrkia må betale en avgift når de reiser til utlandet. Fra 1. januar er avgiften 1590 lira. I fjor var den 1250 lira. Folk som har oppholdstillatelse i et annet land, slipper å betale. De må vise et dokument. Barn under sju år slipper også.",
+      "ord": [
+        {
+          "no": "avgift",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "harç, vergi, ücret",
+          "setning": "Mange i Tyrkia må betale en avgift når de reiser til utlandet.",
+          "form": "avgift",
+          "setning_tr": "Türkiye'de birçok kişi yurt dışına çıkarken bir harç ödemek zorunda."
+        },
+        {
+          "no": "slippe",
+          "klasse": "verb",
+          "tr": "muaf olmak, zorunda kalmamak",
+          "setning": "Folk som har oppholdstillatelse i et annet land, slipper å betale.",
+          "form": "slipper",
+          "setning_tr": "Başka bir ülkede oturma izni olanlar ödemek zorunda değil."
+        },
+        {
+          "no": "oppholdstillatelse",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "oturma izni",
+          "setning": "Folk som har oppholdstillatelse i et annet land, slipper å betale.",
+          "form": "oppholdstillatelse",
+          "setning_tr": "Başka bir ülkede oturma izni olanlar ödemek zorunda değil."
+        }
+      ],
+      "kilde": {
+        "navn": "Euronews Türkçe",
+        "url": "https://tr.euronews.com/2027/01/01/yurt-disi-cikis-harci-ve-imei-kayit-ucretinde-yeni-tarife-uygulanmaya-basladi",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Türkiye'nin yeni yurt dışı çıkış harcı ne kadar?",
+        "svar": [
+          "1.250 lira",
+          "1.590 lira",
+          "2.500 lira"
+        ],
+        "riktig": 1
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Koh_Lipe%2C_Adang-Rawi_Archipelago%2C_Thailand_2025_-_Stack_of_passports.jpg/960px-Koh_Lipe%2C_Adang-Rawi_Archipelago%2C_Thailand_2025_-_Stack_of_passports.jpg",
+        "kreditt": "Sharon Hahn Darlin",
+        "lisens": "CC BY 2.0",
+        "lisens_url": "https://creativecommons.org/licenses/by/2.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Koh_Lipe,_Adang-Rawi_Archipelago,_Thailand_2025_-_Stack_of_passports.jpg",
+        "alt": "Bir gişede farklı ülkelerin pasaportları (arşiv, Tayland)"
+      },
+      "konular": [
+        "hak"
+      ],
+      "publisert": "2027-01-01T07:04:51+01:00",
+      "eklendi": "2027-01-02T06:34:26+01:00"
+    },
+    {
+      "id": "2027-01-02-store-eldrekraften",
+      "seksjon": "norge",
+      "tema": "helse",
+      "tittel_tr": "Støre'nin yılbaşı konuşması: «Yaşlı dalgası demeyelim, yaşlı gücü diyelim»",
+      "tittel_no": "Støre: «Eldrekraften», ikke «eldrebølgen»",
+      "tr": "Başbakan Jonas Gahr Støre, dün akşamki yılbaşı konuşmasını neredeyse tamamen sağlık hizmetlerine ayırdı. En çok konuşulan cümlesi bir kelimeyle ilgiliydi: Norveç'te yaşlı nüfusun artmasına yıllardır «eldrebølgen», yani «yaşlı dalgası» deniyor. Støre bunu bırakmayı önerdi: «Yaşlılar üstümüze gelen bir sorun dalgası değil; onlar anne babamız, arkadaşımız, komşumuz.» Onun önerdiği kelime «eldrekraften», yaşlı gücü.\n\nRakamlar meselenin neden büyük olduğunu gösteriyor. 1950'den bu yana ortalama ömür 12 yıl uzadı. Norveç İstatistik Kurumu'na göre ülkede 2040'ta 40.000'den fazla sağlık çalışanı açığı olabilir.\n\nBaşbakan, yakınına bakan ailelere teşekkür etti, ama kimsenin bu yükü tek başına taşımaması gerektiğini de söyledi. Yılın onu en çok etkileyen buluşması ise, 12 yaşındayken bir kulübe yangınında ağır yanan Jakob Lillejordet (14) ile olmuş.",
+      "bakgrunn": "NRK'nin yorumcusuna göre konuşma, hükümetin hazırladığı sağlık reformuna zemin hazırlıyor. Bu yıl yerel seçim yılı. Yaşlı bakımı ve hemşirelik, Norveç'te en çok eleman aranan alanlar arasında; birçok göçmen de bu işlerde çalışıyor.",
+      "no": "Statsminister Jonas Gahr Støre holdt nyttårstale i går. Han snakket mest om helse. Mange sier «eldrebølgen» når de snakker om at det blir flere gamle. Støre liker ikke ordet. Han vil heller si «eldrekraften». De eldre er foreldrene, vennene og naboene våre, sa han. Norge kan mangle over 40 000 helsearbeidere i 2040.",
+      "ord": [
+        {
+          "no": "leve",
+          "klasse": "verb",
+          "tr": "yaşamak",
+          "setning": "En av våre største seire som samfunn er at vi lever lenger, sier statsministeren.",
+          "form": "lever",
+          "setning_tr": "Başbakan, «Toplum olarak en büyük zaferlerimizden biri daha uzun yaşamamız» diyor."
+        },
+        {
+          "no": "bølge",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "dalga",
+          "setning": "– For det er ingen eldre som er en bølge av problemer som skyller inn over oss.",
+          "form": "bølge",
+          "setning_tr": "«Çünkü hiçbir yaşlı, üstümüze gelen bir sorun dalgası değildir.»"
+        },
+        {
+          "no": "mangle",
+          "klasse": "verb",
+          "tr": "eksik olmak, yoksun olmak",
+          "setning": "Samtidig viser tall fra Statistisk sentralbyrå (SSB) at Norge kan mangle over 40.000 helsearbeidere i 2040 – om 13 år.",
+          "form": "mangle",
+          "setning_tr": "Norveç İstatistik Kurumu'nun (SSB) rakamları, Norveç'in 2040'ta, yani 13 yıl sonra 40.000'den fazla sağlık çalışanı açığı olabileceğini gösteriyor."
+        },
+        {
+          "no": "omsorg",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "bakım, ilgi",
+          "setning": "– I dag vil jeg anerkjenne all den omsorgen som gis av familier og pårørende.",
+          "form": "omsorgen",
+          "setning_tr": "«Bugün ailelerin ve yakınların verdiği bütün bakımın değerini teslim etmek istiyorum.»"
+        }
+      ],
+      "kilde": {
+        "navn": "NRK",
+        "url": "https://www.nrk.no/artikkel/store-skroter-eldrebolgen-jeg-vil-heller-kalle-det-eldrekraften-1537385",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Støre «eldrebølgen» yerine hangi kelimeyi öneriyor?",
+        "svar": [
+          "Eldrekraften",
+          "Eldrefesten",
+          "Eldreklubben"
+        ],
+        "riktig": 0
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/European_Arctic_Summit_13%E2%80%9314_September_2026_%2855525068942%29.jpg/960px-European_Arctic_Summit_13%E2%80%9314_September_2026_%2855525068942%29.jpg",
+        "kreditt": "FinnishGovernment",
+        "lisens": "CC BY 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:European_Arctic_Summit_13%E2%80%9314_September_2026_(55525068942).jpg",
+        "alt": "Jonas Gahr Støre (solda) Finlandiya'da bir zirvede, Eylül 2026",
+        "odak": 12
+      },
+      "konular": [
+        "siyaset"
+      ],
+      "ilgili": [
+        "2027-01-01-parorende-eldre",
+        "2027-01-01-kongens-tale"
+      ],
+      "publisert": "2027-01-01T19:21:18+01:00",
+      "eklendi": "2027-01-02T06:34:26+01:00"
+    },
+    {
+      "id": "2027-01-02-klinikk-hausken",
+      "seksjon": "norge",
+      "tema": "teknologi",
+      "tittel_tr": "Tüp bebek kliniğine siber saldırı: Hastaların yazışmaları çalınmış olabilir",
+      "tittel_no": "Fertilitetsklinikk utsatt for dataangrep",
+      "tr": "Norveç'in tanınmış özel tüp bebek kliniklerinden Klinikk Hausken, Noel ile yılbaşı arasında siber saldırıya uğradı. Kendine «Whitearmor» diyen bir grup, hasta bilgilerine ulaştığını internette duyurdu ve 500.000 dolar fidye istedi.\n\nKlinik müdürü Jon Hausken saldırıyı VG'ye doğruladı. Hasta dosyalarının tutulduğu sistemin hacklenmediğini, ele geçirilenin hastaların soru sorup cevap aldığı mesaj sistemi olduğunu söyledi. Ama orada da randevular, tarihler ve sağlık bilgileri bulunabiliyor.\n\nKaç kişinin etkilendiği henüz bilinmiyor ve hastalara daha haber verilmedi. Klinik, pazartesiye kadar tabloyu netleştirip etkilenenlere bildirmeyi umuyor. Polise ve Datatilsynet'e haber verildi, sistem kapatıldı. Kliniğin Haugesund, Stavanger, Bergen ve Oslo çevresinde şubeleri var.",
+      "bakgrunn": "Datatilsynet, Norveç'te kişisel verilerin korunmasına bakan resmî kurum. NRK'ye göre kuruma yalnızca kasım ayında 700 veri saldırısı bildirimi geldi, eylülün on katı. Uzmanlar artışı yapay zekânın saldırıları kolaylaştırmasına bağlıyor. Böyle olayların ardından sahte mesajlar da artabiliyor: kurum adına gelen bir linke tıklamak yerine sayfaya kendin girmek daha güvenli.",
+      "no": "Klinikk Hausken hjelper folk som vil ha barn. I romjulen ble klinikken hacket. Hackerne vil ha 500 000 dollar. De fikk ikke tak i pasientjournalene, sier klinikken. Men de kom inn i et system for meldinger. Der kan det stå private ting om helse. Klinikken vet ikke ennå hvor mange som er rammet.",
+      "ord": [
+        {
+          "no": "løsepenger",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "fidye",
+          "setning": "Hackergruppen krever 500 000 dollar i løsepenger.",
+          "form": "løsepenger",
+          "setning_tr": "Hacker grubu 500.000 dolar fidye istiyor."
+        },
+        {
+          "no": "varsle",
+          "klasse": "verb",
+          "tr": "haber vermek, uyarmak",
+          "setning": "Politiet og Datatilsynet er også varslet, sier han til VG.",
+          "form": "varslet",
+          "setning_tr": "«Polise ve Datatilsynet'e de haber verildi» diyor VG'ye."
+        },
+        {
+          "no": "omfang",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "kapsam, boyut",
+          "setning": "– Vi håper å få kartlagt omfanget innen mandag, slik at vi da kan varsle de kundene som er berørt, sier Hausken.",
+          "form": "omfanget",
+          "setning_tr": "Hausken, «Pazartesiye kadar boyutu belirlemeyi umuyoruz, böylece etkilenen müşterilere haber verebiliriz» diyor."
+        },
+        {
+          "no": "berørt",
+          "klasse": "adj",
+          "tr": "etkilenmiş",
+          "setning": "Klinikken vet ennå ikke hvor mange kunder som er berørt, og jobber med å kartlegge omfanget og varsle kunder.",
+          "form": "berørt",
+          "setning_tr": "Klinik henüz kaç müşterinin etkilendiğini bilmiyor, boyutu belirlemeye ve müşterilere haber vermeye çalışıyor."
+        }
+      ],
+      "kilde": {
+        "navn": "VG",
+        "url": "https://www.vg.no/nyheter/i/Xo6xgr/norsk-fertilitetsklinikk-hacket-brukerdata-paa-avveie",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Kliniğe göre saldırganlar hangi sisteme girdi?",
+        "svar": [
+          "Hasta dosyalarına",
+          "Mesajlaşma sistemine",
+          "Ödeme sistemine"
+        ],
+        "riktig": 1
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/CERN_Server_03.jpg/960px-CERN_Server_03.jpg",
+        "kreditt": "Florian Hirzinger - www.fh-ap.com",
+        "lisens": "CC BY-SA 3.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "side": "https://commons.wikimedia.org/wiki/File:CERN_Server_03.jpg",
+        "alt": "Bir veri merkezinin içi (CERN, İsviçre)"
+      },
+      "konular": [
+        "saglik"
+      ],
+      "publisert": "2027-01-01T22:57:58+01:00",
+      "eklendi": "2027-01-02T06:34:26+01:00"
+    },
+    {
+      "id": "2027-01-02-kulde-dodsfall",
+      "seksjon": "norge",
+      "tema": "helse",
+      "tittel_tr": "Norveç'te soğuk, sıcaktan 90 kat fazla can alıyor; üstelik tehlikeli olan eksi 20 değil",
+      "tittel_no": "Kulde tar flere liv enn varme i Norge",
+      "tr": "Oslo Üniversitesi'nde yapılan bir doktora çalışması, kışın sessiz riskini rakama döktü. Liliana Vázquez Fernández'in hesabına göre 1996–2018 arasında Norveç'te her yıl ortalama 3.879 ölüm soğukla, yalnızca 44 ölüm sıcakla bağlantılıydı. Bu, bütün ölümlerin yüzde 5'inden biraz fazlası demek.\n\nAsıl şaşırtan şey şu: ölümlerin yüzde 90–93'ü dondurucu ayazda değil, ılımlı soğukta gerçekleşmiş. Etki de hemen değil, çoğu zaman günler sonra ortaya çıkıyor. Yani kimsenin «soğuk» demediği sıradan kış günleri, kalbi zayıf olanlar için riskli olabiliyor. Sağlıklı insanlar için ise ılımlı soğuk tehlikeli değil.\n\nAile hekimi Kaveh Rashidi'nin önerileri basit: kalın giyin, evi yeterince ısıt, soğukta birden ağır iş yapma. En iyi örnek kar küremek: kronik kalp hastası için çok zorlayıcı olabilir. Rashidi, hiçbir yaşlının elektrik faturası korkusuyla soğuk evde oturmaması gerektiğini de söylüyor.",
+      "bakgrunn": "Soğuk, derideki damarları daraltıyor; tansiyon yükseliyor, kalp daha çok çalışıyor. Araştırmacılar, sıcak dalgası uyarıları gibi uzun süren ılımlı soğuk için de uyarı yapılmasını öneriyor. Bu genel bilgidir; kalp hastalığı ya da ilacı olanlar kendi doktoruna sormalı.",
+      "no": "Mange tror at sterk kulde er farligst. Men en ny studie viser noe annet. De fleste dødsfallene skjer når det er litt kaldt, ikke veldig kaldt. Kulde henger sammen med nesten 3900 dødsfall i året i Norge. Det er særlig farlig for gamle og for folk med hjertesykdom. Kle deg godt og hold det varmt hjemme. Vær forsiktig når du måker tung snø.",
+      "ord": [
+        {
+          "no": "undervurdere",
+          "klasse": "verb",
+          "tr": "hafife almak",
+          "setning": "Vi bør ikke undervurdere kulden, sier Vázquez Fernández til forskning.no.",
+          "form": "undervurdere",
+          "setning_tr": "Vázquez Fernández, forskning.no'ya «Soğuğu hafife almamalıyız» diyor."
+        },
+        {
+          "no": "kulde",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "soğuk",
+          "setning": "Vi bør ikke undervurdere kulden, sier Vázquez Fernández til forskning.no.",
+          "form": "kulden",
+          "setning_tr": "Vázquez Fernández, forskning.no'ya «Soğuğu hafife almamalıyız» diyor."
+        },
+        {
+          "no": "kle på seg",
+          "klasse": "uttrykk",
+          "tr": "giyinmek",
+          "setning": "Kle deg godt, ha tilstrekkelig varme hjemme og unngå plutselige, store fysiske anstrengelser i kulden.",
+          "form": "Kle deg",
+          "setning_tr": "Kalın giyin, evi yeterince ısıt ve soğukta ani, ağır bedensel işlerden kaçın."
+        },
+        {
+          "no": "snømåking",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "kar küreme",
+          "setning": "Tung snømåking er et godt eksempel på noe som kan være svært krevende for et kronisk sykt hjerte.",
+          "form": "snømåking",
+          "setning_tr": "Ağır kar küremek, kronik hasta bir kalp için çok zorlayıcı olabilecek şeylere iyi bir örnek."
+        }
+      ],
+      "kilde": {
+        "navn": "forskning.no",
+        "url": "https://www.forskning.no/aldring-klima/kulden-kommer-til-a-koste-mange-nordmenn-livet-i-vinter-vi-bor-ikke-undervurdere-den/2754960",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Çalışmaya göre soğuğa bağlı ölümlerin çoğu ne zaman oluyor?",
+        "svar": [
+          "Ilımlı soğukta",
+          "Yalnızca eksi 20'nin altında",
+          "Yazın"
+        ],
+        "riktig": 0
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/25-02-27_Stormyra_vinter_05.jpg/960px-25-02-27_Stormyra_vinter_05.jpg",
+        "kreditt": "Øyvind Holmstad",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:25-02-27_Stormyra_vinter_05.jpg",
+        "alt": "Totenåsen'de kış"
+      },
+      "publisert": "2027-01-01T00:01:00+01:00",
+      "eklendi": "2027-01-02T06:34:26+01:00"
+    },
+    {
+      "id": "2027-01-02-sykehus-brann",
+      "seksjon": "agder",
+      "tema": "krim",
+      "tittel_tr": "Kristiansand'daki hastanede gece yangını: Bazı hastalar başka yere taşındı",
+      "tittel_no": "Brann på sykehuset i Kristiansand",
+      "tr": "Dün gece yarısına az kala, saat 23.51'de polise Kristiansand'daki Sørlandet hastanesinden yangın ihbarı geldi. Yangın bir yıkama odasındaydı. Fædrelandsvennen'in haberine göre yanan, bir çamaşır makinesiydi.\n\nİtfaiye ateşi kısa sürede söndürdü; saat 00.02'de polis söndüğünü yazdı. Bazı hastalar tedbir olarak başka yere alındı. Polise yaralanan bildirilmedi, maddi hasar da küçük. Polis 00.30'da olay yerindeki işini bitirdi ve dosya açtı.",
+      "bakgrunn": "Hastane, Eg semtinde bulunuyor ve Agder'in en büyük hastanesi. Yangının nedeni polisin notlarında yazmıyor.",
+      "no": "Det begynte å brenne på sykehuset i Kristiansand i går kveld. Brannen var i et vaskerom. Brannvesenet slukket den raskt. Noen pasienter måtte flytte til et annet sted. Ingen ble meldt skadet. Skadene på bygget er små.",
+      "ord": [
+        {
+          "no": "slukke",
+          "klasse": "verb",
+          "tr": "söndürmek",
+          "setning": "Brannvesen har slukket brann.",
+          "form": "slukket",
+          "setning_tr": "İtfaiye yangını söndürdü."
+        },
+        {
+          "no": "evakuere",
+          "klasse": "verb",
+          "tr": "tahliye etmek",
+          "setning": "Noen pasienter har blitt evakuert eller flyttet.",
+          "form": "evakuert",
+          "setning_tr": "Bazı hastalar tahliye edildi ya da yerleri değiştirildi."
+        },
+        {
+          "no": "skade",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "hasar, yara",
+          "setning": "Mindre materielle skader.",
+          "form": "skader",
+          "setning_tr": "Küçük maddi hasar."
+        }
+      ],
+      "kilde": {
+        "navn": "Politiet (politiloggen)",
+        "url": "https://www.politiet.no/politiloggen/hendelse/2749hh/agder-politidistrikt-brann-kristiansand-eg-sykehuset",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Hastanedeki yangın nerede çıktı?",
+        "svar": [
+          "Mutfakta",
+          "Yıkama odasında",
+          "Otoparkta"
+        ],
+        "riktig": 1
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/SCANIA_Fire_rescue_truck_BRANNBIL_Mannskapsbil_Brann-_og_redningskj%C3%B8ret%C3%B8y_2017_Vestfold_interkommunale_brannvesen_Brannvesenet_C-1.1.1._LJ_80130_Tj%C3%B8me_NORWAY_2021-07-12_IMG_8587.jpg/960px-thumbnail.jpg",
+        "kreditt": "Wolfmann",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:SCANIA_Fire_rescue_truck_BRANNBIL_Mannskapsbil_Brann-_og_redningskj%C3%B8ret%C3%B8y_2017_Vestfold_interkommunale_brannvesen_Brannvesenet_C-1.1.1._LJ_80130_Tj%C3%B8me_NORWAY_2021-07-12_IMG_8587.jpg",
+        "alt": "Norveç itfaiye aracı (2021)"
+      },
+      "yer": [
+        "kristiansand"
+      ],
+      "konular": [
+        "saglik"
+      ],
+      "publisert": "2027-01-01T23:51:00+01:00",
+      "eklendi": "2027-01-02T06:34:26+01:00"
+    },
+    {
+      "id": "2027-01-02-sno-e18",
+      "seksjon": "agder",
+      "tema": "vaer",
+      "tittel_tr": "Kar E18'i kayganlaştırdı: Arendal ve Grimstad'da arabalar yoldan çıktı, pazar güneş bekleniyor",
+      "tittel_no": "Snø og glatt vei på E18",
+      "tr": "Agder'in doğusunda dün akşam yoğun kar yağdı ve E18 kayganlaştı. Arendal'da, Longum kavşağının biraz doğusunda bir araba yoldan çıktı; yaralanan olmadı, araç çekildi. Grimstad tarafında da bir araba bariyere çarptı. Polis ve trafik merkezi sürücülere araya mesafe koymalarını hatırlattı.\n\nBugün de yola dikkatli çıkmakta fayda var: kar, sulu kar ve yağmur birbirini kovalıyor. Ama sabredene güzel haber de var. Fædrelandsvennen'in aktardığı tahmine göre pazar günü Agder'in büyük bölümünde güneş yüzünü gösterebilir.",
+      "bakgrunn": "Sıfır derece civarındaki havalar çoğu zaman en kaygan yolları yapar: gündüz eriyen kar gece buza döner. Yolların son durumu vegvesen.no/trafikk sayfasında.",
+      "no": "Det snødde mye øst i Agder i går kveld. E18 ble glatt. I Arendal kjørte en bil av veien, men ingen ble skadet. Også i Grimstad var det et uhell. Politiet ber folk holde avstand. Søndag kan det bli sol i store deler av Agder.",
+      "ord": [
+        {
+          "no": "bilfører",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "sürücü",
+          "setning": "Bilfører og bilberger ordner resten.",
+          "form": "Bilfører",
+          "setning_tr": "Gerisini sürücü ve çekici hallediyor."
+        },
+        {
+          "no": "berge",
+          "klasse": "verb",
+          "tr": "kurtarmak, çekip çıkarmak",
+          "setning": "Startet med å berge bilen.",
+          "form": "berge",
+          "setning_tr": "Arabayı çekip çıkarmaya başlandı."
+        },
+        {
+          "no": "veibane",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "yol şeridi, yolun araç giden kısmı",
+          "setning": "Bilen skal stå utenfor vegbanen.",
+          "form": "vegbanen",
+          "setning_tr": "Araba yolun dışında duruyormuş."
+        }
+      ],
+      "kilde": {
+        "navn": "Politiet (politiloggen)",
+        "url": "https://www.politiet.no/politiloggen/hendelse/27gmq3/agder-politidistrikt-trafikk-arendal",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Tahmine göre Agder'de güneş hangi gün görünebilir?",
+        "svar": [
+          "Cumartesi",
+          "Pazar",
+          "Salı"
+        ],
+        "riktig": 1
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/E18_at_Harebakken_Arendal.jpg/960px-E18_at_Harebakken_Arendal.jpg",
+        "kreditt": "Karl Ragnar Gjertsen Krg",
+        "lisens": "CC BY-SA 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:E18_at_Harebakken_Arendal.jpg",
+        "alt": "Arendal, Harebakken'de E18 (2009)"
+      },
+      "yer": [
+        "arendal",
+        "grimstad"
+      ],
+      "konular": [
+        "ulasim"
+      ],
+      "publisert": "2027-01-01T20:41:00+01:00",
+      "eklendi": "2027-01-02T06:34:26+01:00"
+    },
+    {
+      "id": "2027-01-02-amli-fjellet",
+      "seksjon": "agder",
+      "tema": "natur",
+      "tittel_tr": "Yeni yıla dağda girdi, sabah kar yolunu kapattı: Åmli'de kurtarma",
+      "tittel_no": "Mann hentet ned fra fjellet i Åmli",
+      "tr": "Yılbaşı gecesini Åmli'deki Storrfjellet dağında geçiren bir adam, sabah uyandığında başka bir manzarayla karşılaştı: gece o kadar kar yağmıştı ki tek başına inmeyi güvenli bulmadı. Polisi aradı.\n\nPolis, kurtarma merkezine danıştıktan sonra gönüllü ekipleri dağa gönderdi. Saat 15.20 civarında adam sağ salim aşağıdaydı. Operasyon sorumlusu Eyvind Formo, yardım eden herkese teşekkür etti.",
+      "bakgrunn": "Norveç'te dağ kurtarmalarının çoğunu Norsk Folkehjelp ve Kızılhaç gibi kuruluşların gönüllüleri yapıyor. Norveç'in dağ kurallarından («fjellvettreglene») biri de tam bunu söyler: zamanında geri dön, bunda utanılacak bir şey yok. Yardım istemek de öyle.",
+      "no": "En mann sov på Storrfjellet i Åmli på nyttårsaften. Om natten kom det mye snø. Han syntes det var farlig å gå ned alene. Derfor ringte han politiet. Frivillige gikk opp og hjalp ham. Klokken 15.20 var han trygt nede igjen.",
+      "ord": [
+        {
+          "no": "trygg",
+          "klasse": "adj",
+          "tr": "güvenli, güvende",
+          "setning": "– Cirka klokken 15.20 var mannen trygt nede igjen, skriver operasjonsleder Eyvind Formo hos Agder-politiet.",
+          "form": "trygt",
+          "setning_tr": "Agder polisinden operasyon sorumlusu Eyvind Formo, «Saat 15.20 civarında adam sağ salim aşağıdaydı» diye yazıyor."
+        },
+        {
+          "no": "bistå",
+          "klasse": "verb",
+          "tr": "yardım etmek",
+          "setning": "– Politiet takker de som bisto med å få mannen ned.",
+          "form": "bisto",
+          "setning_tr": "«Polis, adamın indirilmesine yardım edenlere teşekkür ediyor.»"
+        },
+        {
+          "no": "overnatte",
+          "klasse": "verb",
+          "tr": "geceyi geçirmek",
+          "setning": "En mann som hadde overnattet på Storrfjellet i Åmli, måtte få bistand til å komme seg ned etter at det falt mye snø i løpet av natten.",
+          "form": "overnattet",
+          "setning_tr": "Geceyi Åmli'deki Storrfjellet'te geçiren bir adam, gece çok kar yağınca inmek için yardım almak zorunda kaldı."
+        }
+      ],
+      "kilde": {
+        "navn": "Tvedestrandsposten",
+        "url": "https://www.tvedestrandsposten.no/klarte-ikke-a-komme-seg-ned-fra-fjellet-matte-hentes-i-redningsaksjon/s/80-52-19807",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Adam neden tek başına inmedi?",
+        "svar": [
+          "Telefonu bozulmuştu",
+          "Gece çok kar yağmıştı",
+          "Yolunu kaybetmişti"
+        ],
+        "riktig": 1
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Aamli_IMG_1979_nidelva_rv41_haugelandsfjell_476m.JPG/960px-Aamli_IMG_1979_nidelva_rv41_haugelandsfjell_476m.JPG",
+        "kreditt": "Bjoertvedt",
+        "lisens": "CC BY-SA 3.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Aamli_IMG_1979_nidelva_rv41_haugelandsfjell_476m.JPG",
+        "alt": "Åmli'de kış, Nidelva nehri ve Haugelandsfjell (arşiv; kurtarmanın olduğu dağ değil)"
+      },
+      "yer": [
+        "amli"
+      ],
+      "publisert": "2027-01-01T15:31:43+01:00",
+      "eklendi": "2027-01-02T06:34:26+01:00"
+    },
+    {
+      "id": "2027-01-02-ssk-venteliste",
+      "seksjon": "agder",
+      "tema": "helse",
+      "tittel_tr": "Başbakan Agder'deki hastaneyi övdü: Varis ameliyatı oldu, ertesi gün işe gitti",
+      "tittel_no": "Støre skrøt av Sørlandet sykehus",
+      "tr": "Başbakan Støre, dünkü yılbaşı konuşmasında bekleme listelerini kısaltan hastanelere örnek olarak Sørlandet hastanesini gösterdi. Aralık başında Kristiansand'daki hastaneyi ziyaret etmiş ve damar cerrahisi bölümünün sorumlu doktoru Andreas Nygaard ile görüşmüştü.\n\nNygaard'ın anlattığına göre eskiden varis ameliyatı için hastanede yatmak gerekiyordu. Şimdi lokal anestezi yetiyor ve hasta ertesi gün işine dönebiliyor.\n\nDoktor övgüye sevindi, ama asıl payı başkalarına verdi: hastaları önceden arayıp hazırlayan büro çalışanlarına. Onlar sayesinde doktorlar, hemşireler ve hasta bakıcılar kendi işine bakabiliyor, ameliyathaneler boş kalmıyor ve daha çok ameliyat yapılabiliyor.",
+      "bakgrunn": "NRK'nin daha önceki bir haberine göre Sørlandet hastanesinde bekleme listesi son on yılın en kısası. Norveç'te planlı ameliyat ve uzman muayenesi için genelde aile hekiminin sevki gerekiyor ve sıra beklenebiliyor.",
+      "no": "Statsministeren snakket om Sørlandet sykehus i nyttårstalen. Sykehuset har fått kortere ventelister. Før måtte pasienter ligge på sykehuset når de fjernet åreknuter. Nå kan de jobbe dagen etter. Lege Andreas Nygaard er glad for skrytet. Han sier at kontorfolkene gjør en viktig jobb.",
+      "ord": [
+        {
+          "no": "venteliste",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "bekleme listesi",
+          "setning": "– Det er hyggelig at innsatsen med å få ned ventelistene blir lagt merke til.",
+          "form": "ventelistene",
+          "setning_tr": "«Bekleme listelerini kısaltma çabasının fark edilmesi güzel.»"
+        },
+        {
+          "no": "legge merke til",
+          "klasse": "uttrykk",
+          "tr": "fark etmek",
+          "setning": "– Det er hyggelig at innsatsen med å få ned ventelistene blir lagt merke til.",
+          "form": "lagt merke til",
+          "setning_tr": "«Bekleme listelerini kısaltma çabasının fark edilmesi güzel.»"
+        },
+        {
+          "no": "utnytte",
+          "klasse": "verb",
+          "tr": "iyi kullanmak, değerlendirmek",
+          "setning": "– Dermed klarer vi å utnytte operasjonsstuene og kapasiteten bedre, og operere flere enn før.",
+          "form": "utnytte",
+          "setning_tr": "«Böylece ameliyathaneleri ve kapasiteyi daha iyi kullanıyor, eskisinden çok ameliyat yapabiliyoruz.»"
+        },
+        {
+          "no": "innsats",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "çaba, emek",
+          "setning": "– Det er hyggelig at innsatsen med å få ned ventelistene blir lagt merke til.",
+          "form": "innsatsen",
+          "setning_tr": "«Bekleme listelerini kısaltma çabasının fark edilmesi güzel.»"
+        }
+      ],
+      "kilde": {
+        "navn": "NRK",
+        "url": "https://www.nrk.no/artikkel/fikk-skryt-i-nyttarstalen-det-er-hyggelig-1536654",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Doktor Nygaard'a göre başarıda kimlerin payı büyük?",
+        "svar": [
+          "Büro çalışanlarının",
+          "Ambulans şoförlerinin",
+          "Politikacıların"
+        ],
+        "riktig": 0
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/SSK-hovedinngang.JPG/960px-SSK-hovedinngang.JPG",
+        "kreditt": "Carsten R D",
+        "lisens": "CC BY-SA 3.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "side": "https://commons.wikimedia.org/wiki/File:SSK-hovedinngang.JPG",
+        "alt": "Kristiansand'daki Sørlandet hastanesinin girişi"
+      },
+      "yer": [
+        "kristiansand",
+        "agder"
+      ],
+      "ilgili": [
+        "2027-01-02-store-eldrekraften"
+      ],
+      "publisert": "2027-01-01T19:50:00+01:00",
+      "eklendi": "2027-01-02T06:34:26+01:00"
+    },
+    {
+      "id": "2027-01-02-daria-konditor",
+      "seksjon": "agder",
+      "tema": "mat",
+      "tittel_tr": "«Normal bir iş bul» dediler, o pastalarına güvendi: Daria'nın Grimstad'da artık kendi mutfağı var",
+      "tittel_no": "Daria satset på sitt eget konditorkjøkken",
+      "tr": "Grimstad'da yaşayan Daria Pasichnyk'e çevresinden çok kişi aynı şeyi söylemiş: «Kendine normal bir iş bul.» O ise kendine yatırım yapmayı seçti. Şimdi kendi pastacılık mutfağı var ve bir sonraki adımı düşünmeye başladı bile.\n\nDaria'nın hikâyesini Grimstad Adressetidende bu sabah yayımladı. Haberin tamamı abonelere açık.",
+      "bakgrunn": "Norveç'te evde ya da küçük bir mutfakta yiyecek üretip satmak isteyenlerin işletmesini Mattilsynet'e (gıda güvenliği kurumu) kaydettirmesi gerekiyor.",
+      "no": "Daria Pasichnyk bor i Grimstad og lager kaker. Mange mente at hun burde finne en vanlig jobb. Men Daria ville noe annet. Hun satset på seg selv. Nå har hun sitt eget konditorkjøkken. Hun tenker allerede på neste steg.",
+      "ord": [
+        {
+          "no": "satse",
+          "klasse": "verb",
+          "tr": "yatırım yapmak, risk alıp girişmek",
+          "setning": "Hun valgte å satse på seg selv.",
+          "form": "satse",
+          "setning_tr": "Kendine yatırım yapmayı seçti."
+        },
+        {
+          "no": "vanlig",
+          "klasse": "adj",
+          "tr": "sıradan, normal",
+          "setning": "Mange mente Daria Pasichnyk burde finne seg en vanlig jobb.",
+          "form": "vanlig",
+          "setning_tr": "Birçok kişi Daria Pasichnyk'in kendine normal bir iş bulması gerektiğini düşünüyordu."
+        },
+        {
+          "no": "steg",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "adım",
+          "setning": "Nå har hun sitt eget konditorkjøkken, og har allerede begynt å tenke på neste steg.",
+          "form": "steg",
+          "setning_tr": "Artık kendi pastacılık mutfağı var ve bir sonraki adımı düşünmeye başladı bile."
+        }
+      ],
+      "kilde": {
+        "navn": "Grimstad Adressetidende",
+        "url": "https://www.gat.no/nyheter/n/0v421M/vaaget-aa-satse-til-tross-for-skepsis",
+        "abonnement": true
+      },
+      "quiz": {
+        "q": "Daria'nın Grimstad'da artık nesi var?",
+        "svar": [
+          "Bir çiçekçi dükkânı",
+          "Kendi pastacılık mutfağı",
+          "Bir kitapçısı"
+        ],
+        "riktig": 1
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Konditor_bei_der_Arbeit_BMK.jpg/960px-Konditor_bei_der_Arbeit_BMK.jpg",
+        "kreditt": "BMK",
+        "lisens": "CC BY-SA 3.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Konditor_bei_der_Arbeit_BMK.jpg",
+        "alt": "İş başında bir pastacı (arşiv; haberdeki kişi değil)"
+      },
+      "yer": [
+        "grimstad"
+      ],
+      "konular": [
+        "is"
+      ],
+      "publisert": "2027-01-02T05:00:00+01:00",
+      "eklendi": "2027-01-02T06:34:26+01:00"
+    },
+    {
+      "id": "2027-01-02-nav-bilskade",
+      "seksjon": "agder",
+      "tema": "utdanning",
+      "tittel_tr": "Lillesand: NAV'dan oto tamirhanesine, oradan meslek belgesine",
+      "tittel_no": "Fra NAV til fagbrev i bilbransjen",
+      "tr": "8–10 kişilik bir grup, çoğu genç, dört aydır araba tamir ediyor, kaynak yapıyor, vida sıkıyor. Hedef bir hobi değil, meslek: yazın kaporta tamiri alanında çıraklık sözleşmesi alabilirler.\n\nLillesands-Posten bu sabah, NAV'dan fagbrev'e uzanan bu yolu yazdı. Haberin tamamı abonelere açık.",
+      "bakgrunn": "Fagbrev, Norveç'te ustalık gerektiren mesleklerde alınan resmî meslek belgesi. Genelde okul ve iki yıl kadar çıraklıkla alınıyor; çırak bu sürede maaş alıyor. Böyle bir yol sana uyar mı diye merak edenler, kendi NAV bürosuna ya da Karriere Agder'e sorabilir.",
+      "no": "En gruppe har lært å reparere biler i fire måneder. De fleste er unge. De har mekket, sveiset og skrudd. Til sommeren kan de få lærekontrakt. Da kan de jobbe og lære samtidig. Målet er et fagbrev.",
+      "ord": [
+        {
+          "no": "lærekontrakt",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "çıraklık sözleşmesi",
+          "setning": "Til sommeren kan de få lærekontrakt i bilskadefaget.",
+          "form": "lærekontrakt",
+          "setning_tr": "Yazın kaporta tamiri alanında çıraklık sözleşmesi alabilirler."
+        },
+        {
+          "no": "sveise",
+          "klasse": "verb",
+          "tr": "kaynak yapmak",
+          "setning": "I fire måneder har 8-10 unge og noen ikke helt unge mekket på biler, sveiset og skrudd.",
+          "form": "sveiset",
+          "setning_tr": "8–10 genç ve pek de genç olmayan birkaç kişi, dört aydır araba tamir ediyor, kaynak yapıyor ve vida sıkıyor."
+        },
+        {
+          "no": "mekke",
+          "klasse": "verb",
+          "tr": "(araba, makine) kurcalayıp tamir etmek",
+          "setning": "I fire måneder har 8-10 unge og noen ikke helt unge mekket på biler, sveiset og skrudd.",
+          "form": "mekket",
+          "setning_tr": "8–10 genç ve pek de genç olmayan birkaç kişi, dört aydır araba tamir ediyor, kaynak yapıyor ve vida sıkıyor."
+        }
+      ],
+      "kilde": {
+        "navn": "Lillesands-Posten",
+        "url": "https://www.lp.no/abito/n/0v45mJ/paa-vei-fra-nav-til-fagbrev-i-bilbransjen",
+        "abonnement": true
+      },
+      "quiz": {
+        "q": "Gruptakiler yazın ne alabilir?",
+        "svar": [
+          "Ehliyet",
+          "Çıraklık sözleşmesi",
+          "Yeni bir araba"
+        ],
+        "riktig": 1
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Kverneland_Bil_Oslo_-_Mekonomen.jpg/960px-Kverneland_Bil_Oslo_-_Mekonomen.jpg",
+        "kreditt": "Kjetil Ree",
+        "lisens": "CC BY-SA 3.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Kverneland_Bil_Oslo_-_Mekonomen.jpg",
+        "alt": "Oslo'da bir oto servis binası (arşiv; haberdeki yer değil)"
+      },
+      "yer": [
+        "lillesand"
+      ],
+      "konular": [
+        "is"
+      ],
+      "publisert": "2027-01-02T04:00:00+01:00",
+      "eklendi": "2027-01-02T06:34:26+01:00"
+    },
+    {
+      "id": "2027-01-02-dyrehage-julepark",
+      "seksjon": "agder",
+      "tema": "jul",
+      "tittel_tr": "Gjerstad'daki küçük hayvan bahçesi Noel'de doldu taştı: 5.000'e yakın ziyaretçi",
+      "tittel_no": "Nesten 5000 besøkte Juleparken",
+      "tr": "Brokelandsheia'daki Den Lille Dyrehage, yani «Küçük Hayvanat Bahçesi», bu Noel'de adına pek uymadı: Juleparken adlı Noel etkinliğine 5.000'e yakın kişi geldi. Yönetime göre 1.500 kişilik daha yer varmış.\n\nEtkinlik, bahçe Nybø çiftliğini satın aldıktan sonra büyüdü. Gelecek yıl için Noel pazarı da planlanıyor. Haberin tamamı abonelere açık.",
+      "bakgrunn": "Brokelandsheia, E18 üzerinde Arendal ile Porsgrunn arasındaki bilinen mola yeri. Gjerstad'ın nüfusu 2.500 civarında; yani Noel parkına belediyenin nüfusunun iki katı kadar insan gelmiş.",
+      "no": "Den Lille Dyrehage ligger på Brokelandsheia i Gjerstad. I jula hadde de Juleparken. Nesten 5000 mennesker kom på besøk. Det var plass til 1500 flere. Neste jul vil de også ha et julemarked.",
+      "ord": [
+        {
+          "no": "oppkjøp",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "satın alma",
+          "setning": "Julekonseptet på Den Lille Dyrehage på Brokelandsheia har tatt av etter oppkjøpet av Nybø gård.",
+          "form": "oppkjøpet",
+          "setning_tr": "Brokelandsheia'daki Den Lille Dyrehage'nin Noel etkinliği, Nybø çiftliğinin satın alınmasından sonra hızla büyüdü."
+        },
+        {
+          "no": "ta av",
+          "klasse": "uttrykk",
+          "tr": "hızla büyümek, havalanmak",
+          "setning": "Julekonseptet på Den Lille Dyrehage på Brokelandsheia har tatt av etter oppkjøpet av Nybø gård.",
+          "form": "tatt av",
+          "setning_tr": "Brokelandsheia'daki Den Lille Dyrehage'nin Noel etkinliği, Nybø çiftliğinin satın alınmasından sonra hızla büyüdü."
+        },
+        {
+          "no": "planlegge",
+          "klasse": "verb",
+          "tr": "planlamak",
+          "setning": "Nå planlegger dyrehagen både julemarked og bredere markedsføring mot neste sesong.",
+          "form": "planlegger",
+          "setning_tr": "Hayvan bahçesi şimdi gelecek sezon için hem Noel pazarı hem daha geniş tanıtım planlıyor."
+        }
+      ],
+      "kilde": {
+        "navn": "Aust Agder Blad",
+        "url": "https://www.austagderblad.no/narmere-5000-besokte-juleparken-kunne-hatt-1500-til/s/80-6-24667",
+        "abonnement": true
+      },
+      "quiz": {
+        "q": "Juleparken'a yaklaşık kaç kişi geldi?",
+        "svar": [
+          "500",
+          "5.000",
+          "50.000"
+        ],
+        "riktig": 1
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Brokelandsheia.jpg/960px-Brokelandsheia.jpg",
+        "kreditt": "Far min",
+        "lisens": "CC BY 4.0",
+        "lisens_url": "https://creativecommons.org/licenses/by/4.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Brokelandsheia.jpg",
+        "alt": "Gjerstad, Brokelandsheia"
+      },
+      "yer": [
+        "gjerstad"
+      ],
+      "konular": [
+        "eglence"
+      ],
+      "publisert": "2027-01-02T05:00:00+01:00",
+      "eklendi": "2027-01-02T06:34:26+01:00"
+    },
+    {
+      "id": "2027-01-02-preben-odd",
+      "seksjon": "agder",
+      "tema": "sport",
+      "tittel_tr": "Risørlü Preben, Odd'un yeni antrenör ekibinde",
+      "tittel_no": "Preben fra Risør blir trener i Odd",
+      "tr": "Skien'in köklü futbol kulübü Odd yeni sezona 27 yaşında bir baş antrenörle giriyor: Martin Natvig. Yanına aldığı isimlerden biri de Risør'den Preben Gullhav.\n\nHaberi Aust Agder Blad yazdı; tamamı abonelere açık.",
+      "bakgrunn": "Odd, 1894'te kurulan, Norveç'in en eski futbol kulüplerinden biri ve kupayı 12 kez kazandı. Maçlarını Skien'deki Skagerak Arena'da oynuyor.",
+      "no": "Fotballklubben Odd har fått en ny trener. Han heter Martin Natvig og er bare 27 år gammel. Nå har han valgt folk til laget rundt seg. En av dem er Preben Gullhav fra Risør. Odd spiller i Skien.",
+      "ord": [
+        {
+          "no": "trenerstab",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "antrenör ekibi",
+          "setning": "Nå er det også klart at han tar med seg Preben Gullhav fra Risør i trenerstaben.",
+          "form": "trenerstaben",
+          "setning_tr": "Şimdi, Risør'den Preben Gullhav'ı da antrenör ekibine aldığı kesinleşti."
+        },
+        {
+          "no": "ta med",
+          "klasse": "verb",
+          "tr": "yanına almak, götürmek",
+          "setning": "Nå er det også klart at han tar med seg Preben Gullhav fra Risør i trenerstaben.",
+          "form": "tar med",
+          "setning_tr": "Şimdi, Risør'den Preben Gullhav'ı da antrenör ekibine aldığı kesinleşti."
+        },
+        {
+          "no": "klar",
+          "klasse": "adj",
+          "tr": "kesin, belli, hazır",
+          "setning": "Nå er det også klart at han tar med seg Preben Gullhav fra Risør i trenerstaben.",
+          "form": "klart",
+          "setning_tr": "Şimdi, Risør'den Preben Gullhav'ı da antrenör ekibine aldığı kesinleşti."
+        }
+      ],
+      "kilde": {
+        "navn": "Aust Agder Blad",
+        "url": "https://www.austagderblad.no/den-nye-odd-treneren-tar-med-seg-preben-fra-risor-pa-laget/s/80-6-24526",
+        "abonnement": true
+      },
+      "quiz": {
+        "q": "Odd'un yeni baş antrenörü kaç yaşında?",
+        "svar": [
+          "27",
+          "47",
+          "67"
+        ],
+        "riktig": 0
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Skagerak_Arena_with_snow.jpg/960px-Skagerak_Arena_with_snow.jpg",
+        "kreditt": "Rune Mathisen from Skien, Norway",
+        "lisens": "CC BY-SA 2.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Skagerak_Arena_with_snow.jpg",
+        "alt": "Odd'un sahası Skagerak Arena karda, Skien (arşiv)"
+      },
+      "yer": [
+        "risor"
+      ],
+      "publisert": "2026-12-31T10:00:00+01:00",
+      "eklendi": "2027-01-02T06:34:26+01:00"
+    },
+    {
+      "id": "2027-01-02-bilskilt",
+      "seksjon": "norge",
+      "tema": "trafikk",
+      "konular": [
+        "eglence",
+        "ulasim"
+      ],
+      "arac": "plaka",
+      "tittel_tr": "PD’li araba nereden geliyor? Norveç plakasının şifresi",
+      "tittel_no": "Hva betyr bokstavene på bilskiltet?",
+      "tr": "Norveç plakasındaki iki harf rastgele değil: çoğu zaman arabanın ilk kez hangi bölgede kaydedildiğini gösteriyor. Aşağıya harfleri yaz, yerini gör.\n\nMesela PC, PD, PE, PF, PH, PJ ve PK Arendal’dan. PN’den PW’ye kadar olan harflerin çoğu Kristiansand’dan. D ile başlayanlar ise genellikle Oslo’dan. Ama Türkiye’deki 34 ya da 06 gibi düşünme: harf kommuneyi değil, plakayı veren trafik istasyonunun bölgesini anlatıyor. Listede Grimstad’ın ya da Lillesand’ın ayrı harfi yok.\n\nBir de sürprizi var: araba satılsa da, başka şehre gitse de plakası değişmiyor. Yani komşunun DK’li arabası Oslo’da doğmuş, Arendal’a sonradan taşınmış olabilir. Tıpkı çoğumuz gibi.\n\nE harfi ise bambaşka: EL, EK, EV gibi harfler yeri değil, arabanın elektrikli olduğunu söylüyor. HY hidrojenli araç, CD diplomat aracı demek. Uzun yolda çocuklarla oynamak için de hazır oyun: karşıdan gelen araba nereden?",
+      "bakgrunn": "İki harf ve beş rakamlı bugünkü düzen 1 Nisan 1971’de başladı. Norveç’te kaydedilen ilk araç ise 1900’de Daimler marka bir kamyondu. 2025’ten beri yeni kaydedilen elektrikli arabalar isterse bölge harfli plaka da alabiliyor; yani her elektrikli araba E ile başlamıyor.\n\n2017’den beri kişiye özel plaka da var. Statens vegvesen’e göre fiyatı 9.000 kron ve hak 10 yıl sürüyor. Normal boy araba plakasına boşluklar dahil en çok 7 harf ya da rakam sığıyor. Kaba ya da başkasını rahatsız edebilecek kelimeler kabul edilmiyor.",
+      "no": "Et norsk bilskilt har to bokstaver og fem tall. Bokstavene viser ofte hvor bilen ble registrert første gang. PD betyr Arendal, og PN betyr Kristiansand. Mange skilt fra Oslo begynner med D. Bilen beholder skiltet når den får en ny eier. Derfor kan du se mange Oslo-skilt i Arendal. EL, EK og EV betyr at bilen er elektrisk. Prøv selv: Hvor kommer naboens bil fra?",
+      "ord": [
+        {
+          "no": "registrere",
+          "klasse": "verb",
+          "tr": "kaydetmek",
+          "setning": "Bokstavkombinasjonen på bilens nummerskilt viser i de fleste tilfeller i hvilket distrikt bilen opprinnelig er registrert.",
+          "setning_tr": "Arabanın plakasındaki harfler çoğu durumda arabanın ilk olarak hangi bölgede kaydedildiğini gösterir.",
+          "form": "registrert"
+        },
+        {
+          "no": "følge",
+          "klasse": "verb",
+          "tr": "takip etmek, birlikte gitmek",
+          "setning": "Skiltene følger bilen ved salg eller overdragelse til andre distrikter.",
+          "setning_tr": "Araba satılınca ya da başka bölgeye geçince plakalar arabayla birlikte gider.",
+          "form": "følger"
+        },
+        {
+          "no": "kjennemerke",
+          "klasse": "subst",
+          "kjonn": "et",
+          "tr": "plaka, plaka numarası (resmi kelime)",
+          "setning": "Siden 15. juni 2017 har det vært mulig å søke om personlig kjennemerke for eget kjøretøy.",
+          "setning_tr": "15 Haziran 2017’den beri kendi aracın için kişisel plakaya başvurmak mümkün.",
+          "form": "kjennemerke"
+        },
+        {
+          "no": "lastebil",
+          "klasse": "subst",
+          "kjonn": "en",
+          "tr": "kamyon",
+          "setning": "Den første bilen som ble registrert i Norge og fikk kjennemerker var en Daimler lastebil i 1900.",
+          "setning_tr": "Norveç’te kaydedilen ve plaka alan ilk araç 1900’de bir Daimler kamyondu.",
+          "form": "lastebil"
+        }
+      ],
+      "kilde": {
+        "navn": "Store norske leksikon",
+        "url": "https://snl.no/norske_bilkjennetegn",
+        "abonnement": false
+      },
+      "quiz": {
+        "q": "Norveç’te EL, EK ve EV ile başlayan plakalar ne anlatır?",
+        "svar": [
+          "Arabanın Oslo’dan geldiğini",
+          "Arabanın elektrikli olduğunu",
+          "Arabanın kiralık olduğunu"
+        ],
+        "riktig": 1
+      },
+      "bilde": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Alle_skilttyper_samlet.jpg/960px-Alle_skilttyper_samlet.jpg",
+        "kreditt": "Alexanderjoahansen198",
+        "lisens": "CC BY-SA 3.0",
+        "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "side": "https://commons.wikimedia.org/wiki/File:Alle_skilttyper_samlet.jpg",
+        "alt": "Norveç’teki plaka türlerinden örnekler: beyaz, yeşil, mavi, kırmızı, siyah ve sarı"
+      },
+      "publisert": "2027-01-02T06:30:00+01:00",
+      "eklendi": "2027-01-02T06:34:26+01:00"
+    }
+  ]
+}

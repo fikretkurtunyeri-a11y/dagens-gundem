@@ -42,17 +42,31 @@
   "url": "https://www.ssb.no/priser-og-prisindekser/boligpriser-og-boligprisindekser/statistikk/leiemarkedsundersokelsen"
  },
  "2027-01-04": {
-  "no": "nekte",
+  "no": "rydde",
   "klasse": "verb",
   "kjonn": null,
-  "form": "nekte",
-  "tr": "reddetmek, vermemek",
-  "setning": "Men de som tar til orde for å nekte muslimer julehjelp får støtte fra kanskje litt uventet hold.",
-  "setning_tr": "Ama Müslümanlara Noel yardımı verilmemesini savunanlar, belki biraz beklenmedik bir yerden destek alıyor.",
-  "seksjon": "kose",
-  "dato": "2026-12-27",
-  "artikkel": "2026-12-27-kose",
-  "tittel_tr": "«Noel yardımını kim hak ediyor?» Danimarka bunu tartışıyor",
-  "url": "https://www.nrk.no/artikkel/vil-nekte-muslimer-julehjelp-1536270"
+  "form": "rydde",
+  "tr": "toplamak, temizlemek",
+  "setning": "– Vi liker å rydde opp, for hvis ikke er parken skitten, sier han.",
+  "setning_tr": "«Temizlemeyi seviyoruz, çünkü yoksa park kirli kalıyor» diyor.",
+  "seksjon": "norge",
+  "dato": "2027-01-01",
+  "artikkel": "2027-01-01-ahmadiyya-dugnad",
+  "tittel_tr": "Herkes uyurken onlar süpürdü: 10 yaşındaki Farez yılbaşı çöplerini topladı",
+  "url": "https://www.nrk.no/artikkel/ti-ar-gamle-farez-rydder-opp-etter-nyttarsaften-1537372"
+ },
+ "2027-01-05": {
+  "no": "korps",
+  "klasse": "subst",
+  "kjonn": "et",
+  "form": "korpset",
+  "tr": "bando",
+  "setning": "Vemodig, sier musikerne om å legge ned korpset som har holdt det gående i 70 år.",
+  "setning_tr": "«Buruk bir his» diyor müzisyenler, 70 yıl ayakta kalan bandoyu kapatmak için.",
+  "seksjon": "agder",
+  "dato": "2026-12-31",
+  "artikkel": "2026-12-31-sondeled-musikkorps",
+  "tittel_tr": "70 yaşında, son notayı çaldı: Søndeled bandosu kapandı",
+  "url": "https://www.austagderblad.no/na-er-det-slutt-for-gjengen-som-har-holdt-pa-i-70-ar/s/80-6-23848"
  }
 }

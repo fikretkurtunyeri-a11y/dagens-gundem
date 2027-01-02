@@ -1,6 +1,34 @@
 {
- "latest": "2027-01-01",
+ "latest": "2027-01-02",
  "issues": [
+  {
+   "dato": "2027-01-02",
+   "nummer": 13,
+   "leder_tr": "Gece İran'da savaş yeniden başladı, gelişmeleri sade ve dikkatli özetledik. Evde ise kar, kaygan yollar ve plakadaki harflerin sırrı var.",
+   "anket": {
+    "soru": "Çocuklara belli bir yaşa kadar sosyal medya yasak olsun mu?",
+    "soru_no": "Bør det være forbudt for barn å bruke sosiale medier?",
+    "secenekler": [
+     {
+      "tr": "Evet, yasak olsun",
+      "no": "Ja, det bør være forbudt"
+     },
+     {
+      "tr": "Anne baba karar versin",
+      "no": "Foreldrene bør bestemme"
+     },
+     {
+      "tr": "Hayır, yasak çözüm değil",
+      "no": "Nei, forbud hjelper ikke"
+     },
+     {
+      "tr": "Emin değilim",
+      "no": "Jeg er usikker"
+     }
+    ],
+    "haber": "2027-01-02-hellas-some"
+   }
+  },
   {
    "dato": "2027-01-01",
    "nummer": 12,
@@ -373,6 +401,7 @@
   }
  ],
  "tarihte": [
+  "2027-01-04",
   "2027-01-03",
   "2027-01-02",
   "2027-01-01",

@@ -2798,5 +2798,126 @@
    "side": "https://commons.wikimedia.org/wiki/File:Frogner_park_Pond_during_winter.jpg",
    "alt": "Oslo'da Frogner Parkı, kışın (arşiv)"
   }
+ },
+ {
+  "id": "tahran-ufuk",
+  "yer": [],
+  "uygun": "İran, Tahran, savaş",
+  "bilde": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Tehran_skyline-_Alborz_Mountains_on_background-20150401.jpg/960px-Tehran_skyline-_Alborz_Mountains_on_background-20150401.jpg",
+   "kreditt": "Mhsheikholeslami",
+   "lisens": "CC BY-SA 4.0",
+   "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "side": "https://commons.wikimedia.org/wiki/File:Tehran_skyline-_Alborz_Mountains_on_background-20150401.jpg",
+   "alt": "Tahran'dan genel görünüm (arşiv, 2015)"
+  }
+ },
+ {
+  "id": "istanbul-havalimani-kanat",
+  "yer": [],
+  "uygun": "uçak, İstanbul, havalimanı, seyahat",
+  "bilde": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/AEROPORT_ISTANBUL_-_TURQUIE_-_3.jpg/960px-AEROPORT_ISTANBUL_-_TURQUIE_-_3.jpg",
+   "kreditt": "Fawaz.tairou",
+   "lisens": "CC BY-SA 4.0",
+   "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "side": "https://commons.wikimedia.org/wiki/File:AEROPORT_ISTANBUL_-_TURQUIE_-_3.jpg",
+   "alt": "İstanbul Havalimanı'nda bir uçağın penceresinden kanat ve pist (arşiv)",
+   "odak": 55
+  }
+ },
+ {
+  "id": "kesmir-gurez",
+  "yer": [],
+  "uygun": "Keşmir, Hindistan, dağ, köy",
+  "bilde": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Gurez_Valley_02.jpg/960px-Gurez_Valley_02.jpg",
+   "kreditt": "Journo Mohsin",
+   "lisens": "CC BY-SA 4.0",
+   "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "side": "https://commons.wikimedia.org/wiki/File:Gurez_Valley_02.jpg",
+   "alt": "Keşmir'de Gurez vadisinden bir köy, yazın (arşiv)"
+  }
+ },
+ {
+  "id": "atina-parlamento",
+  "yer": [],
+  "uygun": "Yunanistan, Atina, parlamento, AB",
+  "bilde": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Greek_Parliament_and_Syntagma_Square.jpg/960px-Greek_Parliament_and_Syntagma_Square.jpg",
+   "kreditt": "Annatsach",
+   "lisens": "CC BY-SA 4.0",
+   "lisens_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "side": "https://commons.wikimedia.org/wiki/File:Greek_Parliament_and_Syntagma_Square.jpg",
+   "alt": "Atina'da Sintagma Meydanı ve Yunanistan parlamentosu, gece (arşiv)"
+  }
+ },
+ {
+  "id": "store-zirve-2026",
+  "yer": [],
+  "uygun": "Støre, başbakan, hükümet, siyaset",
+  "bilde": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/European_Arctic_Summit_13%E2%80%9314_September_2026_%2855525068942%29.jpg/960px-European_Arctic_Summit_13%E2%80%9314_September_2026_%2855525068942%29.jpg",
+   "kreditt": "FinnishGovernment",
+   "lisens": "CC BY 4.0",
+   "lisens_url": "https://creativecommons.org/licenses/by/4.0",
+   "side": "https://commons.wikimedia.org/wiki/File:European_Arctic_Summit_13%E2%80%9314_September_2026_(55525068942).jpg",
+   "alt": "Jonas Gahr Støre (solda) Finlandiya'da bir zirvede, Eylül 2026",
+   "odak": 12
+  }
+ },
+ {
+  "id": "amli-kis-nidelva",
+  "yer": [
+   "amli"
+  ],
+  "uygun": "kış, dağ, nehir, kar",
+  "bilde": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Aamli_IMG_1979_nidelva_rv41_haugelandsfjell_476m.JPG/960px-Aamli_IMG_1979_nidelva_rv41_haugelandsfjell_476m.JPG",
+   "kreditt": "Bjoertvedt",
+   "lisens": "CC BY-SA 3.0",
+   "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "side": "https://commons.wikimedia.org/wiki/File:Aamli_IMG_1979_nidelva_rv41_haugelandsfjell_476m.JPG",
+   "alt": "Åmli'de kış, Nidelva nehri ve Haugelandsfjell (arşiv; kurtarmanın olduğu dağ değil)"
+  }
+ },
+ {
+  "id": "pastaci",
+  "yer": [],
+  "uygun": "pasta, yemek, iş, mutfak",
+  "bilde": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Konditor_bei_der_Arbeit_BMK.jpg/960px-Konditor_bei_der_Arbeit_BMK.jpg",
+   "kreditt": "BMK",
+   "lisens": "CC BY-SA 3.0",
+   "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "side": "https://commons.wikimedia.org/wiki/File:Konditor_bei_der_Arbeit_BMK.jpg",
+   "alt": "İş başında bir pastacı (arşiv; haberdeki kişi değil)"
+  }
+ },
+ {
+  "id": "oto-servis",
+  "yer": [],
+  "uygun": "araba, tamir, servis, iş, çıraklık",
+  "bilde": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Kverneland_Bil_Oslo_-_Mekonomen.jpg/960px-Kverneland_Bil_Oslo_-_Mekonomen.jpg",
+   "kreditt": "Kjetil Ree",
+   "lisens": "CC BY-SA 3.0",
+   "lisens_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "side": "https://commons.wikimedia.org/wiki/File:Kverneland_Bil_Oslo_-_Mekonomen.jpg",
+   "alt": "Oslo'da bir oto servis binası (arşiv; haberdeki yer değil)"
+  }
+ },
+ {
+  "id": "skagerak-arena-kar",
+  "yer": [],
+  "uygun": "futbol, Odd, Skien, kar",
+  "bilde": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Skagerak_Arena_with_snow.jpg/960px-Skagerak_Arena_with_snow.jpg",
+   "kreditt": "Rune Mathisen from Skien, Norway",
+   "lisens": "CC BY-SA 2.0",
+   "lisens_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "side": "https://commons.wikimedia.org/wiki/File:Skagerak_Arena_with_snow.jpg",
+   "alt": "Odd'un sahası Skagerak Arena karda, Skien (arşiv)"
+  }
  }
 ]

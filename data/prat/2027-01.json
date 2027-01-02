@@ -1,4 +1,98 @@
 {
+"2027-01-02": [
+{
+"ikon": "❄️",
+"tema_tr": "Yollar kaygan mıydı?",
+"tema_no": "Var det glatt på veien?",
+"forklaring": "Dün akşam E18'de arabalar yoldan çıktı, bugün herkes yol durumunu konuşacak. «Glatt» kelimesini bil: kaygan.",
+"setninger": [
+{
+"no": "Var det glatt på veien i dag?",
+"tr": "Bugün yol kaygan mıydı?"
+},
+{
+"no": "Ja, jeg kjørte veldig sakte.",
+"tr": "Evet, çok yavaş sürdüm."
+},
+{
+"no": "Jeg måtte måke snø før jeg kunne kjøre.",
+"tr": "Yola çıkmadan önce kar küremem gerekti."
+},
+{
+"no": "De sier at det blir sol på søndag.",
+"tr": "Pazar günü güneş çıkacakmış."
+}
+]
+},
+{
+"ikon": "📱",
+"tema_tr": "Çocuklara sosyal medya yasaklansın mı?",
+"tema_no": "Aldersgrense på sosiale medier",
+"forklaring": "Yunanistan 15 yaş altına yasakladı, Norveç'te de 16 yaş önerisi Storting'de. Çocuğu olan herkesin bir fikri var.",
+"setninger": [
+{
+"no": "Hva synes du om en aldersgrense på sosiale medier?",
+"tr": "Sosyal medyaya yaş sınırı konmasına ne dersin?"
+},
+{
+"no": "Jeg synes det er en god idé.",
+"tr": "Bence iyi fikir."
+},
+{
+"no": "Jeg tror barna finner en vei rundt det.",
+"tr": "Bence çocuklar bir yolunu bulur."
+},
+{
+"no": "Hvor gammel var din sønn da han fikk mobil?",
+"tr": "Oğlun telefon aldığında kaç yaşındaydı?"
+}
+]
+},
+{
+"ikon": "🎄",
+"tema_tr": "Ağacı ne zaman kaldırıyorsunuz?",
+"tema_no": "Når tar dere ned juletreet?",
+"forklaring": "Ocağın ilk günlerinin klasik sorusu. Kimi hemen kaldırır, kimi 13 Ocak'a («tjuende dag jul») kadar bekler. Ağacın yoksa da sohbete katılabilirsin.",
+"setninger": [
+{
+"no": "Har dere tatt ned juletreet?",
+"tr": "Noel ağacını kaldırdınız mı?"
+},
+{
+"no": "Nei, vi venter til tjuende dag jul.",
+"tr": "Hayır, Noel'in yirminci gününü bekliyoruz."
+},
+{
+"no": "Vi har ikke juletre, men jeg liker lysene i byen.",
+"tr": "Bizim ağacımız yok ama şehirdeki ışıkları seviyorum."
+},
+{
+"no": "Det blir litt mørkt når lysene er borte.",
+"tr": "Işıklar gidince biraz karanlık oluyor."
+}
+]
+},
+{
+"ikon": "🚗",
+"tema_tr": "Bu araba nereden?",
+"tema_no": "Hvor er bilen fra?",
+"forklaring": "Uzun yolda çocuklarla da oynanır: plakadaki iki harfe bak, arabanın ilk nerede kaydedildiğini tahmin et.",
+"setninger": [
+{
+"no": "Se, den bilen har PD på skiltet!",
+"tr": "Bak, şu arabanın plakasında PD var!"
+},
+{
+"no": "Da er den nok fra Arendal.",
+"tr": "O zaman herhalde Arendal'dan."
+},
+{
+"no": "Bilen min er fra Oslo, men jeg er ikke det.",
+"tr": "Arabam Oslo'dan ama ben değilim."
+}
+]
+}
+],
 "2027-01-01": [
 {
 "ikon": "🥳",

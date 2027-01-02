@@ -105,7 +105,7 @@ Fikret onayladı. Neşeli haber, `"seksjon": "norge"`, tema `samfunn`, `"konular
 - Türkçe harfler: SSB'nin listesinde Ayşe «Ayse», Özlem çoğunlukla «Øzlem» diye geçiyor; hoş bir ayrıntı.
 - 2025'te doğan bebekler: kız Emma 386, Olivia 376, Nora 366; erkek Noah 477, Jakob 413, Lucas 411 (aynı sayfa, tablo 1). 2026'nın isimleri 3 Şubat 2027'de açıklanacak; yazmadan sayfadan doğrula.
 
-## 2 Ocak 2027 Cumartesi – Plakadaki harfler ne anlatıyor?
+## 2 Ocak 2027 Cumartesi – Plakadaki harfler ne anlatıyor? – YAYINLANDI
 Fikret 24 Aralık 2026'da onayladı; gün 31 Aralık'tan buraya alındı, 31 Aralık almanağın. **Haber hazır**: `planlar/2027-01-02-bilskilt.json`. Sabah güncellemesinde nesneyi olduğu gibi bugünün `artikler` listesine kopyala, yalnızca `publisert`i ekle (o sabahın saati; build `eklendi`yi kendisi yazar).
 - Haberin `"arac": "plaka"` alanı kalsın: plaka aracını haberin içinde bu gösterir. Haber «Rakamlarla Norveç» türünde görünür ve Öğren'deki aynı adlı klasöre kendiliğinden düşer. Araç o güne kadar yalnızca `#/plaka` adresinden açılır.
 - Kaynaklar 24 Aralık'ta okundu (curl ile değil, WebFetch ile): [SNL](https://snl.no/norske_bilkjennetegn), [Statens vegvesen: harfler](https://www.vegvesen.no/kjoretoy/eie-og-vedlikeholde/skilt/skiltserier/), [kişisel plaka](https://www.vegvesen.no/kjoretoy/eie-og-vedlikeholde/skilt/personlig-skilt/). Yayından önce yalnızca kişisel plaka fiyatını (9.000 kron) son sayfadan yeniden kontrol et (yılbaşında değişmiş olabilir); açılmazsa fiyat cümlesini çıkar.
