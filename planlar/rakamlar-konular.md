@@ -1,6 +1,6 @@
 # Rakamlarla Norveç: sıradaki konular
 
-Her cuma sabahı sıradaki **bir** konu, ayrı bir haber olarak yazılır (kural: CLAUDE.md, `rakamlar`). Haber çıkınca konu Öğren'deki Rakamlarla Norveç klasörüne kendiliğinden düşer. İsim haberi (30 Aralık) ve plaka haberi (2 Ocak) da aynı türdendir; notları `planlar/ozel-konular.md` içinde. Yazılınca başlığın sonuna `YAYINLANDI` ekle. Liste bitmeden yeni konu ekle. Hangi konunun gireceğine ve sırasına biz karar veriyoruz (Fikret bıraktı, 25 Aralık 2026). Okurların çoğunun çocuğu okulda, bazıları yeniden lise okuyor ya da üniversite düşünüyor: eğitim konuları düzenli gelsin, başvurusu olan konu son tarihten önce çıksın.
+Her cuma sabahı sıradaki **bir** konu, ayrı bir haber olarak yazılır (kural: notater/sabah.md, `rakamlar`). Haber çıkınca konu Öğren'deki Rakamlarla Norveç klasörüne kendiliğinden düşer. İsim haberi (30 Aralık) ve plaka haberi (2 Ocak) da aynı türdendir; notları `planlar/ozel-konular.md` içinde. Yazılınca başlığın sonuna `YAYINLANDI` ekle. Liste bitmeden yeni konu ekle. Hangi konunun gireceğine ve sırasına biz karar veriyoruz (Fikret bıraktı, 25 Aralık 2026). Okurların çoğunun çocuğu okulda, bazıları yeniden lise okuyor ya da üniversite düşünüyor: eğitim konuları düzenli gelsin, başvurusu olan konu son tarihten önce çıksın.
 O hafta SSB okurlarımızı yakından ilgilendiren yeni bir rakam açıkladıysa (kira, fiyatlar, işsizlik, göç) onu öne al, sıradaki bir hafta kaysın.
 Tablolar 24 Aralık 2026'da bakıldı. Rakamı her zaman o gün yeniden al: `python3 scripts/ssb.py bilgi <tablo>`, sonra `al`.
 
